@@ -141,9 +141,6 @@ ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
 .obs{background:var(--note-bg);border-radius:6px;padding:10px 12px;display:flex;flex-direction:column;gap:3px}
 .obs b{font-weight:600}
 #copyBox{display:none;min-height:200px;font-size:13px}
-.ask-paste{display:flex;flex-direction:column;gap:6px;white-space:normal}
-.ask-paste .btns{align-items:center}
-.ask-paste textarea{min-height:70px;font-size:13px}
 .vrow{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 .vrow input{width:auto;min-width:0}
 .vrow input[type=date]{flex:1 1 135px}
@@ -230,17 +227,6 @@ ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
         <button type="button" id="clear">입력 지우기</button>
       </div>
       <p class="status" id="status" role="status"></p>
-      <details class="alt" id="alt">
-        <summary id="altSum">Claude 사용량이 다 떨어졌을 때 (ChatGPT로 정리)</summary>
-        <ol>
-          <li>위 칸을 채운 뒤 누릅니다. <button type="button" class="mini" id="altCopy">요청문 복사</button></li>
-          <li><a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a>를 열어 새 대화에 붙여 넣고 답을 받습니다.</li>
-          <li>ChatGPT의 답 전체를 복사해 아래 칸에 붙여 넣습니다.</li>
-        </ol>
-        <textarea id="altPrompt" readonly hidden aria-label="복사할 요청문"></textarea>
-        <textarea id="altIn" rows="3" placeholder="ChatGPT의 답을 여기에 붙여 넣으세요" aria-label="ChatGPT 답 붙여넣기"></textarea>
-        <div class="btns"><button type="button" id="altRun">붙여 넣은 답으로 결과 보기</button></div>
-      </details>
     </form>
 
     <div class="result" id="result">
@@ -319,15 +305,32 @@ let imgLim = null, sample = null, busy = false, lastData = null, downloads = nul
 const runBtn = $("run"), statusEl = $("status");
 function setStatus(msg, err){ statusEl.textContent = msg; statusEl.className = "status" + (err ? " err" : ""); }
 
-/* Claude 밖(일반 웹사이트, 파일로 직접 열기)에서 열리면 웹사이트판: AI 대신 ChatGPT에 요청문을 복사해 묻고 답을 붙여 넣음 */
+/* AI는 Claude판에서만: Claude 안에서 열면 sample로 바로 묻고, 사용량은 보는 사람(로그인한 계정)의 Claude 사용량에서 나감.
+   Claude 밖(웹사이트판, 파일로 직접 열기)은 AI를 부를 수 없어 AI 단추가 Claude판을 새 창으로 엶.
+   ChatGPT로 보내기는 2026-11-29 사용자 요청으로 뺌 */
 const WEB = !window.claude;
+const CLAUDE_PAN = "https://claude.ai/artifact/WGQi3CQMq4St226oxSJU2o";
 if (WEB) $("webTag").hidden = false;
 (async () => {
   try { sample = window.claude ? await window.claude.use("sample") : null; } catch(e){ sample = null; }
   if (sample){ runBtn.disabled = false; runBtn.textContent = "정리하기";
     try { const lim = await sample.limits(); if (lim && lim.images){ imgLim = lim.images; $("photoField").hidden = false; } } catch(e){} }
-  else { runBtn.disabled = false; runBtn.textContent = "ChatGPT로 정리하기"; $("altSum").textContent = "ChatGPT로 정리하는 순서"; }
+  else if (WEB){ runBtn.disabled = false; runBtn.textContent = "Claude판에서 AI로 정리"; }
+  else runBtn.textContent = "AI를 쓸 수 없음";
 })();
+/* 웹사이트판에서 AI 기능을 누르면 Claude판을 엶 */
+function openClaude(){ try { window.open(CLAUDE_PAN, "_blank", "noopener"); } catch (e) {} }
+const toClaude = () => el("a", {href:CLAUDE_PAN, target:"_blank", rel:"noopener", text:"Claude판에서 열기"});
+/* AI(Claude) 오류 알림 */
+function aiErr(e){
+  const c = e && e.code;
+  return c === "not_granted" ? "AI 사용을 허용해야 합니다. 다시 눌러 허용해 주세요."
+    : c === "rate_limited" && e.reason === "usage_limit" ? "로그인한 Claude 계정의 사용량이 다 찼습니다. 사용량이 다시 찬 뒤 눌러 주세요. 그동안은 'AI 없이 내장 자료로만 보기'를 쓸 수 있습니다."
+    : c === "rate_limited" ? "요청이 많아 잠시 막혔습니다. 1~2분 뒤 다시 눌러 주세요."
+    : c === "session_expired" ? "Claude 로그인이 풀렸습니다. 다시 로그인한 뒤 눌러 주세요."
+    : c === "truncated" ? "결과가 너무 길어 끝까지 받지 못했습니다. 약을 절반씩 나눠 두 번 정리해 주세요."
+    : "결과를 받지 못했습니다. 다시 눌러 주세요.";
+}
 
 function clearInputs(){
   $("drugs").value = ""; $("obs").value = ""; $("age").value = ""; $("sex").value = ""; $("height").value = ""; vitals = []; paintVitals(); setBgWhen();
@@ -1473,22 +1476,6 @@ function snapshot(){
     height: $("height").value.trim(), vitals: vitals.slice(), vit: [vitalsText(vitals, $("height").value, 20), bgText(bgFrom(vitals), 20)].filter(Boolean).join("\n\n")};
   return lastInput;
 }
-$("altCopy").addEventListener("click", () => {
-  const i = snapshot();
-  if (!i.drugs){ setStatus("복용 중인 약을 먼저 입력해 주세요.", true); $("drugs").focus(); return; }
-  copyText(buildPrompt(i.drugs, i.obs, i.age, i.sex, i.conds, i.vit), $("altCopy"), $("altPrompt")).then(ok => {
-    if (sample) return;
-    setStatus(ok ? "요청문을 복사했습니다. ChatGPT에 붙여 넣고, 받은 답을 아래 칸에 붙여 넣으세요." : "아래 요청문을 모두 복사해 ChatGPT에 붙여 넣으세요.");
-    if (ok) $("altIn").focus();
-  });
-});
-$("altRun").addEventListener("click", () => {
-  const t = $("altIn").value.trim();
-  if (!t){ setStatus("ChatGPT의 답을 붙여 넣어 주세요.", true); $("altIn").focus(); return; }
-  try { const d = parseJSON(t); if (!Array.isArray(d.drugs)) throw new Error("shape"); snapshot(); ensureMember(); lastData = d; render(d); saveNow(); setStatus("붙여 넣은 답으로 결과를 만들었습니다."); }
-  catch (e) { setStatus("붙여 넣은 답을 읽지 못했습니다. ChatGPT 답을 처음부터 끝까지 빠짐없이 복사했는지 확인해 주세요.", true); }
-});
-
 $("localRun").addEventListener("click", () => {
   if (busy) return;
   const i = snapshot();
@@ -1509,7 +1496,11 @@ function parseJSON(text){
 
 $("form").addEventListener("submit", async (e) => {
   e.preventDefault();
-  if (!sample){ $("alt").open = true; $("altCopy").click(); return; }
+  if (!sample){
+    if (WEB){ openClaude(); setStatus("AI 정리는 Claude판에서 합니다. 새 창으로 연 Claude판에서 약을 넣고 정리하기를 눌러 주세요. 이 화면의 회원 기록은 백업 파일로 옮길 수 있습니다."); }
+    else setStatus("이 화면에서는 AI를 쓸 수 없습니다. 'AI 없이 내장 자료로만 보기'를 써 주세요.", true);
+    return;
+  }
   if (busy) return;
   const drugs = $("drugs").value.trim();
   if (!drugs){ setStatus("복용 중인 약을 한 줄에 하나씩 입력해 주세요.", true); $("drugs").focus(); return; }
@@ -1527,11 +1518,7 @@ $("form").addEventListener("submit", async (e) => {
     saveNow();
     setStatus("정리를 마쳤습니다." + (curRec() ? " " + str(curRec().label) + "에 저장했습니다." : ""));
   } catch (err) {
-    const code = err && err.code;
-    if (code === "not_granted") setStatus("AI 사용을 허용해야 정리할 수 있습니다. 다시 눌러 허용해 주세요.", true);
-    else if (code === "rate_limited") { setStatus("요청이 많아 막혔습니다. 1~2분 뒤 다시 누르거나, 사용량이 다 떨어졌다면 아래 'ChatGPT로 정리'를 써 주세요.", true); $("alt").open = true; }
-    else if (code === "truncated") setStatus("결과가 너무 길어 끝까지 받지 못했습니다. 약을 절반씩 나눠 두 번 정리해 주세요.", true);
-    else { setStatus("결과를 받지 못했습니다. 다시 눌러 주세요. Claude 사용량이 다 떨어졌다면 아래 'ChatGPT로 정리'를 써 주세요.", true); $("alt").open = true; }
+    setStatus(aiErr(err), true);
   } finally { busy = false; runBtn.disabled = false; }
 });
 
@@ -1607,7 +1594,7 @@ function shotReport(mg, unsure, who){
     + (mg.skip.length ? " 이미 있는 약(" + mg.skip.join(", ") + ")은 넣지 않았습니다." : "")
     + (unsure.length ? " 흐려서 확인이 필요한 약: " + unsure.join(", ") + "." : "") + " 약 봉투와 대조해 주세요.";
 }
-const SHOT_WEB = "웹사이트판에서는 그림을 읽지 못합니다. 그림을 ChatGPT에 붙여 넣어 약 이름·용량·복용법을 한 줄씩 적어 달라고 한 뒤, 그 답을 약 칸에 붙여 넣어 주세요.";
+const SHOT_WEB = "웹사이트판에서는 그림을 읽지 못합니다. 사진·스크린샷 읽기는 Claude판에서 됩니다.";
 function shotErr(e){
   const c = e && e.code;
   return c === "not_granted" ? "AI 사용을 허용해야 그림을 읽을 수 있습니다." : c === "rate_limited" ? "요청이 많아 잠시 막혔습니다. 1~2분 뒤 다시 붙여 넣어 주세요."
@@ -1940,7 +1927,7 @@ setBgWhen();
 /* ---------- 공부 기능 ---------- */
 const TEACH = "너는 '약국이'다. 약을 잘 모르는 정신건강사회복지사에게 약을 가르치는 친절한 선생님이다. 쉬운 한국어 존댓말로 설명하고, 전문용어는 처음 나올 때 괄호로 풀이한다. 마크다운 기호(#, *, -)를 쓰지 않는다. 진단하지 않고, 약의 중단·감량·변경을 권하지 않는다. 확실하지 않은 내용은 지어내지 말고 모른다고 쓴다.\n\n";
 async function ask(prompt, target, quiet, title){
-  if (!sample) return askByPaste(prompt, target, quiet, title);
+  if (!sample){ target.textContent = WEB ? "AI 설명은 Claude판에서 됩니다. " : "이 화면에서는 AI를 쓸 수 없습니다."; if (WEB) target.append(toClaude()); return null; }
   if (busy){ setStatus("앞의 작업이 끝난 뒤 다시 눌러 주세요.", true); return null; }
   busy = true; target.textContent = "약국이가 쓰는 중입니다.";
   try {
@@ -1949,33 +1936,9 @@ async function ask(prompt, target, quiet, title){
     if (title && out.text){ notes = notes.filter(n => n.title !== title); notes.push({title, text: out.text}); saveSoon(); }
     return out.text || "";
   } catch (e) {
-    target.textContent = "설명을 가져오지 못했습니다. 잠시 뒤 다시 누르거나, Claude 사용량이 다 떨어졌다면 요청문을 복사해 ChatGPT에 물어보세요. ";
-    const cb = el("button", {type:"button", class:"mini", text:"ChatGPT에 물어볼 요청문 복사"});
-    cb.addEventListener("click", () => copyText(prompt, cb));
-    target.append(cb);
+    target.textContent = aiErr(e).replace("결과를 받지 못했습니다", "설명을 가져오지 못했습니다");
     return null;
   } finally { busy = false; }
-}
-/* 웹사이트판: 요청문을 복사해 ChatGPT에 묻고, 받은 답을 붙여 넣으면 AI 답처럼 이어서 씀 */
-function askByPaste(prompt, target, quiet, title){
-  return new Promise(resolve => {
-    const box = el("textarea", {readonly:"", "aria-label":"복사할 요청문"}); box.hidden = true;
-    const cb = el("button", {type:"button", class:"mini", text:"ChatGPT에 물어볼 요청문 복사"});
-    cb.addEventListener("click", () => copyText(prompt, cb, box));
-    const ta = el("textarea", {rows:"3", placeholder:"ChatGPT의 답을 여기에 붙여 넣으세요", "aria-label":"ChatGPT 답 붙여넣기"});
-    const ok = el("button", {type:"button", class:"mini", text:"붙여 넣은 답 보기"});
-    ok.addEventListener("click", () => {
-      const t = ta.value.trim();
-      if (!t){ ta.focus(); return; }
-      if (title){ notes = notes.filter(n => n.title !== title); notes.push({title, text:t}); saveSoon(); }
-      target.textContent = quiet ? "" : t;
-      resolve(t);
-    });
-    target.textContent = "";
-    target.append(el("span", {class:"ask-paste"},
-      el("span", {class:"btns"}, cb, el("a", {href:"https://chatgpt.com/", target:"_blank", rel:"noopener", text:"ChatGPT 열기"})),
-      box, ta, el("span", {class:"btns"}, ok)));
-  });
 }
 function why(names, msg){
   const title = "왜 그런가요? " + names.join(" + ") + " · " + str(msg).slice(0, 40);
@@ -2080,7 +2043,7 @@ function studySection(d){
       items = arr(JSON.parse(t.slice(t.indexOf("["), t.lastIndexOf("]") + 1))).filter(it => it && str(it.q) && arr(it.options).length >= 2
         && Number.isInteger(Number(it.answer)) && Number(it.answer) >= 0 && Number(it.answer) < arr(it.options).length);
     } catch (e) {}
-    if (!items.length){ wait.textContent = sample ? "퀴즈를 만들지 못했습니다. 다시 눌러 주세요." : "붙여 넣은 답에서 퀴즈를 읽지 못했습니다. ChatGPT 답 전체를 복사해 다시 해 주세요."; return; }
+    if (!items.length){ wait.textContent = "퀴즈를 만들지 못했습니다. 다시 눌러 주세요."; return; }
     quizBox.textContent = "";
     let done = 0, right = 0, missed = 0;
     const score = el("p", {class:"status", role:"status", text:items.length + "문제입니다. 답을 고르면 바로 해설이 나옵니다."});
@@ -2451,7 +2414,7 @@ $("deskGet").addEventListener("click", async () => {
   }
 });
 /* 약국이 주소: Claude판은 아티팩트 주소, 웹사이트판은 지금 열린 주소 */
-const HOME = !WEB ? "https://claude.ai/artifact/WGQi3CQMq4St226oxSJU2o" : /^https?:$/.test(location.protocol) ? location.origin + location.pathname.replace(/index\.html$/, "") : location.href.split("#")[0];
+const HOME = !WEB ? CLAUDE_PAN : /^https?:$/.test(location.protocol) ? location.origin + location.pathname.replace(/index\.html$/, "") : location.href.split("#")[0];
 $("deskUrl").value = HOME;
 /* 바로가기는 내려받지 않고 바탕화면에서 직접 만듦: 인터넷에서 받은 바로가기 파일은 윈도우가 열 때마다 보안 경고를 띄움 */
 $("deskCopy").addEventListener("click", async () => {
