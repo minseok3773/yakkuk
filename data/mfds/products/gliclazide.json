@@ -1,0 +1,164 @@
+{
+ "id": "gliclazide",
+ "query": [
+  "글리클라지드"
+ ],
+ "fetched": "2026-11-29",
+ "total": 9,
+ "kept": 9,
+ "mfdsName": [
+  "글리클라지드"
+ ],
+ "items": [
+  {
+   "itemSeq": "199100969",
+   "name": "삼천당글리클라짓정(글리클라지드)",
+   "company": "삼천당제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "글리클라지드",
+     "amount": "80.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리클라지드",
+     "amount": "80",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1991-10-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199100969"
+  },
+  {
+   "itemSeq": "199202050",
+   "name": "신일글리클라짓정(글리클라지드)",
+   "company": "신일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "글리클라지드",
+     "amount": "80.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1992-01-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199202050"
+  },
+  {
+   "itemSeq": "199401029",
+   "name": "노디아렉스정(글리클라지드)",
+   "company": "삼남제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "글리클라지드",
+     "amount": "80.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1994-12-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199401029"
+  },
+  {
+   "itemSeq": "199603319",
+   "name": "그리자이드정(글리클라지드)[캄보디아수출명:멜리크론정(Mellicron)]",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "글리클라지드",
+     "amount": "80",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-04-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199603319"
+  },
+  {
+   "itemSeq": "200402407",
+   "name": "이텍스글리클라짓정",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "글리클라지드",
+     "amount": "80.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-05-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402407"
+  },
+  {
+   "itemSeq": "200806454",
+   "name": "디아미크롱서방정(글리클라지드)",
+   "company": "한국세르비에(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "글리클라지드",
+     "amount": "30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-06-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200806454"
+  },
+  {
+   "itemSeq": "201004772",
+   "name": "디아미크롱서방정60밀리그램(글리클라지드)",
+   "company": "한국세르비에(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "글리클라지드",
+     "amount": "60",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-07-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201004772"
+  },
+  {
+   "itemSeq": "200708031",
+   "name": "글루파콤비정500/80mg",
+   "company": "(주)다림바이오텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "500",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리클라지드",
+     "amount": "80",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-07-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200708031"
+  },
+  {
+   "itemSeq": "202006525",
+   "name": "뉴글리클라메트정500/80mg(수출용)",
+   "company": "(주)다림바이오텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "500",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리클라지드",
+     "amount": "80",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-09-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202006525"
+  }
+ ]
+}

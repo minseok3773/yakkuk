@@ -1,0 +1,4254 @@
+{
+ "id": "rabeprazole",
+ "query": [
+  "라베프라졸"
+ ],
+ "fetched": "2026-11-29",
+ "total": 262,
+ "kept": 262,
+ "mfdsName": [
+  "라베프라졸나트륨"
+ ],
+ "items": [
+  {
+   "itemSeq": "200004370",
+   "name": "파리에트정10밀리그람(라베프라졸나트륨)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-02-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200004370"
+  },
+  {
+   "itemSeq": "200004371",
+   "name": "파리에트정20밀리그람(라베프라졸나트륨)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-07-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200004371"
+  },
+  {
+   "itemSeq": "200607667",
+   "name": "네오베트정20mg(라베프라졸나트륨)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200607667"
+  },
+  {
+   "itemSeq": "200611386",
+   "name": "라베나정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)휴메딕스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200611386"
+  },
+  {
+   "itemSeq": "200610979",
+   "name": "라베넥스정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)바이넥스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200610979"
+  },
+  {
+   "itemSeq": "200610980",
+   "name": "라베넥스정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)바이넥스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200610980"
+  },
+  {
+   "itemSeq": "200611119",
+   "name": "라베리트정10밀리그램(라베프라졸나트륨)",
+   "company": "신일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200611119"
+  },
+  {
+   "itemSeq": "200611303",
+   "name": "라베린정10mg(라베프라졸나트륨)",
+   "company": "일양바이오팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200611303"
+  },
+  {
+   "itemSeq": "200611304",
+   "name": "라베린정20mg(라베프라졸나트륨)",
+   "company": "일양바이오팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200611304"
+  },
+  {
+   "itemSeq": "200611006",
+   "name": "라베톤정10밀리그람(라베프라졸나트륨)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200611006"
+  },
+  {
+   "itemSeq": "200611007",
+   "name": "라베톤정20밀리그람(라베프라졸나트륨)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200611007"
+  },
+  {
+   "itemSeq": "200611090",
+   "name": "라베트정10mg(라베프라졸나트륨)",
+   "company": "(주)파마킹",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200611090"
+  },
+  {
+   "itemSeq": "200611091",
+   "name": "라베트정20mg(라베프라졸나트륨)",
+   "company": "(주)파마킹",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200611091"
+  },
+  {
+   "itemSeq": "200611052",
+   "name": "파리벤정10mg(라베프라졸나트륨)",
+   "company": "대원제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200611052"
+  },
+  {
+   "itemSeq": "200611053",
+   "name": "파리벤정20mg(라베프라졸나트륨)",
+   "company": "대원제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200611053"
+  },
+  {
+   "itemSeq": "200611016",
+   "name": "파비졸정10밀리그램(라베프라졸나트륨)",
+   "company": "영일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200611016"
+  },
+  {
+   "itemSeq": "200611017",
+   "name": "파비졸정20밀리그램(라베프라졸나트륨)",
+   "company": "영일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200611017"
+  },
+  {
+   "itemSeq": "200611324",
+   "name": "피피라졸정10밀리그램(라베프라졸나트륨)",
+   "company": "케이엠에스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200611324"
+  },
+  {
+   "itemSeq": "200611325",
+   "name": "피피라졸정20밀리그램(라베프라졸나트륨)",
+   "company": "케이엠에스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200611325"
+  },
+  {
+   "itemSeq": "200610960",
+   "name": "뉴라벨정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200610960"
+  },
+  {
+   "itemSeq": "200610958",
+   "name": "라베드정(라베프라졸나트륨)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200610958"
+  },
+  {
+   "itemSeq": "200610961",
+   "name": "라베스타정10mg(라베프라졸나트륨)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200610961"
+  },
+  {
+   "itemSeq": "200611332",
+   "name": "라베트라정10mg(라베프라졸나트륨)",
+   "company": "(주)유영제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200611332"
+  },
+  {
+   "itemSeq": "200610952",
+   "name": "베라졸정(라베프라졸나트륨)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200610952"
+  },
+  {
+   "itemSeq": "200611010",
+   "name": "벤프라정(라베프라졸나트륨)",
+   "company": "(주)제뉴파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200611010"
+  },
+  {
+   "itemSeq": "200610993",
+   "name": "파리아졸정10밀리그램(라베프라졸나트륨)",
+   "company": "삼아제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200610993"
+  },
+  {
+   "itemSeq": "200701491",
+   "name": "라베칸정20밀리그램(라베프라졸나트륨)",
+   "company": "제이더블유중외제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200701491"
+  },
+  {
+   "itemSeq": "200702523",
+   "name": "라베라톤정10밀리그램(라베프라졸나트륨)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702523"
+  },
+  {
+   "itemSeq": "200702543",
+   "name": "라베라톤정20밀리그램(라베프라졸나트륨)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702543"
+  },
+  {
+   "itemSeq": "200702538",
+   "name": "라베스토정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702538"
+  },
+  {
+   "itemSeq": "200702549",
+   "name": "라베스토정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702549"
+  },
+  {
+   "itemSeq": "200702534",
+   "name": "라베피아정10밀리그램(라베프라졸나트륨)",
+   "company": "에이치엘비제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702534"
+  },
+  {
+   "itemSeq": "200702545",
+   "name": "라베피아정20밀리그램(라베프라졸나트륨)",
+   "company": "에이치엘비제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702545"
+  },
+  {
+   "itemSeq": "200702536",
+   "name": "레이프라정10밀리그램(라베프라졸나트륨)",
+   "company": "위더스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702536"
+  },
+  {
+   "itemSeq": "200702540",
+   "name": "씨엠지라베프라졸정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)씨엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702540"
+  },
+  {
+   "itemSeq": "200702551",
+   "name": "씨엠지라베프라졸정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)씨엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702551"
+  },
+  {
+   "itemSeq": "200702532",
+   "name": "에스프라정10mg(라베프라졸나트륨)",
+   "company": "진양제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702532"
+  },
+  {
+   "itemSeq": "200703171",
+   "name": "라베원정10밀리그램(라베프라졸나트륨)",
+   "company": "에이치케이이노엔(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-03-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200703171"
+  },
+  {
+   "itemSeq": "200703173",
+   "name": "라베원정20밀리그램(라베프라졸나트륨)",
+   "company": "에이치케이이노엔(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-03-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200703173"
+  },
+  {
+   "itemSeq": "200703132",
+   "name": "얼사라정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)셀트리온제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-03-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200703132"
+  },
+  {
+   "itemSeq": "200703181",
+   "name": "라베스타정20mg(라베프라졸나트륨)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-03-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200703181"
+  },
+  {
+   "itemSeq": "200703185",
+   "name": "라베트라정20mg(라베프라졸나트륨)",
+   "company": "(주)유영제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-03-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200703185"
+  },
+  {
+   "itemSeq": "200703184",
+   "name": "베라졸정20밀리그램(라베프라졸나트륨)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-03-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200703184"
+  },
+  {
+   "itemSeq": "200703180",
+   "name": "벤프라정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)제뉴파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-03-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200703180"
+  },
+  {
+   "itemSeq": "200703453",
+   "name": "라베스틴정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)하원제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-03-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200703453"
+  },
+  {
+   "itemSeq": "200704319",
+   "name": "네오베트정10밀리그램(라베프라졸나트륨)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-04-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200704319"
+  },
+  {
+   "itemSeq": "200704322",
+   "name": "라베칸정10밀리그램(라베프라졸나트륨)",
+   "company": "제이더블유중외제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-04-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200704322"
+  },
+  {
+   "itemSeq": "200704320",
+   "name": "얼사라정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)셀트리온제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-04-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200704320"
+  },
+  {
+   "itemSeq": "200708357",
+   "name": "대웅라베프라졸정10밀리그램(라베프라졸나트륨)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-07-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200708357"
+  },
+  {
+   "itemSeq": "200708356",
+   "name": "대웅라베프라졸정20밀리그램(라베프라졸나트륨)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-07-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200708356"
+  },
+  {
+   "itemSeq": "200708376",
+   "name": "라비에트정20밀리그램(라베프라졸나트륨)",
+   "company": "일동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-07-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200708376"
+  },
+  {
+   "itemSeq": "200800405",
+   "name": "뉴라벨정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-01-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200800405"
+  },
+  {
+   "itemSeq": "200807539",
+   "name": "라비에트정10밀리그램(라베프라졸나트륨)",
+   "company": "일동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-07-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200807539"
+  },
+  {
+   "itemSeq": "201106390",
+   "name": "파라메트정20밀리그램(라베프라졸나트륨)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-09-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201106390"
+  },
+  {
+   "itemSeq": "201206679",
+   "name": "글로라베정10mg(라베프라졸나트륨)",
+   "company": "(주)킵스바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-09-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206679"
+  },
+  {
+   "itemSeq": "201206680",
+   "name": "글로라베정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)킵스바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-09-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206680"
+  },
+  {
+   "itemSeq": "201206682",
+   "name": "라베프린정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)한국파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-09-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206682"
+  },
+  {
+   "itemSeq": "201206683",
+   "name": "라베프린정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)한국파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-09-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206683"
+  },
+  {
+   "itemSeq": "201208080",
+   "name": "라베드정20밀리그램(라베프라졸나트륨)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-11-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201208080"
+  },
+  {
+   "itemSeq": "201208286",
+   "name": "라베나정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)휴메딕스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-11-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201208286"
+  },
+  {
+   "itemSeq": "201210241",
+   "name": "라페졸정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)킴스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-12-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201210241"
+  },
+  {
+   "itemSeq": "201210242",
+   "name": "라페졸정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)킴스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-12-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201210242"
+  },
+  {
+   "itemSeq": "201304287",
+   "name": "로베돌정10밀리그램(라베프라졸나트륨)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-02-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201304287"
+  },
+  {
+   "itemSeq": "201304288",
+   "name": "로베돌정20밀리그램(라베프라졸나트륨)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-02-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201304288"
+  },
+  {
+   "itemSeq": "201305968",
+   "name": "빠리바정10밀리그램(라베프라졸나트륨)",
+   "company": "오스틴제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-03-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201305968"
+  },
+  {
+   "itemSeq": "201305969",
+   "name": "빠리바정20밀리그램(라베프라졸나트륨)",
+   "company": "오스틴제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-03-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201305969"
+  },
+  {
+   "itemSeq": "201307416",
+   "name": "라베젠정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)셀릭스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-05-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201307416"
+  },
+  {
+   "itemSeq": "201308595",
+   "name": "라베정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)서울제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-07-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201308595"
+  },
+  {
+   "itemSeq": "201308596",
+   "name": "라베정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)서울제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-07-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201308596"
+  },
+  {
+   "itemSeq": "201308942",
+   "name": "경보라베프라졸정20mg(라베프라졸나트륨)",
+   "company": "(주)경보제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-08-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201308942"
+  },
+  {
+   "itemSeq": "201310148",
+   "name": "라베프리정10mg(라베프라졸나트륨)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-11-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310148"
+  },
+  {
+   "itemSeq": "201310149",
+   "name": "라베프리정20mg(라베프라졸나트륨)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-11-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310149"
+  },
+  {
+   "itemSeq": "201310251",
+   "name": "라베올정10밀리그램(라베프라졸나트륨)",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-11-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310251"
+  },
+  {
+   "itemSeq": "201310252",
+   "name": "라베올정20밀리그램(라베프라졸나트륨)",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-11-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310252"
+  },
+  {
+   "itemSeq": "201310313",
+   "name": "파리나졸정10mg(라베프라졸나트륨)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-11-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310313"
+  },
+  {
+   "itemSeq": "201310362",
+   "name": "레스프라졸정10밀리그램(라베프라졸나트륨)",
+   "company": "한화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-11-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310362"
+  },
+  {
+   "itemSeq": "201310387",
+   "name": "레스프라졸정20밀리그램(라베프라졸나트륨)",
+   "company": "한화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-11-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310387"
+  },
+  {
+   "itemSeq": "201310720",
+   "name": "라베스틴정20mg(라베프라졸나트륨)",
+   "company": "(주)하원제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-12-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310720"
+  },
+  {
+   "itemSeq": "201310780",
+   "name": "라베졸정10mg(라베프라졸나트륨)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-12-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310780"
+  },
+  {
+   "itemSeq": "201310781",
+   "name": "라베졸정20mg(라베프라졸나트륨)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-12-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310781"
+  },
+  {
+   "itemSeq": "201310766",
+   "name": "시스로펜정(라베프라졸나트륨)(수출용)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-12-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310766"
+  },
+  {
+   "itemSeq": "201310824",
+   "name": "라베움정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)메디카코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-12-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310824"
+  },
+  {
+   "itemSeq": "201310825",
+   "name": "라베움정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)메디카코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-12-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310825"
+  },
+  {
+   "itemSeq": "201310978",
+   "name": "라비엠정10mg(라베프라졸나트륨)",
+   "company": "구주제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-12-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310978"
+  },
+  {
+   "itemSeq": "201310977",
+   "name": "라비엠정20mg(라베프라졸나트륨)",
+   "company": "구주제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-12-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310977"
+  },
+  {
+   "itemSeq": "201400156",
+   "name": "라베파졸정10밀리그램(라베프라졸나트륨)",
+   "company": "대우제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-01-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201400156"
+  },
+  {
+   "itemSeq": "201400354",
+   "name": "라베파졸정20밀리그램(라베프라졸나트륨)",
+   "company": "대우제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-01-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201400354"
+  },
+  {
+   "itemSeq": "201400372",
+   "name": "파비라졸정10밀리그램(라베프라졸나트륨)",
+   "company": "알보젠코리아(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-01-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201400372"
+  },
+  {
+   "itemSeq": "201400422",
+   "name": "파비라졸정20밀리그램(라베프라졸나트륨)",
+   "company": "알보젠코리아(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-01-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201400422"
+  },
+  {
+   "itemSeq": "201400957",
+   "name": "라베프란정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)한국피엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-02-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201400957"
+  },
+  {
+   "itemSeq": "201401471",
+   "name": "라벨라정10mg(라베프라졸나트륨)",
+   "company": "(주)팜젠사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-03-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201401471"
+  },
+  {
+   "itemSeq": "201401472",
+   "name": "라벨라정20mg(라베프라졸나트륨)",
+   "company": "(주)팜젠사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-03-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201401472"
+  },
+  {
+   "itemSeq": "201403050",
+   "name": "피아이졸정20mg(라베프라졸나트륨)",
+   "company": "알리코제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403050"
+  },
+  {
+   "itemSeq": "201403199",
+   "name": "에이프로젠라베프라졸정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)에이프로젠바이오로직스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403199"
+  },
+  {
+   "itemSeq": "201403217",
+   "name": "파라메트정10밀리그램(라베프라졸나트륨)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403217"
+  },
+  {
+   "itemSeq": "201403528",
+   "name": "라베파정10밀리그램(라베프라졸나트륨)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403528"
+  },
+  {
+   "itemSeq": "201403529",
+   "name": "라베파정20밀리그램(라베프라졸나트륨)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403529"
+  },
+  {
+   "itemSeq": "201403617",
+   "name": "동성라베프라졸정20mg(라베프라졸나트륨)",
+   "company": "동성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-08-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403617"
+  },
+  {
+   "itemSeq": "201403698",
+   "name": "동성라베프라졸정10mg(라베프라졸나트륨)",
+   "company": "동성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-08-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403698"
+  },
+  {
+   "itemSeq": "201403759",
+   "name": "베프졸정10밀리그램(라베프라졸나트륨)",
+   "company": "경동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-08-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403759"
+  },
+  {
+   "itemSeq": "201403760",
+   "name": "베프졸정20밀리그램(라베프라졸나트륨)",
+   "company": "경동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-08-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403760"
+  },
+  {
+   "itemSeq": "201404093",
+   "name": "에스프라정20mg(라베프라졸나트륨)",
+   "company": "진양제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-09-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404093"
+  },
+  {
+   "itemSeq": "201404198",
+   "name": "라베젠정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)셀릭스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-09-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404198"
+  },
+  {
+   "itemSeq": "201404295",
+   "name": "라베프졸정10mg(라베프라졸나트륨)",
+   "company": "(주)화이트생명과학",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-09-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404295"
+  },
+  {
+   "itemSeq": "201404296",
+   "name": "라베프졸정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)화이트생명과학",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-09-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404296"
+  },
+  {
+   "itemSeq": "201405073",
+   "name": "레이프라정20밀리그램(라베프라졸나트륨)",
+   "company": "위더스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405073"
+  },
+  {
+   "itemSeq": "201405080",
+   "name": "환인라베프라졸정10밀리그램",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405080"
+  },
+  {
+   "itemSeq": "201405079",
+   "name": "환인라베프라졸정20밀리그램",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405079"
+  },
+  {
+   "itemSeq": "201405520",
+   "name": "라베휴정10mg(라베프라졸나트륨)",
+   "company": "(주)휴비스트제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-11-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405520"
+  },
+  {
+   "itemSeq": "201405519",
+   "name": "라베휴정20mg(라베프라졸나트륨)",
+   "company": "(주)휴비스트제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-11-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405519"
+  },
+  {
+   "itemSeq": "201405854",
+   "name": "경보라베프라졸정10mg(라베프라졸나트륨)",
+   "company": "(주)경보제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-12-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405854"
+  },
+  {
+   "itemSeq": "201500025",
+   "name": "라베라정10mg(라베프라졸나트륨)",
+   "company": "(주)이든파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-01-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201500025"
+  },
+  {
+   "itemSeq": "201500023",
+   "name": "라베라정20mg(라베프라졸나트륨)",
+   "company": "(주)이든파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-01-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201500023"
+  },
+  {
+   "itemSeq": "201500212",
+   "name": "라베맥스정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-01-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201500212"
+  },
+  {
+   "itemSeq": "201500211",
+   "name": "라베맥스정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-01-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201500211"
+  },
+  {
+   "itemSeq": "201500901",
+   "name": "에이프로젠라베프라졸정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)에이프로젠바이오로직스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-02-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201500901"
+  },
+  {
+   "itemSeq": "201502866",
+   "name": "라벤티드정20mg(라베프라졸나트륨)",
+   "company": "조아제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-05-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502866"
+  },
+  {
+   "itemSeq": "201504259",
+   "name": "라피졸정10mg(라베프라졸나트륨)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-06-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201504259"
+  },
+  {
+   "itemSeq": "201504260",
+   "name": "라피졸정20mg(라베프라졸나트륨)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-06-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201504260"
+  },
+  {
+   "itemSeq": "201505133",
+   "name": "라베탑정10mg(라베프라졸나트륨)",
+   "company": "화일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-07-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201505133"
+  },
+  {
+   "itemSeq": "201505134",
+   "name": "라베탑정20mg(라베프라졸나트륨)",
+   "company": "화일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-07-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201505134"
+  },
+  {
+   "itemSeq": "201506571",
+   "name": "라베민정10mg(라베프라졸나트륨)",
+   "company": "(주)넥스팜코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-09-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201506571"
+  },
+  {
+   "itemSeq": "201506640",
+   "name": "라베민정20mg(라베프라졸나트륨)",
+   "company": "(주)넥스팜코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-09-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201506640"
+  },
+  {
+   "itemSeq": "201506842",
+   "name": "라프리졸정10mg(라베프라졸나트륨)",
+   "company": "아이큐어(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201506842"
+  },
+  {
+   "itemSeq": "201506843",
+   "name": "라프리졸정20mg(라베프라졸나트륨)",
+   "company": "아이큐어(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201506843"
+  },
+  {
+   "itemSeq": "201507195",
+   "name": "라베로즈정10밀리그램(라베프라졸나트륨)",
+   "company": "제이더블유신약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-10-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201507195"
+  },
+  {
+   "itemSeq": "201507196",
+   "name": "라베로즈정20밀리그램(라베프라졸나트륨)",
+   "company": "제이더블유신약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-10-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201507196"
+  },
+  {
+   "itemSeq": "201507453",
+   "name": "라비파정10밀리그램(라베프라졸나트륨)",
+   "company": "풍림무약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-10-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201507453"
+  },
+  {
+   "itemSeq": "201507454",
+   "name": "라비파정20밀리그램(라베프라졸나트륨)",
+   "company": "풍림무약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-10-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201507454"
+  },
+  {
+   "itemSeq": "201508478",
+   "name": "파리나졸정20mg(라베프라졸나트륨)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-12-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201508478"
+  },
+  {
+   "itemSeq": "201601059",
+   "name": "라베플러스정10밀리그램(라베프라졸나트륨)",
+   "company": "동화약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-02-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201601059"
+  },
+  {
+   "itemSeq": "201601060",
+   "name": "라베플러스정20밀리그램(라베프라졸나트륨)",
+   "company": "동화약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-02-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201601060"
+  },
+  {
+   "itemSeq": "201603105",
+   "name": "보리라베정10mg(라베프라졸나트륨)",
+   "company": "경진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603105"
+  },
+  {
+   "itemSeq": "201603443",
+   "name": "레프라졸정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)바스칸바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603443"
+  },
+  {
+   "itemSeq": "201603444",
+   "name": "레프라졸정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)바스칸바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603444"
+  },
+  {
+   "itemSeq": "201603478",
+   "name": "뉴베라정10밀리그램(라베프라졸나트륨)",
+   "company": "안국뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603478"
+  },
+  {
+   "itemSeq": "201603479",
+   "name": "뉴베라정20밀리그램(라베프라졸나트륨)",
+   "company": "안국뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603479"
+  },
+  {
+   "itemSeq": "201603580",
+   "name": "라베라즈정20mg(라베프라졸나트륨)",
+   "company": "(주)휴온스메디텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603580"
+  },
+  {
+   "itemSeq": "201603763",
+   "name": "라베리튼정20mg(라베프라졸나트륨)",
+   "company": "(주)인트로바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603763"
+  },
+  {
+   "itemSeq": "201603764",
+   "name": "벨프란정10mg(라베프라졸나트륨)",
+   "company": "(주)인트로바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603764"
+  },
+  {
+   "itemSeq": "201603749",
+   "name": "보리라베정20mg(라베프라졸나트륨)",
+   "company": "경진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603749"
+  },
+  {
+   "itemSeq": "201603804",
+   "name": "라프라졸정10mg(라베프라졸나트륨)",
+   "company": "(주)씨티씨바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603804"
+  },
+  {
+   "itemSeq": "201603803",
+   "name": "라프라졸정20mg(라베프라졸나트륨)",
+   "company": "(주)씨티씨바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603803"
+  },
+  {
+   "itemSeq": "201603795",
+   "name": "오코라졸정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)오스코리아제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603795"
+  },
+  {
+   "itemSeq": "201603796",
+   "name": "오코라졸정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)오스코리아제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603796"
+  },
+  {
+   "itemSeq": "201603908",
+   "name": "비보존라베프라졸정10mg(라베프라졸나트륨)",
+   "company": "(주)비보존제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603908"
+  },
+  {
+   "itemSeq": "201603907",
+   "name": "비보존라베프라졸정20mg(라베프라졸나트륨)",
+   "company": "(주)비보존제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603907"
+  },
+  {
+   "itemSeq": "201603958",
+   "name": "라베라즈정10mg(라베프라졸나트륨)",
+   "company": "(주)휴온스메디텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603958"
+  },
+  {
+   "itemSeq": "201801440",
+   "name": "라베프롤정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)중헌제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-03-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201801440"
+  },
+  {
+   "itemSeq": "201802722",
+   "name": "라베르정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)일화",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-06-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201802722"
+  },
+  {
+   "itemSeq": "201802723",
+   "name": "라베르정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)일화",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-06-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201802723"
+  },
+  {
+   "itemSeq": "201804686",
+   "name": "파비스라베프라졸정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)한국파비스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-11-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201804686"
+  },
+  {
+   "itemSeq": "201805144",
+   "name": "파비스라베프라졸정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)한국파비스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-12-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201805144"
+  },
+  {
+   "itemSeq": "201805355",
+   "name": "라베투정10밀리그램(라베프라졸나트륨)",
+   "company": "코스맥스파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-12-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201805355"
+  },
+  {
+   "itemSeq": "201805356",
+   "name": "라베투정20밀리그램(라베프라졸나트륨)",
+   "company": "코스맥스파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-12-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201805356"
+  },
+  {
+   "itemSeq": "201900076",
+   "name": "라바졸정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)보령바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-01-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900076"
+  },
+  {
+   "itemSeq": "201900077",
+   "name": "라바졸정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)보령바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-01-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900077"
+  },
+  {
+   "itemSeq": "201900778",
+   "name": "드라베정10밀리그램(라베프라졸나트륨)",
+   "company": "삼익제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-01-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900778"
+  },
+  {
+   "itemSeq": "201900772",
+   "name": "드라베정20밀리그램(라베프라졸나트륨)",
+   "company": "삼익제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-01-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900772"
+  },
+  {
+   "itemSeq": "201900826",
+   "name": "파라베졸정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)다산제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-02-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900826"
+  },
+  {
+   "itemSeq": "201900849",
+   "name": "뉴라베정20mg(라베프라졸나트륨)",
+   "company": "(주)시어스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-02-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900849"
+  },
+  {
+   "itemSeq": "201901175",
+   "name": "삼성라베프라졸정10mg(라베프라졸나트륨)",
+   "company": "삼성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-02-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901175"
+  },
+  {
+   "itemSeq": "201901255",
+   "name": "파리에트정5밀리그램(라베프라졸나트륨)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-02-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901255"
+  },
+  {
+   "itemSeq": "201901301",
+   "name": "유니라베프정10밀리그램(라베프라졸나트륨)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-03-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901301"
+  },
+  {
+   "itemSeq": "201901302",
+   "name": "유니라베프정20밀리그램(라베프라졸나트륨)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-03-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901302"
+  },
+  {
+   "itemSeq": "201901393",
+   "name": "알피라베정10mg(라베프라졸나트륨)",
+   "company": "(주)알피바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-03-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901393"
+  },
+  {
+   "itemSeq": "201901579",
+   "name": "라프라이트정10mg(라베프라졸나트륨)",
+   "company": "(주)라이트팜텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-03-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901579"
+  },
+  {
+   "itemSeq": "201901691",
+   "name": "에스피씨라베정10mg(라베프라졸나트륨)",
+   "company": "에스피씨(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-03-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901691"
+  },
+  {
+   "itemSeq": "201901690",
+   "name": "에스피씨라베정20mg(라베프라졸나트륨)",
+   "company": "에스피씨(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-03-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901690"
+  },
+  {
+   "itemSeq": "201901743",
+   "name": "라프린정20밀리그램(라베프라졸나트륨)",
+   "company": "태극제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-03-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901743"
+  },
+  {
+   "itemSeq": "201901830",
+   "name": "라베라엠정10밀리그램(라베프라졸나트륨)",
+   "company": "맥널티제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-03-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901830"
+  },
+  {
+   "itemSeq": "201901828",
+   "name": "라베핀정10밀리그램(라베프라졸나트륨)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-03-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901828"
+  },
+  {
+   "itemSeq": "201901829",
+   "name": "라베핀정20밀리그램(라베프라졸나트륨)",
+   "company": "메딕스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-03-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901829"
+  },
+  {
+   "itemSeq": "201901920",
+   "name": "라프린정10밀리그램(라베프라졸나트륨)",
+   "company": "태극제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-03-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901920"
+  },
+  {
+   "itemSeq": "201902109",
+   "name": "라베프론정20밀리그램(라베프라졸나트륨)",
+   "company": "지엘팜텍(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902109"
+  },
+  {
+   "itemSeq": "201902161",
+   "name": "라베건정20밀리그램(라베프라졸나트륨)",
+   "company": "건일바이오팜주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902161"
+  },
+  {
+   "itemSeq": "201902208",
+   "name": "뉴라베정10mg(라베프라졸나트륨)",
+   "company": "(주)시어스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902208"
+  },
+  {
+   "itemSeq": "201902206",
+   "name": "파라베졸정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)다산제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902206"
+  },
+  {
+   "itemSeq": "201902327",
+   "name": "라베건정10밀리그램(라베프라졸나트륨)",
+   "company": "건일바이오팜주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902327"
+  },
+  {
+   "itemSeq": "201902335",
+   "name": "라베프론정10밀리그램(라베프라졸나트륨)",
+   "company": "지엘팜텍(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902335"
+  },
+  {
+   "itemSeq": "201902815",
+   "name": "파리아톤정10mg(라베프라졸나트륨)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902815"
+  },
+  {
+   "itemSeq": "201902816",
+   "name": "파리아톤정20mg(라베프라졸나트륨)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902816"
+  },
+  {
+   "itemSeq": "201903125",
+   "name": "라라베정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)서흥",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903125"
+  },
+  {
+   "itemSeq": "201903126",
+   "name": "라라베정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)서흥",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903126"
+  },
+  {
+   "itemSeq": "201903193",
+   "name": "스토라베정10밀리그램(라베프라졸나트륨)",
+   "company": "주식회사더유제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903193"
+  },
+  {
+   "itemSeq": "201903282",
+   "name": "알피라베정20mg(라베프라졸나트륨)",
+   "company": "(주)알피바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903282"
+  },
+  {
+   "itemSeq": "201903332",
+   "name": "삼성라베프라졸정20mg(라베프라졸나트륨)",
+   "company": "삼성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903332"
+  },
+  {
+   "itemSeq": "201903357",
+   "name": "피아이졸정10밀리그램(라베프라졸나트륨)",
+   "company": "알리코제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903357"
+  },
+  {
+   "itemSeq": "201903700",
+   "name": "라프라이트정20mg(라베프라졸나트륨)",
+   "company": "(주)라이트팜텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-06-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903700"
+  },
+  {
+   "itemSeq": "201903722",
+   "name": "티디라베정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)티디에스팜",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-06-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903722"
+  },
+  {
+   "itemSeq": "201903801",
+   "name": "티디라베정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)티디에스팜",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-06-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903801"
+  },
+  {
+   "itemSeq": "201904371",
+   "name": "라베폰정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)한풍제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-06-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201904371"
+  },
+  {
+   "itemSeq": "201904372",
+   "name": "라베폰정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)한풍제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-06-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201904372"
+  },
+  {
+   "itemSeq": "201904442",
+   "name": "라베프란정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)한국피엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-06-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201904442"
+  },
+  {
+   "itemSeq": "201904754",
+   "name": "셀라베정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)텔콘알에프제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-07-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201904754"
+  },
+  {
+   "itemSeq": "201905355",
+   "name": "라베프리졸정10밀리그램(라베프라졸나트륨)",
+   "company": "독립바이오제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-07-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905355"
+  },
+  {
+   "itemSeq": "201905356",
+   "name": "라베프리졸정20밀리그램(라베프라졸나트륨)",
+   "company": "독립바이오제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-07-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905356"
+  },
+  {
+   "itemSeq": "201905829",
+   "name": "비엘라베정10밀리그램(라베프라졸나트륨)",
+   "company": "하이플생명과학(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905829"
+  },
+  {
+   "itemSeq": "201906769",
+   "name": "파리원정10mg(라베프라졸나트륨)",
+   "company": "대원바이오텍주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-09-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906769"
+  },
+  {
+   "itemSeq": "201906770",
+   "name": "파리원정20mg(라베프라졸나트륨)",
+   "company": "대원바이오텍주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-09-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906770"
+  },
+  {
+   "itemSeq": "201906996",
+   "name": "넬슨라베프라졸정10밀리그램(라베프라졸나트륨)",
+   "company": "한국넬슨제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906996"
+  },
+  {
+   "itemSeq": "201907138",
+   "name": "넬슨라베프라졸정20밀리그램(라베프라졸나트륨)",
+   "company": "한국넬슨제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907138"
+  },
+  {
+   "itemSeq": "201907782",
+   "name": "라베엠정10mg(라베프라졸나트륨)",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-11-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907782"
+  },
+  {
+   "itemSeq": "201907783",
+   "name": "라베엠정20mg(라베프라졸나트륨)",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-11-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907783"
+  },
+  {
+   "itemSeq": "201908081",
+   "name": "라베라엠정20밀리그램(라베프라졸나트륨)",
+   "company": "맥널티제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-11-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908081"
+  },
+  {
+   "itemSeq": "201908287",
+   "name": "라피에스정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)유앤생명과학",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-12-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908287"
+  },
+  {
+   "itemSeq": "201908288",
+   "name": "라피에스정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)유앤생명과학",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-12-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908288"
+  },
+  {
+   "itemSeq": "202000031",
+   "name": "파리엔정10밀리그램(라베프라졸나트륨)",
+   "company": "성원애드콕제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-01-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000031"
+  },
+  {
+   "itemSeq": "202000215",
+   "name": "라베에트정10밀리그램(라베프라졸나트륨)",
+   "company": "주식회사케이에스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-01-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000215"
+  },
+  {
+   "itemSeq": "202000217",
+   "name": "라베에트정20밀리그램(라베프라졸나트륨)",
+   "company": "주식회사케이에스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-01-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000217"
+  },
+  {
+   "itemSeq": "202001721",
+   "name": "라벤프정10밀리그램(라베프라졸나트륨)",
+   "company": "엔비케이제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001721"
+  },
+  {
+   "itemSeq": "202001722",
+   "name": "라벤프정20밀리그램(라베프라졸나트륨)",
+   "company": "엔비케이제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001722"
+  },
+  {
+   "itemSeq": "202002384",
+   "name": "라벤다정10밀리그램(라베프라졸나트륨)",
+   "company": "(주)엘앤씨바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002384"
+  },
+  {
+   "itemSeq": "202002385",
+   "name": "라벤다정20밀리그램(라베프라졸나트륨)",
+   "company": "(주)엘앤씨바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002385"
+  },
+  {
+   "itemSeq": "202303014",
+   "name": "대웅라베프라졸정5밀리그램(라베프라졸나트륨)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-10-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202303014"
+  },
+  {
+   "itemSeq": "202108204",
+   "name": "라베뉴정10/500밀리그램(라베프라졸나트륨,탄산수소나트륨)",
+   "company": "영진약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "탄산수소나트륨",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-12-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202108204"
+  },
+  {
+   "itemSeq": "202108210",
+   "name": "라베듀엣정10/500밀리그램(라베프라졸나트륨,탄산수소나트륨)",
+   "company": "동화약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "탄산수소나트륨",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-12-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202108210"
+  },
+  {
+   "itemSeq": "202108209",
+   "name": "라베모어정10/500밀리그램(라베프라졸나트륨,탄산수소나트륨)",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "탄산수소나트륨",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-12-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202108209"
+  },
+  {
+   "itemSeq": "202108208",
+   "name": "라베올듀오정10/500밀리그램(라베프라졸나트륨,탄산수소나트륨)",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "탄산수소나트륨",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-12-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202108208"
+  },
+  {
+   "itemSeq": "202108211",
+   "name": "라비듀오정10/500밀리그램(라베프라졸나트륨,탄산수소나트륨)",
+   "company": "동아에스티(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "탄산수소나트륨",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-12-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202108211"
+  },
+  {
+   "itemSeq": "202108207",
+   "name": "라비에트듀오정10/500밀리그램(라베프라졸나트륨,탄산수소나트륨)",
+   "company": "일동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "탄산수소나트륨",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-12-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202108207"
+  },
+  {
+   "itemSeq": "202200467",
+   "name": "라베뉴정20/500밀리그램",
+   "company": "영진약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "탄산수소나트륨",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-01-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202200467"
+  },
+  {
+   "itemSeq": "202200475",
+   "name": "라베듀엣정20/500밀리그램",
+   "company": "동화약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "탄산수소나트륨",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-01-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202200475"
+  },
+  {
+   "itemSeq": "202200470",
+   "name": "라베모어정20/500밀리그램",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "탄산수소나트륨",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-01-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202200470"
+  },
+  {
+   "itemSeq": "202200472",
+   "name": "라베올듀오정20/500밀리그램",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "탄산수소나트륨",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-01-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202200472"
+  },
+  {
+   "itemSeq": "202200476",
+   "name": "라비듀오정20/500밀리그램",
+   "company": "동아에스티(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "탄산수소나트륨",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-01-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202200476"
+  },
+  {
+   "itemSeq": "202200474",
+   "name": "라비에트듀오정20/500밀리그램",
+   "company": "일동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "탄산수소나트륨",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-01-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202200474"
+  },
+  {
+   "itemSeq": "202200514",
+   "name": "라베듀오정20/800밀리그램",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "800",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-01-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202200514"
+  },
+  {
+   "itemSeq": "202200655",
+   "name": "라베콤비정",
+   "company": "한국바이오켐제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "800",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-02-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202200655"
+  },
+  {
+   "itemSeq": "202200614",
+   "name": "라베프탑정20/800밀리그램(라베프라졸나트륨, 탄산수소나트륨)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "800",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-02-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202200614"
+  },
+  {
+   "itemSeq": "202202686",
+   "name": "라베탄정20/800밀리그램",
+   "company": "(주)한국파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "800",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-06-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202202686"
+  },
+  {
+   "itemSeq": "202202964",
+   "name": "라베비카정20/800밀리그램",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "800",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-07-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202202964"
+  },
+  {
+   "itemSeq": "202202876",
+   "name": "라베움듀오정20/800밀리그램",
+   "company": "(주)메디카코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "800",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-07-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202202876"
+  },
+  {
+   "itemSeq": "202202821",
+   "name": "파라듀오정20/800밀리그램",
+   "company": "(주)다산제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "800.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-07-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202202821"
+  },
+  {
+   "itemSeq": "202301789",
+   "name": "라베가드정20/600밀리그램(라베프라졸나트륨,침강탄산칼슘)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "110.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "490.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-06-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301789"
+  },
+  {
+   "itemSeq": "202302938",
+   "name": "라베미니정(라베프라졸,탄산수소나트륨)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "400",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-10-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302938"
+  },
+  {
+   "itemSeq": "202302940",
+   "name": "라베프탑정10/400밀리그램(라베프라졸,탄산수소나트륨)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "400.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-10-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302940"
+  },
+  {
+   "itemSeq": "202302939",
+   "name": "라베하프정(라베프라졸,탄산수소나트륨)",
+   "company": "한국바이오켐제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "400",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-10-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302939"
+  },
+  {
+   "itemSeq": "202303032",
+   "name": "라스피린캡슐100/5밀리그램(아스피린,라베프라졸)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아스피린 장용펠렛",
+     "amount": "132.50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "5.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-10-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202303032"
+  },
+  {
+   "itemSeq": "202303359",
+   "name": "라피듀오정10/350밀리그램(라베프라졸나트륨,산화마그네슘)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "산화마그네슘",
+     "amount": "350.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-12-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202303359"
+  },
+  {
+   "itemSeq": "202400481",
+   "name": "라베가드정10/600밀리그램(라베프라졸나트륨,침강탄산칼슘)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "90.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "510.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-03-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202400481"
+  },
+  {
+   "itemSeq": "202401364",
+   "name": "라베피린캡슐100/5밀리그램(아스피린,라베프라졸)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아스피린",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-05-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401364"
+  },
+  {
+   "itemSeq": "202401369",
+   "name": "아스프라졸캡슐100/5밀리그램(아스피린,라베프라졸)",
+   "company": "지엘팜텍(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아스피린",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-05-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401369"
+  },
+  {
+   "itemSeq": "202401498",
+   "name": "라베드온정10/600mg(라베프라졸나트륨, 침강탄산칼슘)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "90.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "510.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-06-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401498"
+  },
+  {
+   "itemSeq": "202401499",
+   "name": "라베드온정20/600mg(라베프라졸나트륨, 침강탄산칼슘)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "침강탄산칼슘",
+     "amount": "490.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "110.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-06-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401499"
+  },
+  {
+   "itemSeq": "202401497",
+   "name": "카라듀오정10/600밀리그램(라베프라졸나트륨,침강탄산칼슘)",
+   "company": "일성아이에스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "90.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "510.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-06-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401497"
+  },
+  {
+   "itemSeq": "202401495",
+   "name": "카라듀오정20/600밀리그램(라베프라졸나트륨,침강탄산칼슘)",
+   "company": "일성아이에스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "110.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "490.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-06-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401495"
+  },
+  {
+   "itemSeq": "202402103",
+   "name": "라베라듀오정20/700밀리그램(라베프라졸나트륨,탄산수소나트륨)",
+   "company": "(주)이든파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "700.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-08-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402103"
+  },
+  {
+   "itemSeq": "202402102",
+   "name": "라베비카정10/700밀리그램(라베프라졸나트륨,탄산수소나트륨)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "700",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-08-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402102"
+  },
+  {
+   "itemSeq": "202402101",
+   "name": "라베비카정20/700밀리그램(라베프라졸나트륨,탄산수소나트륨)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "700",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-08-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402101"
+  },
+  {
+   "itemSeq": "202402100",
+   "name": "라베칸듀오정10/700밀리그램(라베프라졸나트륨,탄산수소나트륨)",
+   "company": "제이더블유중외제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "700.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-08-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402100"
+  },
+  {
+   "itemSeq": "202402099",
+   "name": "라베칸듀오정20/700밀리그램(라베프라졸나트륨,탄산수소나트륨)",
+   "company": "제이더블유중외제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "700.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-08-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402099"
+  },
+  {
+   "itemSeq": "202402105",
+   "name": "파라메트듀오정10/700밀리그램(라베프라졸나트륨, 탄산수소나트륨)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "700.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-08-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402105"
+  },
+  {
+   "itemSeq": "202402104",
+   "name": "파라메트듀오정20/700밀리그램(라베프라졸나트륨, 탄산수소나트륨)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "700.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-08-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402104"
+  },
+  {
+   "itemSeq": "202402338",
+   "name": "아라텍트캡슐100/5밀리그램(아스피린,라베프라졸)",
+   "company": "(주)한국파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아스피린",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-09-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402338"
+  },
+  {
+   "itemSeq": "202402347",
+   "name": "아스라베캡슐100/5밀리그램(아스피린,라베프라졸)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아스피린",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402347"
+  },
+  {
+   "itemSeq": "202402348",
+   "name": "아스라졸캡슐100/5밀리그램(아스피린,라베프라졸)",
+   "company": "영진약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아스피린",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402348"
+  },
+  {
+   "itemSeq": "202402464",
+   "name": "라베트릭스캡슐100/5밀리그램(아스피린,라베프라졸)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아스피린",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-10-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402464"
+  },
+  {
+   "itemSeq": "202500715",
+   "name": "아스베린캡슐100/5밀리그램(아스피린,라베프라졸)",
+   "company": "제이더블유중외제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아스피린",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-03-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202500715"
+  },
+  {
+   "itemSeq": "202501367",
+   "name": "라베라듀오정10/700밀리그램(라베프라졸나트륨, 탄산수소나트륨)",
+   "company": "(주)이든파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "700.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-06-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202501367"
+  },
+  {
+   "itemSeq": "202600358",
+   "name": "라베피드정10/600밀리그램(라베프라졸나트륨, 침강탄산칼슘)",
+   "company": "(주)유한양행",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "90.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "510.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-02-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600358"
+  },
+  {
+   "itemSeq": "202600357",
+   "name": "라베피드정20/600밀리그램(라베프라졸나트륨, 침강탄산칼슘)",
+   "company": "(주)유한양행",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라베프라졸나트륨",
+     "amount": "20.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "110.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "490.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-02-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600357"
+  }
+ ]
+}

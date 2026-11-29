@@ -1,0 +1,261 @@
+{
+ "id": "imipenem",
+ "query": [
+  "이미페넴"
+ ],
+ "fetched": "2026-11-29",
+ "total": 10,
+ "kept": 10,
+ "mfdsName": [
+  "이미페넴수화물",
+  "이미페넴",
+  "이미페넴수화물ㆍ실라스타틴나트륨"
+ ],
+ "items": [
+  {
+   "itemSeq": "200100265",
+   "name": "프리페넴주250밀리그램(수출명:CHOONGWAEPREPENEMINJ.250mg)",
+   "company": "제이더블유중외제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이미페넴수화물",
+     "amount": "265",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "실라스타틴나트륨",
+     "amount": "266",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "이미페넴수화물",
+     "amount": "265",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "실라스타틴나트륨",
+     "amount": "266",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-10-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200100265"
+  },
+  {
+   "itemSeq": "200100266",
+   "name": "프리페넴주500밀리그램(수출명:CHOONGWAEPREPENEMINJ.500mg)",
+   "company": "제이더블유중외제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이미페넴수화물",
+     "amount": "530",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "실라스타틴나트륨",
+     "amount": "532",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "이미페넴수화물",
+     "amount": "530",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "실라스타틴나트륨",
+     "amount": "532",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "이미페넴수화물",
+     "amount": "530",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "실라스타틴나트륨",
+     "amount": "532",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-10-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200100266"
+  },
+  {
+   "itemSeq": "200400453",
+   "name": "실라페넴주500밀리그램",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이미페넴수화물",
+     "amount": "530",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "실라스타틴나트륨",
+     "amount": "532",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "이미페넴",
+     "amount": "530",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "실라스타틴나트륨",
+     "amount": "532",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "이미페넴수화물ㆍ실라스타틴나트륨",
+     "amount": "1,082",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-04-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400453"
+  },
+  {
+   "itemSeq": "200606747",
+   "name": "티펨주500밀리그람",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이미페넴수화물",
+     "amount": "530",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "실라스타틴나트륨",
+     "amount": "532",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200606747"
+  },
+  {
+   "itemSeq": "200703652",
+   "name": "자니심주사(수출용)",
+   "company": "천우신약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이미페넴",
+     "amount": "530",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "실라스타틴나트륨",
+     "amount": "532",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-03-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200703652"
+  },
+  {
+   "itemSeq": "201002880",
+   "name": "아주이미페넴수화물실라스타틴나트륨주500밀리그램(수출용)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이미페넴수화물",
+     "amount": "530",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "실라스타틴나트륨",
+     "amount": "532",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-04-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201002880"
+  },
+  {
+   "itemSeq": "201002877",
+   "name": "콤비페넴주500mg(수출용)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이미페넴수화물",
+     "amount": "530",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "실라스타틴나트륨",
+     "amount": "532",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-04-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201002877"
+  },
+  {
+   "itemSeq": "201004402",
+   "name": "아주이미페넴수화물실라스타틴나트륨주250밀리그램(수출용)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이미페넴수화물",
+     "amount": "265",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "실라스타틴나트륨",
+     "amount": "266",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-07-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201004402"
+  },
+  {
+   "itemSeq": "201007445",
+   "name": "이페넴주(이미페넴수화물.실라스타틴나트륨)(수출용)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이미페넴수화물",
+     "amount": "530",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "실라스타틴나트륨",
+     "amount": "532",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-12-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201007445"
+  },
+  {
+   "itemSeq": "202007456",
+   "name": "이펨큐주500밀리그램",
+   "company": "(주)비씨월드헬스케어",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이미페넴수화물",
+     "amount": "530",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "실라스타틴나트륨",
+     "amount": "532",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-10-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202007456"
+  }
+ ]
+}

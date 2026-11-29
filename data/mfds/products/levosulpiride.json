@@ -1,0 +1,1514 @@
+{
+ "id": "levosulpiride",
+ "query": [
+  "레보설피리드"
+ ],
+ "fetched": "2026-11-28",
+ "total": 94,
+ "kept": 94,
+ "mfdsName": [
+  "레보설피리드"
+ ],
+ "items": [
+  {
+   "itemSeq": "199501757",
+   "name": "레보프라이드정(레보설피리드)",
+   "company": "에스케이케미칼(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1995-09-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199501757"
+  },
+  {
+   "itemSeq": "200003442",
+   "name": "씨엠지레보설피라이드정(레보설피리드)",
+   "company": "(주)씨엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-02-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200003442"
+  },
+  {
+   "itemSeq": "200003315",
+   "name": "레보셀정(레보설피리드)",
+   "company": "광동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-02-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200003315"
+  },
+  {
+   "itemSeq": "200001349",
+   "name": "레보이드정(레보설피리드)",
+   "company": "삼천당제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-02-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200001349"
+  },
+  {
+   "itemSeq": "200001275",
+   "name": "모티라이드정(레보설피리드)",
+   "company": "알보젠코리아(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-02-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200001275"
+  },
+  {
+   "itemSeq": "200003792",
+   "name": "에보리드정(레보설피리드)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-03-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200003792"
+  },
+  {
+   "itemSeq": "200000253",
+   "name": "동광레보설피리드정",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-03-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200000253"
+  },
+  {
+   "itemSeq": "200003112",
+   "name": "설프라이드정25밀리그램(레보설피리드)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-03-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200003112"
+  },
+  {
+   "itemSeq": "200004913",
+   "name": "레보란정(레보설피리드)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-03-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200004913"
+  },
+  {
+   "itemSeq": "200002663",
+   "name": "레보트론정(레보설피리드)",
+   "company": "영일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-03-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200002663"
+  },
+  {
+   "itemSeq": "200003560",
+   "name": "하원레보설피라이드정",
+   "company": "(주)하원제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-03-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200003560"
+  },
+  {
+   "itemSeq": "200001126",
+   "name": "레보설피엠정(레보설피리드)",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-03-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200001126"
+  },
+  {
+   "itemSeq": "200001637",
+   "name": "레보스톤정(레보설피리드)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-03-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200001637"
+  },
+  {
+   "itemSeq": "200001827",
+   "name": "이소메릭정(레보설피리드)",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-04-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200001827"
+  },
+  {
+   "itemSeq": "200002776",
+   "name": "레보컨시드정(레보설피리드)",
+   "company": "한국넬슨제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-04-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200002776"
+  },
+  {
+   "itemSeq": "200000595",
+   "name": "레보드정(레보설피리드)",
+   "company": "한올바이오파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-04-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200000595"
+  },
+  {
+   "itemSeq": "200004266",
+   "name": "티라드정(레보설피리드)",
+   "company": "(주)서울제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-04-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200004266"
+  },
+  {
+   "itemSeq": "200001455",
+   "name": "레보딘정(레보설피리드)",
+   "company": "명인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-04-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200001455"
+  },
+  {
+   "itemSeq": "200000019",
+   "name": "디스피드정(레보설피리드)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-04-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200000019"
+  },
+  {
+   "itemSeq": "200000935",
+   "name": "레프정(레보설피리드)",
+   "company": "(주)바이넥스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-04-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200000935"
+  },
+  {
+   "itemSeq": "200001578",
+   "name": "레보렌정(레보설피리드)",
+   "company": "(주)메디카코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-04-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200001578"
+  },
+  {
+   "itemSeq": "200001204",
+   "name": "에이프로젠레보설피리드정",
+   "company": "(주)에이프로젠바이오로직스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-04-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200001204"
+  },
+  {
+   "itemSeq": "200003999",
+   "name": "리프론정(레보설피리드)",
+   "company": "(주)유영제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-05-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200003999"
+  },
+  {
+   "itemSeq": "200000613",
+   "name": "건피드정(레보설피리드)",
+   "company": "건일바이오팜주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-05-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200000613"
+  },
+  {
+   "itemSeq": "200002759",
+   "name": "레보프렌정(레보설피리드)",
+   "company": "경동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-05-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200002759"
+  },
+  {
+   "itemSeq": "200004640",
+   "name": "레비드정(레보설피리드) (수출명: 리비드정)",
+   "company": "유니메드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-05-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200004640"
+  },
+  {
+   "itemSeq": "200003073",
+   "name": "시레보정(레보설피리드)",
+   "company": "조아제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-05-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200003073"
+  },
+  {
+   "itemSeq": "200002841",
+   "name": "설핀정(레보설피리드)",
+   "company": "(주)팜젠사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-06-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200002841"
+  },
+  {
+   "itemSeq": "200001489",
+   "name": "몬티딘정25밀리그램(레보설피리드)",
+   "company": "일양약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-08-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200001489"
+  },
+  {
+   "itemSeq": "200000996",
+   "name": "도마틸정(레보설피리드)(수출명:레보가스트린정)",
+   "company": "대우제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-11-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200000996"
+  },
+  {
+   "itemSeq": "200001185",
+   "name": "레보팜정(레보설피리드)(수출명: DONIWELL)",
+   "company": "동성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-12-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200001185"
+  },
+  {
+   "itemSeq": "200009524",
+   "name": "보라드정(레보설피리드)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-12-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200009524"
+  },
+  {
+   "itemSeq": "200100810",
+   "name": "알레보정(레보설피리드)(수출명: Arlovo Tablet)",
+   "company": "알리코제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-01-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200100810"
+  },
+  {
+   "itemSeq": "200102802",
+   "name": "필라이드정(레보설피리드)",
+   "company": "영풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-01-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200102802"
+  },
+  {
+   "itemSeq": "200100725",
+   "name": "엘프리드정(레보설피리드)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-01-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200100725"
+  },
+  {
+   "itemSeq": "200100750",
+   "name": "레보프릴정(레보설피리드)",
+   "company": "동화약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-01-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200100750"
+  },
+  {
+   "itemSeq": "200101017",
+   "name": "레보프랑정25mg(레보설피리드)",
+   "company": "(주)비보존제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-02-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200101017"
+  },
+  {
+   "itemSeq": "200101335",
+   "name": "레보밀레이드정(레보설피리드)",
+   "company": "삼남제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-03-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200101335"
+  },
+  {
+   "itemSeq": "200102887",
+   "name": "구주레보설피리드정",
+   "company": "구주제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-03-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200102887"
+  },
+  {
+   "itemSeq": "200100049",
+   "name": "스마틴정(레보설피리드)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-04-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200100049"
+  },
+  {
+   "itemSeq": "200101472",
+   "name": "유니온레보설피리드정",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-04-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200101472"
+  },
+  {
+   "itemSeq": "200100314",
+   "name": "레보스피드정(레보설피리드)",
+   "company": "삼성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-08-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200100314"
+  },
+  {
+   "itemSeq": "200200663",
+   "name": "레파드정(레보설피리드)(수출명 : Sulvomit Tab.)",
+   "company": "(주)일화",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-02-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200200663"
+  },
+  {
+   "itemSeq": "200202129",
+   "name": "레보라정(레보설피리드)",
+   "company": "신일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-03-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200202129"
+  },
+  {
+   "itemSeq": "200200158",
+   "name": "레보필정(레보설피리드)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-07-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200200158"
+  },
+  {
+   "itemSeq": "200200735",
+   "name": "썰피란정(레보설피리드)",
+   "company": "영진약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-08-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200200735"
+  },
+  {
+   "itemSeq": "200202763",
+   "name": "어필리드정(레보설피리드)",
+   "company": "풍림무약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-08-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200202763"
+  },
+  {
+   "itemSeq": "200300987",
+   "name": "펩스리드정(레보설피리드)",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-07-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200300987"
+  },
+  {
+   "itemSeq": "200303320",
+   "name": "레보리드정(레보설피리드)",
+   "company": "(주)휴메딕스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-07-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200303320"
+  },
+  {
+   "itemSeq": "200404670",
+   "name": "레보론정25밀리그램(레보설피리드)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-01-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200404670"
+  },
+  {
+   "itemSeq": "200402834",
+   "name": "레보설정(레보설피리드)",
+   "company": "위더스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-02-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402834"
+  },
+  {
+   "itemSeq": "200402043",
+   "name": "레보라이드정25밀리그램(레보설피리드)",
+   "company": "오스틴제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-02-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402043"
+  },
+  {
+   "itemSeq": "200402115",
+   "name": "레보로정(레보설피리드)(수출용)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-03-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402115"
+  },
+  {
+   "itemSeq": "200402397",
+   "name": "레피리드정(레보설피리드)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402397"
+  },
+  {
+   "itemSeq": "200401705",
+   "name": "파마레보설피리드정",
+   "company": "(주)한국파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-04-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401705"
+  },
+  {
+   "itemSeq": "200403006",
+   "name": "레피라이정(레보설피리드)",
+   "company": "(주)티디에스팜",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-05-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200403006"
+  },
+  {
+   "itemSeq": "200403253",
+   "name": "레설피리드정(레보설피리드)",
+   "company": "케이엠에스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-05-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200403253"
+  },
+  {
+   "itemSeq": "200402717",
+   "name": "레피딘정(레보설피리드)",
+   "company": "(주)한국파비스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-05-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402717"
+  },
+  {
+   "itemSeq": "200401849",
+   "name": "레보젠정(레보설피리드)",
+   "company": "(주)셀릭스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-05-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401849"
+  },
+  {
+   "itemSeq": "200404215",
+   "name": "쿨타임정(레보설피리드)",
+   "company": "(주)넥스팜코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-06-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200404215"
+  },
+  {
+   "itemSeq": "200403721",
+   "name": "경보레보설피리드정",
+   "company": "(주)경보제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-06-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200403721"
+  },
+  {
+   "itemSeq": "200404612",
+   "name": "레보실정(레보설피리드)",
+   "company": "성원애드콕제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-07-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200404612"
+  },
+  {
+   "itemSeq": "200401905",
+   "name": "씨트레보정(레보설피리드)",
+   "company": "에이치엘비제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-07-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401905"
+  },
+  {
+   "itemSeq": "200403425",
+   "name": "레설핀정(레보설피리드)",
+   "company": "삼익제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-08-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200403425"
+  },
+  {
+   "itemSeq": "200403778",
+   "name": "코러스레보설피리드정",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-09-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200403778"
+  },
+  {
+   "itemSeq": "200404865",
+   "name": "레보칸정(레보설피리드)",
+   "company": "(주)킵스바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-11-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200404865"
+  },
+  {
+   "itemSeq": "200502105",
+   "name": "레보민정(레보설피리드)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-08-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200502105"
+  },
+  {
+   "itemSeq": "200503798",
+   "name": "일양바이오레보설피리드정",
+   "company": "일양바이오팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-12-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200503798"
+  },
+  {
+   "itemSeq": "200608256",
+   "name": "명문레보설피리드정",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-09-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200608256"
+  },
+  {
+   "itemSeq": "200705226",
+   "name": "레보엠정(레보설피리드)",
+   "company": "(주)한풍제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-05-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200705226"
+  },
+  {
+   "itemSeq": "200709063",
+   "name": "알파레보설피리드정(수출용)",
+   "company": "알파제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-08-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200709063"
+  },
+  {
+   "itemSeq": "200800464",
+   "name": "비엠레보설피리드정(레보설피리드)",
+   "company": "(주)한국비엠아이",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-01-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200800464"
+  },
+  {
+   "itemSeq": "201307338",
+   "name": "레써니정(레보설피리드)",
+   "company": "화일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-05-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201307338"
+  },
+  {
+   "itemSeq": "201309813",
+   "name": "레보서린정(레보설피리드)",
+   "company": "(주)화이트생명과학",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-10-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309813"
+  },
+  {
+   "itemSeq": "201403726",
+   "name": "레설트정(레보설피리드)",
+   "company": "(주)휴비스트제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-08-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403726"
+  },
+  {
+   "itemSeq": "201502400",
+   "name": "휴니즈레보설피리드정",
+   "company": "(주)휴온스메디텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-04-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502400"
+  },
+  {
+   "itemSeq": "201502711",
+   "name": "오코레보정(레보설피리드)",
+   "company": "(주)오스코리아제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-04-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502711"
+  },
+  {
+   "itemSeq": "201508125",
+   "name": "레보스필정(레보설피리드)",
+   "company": "(주)다산제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-12-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201508125"
+  },
+  {
+   "itemSeq": "201601762",
+   "name": "리보레정(레보설피리드)",
+   "company": "아이큐어(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-03-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201601762"
+  },
+  {
+   "itemSeq": "201604904",
+   "name": "안국레보설피리드정25밀리그램(수출용)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-08-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201604904"
+  },
+  {
+   "itemSeq": "201800718",
+   "name": "레바드정(레보설피리드)",
+   "company": "(주)이든파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-02-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201800718"
+  },
+  {
+   "itemSeq": "201801180",
+   "name": "제이더블유신약레보설피리드정(레보설피리드)",
+   "company": "제이더블유신약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-03-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201801180"
+  },
+  {
+   "itemSeq": "201805235",
+   "name": "에스피씨레보정(레보설피리드)",
+   "company": "에스피씨(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-12-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201805235"
+  },
+  {
+   "itemSeq": "201900297",
+   "name": "셀트리온네오파정(레보설피리드)",
+   "company": "(주)셀트리온제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-01-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900297"
+  },
+  {
+   "itemSeq": "201904393",
+   "name": "레보설핀정(레보설피리드)",
+   "company": "지엘팜텍(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-06-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201904393"
+  },
+  {
+   "itemSeq": "201906667",
+   "name": "아피리드정25밀리그램(레보설피리드)",
+   "company": "(주)아리제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-09-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906667"
+  },
+  {
+   "itemSeq": "201908212",
+   "name": "레보프리정(레보설피리드)",
+   "company": "주식회사케이에스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-12-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908212"
+  },
+  {
+   "itemSeq": "201908277",
+   "name": "레보설피드정(레보설피리드)",
+   "company": "독립바이오제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-12-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908277"
+  },
+  {
+   "itemSeq": "202000716",
+   "name": "메가레설피정(레보설피리드)",
+   "company": "(주)엘앤씨바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-02-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000716"
+  },
+  {
+   "itemSeq": "202002295",
+   "name": "레보피리드정(레보설피리드)",
+   "company": "(주)보령바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002295"
+  },
+  {
+   "itemSeq": "202002680",
+   "name": "레보피리정25밀리그램(레보설피리드)",
+   "company": "일성아이에스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002680"
+  },
+  {
+   "itemSeq": "202301028",
+   "name": "영일레보설피리드정(수출용)(수출명:Levid tab.)",
+   "company": "영일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-03-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301028"
+  },
+  {
+   "itemSeq": "202302775",
+   "name": "레설피리드정(레보설피리드)(수출용)",
+   "company": "케이엠에스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-09-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302775"
+  },
+  {
+   "itemSeq": "202400823",
+   "name": "플로텍스정(레보설피리드)(수출용)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보설피리드",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-04-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202400823"
+  }
+ ]
+}

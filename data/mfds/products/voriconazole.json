@@ -1,0 +1,44 @@
+{
+ "id": "voriconazole",
+ "query": [
+  "보리코나졸"
+ ],
+ "fetched": "2026-11-29",
+ "total": 2,
+ "kept": 2,
+ "mfdsName": [
+  "보리코나졸"
+ ],
+ "items": [
+  {
+   "itemSeq": "200108817",
+   "name": "브이펜드정200밀리그람(보리코나졸)",
+   "company": "한국화이자제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "보리코나졸",
+     "amount": "200.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-07-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200108817"
+  },
+  {
+   "itemSeq": "200108818",
+   "name": "브이펜드주사200밀리그람(보리코나졸)(주사용)",
+   "company": "한국화이자제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "보리코나졸",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-07-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200108818"
+  }
+ ]
+}

@@ -1,0 +1,1887 @@
+{
+ "id": "ciprofloxacin",
+ "query": [
+  "시프로플록사신"
+ ],
+ "fetched": "2026-11-28",
+ "total": 119,
+ "kept": 119,
+ "mfdsName": [
+  "시프로플록사신염산염수화물",
+  "시프로플록사신",
+  "시프로플록사신염산염",
+  "염산시프로플록사신"
+ ],
+ "items": [
+  {
+   "itemSeq": "198801052",
+   "name": "사이톱신정(시프로플록사신염산염)",
+   "company": "에이치케이이노엔(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염",
+     "amount": "291.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1988-06-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198801052"
+  },
+  {
+   "itemSeq": "198902238",
+   "name": "후록신정(시프로플록사신염산염수화물)(수출용)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "582",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1989-01-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198902238"
+  },
+  {
+   "itemSeq": "199000362",
+   "name": "싸이신정250밀리그램(시프로플록사신염산염)",
+   "company": "일동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1990-05-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199000362"
+  },
+  {
+   "itemSeq": "199000363",
+   "name": "싸이신정500밀리그램(시프로플록사신염산염)",
+   "company": "일동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염",
+     "amount": "582.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1990-05-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199000363"
+  },
+  {
+   "itemSeq": "199000351",
+   "name": "싸이신주사100밀리그램,200밀리그램,400밀리그램(시프로플록사신)",
+   "company": "일동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신",
+     "amount": "2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "시프로플록사신",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1990-05-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199000351"
+  },
+  {
+   "itemSeq": "199001346",
+   "name": "씨록정250밀리그램(시프로플록사신염산염수화물)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1990-08-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199001346"
+  },
+  {
+   "itemSeq": "199100923",
+   "name": "케이사신정250밀리그램(시프로플록사신염산염수화물)",
+   "company": "에스에스팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1991-01-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199100923"
+  },
+  {
+   "itemSeq": "199100750",
+   "name": "시폭사신정250밀리그람(시프로플록사신염산염수화물)",
+   "company": "동화약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1991-03-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199100750"
+  },
+  {
+   "itemSeq": "199102393",
+   "name": "푸로포신정250밀리그램(시프로플록사신염산염수화물)",
+   "company": "영풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1991-08-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199102393"
+  },
+  {
+   "itemSeq": "199202036",
+   "name": "신일시프로플록사신염산염수화물정",
+   "company": "신일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1992-02-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199202036"
+  },
+  {
+   "itemSeq": "199202497",
+   "name": "싸이스펙정250밀리그램(시프로플록사신염산염)",
+   "company": "케이엠에스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염",
+     "amount": "291",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1992-04-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199202497"
+  },
+  {
+   "itemSeq": "199202496",
+   "name": "싸이스펙정500밀리그람(시프로플록사신염산염수화물)(수출용)",
+   "company": "케이엠에스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "582",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1992-04-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199202496"
+  },
+  {
+   "itemSeq": "199201561",
+   "name": "씨록주사2mg/ml(시프로플록사신)(수출명:CyrocinInj.2mg/ml,CipicinInj.2mg/ml)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1992-04-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199201561"
+  },
+  {
+   "itemSeq": "199202222",
+   "name": "프로딘정250mg(시프로플록사신염산염수화물)",
+   "company": "(주)씨엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1992-05-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199202222"
+  },
+  {
+   "itemSeq": "199202254",
+   "name": "프로딘정500밀리그람(염산시프로플록사신)(수출용)(수출명:프로플록스정,씨피케이시프로플록사신500,유플록스정)",
+   "company": "(주)씨엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "염산시프로플록사신",
+     "amount": "582",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1992-05-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199202254"
+  },
+  {
+   "itemSeq": "199200423",
+   "name": "키포신정(시프로플록사신염산염수화물)",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1992-10-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199200423"
+  },
+  {
+   "itemSeq": "199201214",
+   "name": "씨록신정250밀리그램(시프로플록사신염산염수화물)",
+   "company": "진양제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1992-10-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199201214"
+  },
+  {
+   "itemSeq": "199202944",
+   "name": "참염산시프로플록사신정",
+   "company": "유니메드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1992-11-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199202944"
+  },
+  {
+   "itemSeq": "199300927",
+   "name": "싸이프로정(시프로플록사신염산염)",
+   "company": "동성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1993-05-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199300927"
+  },
+  {
+   "itemSeq": "199301538",
+   "name": "사이톱신주(시프로플록사신)",
+   "company": "에이치케이이노엔(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1993-08-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199301538"
+  },
+  {
+   "itemSeq": "199400029",
+   "name": "큐프론정(시프로플록사신염산염수화물)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1994-02-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199400029"
+  },
+  {
+   "itemSeq": "199401094",
+   "name": "파마시프로플록사신정250mg(시프로플록사신염산염수화물)",
+   "company": "(주)한국파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1994-06-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199401094"
+  },
+  {
+   "itemSeq": "199402352",
+   "name": "코러스시프로플록사신정(수출명 : TROXACINE TAB)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1994-06-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199402352"
+  },
+  {
+   "itemSeq": "199401084",
+   "name": "로푸신주(시프로플록사신)(수출명:시프로플록스주,파마시프로플록사신주)",
+   "company": "(주)한국파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1994-08-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199401084"
+  },
+  {
+   "itemSeq": "199401754",
+   "name": "싸이로칸정250밀리그램(시프로플록사신염산염수화물)",
+   "company": "(주)하원제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1994-09-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199401754"
+  },
+  {
+   "itemSeq": "199400540",
+   "name": "로프신정250mg(시프로플록사신염산염수화물)",
+   "company": "(주)바이넥스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1994-09-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199400540"
+  },
+  {
+   "itemSeq": "199400470",
+   "name": "씨프러스주(시프로플록사신)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신",
+     "amount": "2.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1994-10-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199400470"
+  },
+  {
+   "itemSeq": "199401184",
+   "name": "씨록정500밀리그램(시프로플록사신염산염수화물)(수출명:씨프로메디코,Ciraxintab.500mg,KUPCiprofloxacintab.500mg,CipicinTabs.500mg)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "582",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1994-11-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199401184"
+  },
+  {
+   "itemSeq": "199500439",
+   "name": "씨프러스정250밀리그램(시프로플록사신염산염)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염",
+     "amount": "291.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1995-09-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199500439"
+  },
+  {
+   "itemSeq": "199501793",
+   "name": "비소정(염산시프로플록사신)(수출용)",
+   "company": "(주)팜젠사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "염산시프로플록사신",
+     "amount": "582",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1995-09-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199501793"
+  },
+  {
+   "itemSeq": "199602137",
+   "name": "미래시프로플록사신정",
+   "company": "미래바이오제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-02-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199602137"
+  },
+  {
+   "itemSeq": "199601533",
+   "name": "싸이플록신정250밀리그램(시프로플록사신염산염수화물)",
+   "company": "(주)셀릭스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-03-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199601533"
+  },
+  {
+   "itemSeq": "199601534",
+   "name": "싸이플록신정500밀리그램(시프로플록사신염산염수화물)(수출용)",
+   "company": "(주)셀릭스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "582",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-03-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199601534"
+  },
+  {
+   "itemSeq": "199600920",
+   "name": "씨에프점안액(시프로플록사신)(수출용)",
+   "company": "삼천당제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "염산시프로플록사신",
+     "amount": "350",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-08-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199600920"
+  },
+  {
+   "itemSeq": "199603455",
+   "name": "록신정250밀리그램(시프로플록사신염산염수화물)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-09-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199603455"
+  },
+  {
+   "itemSeq": "199602021",
+   "name": "씨프록탄정250밀리그램(시프로플록사신염산염수화물)",
+   "company": "한국넬슨제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-10-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199602021"
+  },
+  {
+   "itemSeq": "199602022",
+   "name": "씨프록탄정500mg(시프로플록사신염산염수화물)",
+   "company": "한국넬슨제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "582",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-10-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199602022"
+  },
+  {
+   "itemSeq": "199701894",
+   "name": "프록스코정(시프로플록사신염산염)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염",
+     "amount": "291",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-02-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199701894"
+  },
+  {
+   "itemSeq": "199703531",
+   "name": "에프로신정(시프로플록사신염산염수화물)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-03-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199703531"
+  },
+  {
+   "itemSeq": "199703530",
+   "name": "에프로신정500밀리그램(시프로플록사신염산염수화물)(수출용)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "582",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "582",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "582",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-03-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199703530"
+  },
+  {
+   "itemSeq": "199703355",
+   "name": "코러스시프로플록사신정500밀리그람(수출명①시프로플록사신정500mg②Super-cipro)(수출용)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "582.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-04-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199703355"
+  },
+  {
+   "itemSeq": "199800906",
+   "name": "알리코염산시프로플록사신정250밀리그람",
+   "company": "알리코제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-01-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199800906"
+  },
+  {
+   "itemSeq": "199900995",
+   "name": "씨에프정250mg(시프로플록사신염산염)",
+   "company": "삼천당제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-03-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199900995"
+  },
+  {
+   "itemSeq": "200000453",
+   "name": "삼성시플로프록사신정(시프로플록사신염산염수화물)",
+   "company": "삼성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-03-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200000453"
+  },
+  {
+   "itemSeq": "200005089",
+   "name": "아시렌주2밀리그램(시프로플록사신)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-11-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200005089"
+  },
+  {
+   "itemSeq": "200101475",
+   "name": "유니시프로사신정250밀리그람(염산시프로플록사신)(수출용)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-04-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200101475"
+  },
+  {
+   "itemSeq": "200101474",
+   "name": "유니시프로사신주사(시프로플록사신)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-04-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200101474"
+  },
+  {
+   "itemSeq": "200103045",
+   "name": "명문시프로플록사신주사",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신",
+     "amount": "2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "시프로플록사신",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-10-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200103045"
+  },
+  {
+   "itemSeq": "200100346",
+   "name": "대한시프로플록사신주",
+   "company": "대한약품공업(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-11-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200100346"
+  },
+  {
+   "itemSeq": "200108427",
+   "name": "씨프로바이주사(시프로플록사신)",
+   "company": "바이엘코리아(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-11-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200108427"
+  },
+  {
+   "itemSeq": "200200590",
+   "name": "아주시프로플록사신주200밀리그램",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-01-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200200590"
+  },
+  {
+   "itemSeq": "200203183",
+   "name": "에프로신주(시프로플록사신)(수출용)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-02-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200203183"
+  },
+  {
+   "itemSeq": "200201770",
+   "name": "프록스코정500mg(시프로플록사신염산염)(수출용)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염",
+     "amount": "582",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-02-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200201770"
+  },
+  {
+   "itemSeq": "200200238",
+   "name": "제이더블유생명시프로플록사신주",
+   "company": "제이더블유생명과학(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신",
+     "amount": "2.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-03-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200200238"
+  },
+  {
+   "itemSeq": "200201509",
+   "name": "싸이플록신정100밀리그람(염산시프로플록사신)",
+   "company": "(주)셀릭스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "염산시프로플록사신",
+     "amount": "116.4",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-03-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200201509"
+  },
+  {
+   "itemSeq": "200201724",
+   "name": "메가록신정250밀리그램(시프로플록사신염산염수화물)",
+   "company": "오스틴제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-09-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200201724"
+  },
+  {
+   "itemSeq": "200301209",
+   "name": "파마염산시프로플록사신정500밀리그람(수출용)(수출명:프록스정,시프로플록스정500밀리그람,라이툰정)",
+   "company": "(주)한국파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "582",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "582",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-08-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200301209"
+  },
+  {
+   "itemSeq": "200302632",
+   "name": "록신정500밀리그램(시프로플록사신염산염수화물)(수출용)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "582",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "582",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-11-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200302632"
+  },
+  {
+   "itemSeq": "200400546",
+   "name": "로프신500밀리그람정(시프로플록사신염산염수화물)(수출용)",
+   "company": "(주)바이넥스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "582",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "582",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-01-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400546"
+  },
+  {
+   "itemSeq": "200402746",
+   "name": "시록사정(시프로플록사신염산염수화물)(수출용)",
+   "company": "(주)바스칸바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "582",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "582",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-02-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402746"
+  },
+  {
+   "itemSeq": "200401117",
+   "name": "태극염산시프로플록사신정(수출명 : STACIPRO TABLET)",
+   "company": "태극제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-04-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401117"
+  },
+  {
+   "itemSeq": "200403053",
+   "name": "뉴록사신정(시프로플록사신염산염수화물)",
+   "company": "구주제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-06-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200403053"
+  },
+  {
+   "itemSeq": "200402964",
+   "name": "시프록사신주(시프로플록사신)",
+   "company": "(주)하원제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-06-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402964"
+  },
+  {
+   "itemSeq": "200401235",
+   "name": "시록신정250mg(시프로플록사신염산염)",
+   "company": "(주)비보존제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-07-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401235"
+  },
+  {
+   "itemSeq": "200404700",
+   "name": "시플록신정250밀리그램(시프로플록사신염산염수화물)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-07-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200404700"
+  },
+  {
+   "itemSeq": "200501316",
+   "name": "시프록정(염산시프로플록사신)(수출용)(수출명:IntermedicCiprofloxacin500mgtablet)",
+   "company": "천우신약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "염산시프로플록사신",
+     "amount": "582.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-09-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200501316"
+  },
+  {
+   "itemSeq": "200503799",
+   "name": "일양바이오염산시프로플록사신정",
+   "company": "일양바이오팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-12-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200503799"
+  },
+  {
+   "itemSeq": "200701814",
+   "name": "키노베스정500밀리그램(시프로플록사신염산염)(수출용)",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염",
+     "amount": "582",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200701814"
+  },
+  {
+   "itemSeq": "200703218",
+   "name": "시프록주사(시프로플록사신)(수출용)",
+   "company": "천우신약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-03-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200703218"
+  },
+  {
+   "itemSeq": "200707894",
+   "name": "씨트로정(시프로플록사신염산염수화물)",
+   "company": "(주)경보제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-07-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200707894"
+  },
+  {
+   "itemSeq": "200709743",
+   "name": "성원애드콕시프로플록사신500mg정(염산시프로플록사신)(수출용)",
+   "company": "성원애드콕제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "582.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "582",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-08-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200709743"
+  },
+  {
+   "itemSeq": "200807647",
+   "name": "베아신정250밀리그램(시프로플록사신염산염)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-07-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200807647"
+  },
+  {
+   "itemSeq": "200901006",
+   "name": "태극염산시프로플록사신정500밀리그램(수출용)",
+   "company": "태극제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "염산시프로플록사신",
+     "amount": "582",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-02-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200901006"
+  },
+  {
+   "itemSeq": "201002798",
+   "name": "슈퍼시프로점안액(시프로플록사신염산염)(수출용)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "350",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-04-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201002798"
+  },
+  {
+   "itemSeq": "201101276",
+   "name": "안국시프로플록사신정(수출용)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "582.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-03-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201101276"
+  },
+  {
+   "itemSeq": "201108602",
+   "name": "안국시프로플록사신점안액(수출용)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "염산시프로플록사신",
+     "amount": "3.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-10-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201108602"
+  },
+  {
+   "itemSeq": "201208643",
+   "name": "씨프론정250mg(시프로플록사신염산염수화물)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-11-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201208643"
+  },
+  {
+   "itemSeq": "201309509",
+   "name": "싸이러스정250밀리그램(시프로플록사신염산염수화물)",
+   "company": "주식회사큐엘파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309509"
+  },
+  {
+   "itemSeq": "201401021",
+   "name": "경진시프로플록사신정500밀리그램(시프로플록사신염산염수화물)(수출용)",
+   "company": "경진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "582.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-03-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201401021"
+  },
+  {
+   "itemSeq": "201401038",
+   "name": "마더스시프로플록사신정500밀리그램(시프로플록사신염산염수화물)(수출용)(수출명 : Mother's Ciprofloxacin tab. 500mg)",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "582",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-03-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201401038"
+  },
+  {
+   "itemSeq": "201402714",
+   "name": "프록사신바이정(시프로플록사신염산염수화물)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-06-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402714"
+  },
+  {
+   "itemSeq": "201402874",
+   "name": "시푸로신정(시프로플록사신염산염수화물)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-06-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402874"
+  },
+  {
+   "itemSeq": "201403180",
+   "name": "시프록스주(시프로플록사신)",
+   "company": "(주)오스코리아제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403180"
+  },
+  {
+   "itemSeq": "201403459",
+   "name": "싸이프로신정250mg(시프로플록사신염산염수화물)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403459"
+  },
+  {
+   "itemSeq": "201403586",
+   "name": "씨팍신정250밀리그램(시프로플록사신염산염수화물)",
+   "company": "동방에프티엘(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-08-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403586"
+  },
+  {
+   "itemSeq": "201500661",
+   "name": "씨큐로베이정250밀리그램(시프로플록사신염산염수화물)",
+   "company": "(주)티디에스팜",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-02-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201500661"
+  },
+  {
+   "itemSeq": "201505089",
+   "name": "시프로신정(시프로플록사신염산염)",
+   "company": "(주)킵스바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-07-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201505089"
+  },
+  {
+   "itemSeq": "201508296",
+   "name": "시프록신정(시프로플록사신염산염수화물)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-12-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201508296"
+  },
+  {
+   "itemSeq": "201600601",
+   "name": "씨록사신정(시프로플록사신염산염수화물)",
+   "company": "(주)일화",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-01-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201600601"
+  },
+  {
+   "itemSeq": "201601113",
+   "name": "시프록스정(시프로플록사신염산염)",
+   "company": "(주)오스코리아제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-02-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201601113"
+  },
+  {
+   "itemSeq": "201601711",
+   "name": "베아신정500밀리그램(시프로플록사신염산염)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염",
+     "amount": "582.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201601711"
+  },
+  {
+   "itemSeq": "201602319",
+   "name": "씨록탄정500밀리그램(시프로플록사신염산염수화물)",
+   "company": "아이큐어(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "582.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-04-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201602319"
+  },
+  {
+   "itemSeq": "201708093",
+   "name": "케이프로주(시프로플록사신)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-11-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201708093"
+  },
+  {
+   "itemSeq": "201800299",
+   "name": "씨플록정250mg(시프로플록사신염산염수화물)",
+   "company": "(주)이든파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-01-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201800299"
+  },
+  {
+   "itemSeq": "201800924",
+   "name": "플로리정250밀리그램(시프로플록사신염산염수화물)",
+   "company": "(주)씨엘팜",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-02-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201800924"
+  },
+  {
+   "itemSeq": "201801715",
+   "name": "팜젠시프로플록사신정250mg(시프로플록사신염산염)",
+   "company": "(주)팜젠사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-04-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201801715"
+  },
+  {
+   "itemSeq": "201801819",
+   "name": "시프사신정250밀리그램(시프로플록사신염산염수화물)",
+   "company": "(주)다산제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-04-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201801819"
+  },
+  {
+   "itemSeq": "201801841",
+   "name": "씨티신정(시프로플록사신염산염수화물)",
+   "company": "(주)씨티씨바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-04-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201801841"
+  },
+  {
+   "itemSeq": "201802241",
+   "name": "씨플로정(시프로플록사신염산염)",
+   "company": "(주)에이프로젠바이오로직스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-05-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201802241"
+  },
+  {
+   "itemSeq": "201802513",
+   "name": "팜젠시프로플록사신주",
+   "company": "(주)팜젠사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-06-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201802513"
+  },
+  {
+   "itemSeq": "201804926",
+   "name": "씨프록주(시프로플록사신)",
+   "company": "(주)넥스팜코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-12-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201804926"
+  },
+  {
+   "itemSeq": "201900173",
+   "name": "시프로코스주(시프로플록사신)",
+   "company": "코스맥스파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신",
+     "amount": "2.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-01-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900173"
+  },
+  {
+   "itemSeq": "201900299",
+   "name": "씨프록정250밀리그램(시프로플록사신염산염수화물)",
+   "company": "(주)넥스팜코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-01-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900299"
+  },
+  {
+   "itemSeq": "201901582",
+   "name": "메가시플록정(시프로플록사신염산염수화물)",
+   "company": "(주)엘앤씨바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-03-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901582"
+  },
+  {
+   "itemSeq": "201901777",
+   "name": "시프로투정250밀리그램(시프로플록사신염산염수화물)",
+   "company": "코스맥스파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-03-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901777"
+  },
+  {
+   "itemSeq": "201901820",
+   "name": "시플로뉴정250밀리그램(시프로플록사신염산염수화물)",
+   "company": "에이치엘비제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-03-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901820"
+  },
+  {
+   "itemSeq": "201903428",
+   "name": "싸이플록정250밀리그램(시프로플록사신염산염수화물)",
+   "company": "정우신약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903428"
+  },
+  {
+   "itemSeq": "201903855",
+   "name": "씨플록스정(시프로플록사신염산염수화물)",
+   "company": "(주)중헌제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-06-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903855"
+  },
+  {
+   "itemSeq": "201906167",
+   "name": "시플록신주(시프로플록사신)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906167"
+  },
+  {
+   "itemSeq": "201907106",
+   "name": "시프라신정250밀리그램(시프로플록사신염산염수화물)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907106"
+  },
+  {
+   "itemSeq": "201907281",
+   "name": "알피시프록정250mg(시프로플록사신염산염수화물)",
+   "company": "(주)알피바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907281"
+  },
+  {
+   "itemSeq": "201907594",
+   "name": "이연시플록사신주(시프로플록사신)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907594"
+  },
+  {
+   "itemSeq": "201908109",
+   "name": "씨큐로바이정(시프로플록사신염산염수화물)",
+   "company": "주식회사더유제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-11-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908109"
+  },
+  {
+   "itemSeq": "202000003",
+   "name": "베아신주(시프로플록사신)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-01-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000003"
+  },
+  {
+   "itemSeq": "202002785",
+   "name": "시프로사정(시프로플록사신염산염수화물)",
+   "company": "주식회사케이에스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "291",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002785"
+  },
+  {
+   "itemSeq": "199907067",
+   "name": "한국노바티스시프로바이점이현탁액",
+   "company": "한국노바티스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "2.329",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "히드로코르티손",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-10-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199907067"
+  },
+  {
+   "itemSeq": "200401618",
+   "name": "유니시프로사신정500밀리그람(시프로플록사신염산염)(수출용)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염",
+     "amount": "582.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "582.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-05-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401618"
+  },
+  {
+   "itemSeq": "200511396",
+   "name": "세트락살플러스점이액",
+   "company": "광동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염",
+     "amount": "3.49",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "플루오시놀론아세토니드",
+     "amount": "0.25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-07-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200511396"
+  },
+  {
+   "itemSeq": "200803300",
+   "name": "실로덱스점이현탁액",
+   "company": "한국노바티스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "시프로플록사신염산염수화물",
+     "amount": "3.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "덱사메타손",
+     "amount": "1.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-03-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200803300"
+  }
+ ]
+}

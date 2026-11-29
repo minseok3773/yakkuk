@@ -1,0 +1,2559 @@
+{
+ "id": "aceclofenac",
+ "query": [
+  "아세클로페낙"
+ ],
+ "fetched": "2026-11-28",
+ "total": 155,
+ "kept": 155,
+ "mfdsName": [
+  "아세클로페낙"
+ ],
+ "items": [
+  {
+   "itemSeq": "199400486",
+   "name": "에어탈정(아세클로페낙)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1994-10-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199400486"
+  },
+  {
+   "itemSeq": "199701226",
+   "name": "아세페낙정(아세클로페낙)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-11-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199701226"
+  },
+  {
+   "itemSeq": "199700916",
+   "name": "아펜탈정(아세클로페낙)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-11-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199700916"
+  },
+  {
+   "itemSeq": "199801524",
+   "name": "세나펜정(아세클로페낙)",
+   "company": "대원제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-01-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199801524"
+  },
+  {
+   "itemSeq": "199802092",
+   "name": "에이서정(아세클로페낙)",
+   "company": "경동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-02-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199802092"
+  },
+  {
+   "itemSeq": "199800142",
+   "name": "아크로펜정(아세클로페낙)",
+   "company": "동아에스티(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-05-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199800142"
+  },
+  {
+   "itemSeq": "199803120",
+   "name": "아로탈정(아세클로페낙)(수출명:아로세탈정(Arocetaltablet))",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-06-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199803120"
+  },
+  {
+   "itemSeq": "199800455",
+   "name": "아로펜정(아세클로페낙)(수출명:아로페나정)",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-06-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199800455"
+  },
+  {
+   "itemSeq": "199802289",
+   "name": "세니탈정(아세클로페낙)(수출명:하나세니탈정)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-08-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199802289"
+  },
+  {
+   "itemSeq": "199801547",
+   "name": "클란자정(아세클로페낙)(수출명:SpeenacTabs.)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-08-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199801547"
+  },
+  {
+   "itemSeq": "199800519",
+   "name": "셀트리온아세클로페낙정",
+   "company": "(주)셀트리온제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-12-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199800519"
+  },
+  {
+   "itemSeq": "199902271",
+   "name": "에이서캡슐(아세클로페낙)",
+   "company": "경동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-04-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199902271"
+  },
+  {
+   "itemSeq": "199900033",
+   "name": "아클론정(아세클로페낙)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-04-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199900033"
+  },
+  {
+   "itemSeq": "199902730",
+   "name": "아섹정100밀리그램(아세클로페낙)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-08-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199902730"
+  },
+  {
+   "itemSeq": "200001168",
+   "name": "아페낙정(아세클로페낙)",
+   "company": "알리코제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-04-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200001168"
+  },
+  {
+   "itemSeq": "200101246",
+   "name": "에어페낙정(아세클로페낙)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-07-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200101246"
+  },
+  {
+   "itemSeq": "200201436",
+   "name": "클란자에스연질캡슐(아세클로페낙)(수출명:SpeenacSoftCaps.)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-05-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200201436"
+  },
+  {
+   "itemSeq": "200203727",
+   "name": "아세탈정(아세클로페낙)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-11-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200203727"
+  },
+  {
+   "itemSeq": "200300497",
+   "name": "에이펜정(아세클로페낙)",
+   "company": "대우제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-04-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200300497"
+  },
+  {
+   "itemSeq": "200301348",
+   "name": "아세젠정(아세클로페낙)",
+   "company": "(주)셀릭스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-04-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200301348"
+  },
+  {
+   "itemSeq": "200301922",
+   "name": "에어낙정(아세클로페낙)",
+   "company": "광동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-04-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200301922"
+  },
+  {
+   "itemSeq": "200302141",
+   "name": "세크로정(아세클로페낙)(수출명:HUONSACENACTab.)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-04-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200302141"
+  },
+  {
+   "itemSeq": "200301031",
+   "name": "아엔탈정(아세클로페낙)",
+   "company": "진양제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-04-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200301031"
+  },
+  {
+   "itemSeq": "200302452",
+   "name": "유니세탈정(아세클로페낙)",
+   "company": "유니메드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-04-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200302452"
+  },
+  {
+   "itemSeq": "200302313",
+   "name": "베오페낙정(아세클로페낙)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-05-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200302313"
+  },
+  {
+   "itemSeq": "200300102",
+   "name": "세클로낙정(아세클로페낙)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-05-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200300102"
+  },
+  {
+   "itemSeq": "200302215",
+   "name": "에어펜정(아세클로페낙)",
+   "company": "알보젠코리아(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-05-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200302215"
+  },
+  {
+   "itemSeq": "200300458",
+   "name": "뉴마탈정(아세클로페낙)",
+   "company": "(주)바이넥스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-06-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200300458"
+  },
+  {
+   "itemSeq": "200302053",
+   "name": "아세크로정(아세클로페낙)",
+   "company": "(주)하원제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-06-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200302053"
+  },
+  {
+   "itemSeq": "200300132",
+   "name": "아크로정(아세클로페낙)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-06-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200300132"
+  },
+  {
+   "itemSeq": "200300763",
+   "name": "아세클정(아세클로페낙)",
+   "company": "삼천당제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-07-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200300763"
+  },
+  {
+   "itemSeq": "200303337",
+   "name": "에이펙스정(아세클로페낙)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-09-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200303337"
+  },
+  {
+   "itemSeq": "200308845",
+   "name": "아나클정(아세클로페낙)(수출명:파나정정)",
+   "company": "(주)한국파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-09-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200308845"
+  },
+  {
+   "itemSeq": "200302642",
+   "name": "아가펜정(아세클로페낙)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-09-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200302642"
+  },
+  {
+   "itemSeq": "200308585",
+   "name": "페노클정(아세클로페낙)",
+   "company": "(주)메디카코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-09-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200308585"
+  },
+  {
+   "itemSeq": "200302009",
+   "name": "크로탈정(아세클로페낙)",
+   "company": "영풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-10-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200302009"
+  },
+  {
+   "itemSeq": "200300854",
+   "name": "애니락정(아세클로페낙)",
+   "company": "(주)제뉴파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-12-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200300854"
+  },
+  {
+   "itemSeq": "200300687",
+   "name": "아세낙정(아세클로페낙)",
+   "company": "(주)에이프로젠바이오로직스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-12-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200300687"
+  },
+  {
+   "itemSeq": "200300307",
+   "name": "아세로정(아세클로페낙)",
+   "company": "한올바이오파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-12-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200300307"
+  },
+  {
+   "itemSeq": "200300603",
+   "name": "아세클란정(아세클로페낙)",
+   "company": "(주)일화",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-12-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200300603"
+  },
+  {
+   "itemSeq": "200301663",
+   "name": "아스로펜정(아세클로페낙)",
+   "company": "(주)팜젠사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-12-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200301663"
+  },
+  {
+   "itemSeq": "200301990",
+   "name": "아포낙정(아세클로페낙)",
+   "company": "(주)씨엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-12-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200301990"
+  },
+  {
+   "itemSeq": "200301624",
+   "name": "에어팩정(아세클로페낙)",
+   "company": "한국넬슨제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-12-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200301624"
+  },
+  {
+   "itemSeq": "200402557",
+   "name": "아세론정(아세클로페낙)",
+   "company": "구주제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-02-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402557"
+  },
+  {
+   "itemSeq": "200402064",
+   "name": "아세탑정(아세클로페낙)",
+   "company": "오스틴제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-02-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402064"
+  },
+  {
+   "itemSeq": "200410951",
+   "name": "아클펜정(아세클로페낙)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-02-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200410951"
+  },
+  {
+   "itemSeq": "200402839",
+   "name": "위더스페낙정(아세클로페낙)",
+   "company": "위더스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-02-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402839"
+  },
+  {
+   "itemSeq": "200404711",
+   "name": "카나펜정(아세클로페낙)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-02-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200404711"
+  },
+  {
+   "itemSeq": "200401110",
+   "name": "태극아세클로페낙정",
+   "company": "태극제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-05-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401110"
+  },
+  {
+   "itemSeq": "200404216",
+   "name": "아스낙정(아세클로페낙)",
+   "company": "(주)넥스팜코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-05-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200404216"
+  },
+  {
+   "itemSeq": "200403775",
+   "name": "아낙정(아세클로페낙)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-05-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200403775"
+  },
+  {
+   "itemSeq": "200403271",
+   "name": "아세클라정(아세클로페낙)",
+   "company": "케이엠에스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-05-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200403271"
+  },
+  {
+   "itemSeq": "200401683",
+   "name": "에이텍정(아세클로페낙)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-06-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401683"
+  },
+  {
+   "itemSeq": "200403849",
+   "name": "아세파인정(아세클로페낙)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-06-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200403849"
+  },
+  {
+   "itemSeq": "200411098",
+   "name": "아세민정(아세클로페낙)",
+   "company": "(주)한국피엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-08-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200411098"
+  },
+  {
+   "itemSeq": "200402610",
+   "name": "아크로신정(아세클로페낙)",
+   "company": "에스케이케미칼(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-08-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402610"
+  },
+  {
+   "itemSeq": "200410954",
+   "name": "에이낙정(아세클로페낙)",
+   "company": "신일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-09-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200410954"
+  },
+  {
+   "itemSeq": "200401926",
+   "name": "아세클낙정(아세클로페낙)",
+   "company": "에이치엘비제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-09-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401926"
+  },
+  {
+   "itemSeq": "200401008",
+   "name": "아페민정(아세클로페낙)",
+   "company": "(주)한국파비스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401008"
+  },
+  {
+   "itemSeq": "200404606",
+   "name": "아세날정(아세클로페낙)",
+   "company": "성원애드콕제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-10-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200404606"
+  },
+  {
+   "itemSeq": "200400225",
+   "name": "아세크로나정(아세클로페낙)",
+   "company": "삼성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-10-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400225"
+  },
+  {
+   "itemSeq": "200403465",
+   "name": "세클펜정(아세클로페낙)(수출명:CECLOFEN Tab.)",
+   "company": "삼익제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-10-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200403465"
+  },
+  {
+   "itemSeq": "200503719",
+   "name": "아스로정(아세클로페낙)",
+   "company": "(주)킵스바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-01-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200503719"
+  },
+  {
+   "itemSeq": "200500652",
+   "name": "아페락정(아세클로페낙)",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-05-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200500652"
+  },
+  {
+   "itemSeq": "200503788",
+   "name": "일양바이오아세클로페낙정",
+   "company": "일양바이오팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-12-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200503788"
+  },
+  {
+   "itemSeq": "200600818",
+   "name": "아세크정(아세클로페낙)",
+   "company": "주식회사 노바엠헬스케어",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-01-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200600818"
+  },
+  {
+   "itemSeq": "200802182",
+   "name": "아펜탁정(아세클로페낙)",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-02-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200802182"
+  },
+  {
+   "itemSeq": "201002745",
+   "name": "클란자CR정(아세클로페낙)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "90.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "110.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "90.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "110.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-04-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201002745"
+  },
+  {
+   "itemSeq": "201206685",
+   "name": "아세페낙CR정(아세클로페낙)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-09-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206685"
+  },
+  {
+   "itemSeq": "201206908",
+   "name": "베오페낙CR정(아세클로페낙)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-09-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206908"
+  },
+  {
+   "itemSeq": "201207492",
+   "name": "크리페낙정(아세클로페낙)",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-10-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201207492"
+  },
+  {
+   "itemSeq": "201208480",
+   "name": "엔페낙정(아세클로페낙)",
+   "company": "영진약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201208480"
+  },
+  {
+   "itemSeq": "201208743",
+   "name": "아세탑CR정(아세클로페낙)",
+   "company": "오스틴제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-11-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201208743"
+  },
+  {
+   "itemSeq": "201209009",
+   "name": "아로펜CR정(아세클로페낙)",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-11-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201209009"
+  },
+  {
+   "itemSeq": "201210154",
+   "name": "알로페낙정(아세클로페낙)",
+   "company": "영일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-12-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201210154"
+  },
+  {
+   "itemSeq": "201300017",
+   "name": "아덴만정(아세클로페낙)",
+   "company": "미래바이오제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-01-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201300017"
+  },
+  {
+   "itemSeq": "201301586",
+   "name": "케페낙정100밀리그램(아세클로페낙)",
+   "company": "(주)휴온스메디텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-01-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201301586"
+  },
+  {
+   "itemSeq": "201306452",
+   "name": "아로낙정(아세클로페낙)",
+   "company": "(주)유영제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-03-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201306452"
+  },
+  {
+   "itemSeq": "201306393",
+   "name": "에어클란정(아세클로페낙)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-03-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201306393"
+  },
+  {
+   "itemSeq": "201307230",
+   "name": "아세롬정100밀리그램(아세클로페낙)",
+   "company": "풍림무약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-05-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201307230"
+  },
+  {
+   "itemSeq": "201309497",
+   "name": "아세로낙정(아세클로페낙)",
+   "company": "(주)화이트생명과학",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309497"
+  },
+  {
+   "itemSeq": "201309500",
+   "name": "에클로펜정(아세클로페낙)",
+   "company": "화일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309500"
+  },
+  {
+   "itemSeq": "201310102",
+   "name": "현대아세클로페낙정",
+   "company": "현대약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-11-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310102"
+  },
+  {
+   "itemSeq": "201400500",
+   "name": "류마크로정(아세클로페낙)",
+   "company": "고려제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-02-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201400500"
+  },
+  {
+   "itemSeq": "201401490",
+   "name": "동성아세클로페낙정",
+   "company": "동성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201401490"
+  },
+  {
+   "itemSeq": "201402186",
+   "name": "아세틸론정(아세클로페낙)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-05-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402186"
+  },
+  {
+   "itemSeq": "201403245",
+   "name": "엔클로페낙정(아세클로페낙)",
+   "company": "(주)경보제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403245"
+  },
+  {
+   "itemSeq": "201403998",
+   "name": "아펜정(아세클로페낙)",
+   "company": "(주)이든파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-08-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403998"
+  },
+  {
+   "itemSeq": "201404012",
+   "name": "아펙정(아세클로페낙)",
+   "company": "메딕스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-08-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404012"
+  },
+  {
+   "itemSeq": "201404342",
+   "name": "휴낙정(아세클로페낙)",
+   "company": "(주)휴비스트제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-09-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404342"
+  },
+  {
+   "itemSeq": "201404460",
+   "name": "클로켐CR정(아세클로페낙)",
+   "company": "한국바이오켐제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "90.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "110.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "90.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "110.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-09-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404460"
+  },
+  {
+   "itemSeq": "201404512",
+   "name": "아리펜정(아세클로페낙)",
+   "company": "삼남제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404512"
+  },
+  {
+   "itemSeq": "201404677",
+   "name": "앤세낙정(아세클로페낙)",
+   "company": "한화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-10-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404677"
+  },
+  {
+   "itemSeq": "201404982",
+   "name": "아리탈정(아세클로페낙)",
+   "company": "일양약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-10-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404982"
+  },
+  {
+   "itemSeq": "201500851",
+   "name": "팜페낙CR정(아세클로페낙)",
+   "company": "(주)한국팜비오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-02-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201500851"
+  },
+  {
+   "itemSeq": "201501003",
+   "name": "에페닥정(아세클로페낙)",
+   "company": "제이더블유신약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-02-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501003"
+  },
+  {
+   "itemSeq": "201502927",
+   "name": "휴니즈아세클로페낙정",
+   "company": "(주)휴메딕스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-05-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502927"
+  },
+  {
+   "itemSeq": "201505114",
+   "name": "아세쿨정(아세클로페낙)",
+   "company": "(주)아이월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-07-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201505114"
+  },
+  {
+   "itemSeq": "201507988",
+   "name": "아세티론정(아세클로페낙)",
+   "company": "(주)씨엘팜",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-11-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201507988"
+  },
+  {
+   "itemSeq": "201600166",
+   "name": "대웅바이오아세클로페낙정100밀리그램",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-01-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201600166"
+  },
+  {
+   "itemSeq": "201600359",
+   "name": "아이제낙정100밀리그램(아세클로페낙)",
+   "company": "(주)비보존제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-01-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201600359"
+  },
+  {
+   "itemSeq": "201600938",
+   "name": "아세큐어정(아세클로페낙)",
+   "company": "아이큐어(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-02-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201600938"
+  },
+  {
+   "itemSeq": "201601030",
+   "name": "클라낙CR정(아세클로페낙)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "110",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "90",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-02-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201601030"
+  },
+  {
+   "itemSeq": "201601665",
+   "name": "뉴클로페낙정(아세클로페낙)",
+   "company": "(주)알피바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-03-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201601665"
+  },
+  {
+   "itemSeq": "201603007",
+   "name": "뉴마탈CR정(아세클로페낙)",
+   "company": "(주)바이넥스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603007"
+  },
+  {
+   "itemSeq": "201603004",
+   "name": "레세낙CR정(아세클로페낙)",
+   "company": "(주)바스칸바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "110",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "90",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603004"
+  },
+  {
+   "itemSeq": "201602997",
+   "name": "세크로낙정100밀리그램(아세클로페낙)",
+   "company": "(주)다산제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201602997"
+  },
+  {
+   "itemSeq": "201603003",
+   "name": "엠페낙CR정(아세클로페낙)",
+   "company": "맥널티제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "110",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "90",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603003"
+  },
+  {
+   "itemSeq": "201603474",
+   "name": "뉴세페낙정100밀리그램(아세클로페낙)",
+   "company": "안국뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603474"
+  },
+  {
+   "itemSeq": "201603581",
+   "name": "아크로낙정(아세클로페낙)",
+   "company": "조아제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603581"
+  },
+  {
+   "itemSeq": "201604833",
+   "name": "지엘아세클로페낙정100밀리그램",
+   "company": "지엘팜텍(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-08-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201604833"
+  },
+  {
+   "itemSeq": "201701471",
+   "name": "아세펜정(아세클로페낙)",
+   "company": "삼일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-03-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201701471"
+  },
+  {
+   "itemSeq": "201706180",
+   "name": "아로페낙정(아세클로페낙)",
+   "company": "익수제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-07-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201706180"
+  },
+  {
+   "itemSeq": "201800212",
+   "name": "에스노펜정(아세클로페낙)",
+   "company": "에스에스팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-01-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201800212"
+  },
+  {
+   "itemSeq": "201800516",
+   "name": "아세티정(아세클로페낙)",
+   "company": "주식회사케이에스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-01-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201800516"
+  },
+  {
+   "itemSeq": "201800790",
+   "name": "아세크릴정(아세클로페낙)",
+   "company": "(주)중헌제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-02-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201800790"
+  },
+  {
+   "itemSeq": "201801017",
+   "name": "코스페낙정100밀리그램(아세클로페낙)",
+   "company": "코스맥스파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-02-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201801017"
+  },
+  {
+   "itemSeq": "201801443",
+   "name": "로페낙정(아세클로페낙)",
+   "company": "(주)인트로바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-03-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201801443"
+  },
+  {
+   "itemSeq": "201802770",
+   "name": "세니탈CR정(아세클로페낙)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "110.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "90.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-07-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201802770"
+  },
+  {
+   "itemSeq": "201900089",
+   "name": "아세테크정(아세클로페낙)",
+   "company": "(주)시어스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-01-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900089"
+  },
+  {
+   "itemSeq": "201901099",
+   "name": "아세요정(아세클로페낙)",
+   "company": "(주)킴스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-02-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901099"
+  },
+  {
+   "itemSeq": "201902130",
+   "name": "아세팜정100밀리그램(아세클로페낙)",
+   "company": "건일바이오팜주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902130"
+  },
+  {
+   "itemSeq": "201902220",
+   "name": "에어페낙CR정(아세클로페낙)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "110",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "90",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902220"
+  },
+  {
+   "itemSeq": "201902538",
+   "name": "아세로탈정100밀리그램(아세클로페낙)",
+   "company": "(주)보령바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902538"
+  },
+  {
+   "itemSeq": "201902821",
+   "name": "아세날CR정(아세클로페낙)",
+   "company": "성원애드콕제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "110",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "90",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902821"
+  },
+  {
+   "itemSeq": "201902819",
+   "name": "아세민CR정(아세클로페낙)",
+   "company": "(주)한국피엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "110",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "90",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902819"
+  },
+  {
+   "itemSeq": "201902818",
+   "name": "아엔탈CR정(아세클로페낙)",
+   "company": "진양제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "110",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "90",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902818"
+  },
+  {
+   "itemSeq": "201902910",
+   "name": "아세론CR정(아세클로페낙)",
+   "company": "구주제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "110.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "90.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902910"
+  },
+  {
+   "itemSeq": "201902911",
+   "name": "아세팜CR정(아세클로페낙)",
+   "company": "건일바이오팜주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "110",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "90",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902911"
+  },
+  {
+   "itemSeq": "201903016",
+   "name": "아크로CR정(아세클로페낙)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "110.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "90.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903016"
+  },
+  {
+   "itemSeq": "201903018",
+   "name": "아크로날CR정(아세클로페낙)",
+   "company": "(주)새한제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "110",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "90",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903018"
+  },
+  {
+   "itemSeq": "201903453",
+   "name": "독립아세클로페낙정",
+   "company": "독립바이오제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903453"
+  },
+  {
+   "itemSeq": "201904237",
+   "name": "아세바정100밀리그램(아세클로페낙)",
+   "company": "(주)서흥",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-06-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201904237"
+  },
+  {
+   "itemSeq": "201904284",
+   "name": "파마아세클로페낙CR정(아세클로페낙)",
+   "company": "(주)한국파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "110",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "90",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-06-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201904284"
+  },
+  {
+   "itemSeq": "201904672",
+   "name": "아세네정(아세클로페낙)",
+   "company": "(주)한풍제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-07-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201904672"
+  },
+  {
+   "itemSeq": "201905471",
+   "name": "신텍클로페낙정100밀리그램(아세클로페낙)",
+   "company": "(주)셀비온",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905471"
+  },
+  {
+   "itemSeq": "201906060",
+   "name": "에이펜CR서방정(아세클로페낙)",
+   "company": "대우제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "110",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "90",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906060"
+  },
+  {
+   "itemSeq": "201906109",
+   "name": "아클페낙CR서방정(아세클로페낙)",
+   "company": "엔비케이제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "110",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "90",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906109"
+  },
+  {
+   "itemSeq": "201906178",
+   "name": "에클로펜CR서방정(아세클로페낙)",
+   "company": "화일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "110",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "90",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906178"
+  },
+  {
+   "itemSeq": "201907074",
+   "name": "세로탈정100밀리그램(아세클로페낙)",
+   "company": "(주)아리제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907074"
+  },
+  {
+   "itemSeq": "201907528",
+   "name": "에이스낙CR서방정200밀리그램(아세클로페낙)",
+   "company": "신일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907528"
+  },
+  {
+   "itemSeq": "201908226",
+   "name": "오스템아세클로페낙정",
+   "company": "오스템파마주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-12-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908226"
+  },
+  {
+   "itemSeq": "202000205",
+   "name": "아셀로CR서방정200밀리그램(아세클로페낙)",
+   "company": "일성아이에스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "110",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "90.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-01-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000205"
+  },
+  {
+   "itemSeq": "202000601",
+   "name": "아세진정(아세클로페낙)",
+   "company": "대원바이오텍주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-02-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000601"
+  },
+  {
+   "itemSeq": "202000737",
+   "name": "아세클론정(아세클로페낙)",
+   "company": "주식회사더유제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-02-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000737"
+  },
+  {
+   "itemSeq": "202001048",
+   "name": "아세클로디드정(아세클로페낙)",
+   "company": "하이플생명과학(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-02-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001048"
+  },
+  {
+   "itemSeq": "202001890",
+   "name": "메가클로페낙정(아세클로페낙)",
+   "company": "(주)엘앤씨바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001890"
+  },
+  {
+   "itemSeq": "202002811",
+   "name": "툴스페낙정100밀리그램(아세클로페낙)",
+   "company": "(주)라이트팜텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002811"
+  },
+  {
+   "itemSeq": "202003194",
+   "name": "에세탈서방정(아세클로페낙)",
+   "company": "(주)씨티씨바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세클로페낙",
+     "amount": "110",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "90",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003194"
+  },
+  {
+   "itemSeq": "202203562",
+   "name": "아펙손정",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-09-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202203562"
+  },
+  {
+   "itemSeq": "202203632",
+   "name": "에페신에이스정",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-09-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202203632"
+  },
+  {
+   "itemSeq": "202203634",
+   "name": "에페크로닉정",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-09-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202203634"
+  },
+  {
+   "itemSeq": "202203633",
+   "name": "페낙손정",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-09-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202203633"
+  },
+  {
+   "itemSeq": "202203691",
+   "name": "아세리손정",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-09-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202203691"
+  },
+  {
+   "itemSeq": "202203690",
+   "name": "에어페낙듀오정",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-09-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202203690"
+  }
+ ]
+}

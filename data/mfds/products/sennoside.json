@@ -1,0 +1,110 @@
+{
+ "id": "sennoside",
+ "query": [
+  "센노시드"
+ ],
+ "fetched": "2026-11-29",
+ "total": 3,
+ "kept": 3,
+ "mfdsName": [
+  "센노시드",
+  "센노시드칼슘"
+ ],
+ "items": [
+  {
+   "itemSeq": "202000645",
+   "name": "센코딜에프정",
+   "company": "광동제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "비사코딜",
+     "amount": "6.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "도큐세이트나트륨",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "센노시드",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "벤포티아민",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "천궁건조엑스",
+     "amount": "70.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-02-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000645"
+  },
+  {
+   "itemSeq": "202303434",
+   "name": "비코그린에스플러스정",
+   "company": "코오롱제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "비사코딜",
+     "amount": "6.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "도큐세이트나트륨",
+     "amount": "20.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "센노시드칼슘",
+     "amount": "7.55",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "판토텐산칼슘",
+     "amount": "7.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-12-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202303434"
+  },
+  {
+   "itemSeq": "202501823",
+   "name": "메이킨에프장용정",
+   "company": "명인제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "비사코딜",
+     "amount": "5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "센노시드",
+     "amount": "5.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "도큐세이트나트륨",
+     "amount": "14",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "우르소데옥시콜산",
+     "amount": "6",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-07-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202501823"
+  }
+ ]
+}

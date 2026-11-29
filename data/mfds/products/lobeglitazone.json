@@ -1,0 +1,359 @@
+{
+ "id": "lobeglitazone",
+ "query": [
+  "로베글리타존"
+ ],
+ "fetched": "2026-11-29",
+ "total": 16,
+ "kept": 16,
+ "mfdsName": [
+  "로베글리타존황산염"
+ ],
+ "items": [
+  {
+   "itemSeq": "201308005",
+   "name": "듀비에정0.5밀리그램(로베글리타존황산염)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "로베글리타존황산염",
+     "amount": "0.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-07-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201308005"
+  },
+  {
+   "itemSeq": "202603376",
+   "name": "로베타존정0.5밀리그램(로베글리타존황산염)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "로베글리타존황산염",
+     "amount": "0.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-11-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202603376"
+  },
+  {
+   "itemSeq": "201604110",
+   "name": "듀비메트서방정0.25/750밀리그램",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "750.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로베글리타존황산염",
+     "amount": "0.25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201604110"
+  },
+  {
+   "itemSeq": "201604111",
+   "name": "듀비메트서방정0.25/1000밀리그램",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "1000.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로베글리타존황산염",
+     "amount": "0.25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201604111"
+  },
+  {
+   "itemSeq": "201604112",
+   "name": "듀비메트서방정0.5/1000밀리그램",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "1000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로베글리타존황산염",
+     "amount": "0.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201604112"
+  },
+  {
+   "itemSeq": "201605368",
+   "name": "듀비메트서방정0.25/500밀리그램",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "500.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로베글리타존황산염",
+     "amount": "0.25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-09-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201605368"
+  },
+  {
+   "itemSeq": "202301431",
+   "name": "듀비메트에스서방정0.25/50/750밀리그램",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "750.000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로베글리타존황산염",
+     "amount": "0.250",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "시타글립틴인산염수화물",
+     "amount": "64.250",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-05-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301431"
+  },
+  {
+   "itemSeq": "202301432",
+   "name": "듀비메트에스서방정0.25/50/500밀리그램",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "500.000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로베글리타존황산염",
+     "amount": "0.250",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "시타글립틴인산염수화물",
+     "amount": "64.250",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-05-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301432"
+  },
+  {
+   "itemSeq": "202301430",
+   "name": "듀비메트에스서방정0.5/100/1000밀리그램",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "1000.000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로베글리타존황산염",
+     "amount": "0.500",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "시타글립틴인산염수화물",
+     "amount": "128.500",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-05-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301430"
+  },
+  {
+   "itemSeq": "202301433",
+   "name": "듀비메트에스서방정0.25/50/1000밀리그램",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "1000.000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로베글리타존황산염",
+     "amount": "0.250",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "시타글립틴인산염수화물",
+     "amount": "64.250",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-05-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301433"
+  },
+  {
+   "itemSeq": "202301793",
+   "name": "듀비에에스정",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "로베글리타존황산염",
+     "amount": "0.50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "시타글립틴인산염수화물",
+     "amount": "128.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-06-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301793"
+  },
+  {
+   "itemSeq": "202503331",
+   "name": "듀비엠파정0.5/10밀리그램(로베글리타존,엠파글리플로진)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "엠파글리플로진 L-프롤린",
+     "amount": "12.55",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로베글리타존황산염",
+     "amount": "0.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-12-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202503331"
+  },
+  {
+   "itemSeq": "202503330",
+   "name": "듀비엠파정0.5/25밀리그램(로베글리타존,엠파글리플로진)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "엠파글리플로진 L-프롤린",
+     "amount": "31.38",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로베글리타존황산염",
+     "amount": "0.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-12-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202503330"
+  },
+  {
+   "itemSeq": "202600714",
+   "name": "듀비엠폴서방정0.25/12.5/1000밀리그램(로베글리타존,엠파글리플로진,메트포르민)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "1000.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로베글리타존황산염",
+     "amount": "0.25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "엠파글리플로진 L-프롤린",
+     "amount": "15.69",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-03-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600714"
+  },
+  {
+   "itemSeq": "202600715",
+   "name": "듀비엠폴서방정0.5/10/1000밀리그램(로베글리타존,엠파글리플로진,메트포르민)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "1000.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로베글리타존황산염",
+     "amount": "0.50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "엠파글리플로진 L-프롤린",
+     "amount": "12.55",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-03-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600715"
+  },
+  {
+   "itemSeq": "202600716",
+   "name": "듀비엠폴서방정0.5/25/1000밀리그램(로베글리타존,엠파글리플로진,메트포르민)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "1000.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로베글리타존황산염",
+     "amount": "0.50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "엠파글리플로진 L-프롤린",
+     "amount": "31.38",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-03-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600716"
+  }
+ ]
+}

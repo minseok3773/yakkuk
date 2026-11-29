@@ -1,0 +1,802 @@
+{
+ "id": "vildagliptin",
+ "query": [
+  "빌다글립틴"
+ ],
+ "fetched": "2026-11-29",
+ "total": 43,
+ "kept": 43,
+ "mfdsName": [
+  "빌다글립틴",
+  "빌다글립틴염산염",
+  "빌다글립틴질산염",
+  "빌다글립틴(미분화)"
+ ],
+ "items": [
+  {
+   "itemSeq": "200713803",
+   "name": "가브스정50밀리그램(빌다글립틴)",
+   "company": "한국노바티스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴(미분화)",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-12-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200713803"
+  },
+  {
+   "itemSeq": "201908042",
+   "name": "빌다틴정50밀리그램(빌다글립틴)",
+   "company": "안국뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-11-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908042"
+  },
+  {
+   "itemSeq": "201908043",
+   "name": "에이브스정50밀리그램(빌다글립틴)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-11-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908043"
+  },
+  {
+   "itemSeq": "202101225",
+   "name": "빌다글정50밀리그램(빌다글립틴염산염)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴염산염",
+     "amount": "56.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-02-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202101225"
+  },
+  {
+   "itemSeq": "202101878",
+   "name": "빌다포트정50밀리그램(빌다글립틴)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-02-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202101878"
+  },
+  {
+   "itemSeq": "202102037",
+   "name": "빌탁스정50밀리그램(빌다글립틴)",
+   "company": "(주)라이트팜텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-03-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202102037"
+  },
+  {
+   "itemSeq": "202102182",
+   "name": "가브빌다정50밀리그램(빌다글립틴)",
+   "company": "(주)화이트생명과학",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-03-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202102182"
+  },
+  {
+   "itemSeq": "202102255",
+   "name": "빌다글립엠정50밀리그램(빌다글립틴)",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-03-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202102255"
+  },
+  {
+   "itemSeq": "202102288",
+   "name": "빌다브스정50밀리그램(빌다글립틴)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-03-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202102288"
+  },
+  {
+   "itemSeq": "202103149",
+   "name": "동구빌다글립틴정50밀리그램",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-04-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202103149"
+  },
+  {
+   "itemSeq": "202106501",
+   "name": "빌다정50밀리그램(빌다글립틴질산염)",
+   "company": "(주)경보제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴질산염",
+     "amount": "60.4",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-09-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202106501"
+  },
+  {
+   "itemSeq": "202200077",
+   "name": "빌브스정50밀리그램(빌다글립틴)",
+   "company": "건일바이오팜주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-01-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202200077"
+  },
+  {
+   "itemSeq": "202200087",
+   "name": "엠빌다글립틴정50밀리그램(빌다글립틴)",
+   "company": "맥널티제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-01-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202200087"
+  },
+  {
+   "itemSeq": "202200168",
+   "name": "힐러스정(빌다글립틴)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-01-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202200168"
+  },
+  {
+   "itemSeq": "202200347",
+   "name": "가블리정(빌다글립틴)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-01-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202200347"
+  },
+  {
+   "itemSeq": "202200365",
+   "name": "빌가드정50밀리그램(빌다글립틴)",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-01-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202200365"
+  },
+  {
+   "itemSeq": "200803517",
+   "name": "가브스메트정50/1000밀리그램",
+   "company": "한국노바티스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "1000.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200803517"
+  },
+  {
+   "itemSeq": "200803516",
+   "name": "가브스메트정50/850밀리그램",
+   "company": "한국노바티스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "850.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200803516"
+  },
+  {
+   "itemSeq": "201206684",
+   "name": "가브스메트정50/500밀리그램",
+   "company": "한국노바티스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-09-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206684"
+  },
+  {
+   "itemSeq": "202105310",
+   "name": "빌다글메트정50/1000밀리그램(빌다글립틴,메트포르민)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴염산염",
+     "amount": "56.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "1000.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-07-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202105310"
+  },
+  {
+   "itemSeq": "202105309",
+   "name": "빌다글메트정50/500밀리그램(빌다글립틴,메트포르민)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴염산염",
+     "amount": "56.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-07-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202105309"
+  },
+  {
+   "itemSeq": "202105311",
+   "name": "빌다글메트정50/850밀리그램(빌다글립틴,메트포르민)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴염산염",
+     "amount": "56.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "850.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-07-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202105311"
+  },
+  {
+   "itemSeq": "202106959",
+   "name": "힐러스메트정",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "500.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-10-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202106959"
+  },
+  {
+   "itemSeq": "202107078",
+   "name": "에이브스메트정50/500밀리그램",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "500.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-10-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202107078"
+  },
+  {
+   "itemSeq": "202107111",
+   "name": "가블리메트정",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "500.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-10-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202107111"
+  },
+  {
+   "itemSeq": "202107101",
+   "name": "빌가드엠정50/500밀리그램",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "500.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-10-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202107101"
+  },
+  {
+   "itemSeq": "202107110",
+   "name": "빌다틴메트정50/500밀리그램",
+   "company": "안국뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "500.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-10-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202107110"
+  },
+  {
+   "itemSeq": "202107715",
+   "name": "빌다메트정50/1000밀리그램",
+   "company": "(주)경보제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴질산염",
+     "amount": "60.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "1000.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-11-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202107715"
+  },
+  {
+   "itemSeq": "202107714",
+   "name": "빌다메트정50/500밀리그램",
+   "company": "(주)경보제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴질산염",
+     "amount": "60.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-11-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202107714"
+  },
+  {
+   "itemSeq": "202107713",
+   "name": "빌다메트정50/850밀리그램",
+   "company": "(주)경보제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴질산염",
+     "amount": "60.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "850.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-11-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202107713"
+  },
+  {
+   "itemSeq": "202301805",
+   "name": "빌다포트메트정50/500밀리그램(빌다글립틴,메트포르민염산염)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-06-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301805"
+  },
+  {
+   "itemSeq": "202301838",
+   "name": "빌다포트메트정50/1000밀리그램(빌다글립틴,메트포르민염산염)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "1000.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-06-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301838"
+  },
+  {
+   "itemSeq": "202301837",
+   "name": "빌다포트메트정50/850밀리그램(빌다글립틴,메트포르민염산염)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "850.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-06-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301837"
+  },
+  {
+   "itemSeq": "202302280",
+   "name": "다야브스메트정50/850밀리그램(빌다글립틴, 메트포르민염산염)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "850",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-07-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302280"
+  },
+  {
+   "itemSeq": "202302281",
+   "name": "다야브스메트정50/1000밀리그램(빌다글립틴, 메트포르민염산염)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "1000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-07-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302281"
+  },
+  {
+   "itemSeq": "202302279",
+   "name": "다야브스메트정50/500밀리그램(빌다글립틴, 메트포르민염산염)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "500",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-07-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302279"
+  },
+  {
+   "itemSeq": "202302533",
+   "name": "빌다듀오엠정50/1000밀리그램(빌다글립틴,메트포르민염산염)",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "1000.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-08-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302533"
+  },
+  {
+   "itemSeq": "202302531",
+   "name": "빌다듀오엠정50/500밀리그램(빌다글립틴,메트포르민염산염)",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-08-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302531"
+  },
+  {
+   "itemSeq": "202302532",
+   "name": "빌다듀오엠정50/850밀리그램(빌다글립틴,메트포르민염산염)",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "850.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-08-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302532"
+  },
+  {
+   "itemSeq": "202302591",
+   "name": "빌다브스엠정50/1000밀리그램(빌다글립틴,메트포르민염산염)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "1000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-08-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302591"
+  },
+  {
+   "itemSeq": "202302589",
+   "name": "빌다브스엠정50/500밀리그램(빌다글립틴,메트포르민염산염)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "500",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-08-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302589"
+  },
+  {
+   "itemSeq": "202302590",
+   "name": "빌다브스엠정50/850밀리그램(빌다글립틴,메트포르민염산염)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "빌다글립틴",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "850",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-08-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302590"
+  },
+  {
+   "itemSeq": "202401283",
+   "name": "에이브스메트정50/1000밀리그램(빌다글립틴,메트포르민염산염)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "700",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트포르민염산염",
+     "amount": "300",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "빌다글립틴",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-05-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401283"
+  }
+ ]
+}

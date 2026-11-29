@@ -1,0 +1,29 @@
+{
+ "id": "ertapenem",
+ "query": [
+  "에르타페넴"
+ ],
+ "fetched": "2026-11-28",
+ "total": 1,
+ "kept": 1,
+ "mfdsName": [
+  "에르타페넴나트륨"
+ ],
+ "items": [
+  {
+   "itemSeq": "200307986",
+   "name": "인반즈주1그램(에르타페넴나트륨)",
+   "company": "한국엠에스디(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에르타페넴나트륨",
+     "amount": "1.046",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2003-01-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200307986"
+  }
+ ]
+}

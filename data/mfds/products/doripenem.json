@@ -1,0 +1,29 @@
+{
+ "id": "doripenem",
+ "query": [
+  "도리페넴"
+ ],
+ "fetched": "2026-11-28",
+ "total": 1,
+ "kept": 1,
+ "mfdsName": [
+  "도리페넴"
+ ],
+ "items": [
+  {
+   "itemSeq": "201701862",
+   "name": "피니페넴주사0.25그램(도리페넴)",
+   "company": "제이더블유중외제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "도리페넴",
+     "amount": "250",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-04-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201701862"
+  }
+ ]
+}

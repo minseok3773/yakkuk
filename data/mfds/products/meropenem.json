@@ -1,0 +1,900 @@
+{
+ "id": "meropenem",
+ "query": [
+  "메로페넴"
+ ],
+ "fetched": "2026-11-29",
+ "total": 58,
+ "kept": 58,
+ "mfdsName": [
+  "메로페넴수화물",
+  "메로페넴삼수화물",
+  "메로페넴수화물·건조탄산나트륨",
+  "메로페넴건조탄산나트륨",
+  "메로페넴 건조탄산나트륨",
+  "메로페넴·건조탄산나트륨",
+  "메로페넴수화물 건조탄산나트륨"
+ ],
+ "items": [
+  {
+   "itemSeq": "199600576",
+   "name": "유한메로펜주사0.5그램(메로페넴수화물)",
+   "company": "(주)유한양행",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물·건조탄산나트륨",
+     "amount": "604",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-03-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199600576"
+  },
+  {
+   "itemSeq": "200806518",
+   "name": "동광메로페넴주500mg(메로페넴삼수화물)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물·건조탄산나트륨",
+     "amount": "604",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-06-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200806518"
+  },
+  {
+   "itemSeq": "200807359",
+   "name": "메로신주(메로페넴수화물·건조탄산나트륨)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물·건조탄산나트륨",
+     "amount": "604",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-07-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200807359"
+  },
+  {
+   "itemSeq": "200807608",
+   "name": "오로페넴주500밀리그램(메로페넴수화물)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "604",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-07-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200807608"
+  },
+  {
+   "itemSeq": "200808074",
+   "name": "한림메로페넴주500밀리그램(메로페넴수화물)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "604",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-07-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200808074"
+  },
+  {
+   "itemSeq": "200808264",
+   "name": "메펨주500밀리그램(메로페넴수화물)",
+   "company": "(주)비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "604",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-07-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200808264"
+  },
+  {
+   "itemSeq": "200808252",
+   "name": "영진메로페넴주0.5g(메로페넴삼수화물)",
+   "company": "영진약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴삼수화물",
+     "amount": "570",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-07-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200808252"
+  },
+  {
+   "itemSeq": "200808276",
+   "name": "메바페넴주500밀리그램(메로페넴수화물)",
+   "company": "동아에스티(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "604",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-07-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200808276"
+  },
+  {
+   "itemSeq": "200808539",
+   "name": "옴니페넴주0.5그램(메로페넴수화물)",
+   "company": "건일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "500",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-08-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200808539"
+  },
+  {
+   "itemSeq": "200808883",
+   "name": "포스페넴주0.5그램(메로페넴삼수화물)",
+   "company": "제이더블유중외제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴삼수화물",
+     "amount": "570",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-08-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200808883"
+  },
+  {
+   "itemSeq": "200808938",
+   "name": "메카펨주500밀리그램(메로페넴수화물)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물·건조탄산나트륨",
+     "amount": "604",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-08-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200808938"
+  },
+  {
+   "itemSeq": "200909379",
+   "name": "뉴로페넴주500mg(메로페넴수화물)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "604",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-12-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200909379"
+  },
+  {
+   "itemSeq": "200909482",
+   "name": "메펨주1그램(메로페넴수화물)",
+   "company": "(주)비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "1,208",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-12-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200909482"
+  },
+  {
+   "itemSeq": "201002744",
+   "name": "대웅메로페넴주500밀리그램(메로페넴삼수화물)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴삼수화물",
+     "amount": "570",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-04-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201002744"
+  },
+  {
+   "itemSeq": "201004548",
+   "name": "대한뉴팜메로페넴주500mg\n(메로페넴삼수화물)(수출용)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴 건조탄산나트륨",
+     "amount": "604",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-07-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201004548"
+  },
+  {
+   "itemSeq": "201006551",
+   "name": "동광메로페넴주1g(메로페넴삼수화물)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물·건조탄산나트륨",
+     "amount": "1208",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-11-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201006551"
+  },
+  {
+   "itemSeq": "201100489",
+   "name": "포스페넴주1그램(메로페넴삼수화물)",
+   "company": "제이더블유중외제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴삼수화물",
+     "amount": "1,141",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-01-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201100489"
+  },
+  {
+   "itemSeq": "201101015",
+   "name": "메카펨주1그램(메로페넴수화물)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물·건조탄산나트륨",
+     "amount": "1,208",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-02-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201101015"
+  },
+  {
+   "itemSeq": "201102753",
+   "name": "메로신주1그램(메로페넴수화물·건조탄산나트륨)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물 건조탄산나트륨",
+     "amount": "1208",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-04-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201102753"
+  },
+  {
+   "itemSeq": "201102758",
+   "name": "메바페넴주1g(메로페넴수화물)",
+   "company": "동아에스티(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "1208",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-04-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201102758"
+  },
+  {
+   "itemSeq": "201102752",
+   "name": "오로페넴주1그램(메로페넴수화물)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "1,208",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-04-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201102752"
+  },
+  {
+   "itemSeq": "201103452",
+   "name": "메페넴주1그람(메로페넴삼수화물)(수출용)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴삼수화물",
+     "amount": "1,000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-05-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201103452"
+  },
+  {
+   "itemSeq": "201103477",
+   "name": "명문메로페넴주500mg(메로페넴삼수화물)(수출용)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴 건조탄산나트륨",
+     "amount": "604",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-05-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201103477"
+  },
+  {
+   "itemSeq": "201103702",
+   "name": "대한뉴팜메로페넴주1g(메로페넴삼수화물)(수출용)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴·건조탄산나트륨",
+     "amount": "1",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2011-06-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201103702"
+  },
+  {
+   "itemSeq": "201111850",
+   "name": "메펨주2그램(메로페넴수화물)",
+   "company": "(주)비씨월드헬스케어",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "2,416",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-12-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201111850"
+  },
+  {
+   "itemSeq": "201200839",
+   "name": "대한메로페넴주1g(수출용)",
+   "company": "대한약품공업(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴건조탄산나트륨",
+     "amount": "1,208",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-02-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201200839"
+  },
+  {
+   "itemSeq": "201200840",
+   "name": "대한메로페넴주500mg(수출용)",
+   "company": "대한약품공업(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴건조탄산나트륨",
+     "amount": "604",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-02-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201200840"
+  },
+  {
+   "itemSeq": "201203142",
+   "name": "명문메로페넴주1g(메로페넴삼수화물)(수출용)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴건조탄산나트륨",
+     "amount": "1",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2012-04-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201203142"
+  },
+  {
+   "itemSeq": "201206089",
+   "name": "뉴로페넴주1g(메로페넴수화물)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "1,208",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-07-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206089"
+  },
+  {
+   "itemSeq": "201206671",
+   "name": "한올메로페넴주1g(메로페넴삼수화물)",
+   "company": "한올바이오파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴삼수화물",
+     "amount": "1,141",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-08-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206671"
+  },
+  {
+   "itemSeq": "201307090",
+   "name": "대웅메로페넴주1그램(메로페넴수화물)(수출용)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴건조탄산나트륨",
+     "amount": "1208",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-04-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201307090"
+  },
+  {
+   "itemSeq": "201308654",
+   "name": "삼진메로페넴주(메로페넴수화물)(수출용)",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "570",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-08-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201308654"
+  },
+  {
+   "itemSeq": "201308655",
+   "name": "삼진메로페넴주1그램(메로페넴수화물)(수출용)",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "1141",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-08-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201308655"
+  },
+  {
+   "itemSeq": "201402618",
+   "name": "셀페넴주1그램(메로페넴삼수화물)",
+   "company": "(주)셀트리온제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴삼수화물",
+     "amount": "1141",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-06-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402618"
+  },
+  {
+   "itemSeq": "201403250",
+   "name": "엠피엠주1그램(메로페넴삼수화물)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴삼수화물",
+     "amount": "1,141",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403250"
+  },
+  {
+   "itemSeq": "201403506",
+   "name": "메페넴주500밀리그람(메로페넴수화물)(수출용)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "604",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403506"
+  },
+  {
+   "itemSeq": "201506158",
+   "name": "메로엠주0.5g(메로페넴수화물)",
+   "company": "위더스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "604",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-08-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201506158"
+  },
+  {
+   "itemSeq": "201506157",
+   "name": "메로엠주1g(메로페넴수화물)",
+   "company": "위더스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "1,208",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-08-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201506157"
+  },
+  {
+   "itemSeq": "201605417",
+   "name": "유니큐펨주1g(메로페넴수화물)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "1208",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메로페넴수화물",
+     "amount": "1000.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-09-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201605417"
+  },
+  {
+   "itemSeq": "201708387",
+   "name": "네오펨주500밀리그램(메로페넴수화물)",
+   "company": "구주제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "500",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-12-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201708387"
+  },
+  {
+   "itemSeq": "201708388",
+   "name": "하원메로페넴주1g(메로페넴수화물)",
+   "company": "(주)하원제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "1,208",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-12-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201708388"
+  },
+  {
+   "itemSeq": "201800829",
+   "name": "젠페넴주0.5g(메로페넴수화물)",
+   "company": "(주)셀릭스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "500",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-02-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201800829"
+  },
+  {
+   "itemSeq": "201900610",
+   "name": "삼성메로페넴주500밀리그램(메로페넴수화물)",
+   "company": "삼성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "604",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-01-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900610"
+  },
+  {
+   "itemSeq": "201900683",
+   "name": "삼성메로페넴주1그램(메로페넴수화물)",
+   "company": "삼성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "1208",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-01-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900683"
+  },
+  {
+   "itemSeq": "201902254",
+   "name": "메르펜주1그램(메로페넴수화물)",
+   "company": "(주)중헌제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "1000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902254"
+  },
+  {
+   "itemSeq": "201902255",
+   "name": "메르펜주500밀리그램(메로페넴수화물)",
+   "company": "(주)중헌제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "500",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902255"
+  },
+  {
+   "itemSeq": "201902467",
+   "name": "유한메로펜주사1그램(메로페넴수화물)",
+   "company": "(주)유한양행",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "1000.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902467"
+  },
+  {
+   "itemSeq": "201902798",
+   "name": "오스페넴주1g(메로페넴수화물)",
+   "company": "(주)오스코리아제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "1,000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902798"
+  },
+  {
+   "itemSeq": "201902797",
+   "name": "오스페넴주500mg(메로페넴수화물)",
+   "company": "(주)오스코리아제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "500",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902797"
+  },
+  {
+   "itemSeq": "201902952",
+   "name": "젠페넴주1g(메로페넴수화물)",
+   "company": "(주)셀릭스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "1,208",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902952"
+  },
+  {
+   "itemSeq": "201903087",
+   "name": "이연메로페넴주1그램(메로페넴수화물)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물·건조탄산나트륨",
+     "amount": "1,208",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903087"
+  },
+  {
+   "itemSeq": "201903086",
+   "name": "이연메로페넴주500밀리그램(메로페넴수화물)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물·건조탄산나트륨",
+     "amount": "604",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903086"
+  },
+  {
+   "itemSeq": "201903535",
+   "name": "유니큐펨주500mg(메로페넴수화물)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "604",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메로페넴수화물",
+     "amount": "500",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903535"
+  },
+  {
+   "itemSeq": "201906950",
+   "name": "대웅바이오메로페넴주500밀리그램(메로페넴삼수화물)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴삼수화물",
+     "amount": "570",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906950"
+  },
+  {
+   "itemSeq": "201906951",
+   "name": "대웅바이오메로페넴주1그램(메로페넴삼수화물)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴삼수화물",
+     "amount": "1141",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906951"
+  },
+  {
+   "itemSeq": "202002134",
+   "name": "메펨큐주1그램(메로페넴수화물)",
+   "company": "(주)비씨월드헬스케어",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "1,208",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002134"
+  },
+  {
+   "itemSeq": "202002133",
+   "name": "메펨큐주500밀리그램(메로페넴수화물)",
+   "company": "(주)비씨월드헬스케어",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "604",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002133"
+  },
+  {
+   "itemSeq": "202301692",
+   "name": "비엘메로펨주1그램(메로페넴수화물)",
+   "company": "(주)라이트팜텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메로페넴수화물",
+     "amount": "1208",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-05-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301692"
+  }
+ ]
+}

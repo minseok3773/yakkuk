@@ -1,0 +1,1584 @@
+{
+ "id": "chlorthalidone",
+ "query": [
+  "클로르탈리돈"
+ ],
+ "fetched": "2026-11-28",
+ "total": 64,
+ "kept": 64,
+ "mfdsName": [
+  "클로르탈리돈"
+ ],
+ "items": [
+  {
+   "itemSeq": "200302309",
+   "name": "하이그로톤정25밀리그램(클로르탈리돈)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "클로르탈리돈",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-09-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200302309"
+  },
+  {
+   "itemSeq": "202500118",
+   "name": "클로베네정25밀리그램(클로르탈리돈)",
+   "company": "(주)다림바이오텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "클로르탈리돈",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-01-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202500118"
+  },
+  {
+   "itemSeq": "198301004",
+   "name": "현대테노레틱정",
+   "company": "현대약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아테놀롤",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1983-05-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198301004"
+  },
+  {
+   "itemSeq": "201705043",
+   "name": "아모잘탄플러스정5/100/12.5밀리그램(암로디핀,로사르탄,클로르탈리돈)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "암로디핀캄실산염",
+     "amount": "7.84",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로사르탄칼륨",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀캄실산염",
+     "amount": "7.84",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로사르탄칼륨",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-06-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201705043"
+  },
+  {
+   "itemSeq": "201705042",
+   "name": "아모잘탄플러스정5/100/25밀리그램(암로디핀,로사르탄,클로르탈리돈)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "암로디핀캄실산염",
+     "amount": "7.84",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로사르탄칼륨",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀캄실산염",
+     "amount": "7.84",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로사르탄칼륨",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-06-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201705042"
+  },
+  {
+   "itemSeq": "201705044",
+   "name": "아모잘탄플러스정5/50/12.5밀리그램(암로디핀,로사르탄,클로르탈리돈)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "암로디핀캄실산염",
+     "amount": "7.84",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로사르탄칼륨",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-06-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201705044"
+  },
+  {
+   "itemSeq": "201905958",
+   "name": "트루셋정 80/5/25밀리그램",
+   "company": "(주)유한양행",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "80",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.935",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905958"
+  },
+  {
+   "itemSeq": "201905956",
+   "name": "트루셋정40/5/12.5밀리그램",
+   "company": "(주)유한양행",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.935",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905956"
+  },
+  {
+   "itemSeq": "201905957",
+   "name": "트루셋정80/5/12.5밀리그램",
+   "company": "(주)유한양행",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "80",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.935",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905957"
+  },
+  {
+   "itemSeq": "202202296",
+   "name": "클로잘탄정100/12.5밀리그램(로사르탄,클로르탈리돈)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로사르탄칼륨",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-05-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202202296"
+  },
+  {
+   "itemSeq": "202202297",
+   "name": "클로잘탄정50/12.5밀리그램(로사르탄,클로르탈리돈)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로사르탄칼륨",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-05-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202202297"
+  },
+  {
+   "itemSeq": "202301412",
+   "name": "클로잘탄정50/6.25밀리그램(로사르탄,클로르탈리돈)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "클로르탈리돈",
+     "amount": "6.25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로사르탄칼륨",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-04-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301412"
+  },
+  {
+   "itemSeq": "202400975",
+   "name": "이달비클로정40/12.5밀리그램(아질사르탄메독소밀칼륨,클로르탈리돈)",
+   "company": "(주)셀트리온제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아질사르탄메독소밀칼륨",
+     "amount": "42.68",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-04-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202400975"
+  },
+  {
+   "itemSeq": "202400976",
+   "name": "이달비클로정40/25밀리그램(아질사르탄메독소밀칼륨,클로르탈리돈)",
+   "company": "(주)셀트리온제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아질사르탄메독소밀칼륨",
+     "amount": "42.68",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "25.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-04-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202400976"
+  },
+  {
+   "itemSeq": "202501344",
+   "name": "아모프렐정1.67/16.67/4.17밀리그램(암로디핀,로사르탄,클로르탈리돈)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "암로디핀베실산염",
+     "amount": "2.32",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "4.17",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로사르탄칼륨",
+     "amount": "16.67",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-05-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202501344"
+  },
+  {
+   "itemSeq": "202502587",
+   "name": "트루셋정 20/2.5/6.25밀리그램(텔미사르탄, 암로디핀, 클로르탈리돈)",
+   "company": "(주)유한양행",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "6.25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "3.4675",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502587"
+  },
+  {
+   "itemSeq": "202502785",
+   "name": "로디엔셋정40/2.5/12.5밀리그램(텔미사르탄, 에스암로디핀니코틴산염, 클로르탈리돈)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀니코틴산염",
+     "amount": "3.253",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-10-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502785"
+  },
+  {
+   "itemSeq": "202502783",
+   "name": "로디엔셋정80/2.5/25밀리그램(텔미사르탄, 에스암로디핀니코틴산염, 클로르탈리돈)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "80.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀니코틴산염",
+     "amount": "3.253",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-10-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502783"
+  },
+  {
+   "itemSeq": "202502784",
+   "name": "로디엔셋정80/2.5/12.5밀리그램(텔미사르탄, 에스암로디핀니코틴산염, 클로르탈리돈)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "80.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀니코틴산염",
+     "amount": "3.253",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-10-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502784"
+  },
+  {
+   "itemSeq": "202502789",
+   "name": "텔로핀셋정80/5/25밀리그램(텔미사르탄,암로디핀베실산염,클로르탈리돈)",
+   "company": "(주)제뉴파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "80",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.94",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-10-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502789"
+  },
+  {
+   "itemSeq": "202502826",
+   "name": "텔미누보플러스정40/2.5/12.5밀리그램(텔미사르탄,에스암로디핀,클로르탈리돈)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "40.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염이수화물",
+     "amount": "3.69",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502826"
+  },
+  {
+   "itemSeq": "202502824",
+   "name": "텔미누보플러스정80/2.5/25밀리그램(텔미사르탄,에스암로디핀,클로르탈리돈)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "80.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염이수화물",
+     "amount": "3.69",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "25.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502824"
+  },
+  {
+   "itemSeq": "202502825",
+   "name": "텔미누보플러스정80/2.5/12.5밀리그램(텔미사르탄,에스암로디핀,클로르탈리돈)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "80.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염이수화물",
+     "amount": "3.69",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502825"
+  },
+  {
+   "itemSeq": "202502893",
+   "name": "발디핀플러스정10/160/12.5밀리그램(암로디핀,발사르탄,클로르탈리돈)",
+   "company": "경동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "암로디핀베실산염",
+     "amount": "13.87",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "발사르탄",
+     "amount": "160.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-11-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502893"
+  },
+  {
+   "itemSeq": "202502892",
+   "name": "발디핀플러스정10/160/25밀리그램(암로디핀,발사르탄,클로르탈리돈)",
+   "company": "경동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "암로디핀베실산염",
+     "amount": "13.87",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "발사르탄",
+     "amount": "160.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "25.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-11-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502892"
+  },
+  {
+   "itemSeq": "202502891",
+   "name": "발디핀플러스정5/160/12.5밀리그램(암로디핀,발사르탄,클로르탈리돈)",
+   "company": "경동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.935",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "발사르탄",
+     "amount": "160.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-11-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502891"
+  },
+  {
+   "itemSeq": "202502890",
+   "name": "발디핀플러스정5/80/12.5밀리그램(암로디핀,발사르탄,클로르탈리돈)",
+   "company": "경동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.935",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "발사르탄",
+     "amount": "80.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-11-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502890"
+  },
+  {
+   "itemSeq": "202502996",
+   "name": "바로셋정10/160/25밀리그램(암로디핀베실산염,발사르탄,클로르탈리돈)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "암로디핀베실산염",
+     "amount": "13.87",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "발사르탄",
+     "amount": "160.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "25.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-11-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502996"
+  },
+  {
+   "itemSeq": "202502995",
+   "name": "바로셋정10/160/12.5밀리그램(암로디핀베실산염,발사르탄,클로르탈리돈)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "암로디핀베실산염",
+     "amount": "13.87",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "발사르탄",
+     "amount": "160.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-11-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502995"
+  },
+  {
+   "itemSeq": "202502994",
+   "name": "바로셋정5/160/12.5밀리그램(암로디핀베실산염,발사르탄,클로르탈리돈)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.935",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "발사르탄",
+     "amount": "160.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-11-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502994"
+  },
+  {
+   "itemSeq": "202502993",
+   "name": "바로셋정5/80/12.5밀리그램(암로디핀베실산염,발사르탄,클로르탈리돈)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.935",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "발사르탄",
+     "amount": "80.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-11-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502993"
+  },
+  {
+   "itemSeq": "202502990",
+   "name": "엑스원플러스정10/160/25밀리그램(암로디핀/발사르탄/클로르탈리돈)",
+   "company": "에이치케이이노엔(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "암로디핀베실산염",
+     "amount": "13.87",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "발사르탄",
+     "amount": "160.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "25.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-11-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502990"
+  },
+  {
+   "itemSeq": "202502989",
+   "name": "엑스원플러스정10/160/12.5밀리그램(암로디핀/발사르탄/클로르탈리돈)",
+   "company": "에이치케이이노엔(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "암로디핀베실산염",
+     "amount": "13.87",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "발사르탄",
+     "amount": "160.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-11-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502989"
+  },
+  {
+   "itemSeq": "202502991",
+   "name": "엑스원플러스정5/160/12.5밀리그램(암로디핀/발사르탄/클로르탈리돈)",
+   "company": "에이치케이이노엔(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.935",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "발사르탄",
+     "amount": "160.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-11-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502991"
+  },
+  {
+   "itemSeq": "202502992",
+   "name": "엑스원플러스정5/80/12.5밀리그램(암로디핀/발사르탄/클로르탈리돈)",
+   "company": "에이치케이이노엔(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.935",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "발사르탄",
+     "amount": "80.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-11-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502992"
+  },
+  {
+   "itemSeq": "202503053",
+   "name": "텔로핀셋정40/5/12.5밀리그램(텔미사르탄,암로디핀베실산염,클로르탈리돈)",
+   "company": "(주)제뉴파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.94",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-11-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202503053"
+  },
+  {
+   "itemSeq": "202503054",
+   "name": "텔로핀셋정80/5/12.5밀리그램(텔미사르탄,암로디핀베실산염,클로르탈리돈)",
+   "company": "(주)제뉴파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "80",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.94",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-11-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202503054"
+  },
+  {
+   "itemSeq": "202503051",
+   "name": "트루베타정80/5/25밀리그램(텔미사르탄,암로디핀,클로르탈리돈)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "80.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "25.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.94",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-11-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202503051"
+  },
+  {
+   "itemSeq": "202503092",
+   "name": "트루베타정40/5/12.5밀리그램(텔미사르탄,암로디핀,클로르탈리돈)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "40.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.94",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-11-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202503092"
+  },
+  {
+   "itemSeq": "202503093",
+   "name": "트루베타정80/5/12.5밀리그램(텔미사르탄,암로디핀,클로르탈리돈)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "80.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.940",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-11-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202503093"
+  },
+  {
+   "itemSeq": "202503151",
+   "name": "텔미칸에이플러스정40/5/12.5밀리그램(텔미사르탄, 암로디핀베실산염, 클로르탈리돈)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "40.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.94",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-12-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202503151"
+  },
+  {
+   "itemSeq": "202503149",
+   "name": "텔미칸에이플러스정80/5/12.5밀리그램(텔미사르탄, 암로디핀베실산염, 클로르탈리돈)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "80.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.94",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-12-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202503149"
+  },
+  {
+   "itemSeq": "202503150",
+   "name": "텔미칸에이플러스정80/5/25밀리그램(텔미사르탄, 암로디핀베실산염, 클로르탈리돈)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "80.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.94",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "25.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-12-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202503150"
+  },
+  {
+   "itemSeq": "202503164",
+   "name": "셀미트리정40/5/12.5밀리그램(텔미사르탄,암로디핀,클로르탈리돈)",
+   "company": "(주)셀트리온제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.94",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-12-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202503164"
+  },
+  {
+   "itemSeq": "202503163",
+   "name": "셀미트리정80/5/12.5밀리그램(텔미사르탄,암로디핀,클로르탈리돈)",
+   "company": "(주)셀트리온제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "80",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.94",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-12-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202503163"
+  },
+  {
+   "itemSeq": "202503162",
+   "name": "셀미트리정80/5/25밀리그램(텔미사르탄,암로디핀,클로르탈리돈)",
+   "company": "(주)셀트리온제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "80.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "25.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.94",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-12-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202503162"
+  },
+  {
+   "itemSeq": "202503277",
+   "name": "텔미디핀프로정80/5/25밀리그램(텔미사르탄,암로디핀,클로르탈리돈)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "80",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.94",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-12-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202503277"
+  },
+  {
+   "itemSeq": "202503293",
+   "name": "텔미디핀프로정40/5/12.5밀리그램(텔미사르탄,암로디핀,클로르탈리돈)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.94",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-12-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202503293"
+  },
+  {
+   "itemSeq": "202503292",
+   "name": "텔미디핀프로정80/5/12.5밀리그램(텔미사르탄,암로디핀,클로르탈리돈)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "80",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.94",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-12-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202503292"
+  },
+  {
+   "itemSeq": "202600129",
+   "name": "텔암클로정20/2.5/6.25밀리그램(텔미사르탄, 암로디핀, 클로르탈리돈)",
+   "company": "에스케이케미칼(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "6.25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "3.4675",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-01-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600129"
+  },
+  {
+   "itemSeq": "202600168",
+   "name": "트윈클로정40/5/12.5밀리그램(텔미사르탄,암로디핀,클로르탈리돈)",
+   "company": "대원제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.935",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-01-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600168"
+  },
+  {
+   "itemSeq": "202600169",
+   "name": "트윈클로정80/5/12.5밀리그램(텔미사르탄,암로디핀,클로르탈리돈)",
+   "company": "대원제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "80.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.935",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-01-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600169"
+  },
+  {
+   "itemSeq": "202600170",
+   "name": "트윈클로정80/5/25밀리그램(텔미사르탄,암로디핀,클로르탈리돈)",
+   "company": "대원제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "80.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.935",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-01-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600170"
+  },
+  {
+   "itemSeq": "202600187",
+   "name": "텔로셋정40/5/12.5밀리그램(텔미사르탄, 암로디핀베실산염, 클로르탈리돈)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "40.000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.935",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.500",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-01-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600187"
+  },
+  {
+   "itemSeq": "202600186",
+   "name": "텔로셋정80/5/12.5밀리그램(텔미사르탄, 암로디핀베실산염, 클로르탈리돈)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "80.000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.935",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.500",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-01-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600186"
+  },
+  {
+   "itemSeq": "202600185",
+   "name": "텔로셋정80/5/25밀리그램(텔미사르탄, 암로디핀베실산염, 클로르탈리돈)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "80.000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.935",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "25.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-01-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600185"
+  },
+  {
+   "itemSeq": "202600287",
+   "name": "텔미트리플정40/5/12.5밀리그램(텔미사르탄,암로디핀,클로르탈리돈)",
+   "company": "(주)녹십자",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.935",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-01-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600287"
+  },
+  {
+   "itemSeq": "202600285",
+   "name": "텔미트리플정80/5/25밀리그램(텔미사르탄,암로디핀,클로르탈리돈)",
+   "company": "(주)녹십자",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "80.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.935",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-01-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600285"
+  },
+  {
+   "itemSeq": "202600286",
+   "name": "텔미트리플정80/5/12.5밀리그램(텔미사르탄,암로디핀,클로르탈리돈)",
+   "company": "(주)녹십자",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "80.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.935",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-01-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600286"
+  },
+  {
+   "itemSeq": "202600660",
+   "name": "미카클로정40/12.5밀리그램(텔미사르탄, 클로르탈리돈)",
+   "company": "(주)유한양행",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-03-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600660"
+  },
+  {
+   "itemSeq": "202600659",
+   "name": "미카클로정40/6.25밀리그램(텔미사르탄, 클로르탈리돈)",
+   "company": "(주)유한양행",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "6.25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-03-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600659"
+  },
+  {
+   "itemSeq": "202600996",
+   "name": "트리플로우정40/5/12.5밀리그램(텔미사르탄,암로디핀,클로르탈리돈)",
+   "company": "일양약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.935",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-04-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600996"
+  },
+  {
+   "itemSeq": "202600998",
+   "name": "트리플로우정80/5/12.5밀리그램(텔미사르탄,암로디핀,클로르탈리돈)",
+   "company": "일양약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "80.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.935",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-04-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600998"
+  },
+  {
+   "itemSeq": "202600997",
+   "name": "트리플로우정80/5/25밀리그램(텔미사르탄,암로디핀,클로르탈리돈)",
+   "company": "일양약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "텔미사르탄",
+     "amount": "80.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.935",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-04-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600997"
+  }
+ ]
+}

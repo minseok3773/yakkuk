@@ -1,0 +1,515 @@
+{
+ "id": "sulfamethoxazole",
+ "query": [
+  "설파메톡사졸"
+ ],
+ "fetched": "2026-11-29",
+ "total": 17,
+ "kept": 17,
+ "mfdsName": [
+  "설파메톡사졸",
+  "설파메톡사졸나트륨"
+ ],
+ "items": [
+  {
+   "itemSeq": "197000049",
+   "name": "셉트린정",
+   "company": "삼일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "트리메토프림",
+     "amount": "80",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "설파메톡사졸",
+     "amount": "400",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1970-09-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=197000049"
+  },
+  {
+   "itemSeq": "200302454",
+   "name": "클로안에프점안액(수출명:참술점안액)(수출용)",
+   "company": "유니메드제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "설파메톡사졸나트륨",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리시리진산이칼륨",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "0.3",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "타우린",
+     "amount": "1.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-05-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200302454"
+  },
+  {
+   "itemSeq": "200612120",
+   "name": "아이케어점안액",
+   "company": "(주)바이넥스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "설파메톡사졸",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리시리진산이칼륨",
+     "amount": "1",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "0.2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아미노카프로산",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-12-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200612120"
+  },
+  {
+   "itemSeq": "201101771",
+   "name": "옵트클린점안액",
+   "company": "명문제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "설파메톡사졸",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리시리진산이칼륨",
+     "amount": "1",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "0.2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아미노카프로산",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-03-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201101771"
+  },
+  {
+   "itemSeq": "201204333",
+   "name": "티나케어점안액",
+   "company": "한솔신약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "설파메톡사졸",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리시리진산이칼륨",
+     "amount": "1",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "0.2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아미노카프로산",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-05-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201204333"
+  },
+  {
+   "itemSeq": "201206987",
+   "name": "신도톱쿨점안액",
+   "company": "국제약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "설파메톡사졸",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리시리진산이칼륨",
+     "amount": "1",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "0.2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아미노카프로산",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-09-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206987"
+  },
+  {
+   "itemSeq": "201604895",
+   "name": "신폴에이점안액",
+   "company": "삼천당제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "설파메톡사졸",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리시리진산이칼륨",
+     "amount": "1.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "0.2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아미노카프로산",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-08-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201604895"
+  },
+  {
+   "itemSeq": "201604969",
+   "name": "시크린원점안액",
+   "company": "조아제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "설파메톡사졸",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리시리진산이칼륨",
+     "amount": "1.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "0.2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아미노카프로산",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-08-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201604969"
+  },
+  {
+   "itemSeq": "201605059",
+   "name": "프레시뷰베타점안액",
+   "company": "화일약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "설파메톡사졸",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리시리진산이칼륨",
+     "amount": "1",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "0.2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아미노카프로산",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-08-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201605059"
+  },
+  {
+   "itemSeq": "201606231",
+   "name": "아이수점안액",
+   "company": "한림제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "설파메톡사졸",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리시리진산이칼륨",
+     "amount": "1.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "0.2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아미노카프로산",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-10-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201606231"
+  },
+  {
+   "itemSeq": "201701734",
+   "name": "클로안에스큐점안액",
+   "company": "유니메드제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "설파메톡사졸",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리시리진산이칼륨",
+     "amount": "1",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "0.2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아미노카프로산",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-04-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201701734"
+  },
+  {
+   "itemSeq": "201708217",
+   "name": "일양투아이케어점안액",
+   "company": "일양약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "설파메톡사졸",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리시리진산이칼륨",
+     "amount": "1",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "0.2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아미노카프로산",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-12-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201708217"
+  },
+  {
+   "itemSeq": "201907942",
+   "name": "미안케어점안액",
+   "company": "대우제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "설파메톡사졸",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리시리진산이칼륨",
+     "amount": "1.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "0.2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아미노카프로산",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-11-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907942"
+  },
+  {
+   "itemSeq": "202105625",
+   "name": "모아큐어점안액",
+   "company": "태극제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "설파메톡사졸",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리시리진산이칼륨",
+     "amount": "1.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "0.2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아미노카프로산",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-07-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202105625"
+  },
+  {
+   "itemSeq": "202204515",
+   "name": "아이플클리어점안액",
+   "company": "광동제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "설파메톡사졸",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리시리진산이칼륨",
+     "amount": "1",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "0.2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아미노카프로산",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-12-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202204515"
+  },
+  {
+   "itemSeq": "202402450",
+   "name": "오에수아이마린점안액(1회용)",
+   "company": "(주)옵투스제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "설파메톡사졸",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리시리진산이칼륨",
+     "amount": "2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아미노카프로산",
+     "amount": "10",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "타우린",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-10-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402450"
+  },
+  {
+   "itemSeq": "202502031",
+   "name": "마이톡톡케어점안액",
+   "company": "대원제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "설파메톡사졸",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리시리진산이칼륨",
+     "amount": "1.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "0.2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아미노카프로산",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-08-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502031"
+  }
+ ]
+}

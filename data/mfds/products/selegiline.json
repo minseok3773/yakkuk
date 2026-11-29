@@ -1,0 +1,29 @@
+{
+ "id": "selegiline",
+ "query": [
+  "셀레길린"
+ ],
+ "fetched": "2026-11-29",
+ "total": 1,
+ "kept": 1,
+ "mfdsName": [
+  "셀레길린염산염"
+ ],
+ "items": [
+  {
+   "itemSeq": "199602706",
+   "name": "마오비정(셀레길린염산염)",
+   "company": "초당약품공업(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "셀레길린염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-05-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199602706"
+  }
+ ]
+}

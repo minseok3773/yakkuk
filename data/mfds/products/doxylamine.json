@@ -1,0 +1,74 @@
+{
+ "id": "doxylamine",
+ "query": [
+  "독실아민"
+ ],
+ "fetched": "2026-11-28",
+ "total": 3,
+ "kept": 3,
+ "mfdsName": [
+  "독실아민숙신산염"
+ ],
+ "items": [
+  {
+   "itemSeq": "201508016",
+   "name": "디클렉틴장용정",
+   "company": "현대약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "독실아민숙신산염",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피리독신염산염",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-11-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201508016"
+  },
+  {
+   "itemSeq": "201704786",
+   "name": "아미렉틴장용정(수출용)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피리독신염산염",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "독실아민숙신산염",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-06-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201704786"
+  },
+  {
+   "itemSeq": "202203701",
+   "name": "마미렉틴장용정",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피리독신염산염",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "독실아민숙신산염",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-09-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202203701"
+  }
+ ]
+}

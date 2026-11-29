@@ -1,0 +1,2222 @@
+{
+ "fetched": "2026-11-29",
+ "counts": {
+  "targets": 241,
+  "products": 241,
+  "labels": 160,
+  "dur": 241
+ },
+ "targets": [
+  {
+   "id": "risperidone",
+   "kind": "official",
+   "products": 54,
+   "label": true,
+   "dur": true,
+   "mfdsName": "리스페리돈",
+   "note": ""
+  },
+  {
+   "id": "paliperidone",
+   "kind": "official",
+   "products": 13,
+   "label": true,
+   "dur": true,
+   "mfdsName": "팔리페리돈팔미테이트",
+   "note": ""
+  },
+  {
+   "id": "olanzapine",
+   "kind": "official",
+   "products": 46,
+   "label": true,
+   "dur": true,
+   "mfdsName": "올란자핀",
+   "note": ""
+  },
+  {
+   "id": "quetiapine",
+   "kind": "official",
+   "products": 129,
+   "label": true,
+   "dur": true,
+   "mfdsName": "쿠에티아핀푸마르산염",
+   "note": ""
+  },
+  {
+   "id": "aripiprazole",
+   "kind": "official",
+   "products": 60,
+   "label": true,
+   "dur": true,
+   "mfdsName": "아리피프라졸",
+   "note": ""
+  },
+  {
+   "id": "haloperidol",
+   "kind": "official",
+   "products": 13,
+   "label": true,
+   "dur": true,
+   "mfdsName": "할로페리돌",
+   "note": ""
+  },
+  {
+   "id": "clozapine",
+   "kind": "official",
+   "products": 6,
+   "label": true,
+   "dur": true,
+   "mfdsName": "클로자핀",
+   "note": ""
+  },
+  {
+   "id": "chlorpromazine",
+   "kind": "official",
+   "products": 5,
+   "label": true,
+   "dur": true,
+   "mfdsName": "클로르프로마진염산염",
+   "note": ""
+  },
+  {
+   "id": "ziprasidone",
+   "kind": "official",
+   "products": 4,
+   "label": true,
+   "dur": true,
+   "mfdsName": "지프라시돈염산염 일수화물",
+   "note": ""
+  },
+  {
+   "id": "perphenazine",
+   "kind": "official",
+   "products": 2,
+   "label": true,
+   "dur": true,
+   "mfdsName": "페르페나진",
+   "note": ""
+  },
+  {
+   "id": "lurasidone",
+   "kind": "official",
+   "products": 5,
+   "label": true,
+   "dur": true,
+   "mfdsName": "루라시돈염산염",
+   "note": ""
+  },
+  {
+   "id": "cariprazine",
+   "kind": "official",
+   "products": 0,
+   "label": false,
+   "dur": false,
+   "mfdsName": null,
+   "note": "의약품안전나라에서 정상 품목을 찾지 못했습니다(검색: 카리프라진, cariprazine). 의약품안전나라에서 정상 품목을 찾지 못했습니다. DUR 공개 파일에 해당 항목이 없습니다."
+  },
+  {
+   "id": "brexpiprazole",
+   "kind": "official",
+   "products": 6,
+   "label": true,
+   "dur": false,
+   "mfdsName": "브렉스피프라졸",
+   "note": "DUR 공개 파일에 해당 항목이 없습니다."
+  },
+  {
+   "id": "lithium",
+   "kind": "official",
+   "products": 4,
+   "label": true,
+   "dur": true,
+   "mfdsName": "탄산리튬",
+   "note": ""
+  },
+  {
+   "id": "valproate",
+   "kind": "official",
+   "products": 25,
+   "label": true,
+   "dur": true,
+   "mfdsName": "발프로산나트륨",
+   "note": ""
+  },
+  {
+   "id": "lamotrigine",
+   "kind": "official",
+   "products": 21,
+   "label": true,
+   "dur": true,
+   "mfdsName": "라모트리진",
+   "note": ""
+  },
+  {
+   "id": "carbamazepine",
+   "kind": "official",
+   "products": 13,
+   "label": true,
+   "dur": true,
+   "mfdsName": "카르바마제핀",
+   "note": ""
+  },
+  {
+   "id": "oxcarbazepine",
+   "kind": "official",
+   "products": 8,
+   "label": true,
+   "dur": true,
+   "mfdsName": "옥스카르바제핀",
+   "note": ""
+  },
+  {
+   "id": "topiramate",
+   "kind": "official",
+   "products": 123,
+   "label": true,
+   "dur": true,
+   "mfdsName": "토피라메이트",
+   "note": ""
+  },
+  {
+   "id": "gabapentin",
+   "kind": "official",
+   "products": 139,
+   "label": true,
+   "dur": true,
+   "mfdsName": "가바펜틴",
+   "note": ""
+  },
+  {
+   "id": "pregabalin",
+   "kind": "official",
+   "products": 285,
+   "label": true,
+   "dur": true,
+   "mfdsName": "프레가발린",
+   "note": ""
+  },
+  {
+   "id": "fluoxetine",
+   "kind": "official",
+   "products": 106,
+   "label": true,
+   "dur": true,
+   "mfdsName": "플루옥세틴염산염",
+   "note": ""
+  },
+  {
+   "id": "sertraline",
+   "kind": "official",
+   "products": 21,
+   "label": true,
+   "dur": true,
+   "mfdsName": "설트랄린염산염",
+   "note": ""
+  },
+  {
+   "id": "escitalopram",
+   "kind": "official",
+   "products": 107,
+   "label": true,
+   "dur": true,
+   "mfdsName": "에스시탈로프람옥살산염",
+   "note": ""
+  },
+  {
+   "id": "citalopram",
+   "kind": "official",
+   "products": 0,
+   "label": false,
+   "dur": false,
+   "mfdsName": null,
+   "note": "의약품안전나라에서 정상 품목을 찾지 못했습니다(검색: 시탈로프람, citalopram). 의약품안전나라에서 정상 품목을 찾지 못했습니다. DUR 공개 파일에 해당 항목이 없습니다."
+  },
+  {
+   "id": "paroxetine",
+   "kind": "official",
+   "products": 24,
+   "label": true,
+   "dur": true,
+   "mfdsName": "파록세틴염산염수화물",
+   "note": ""
+  },
+  {
+   "id": "fluvoxamine",
+   "kind": "official",
+   "products": 0,
+   "label": false,
+   "dur": false,
+   "mfdsName": null,
+   "note": "의약품안전나라에서 정상 품목을 찾지 못했습니다(검색: 플루복사민, fluvoxamine). 의약품안전나라에서 정상 품목을 찾지 못했습니다. DUR 공개 파일에 해당 항목이 없습니다."
+  },
+  {
+   "id": "duloxetine",
+   "kind": "official",
+   "products": 39,
+   "label": true,
+   "dur": true,
+   "mfdsName": "둘록세틴염산염장용과립",
+   "note": ""
+  },
+  {
+   "id": "venlafaxine",
+   "kind": "official",
+   "products": 14,
+   "label": true,
+   "dur": true,
+   "mfdsName": "벤라팍신염산염서방성과립",
+   "note": ""
+  },
+  {
+   "id": "desvenlafaxine",
+   "kind": "official",
+   "products": 18,
+   "label": true,
+   "dur": true,
+   "mfdsName": "데스벤라팍신벤조산염",
+   "note": ""
+  },
+  {
+   "id": "vortioxetine",
+   "kind": "official",
+   "products": 14,
+   "label": true,
+   "dur": true,
+   "mfdsName": "보티옥세틴브롬화수소산염",
+   "note": ""
+  },
+  {
+   "id": "bupropion",
+   "kind": "official",
+   "products": 11,
+   "label": true,
+   "dur": true,
+   "mfdsName": "부프로피온염산염",
+   "note": ""
+  },
+  {
+   "id": "mirtazapine",
+   "kind": "official",
+   "products": 32,
+   "label": true,
+   "dur": true,
+   "mfdsName": "미르타자핀",
+   "note": ""
+  },
+  {
+   "id": "trazodone",
+   "kind": "official",
+   "products": 7,
+   "label": true,
+   "dur": true,
+   "mfdsName": "트라조돈염산염",
+   "note": ""
+  },
+  {
+   "id": "amitriptyline",
+   "kind": "official",
+   "products": 5,
+   "label": true,
+   "dur": true,
+   "mfdsName": "아미트리프틸린염산염",
+   "note": ""
+  },
+  {
+   "id": "imipramine",
+   "kind": "official",
+   "products": 2,
+   "label": true,
+   "dur": true,
+   "mfdsName": "이미프라민염산염",
+   "note": ""
+  },
+  {
+   "id": "nortriptyline",
+   "kind": "official",
+   "products": 2,
+   "label": true,
+   "dur": true,
+   "mfdsName": "염산노르트립틸린",
+   "note": ""
+  },
+  {
+   "id": "clomipramine",
+   "kind": "official",
+   "products": 9,
+   "label": true,
+   "dur": true,
+   "mfdsName": "클로미프라민염산염",
+   "note": ""
+  },
+  {
+   "id": "lorazepam",
+   "kind": "official",
+   "products": 7,
+   "label": true,
+   "dur": true,
+   "mfdsName": "로라제팜",
+   "note": ""
+  },
+  {
+   "id": "diazepam",
+   "kind": "official",
+   "products": 8,
+   "label": true,
+   "dur": true,
+   "mfdsName": "디아제팜",
+   "note": ""
+  },
+  {
+   "id": "alprazolam",
+   "kind": "official",
+   "products": 30,
+   "label": true,
+   "dur": true,
+   "mfdsName": "알프라졸람",
+   "note": ""
+  },
+  {
+   "id": "clonazepam",
+   "kind": "official",
+   "products": 3,
+   "label": true,
+   "dur": true,
+   "mfdsName": "클로나제팜",
+   "note": ""
+  },
+  {
+   "id": "triazolam",
+   "kind": "official",
+   "products": 4,
+   "label": true,
+   "dur": true,
+   "mfdsName": "트리아졸람",
+   "note": ""
+  },
+  {
+   "id": "clobazam",
+   "kind": "official",
+   "products": 4,
+   "label": true,
+   "dur": true,
+   "mfdsName": "클로바잠",
+   "note": ""
+  },
+  {
+   "id": "flurazepam",
+   "kind": "official",
+   "products": 1,
+   "label": true,
+   "dur": true,
+   "mfdsName": "플루라제팜염산염",
+   "note": ""
+  },
+  {
+   "id": "zolpidem",
+   "kind": "official",
+   "products": 18,
+   "label": true,
+   "dur": true,
+   "mfdsName": "졸피뎀타르타르산염",
+   "note": ""
+  },
+  {
+   "id": "eszopiclone",
+   "kind": "official",
+   "products": 9,
+   "label": true,
+   "dur": true,
+   "mfdsName": "에스조피클론",
+   "note": ""
+  },
+  {
+   "id": "buspirone",
+   "kind": "official",
+   "products": 25,
+   "label": true,
+   "dur": true,
+   "mfdsName": "부스피론염산염",
+   "note": ""
+  },
+  {
+   "id": "hydroxyzine",
+   "kind": "official",
+   "products": 7,
+   "label": true,
+   "dur": true,
+   "mfdsName": "히드록시진염산염",
+   "note": ""
+  },
+  {
+   "id": "benztropine",
+   "kind": "official",
+   "products": 4,
+   "label": true,
+   "dur": true,
+   "mfdsName": "벤즈트로핀메실산염",
+   "note": ""
+  },
+  {
+   "id": "trihexyphenidyl",
+   "kind": "official",
+   "products": 2,
+   "label": true,
+   "dur": true,
+   "mfdsName": "트리헥시페니딜염산염",
+   "note": ""
+  },
+  {
+   "id": "propranolol",
+   "kind": "official",
+   "products": 4,
+   "label": true,
+   "dur": true,
+   "mfdsName": "프로프라놀롤염산염",
+   "note": ""
+  },
+  {
+   "id": "donepezil",
+   "kind": "official",
+   "products": 336,
+   "label": true,
+   "dur": true,
+   "mfdsName": "도네페질염산염수화물",
+   "note": ""
+  },
+  {
+   "id": "rivastigmine",
+   "kind": "official",
+   "products": 93,
+   "label": true,
+   "dur": true,
+   "mfdsName": "리바스티그민타르타르산염",
+   "note": ""
+  },
+  {
+   "id": "galantamine",
+   "kind": "official",
+   "products": 12,
+   "label": true,
+   "dur": true,
+   "mfdsName": "갈란타민브롬화수소산염",
+   "note": ""
+  },
+  {
+   "id": "memantine",
+   "kind": "official",
+   "products": 148,
+   "label": true,
+   "dur": true,
+   "mfdsName": "메만틴염산염",
+   "note": ""
+  },
+  {
+   "id": "methylphenidate",
+   "kind": "official",
+   "products": 14,
+   "label": true,
+   "dur": true,
+   "mfdsName": "메틸페니데이트염산염",
+   "note": ""
+  },
+  {
+   "id": "atomoxetine",
+   "kind": "official",
+   "products": 25,
+   "label": true,
+   "dur": true,
+   "mfdsName": "아토목세틴염산염",
+   "note": ""
+  },
+  {
+   "id": "naltrexone",
+   "kind": "official",
+   "products": 13,
+   "label": true,
+   "dur": true,
+   "mfdsName": "날트렉손염산염",
+   "note": ""
+  },
+  {
+   "id": "acamprosate",
+   "kind": "official",
+   "products": 2,
+   "label": true,
+   "dur": true,
+   "mfdsName": "아캄프로세이트칼슘",
+   "note": ""
+  },
+  {
+   "id": "varenicline",
+   "kind": "official",
+   "products": 22,
+   "label": true,
+   "dur": true,
+   "mfdsName": "바레니클린살리실산염",
+   "note": ""
+  },
+  {
+   "id": "metformin",
+   "kind": "official",
+   "products": 500,
+   "label": true,
+   "dur": true,
+   "mfdsName": "메트포르민염산염",
+   "note": "전체 1361개 중 500개만 저장했습니다."
+  },
+  {
+   "id": "glimepiride",
+   "kind": "official",
+   "products": 234,
+   "label": true,
+   "dur": true,
+   "mfdsName": "글리메피리드",
+   "note": ""
+  },
+  {
+   "id": "sitagliptin",
+   "kind": "official",
+   "products": 500,
+   "label": true,
+   "dur": true,
+   "mfdsName": "시타글립틴염산염수화물",
+   "note": "전체 638개 중 500개만 저장했습니다."
+  },
+  {
+   "id": "linagliptin",
+   "kind": "official",
+   "products": 256,
+   "label": true,
+   "dur": true,
+   "mfdsName": "리나글립틴",
+   "note": ""
+  },
+  {
+   "id": "empagliflozin",
+   "kind": "official",
+   "products": 420,
+   "label": true,
+   "dur": true,
+   "mfdsName": "엠파글리플로진",
+   "note": ""
+  },
+  {
+   "id": "dapagliflozin",
+   "kind": "official",
+   "products": 382,
+   "label": true,
+   "dur": true,
+   "mfdsName": "다파글리플로진프로판디올수화물",
+   "note": ""
+  },
+  {
+   "id": "pioglitazone",
+   "kind": "official",
+   "products": 138,
+   "label": true,
+   "dur": true,
+   "mfdsName": "피오글리타존염산염",
+   "note": ""
+  },
+  {
+   "id": "amlodipine",
+   "kind": "official",
+   "products": 500,
+   "label": true,
+   "dur": true,
+   "mfdsName": "암로디핀베실산염",
+   "note": "전체 1229개 중 500개만 저장했습니다."
+  },
+  {
+   "id": "losartan",
+   "kind": "official",
+   "products": 297,
+   "label": true,
+   "dur": true,
+   "mfdsName": "로사르탄칼륨",
+   "note": ""
+  },
+  {
+   "id": "valsartan",
+   "kind": "official",
+   "products": 500,
+   "label": true,
+   "dur": true,
+   "mfdsName": "발사르탄",
+   "note": "전체 536개 중 500개만 저장했습니다."
+  },
+  {
+   "id": "telmisartan",
+   "kind": "official",
+   "products": 500,
+   "label": true,
+   "dur": true,
+   "mfdsName": "텔미사르탄",
+   "note": "전체 745개 중 500개만 저장했습니다."
+  },
+  {
+   "id": "candesartan",
+   "kind": "official",
+   "products": 151,
+   "label": true,
+   "dur": true,
+   "mfdsName": "칸데사르탄실렉세틸",
+   "note": ""
+  },
+  {
+   "id": "olmesartan",
+   "kind": "official",
+   "products": 236,
+   "label": true,
+   "dur": true,
+   "mfdsName": "올메사르탄메독소밀",
+   "note": ""
+  },
+  {
+   "id": "irbesartan",
+   "kind": "official",
+   "products": 45,
+   "label": true,
+   "dur": true,
+   "mfdsName": "이르베사르탄",
+   "note": ""
+  },
+  {
+   "id": "enalapril",
+   "kind": "official",
+   "products": 24,
+   "label": true,
+   "dur": true,
+   "mfdsName": "에날라프릴말레산염",
+   "note": ""
+  },
+  {
+   "id": "ramipril",
+   "kind": "official",
+   "products": 8,
+   "label": true,
+   "dur": true,
+   "mfdsName": "라미프릴",
+   "note": ""
+  },
+  {
+   "id": "lisinopril",
+   "kind": "official",
+   "products": 1,
+   "label": true,
+   "dur": true,
+   "mfdsName": "리시노프릴이수화물",
+   "note": ""
+  },
+  {
+   "id": "hydrochlorothiazide",
+   "kind": "official",
+   "products": 463,
+   "label": true,
+   "dur": true,
+   "mfdsName": "히드로클로로티아지드",
+   "note": ""
+  },
+  {
+   "id": "furosemide",
+   "kind": "official",
+   "products": 5,
+   "label": true,
+   "dur": true,
+   "mfdsName": "푸로세미드",
+   "note": ""
+  },
+  {
+   "id": "spironolactone",
+   "kind": "official",
+   "products": 8,
+   "label": true,
+   "dur": true,
+   "mfdsName": "스피로노락톤",
+   "note": ""
+  },
+  {
+   "id": "carvedilol",
+   "kind": "official",
+   "products": 83,
+   "label": true,
+   "dur": true,
+   "mfdsName": "카르베딜롤",
+   "note": ""
+  },
+  {
+   "id": "bisoprolol",
+   "kind": "official",
+   "products": 21,
+   "label": true,
+   "dur": true,
+   "mfdsName": "비소프롤롤푸마르산염",
+   "note": ""
+  },
+  {
+   "id": "atenolol",
+   "kind": "official",
+   "products": 21,
+   "label": true,
+   "dur": true,
+   "mfdsName": "아테놀롤",
+   "note": ""
+  },
+  {
+   "id": "atorvastatin",
+   "kind": "official",
+   "products": 500,
+   "label": true,
+   "dur": true,
+   "mfdsName": "아토르바스타틴칼슘삼수화물",
+   "note": "전체 674개 중 500개만 저장했습니다."
+  },
+  {
+   "id": "rosuvastatin",
+   "kind": "official",
+   "products": 500,
+   "label": true,
+   "dur": true,
+   "mfdsName": "로수바스타틴칼슘",
+   "note": "전체 935개 중 500개만 저장했습니다."
+  },
+  {
+   "id": "simvastatin",
+   "kind": "official",
+   "products": 125,
+   "label": true,
+   "dur": true,
+   "mfdsName": "심바스타틴",
+   "note": ""
+  },
+  {
+   "id": "pitavastatin",
+   "kind": "official",
+   "products": 164,
+   "label": true,
+   "dur": true,
+   "mfdsName": "피타바스타틴칼슘",
+   "note": ""
+  },
+  {
+   "id": "pravastatin",
+   "kind": "official",
+   "products": 18,
+   "label": true,
+   "dur": true,
+   "mfdsName": "프라바스타틴나트륨",
+   "note": ""
+  },
+  {
+   "id": "clopidogrel",
+   "kind": "official",
+   "products": 158,
+   "label": true,
+   "dur": true,
+   "mfdsName": "클로피도그렐황산염",
+   "note": ""
+  },
+  {
+   "id": "warfarin",
+   "kind": "official",
+   "products": 5,
+   "label": true,
+   "dur": true,
+   "mfdsName": "와파린나트륨",
+   "note": ""
+  },
+  {
+   "id": "rivaroxaban",
+   "kind": "official",
+   "products": 139,
+   "label": true,
+   "dur": true,
+   "mfdsName": "리바록사반(미분화)",
+   "note": ""
+  },
+  {
+   "id": "apixaban",
+   "kind": "official",
+   "products": 65,
+   "label": true,
+   "dur": true,
+   "mfdsName": "아픽사반",
+   "note": ""
+  },
+  {
+   "id": "levothyroxine",
+   "kind": "official",
+   "products": 19,
+   "label": true,
+   "dur": false,
+   "mfdsName": "레보티록신나트륨수화물",
+   "note": "DUR 공개 파일에 해당 항목이 없습니다."
+  },
+  {
+   "id": "tamsulosin",
+   "kind": "official",
+   "products": 164,
+   "label": true,
+   "dur": true,
+   "mfdsName": "탐스로신염산염",
+   "note": ""
+  },
+  {
+   "id": "doxazosin",
+   "kind": "official",
+   "products": 10,
+   "label": true,
+   "dur": true,
+   "mfdsName": "독사조신메실산염",
+   "note": ""
+  },
+  {
+   "id": "finasteride",
+   "kind": "official",
+   "products": 207,
+   "label": true,
+   "dur": true,
+   "mfdsName": "피나스테리드",
+   "note": ""
+  },
+  {
+   "id": "omeprazole",
+   "kind": "official",
+   "products": 49,
+   "label": true,
+   "dur": true,
+   "mfdsName": "오메프라졸장용성과립",
+   "note": ""
+  },
+  {
+   "id": "esomeprazole",
+   "kind": "official",
+   "products": 308,
+   "label": true,
+   "dur": true,
+   "mfdsName": "에스오메프라졸마그네슘삼수화물",
+   "note": ""
+  },
+  {
+   "id": "pantoprazole",
+   "kind": "official",
+   "products": 47,
+   "label": true,
+   "dur": true,
+   "mfdsName": "판토프라졸나트륨세스키히드레이트",
+   "note": ""
+  },
+  {
+   "id": "lansoprazole",
+   "kind": "official",
+   "products": 72,
+   "label": true,
+   "dur": true,
+   "mfdsName": "란소프라졸",
+   "note": ""
+  },
+  {
+   "id": "famotidine",
+   "kind": "official",
+   "products": 128,
+   "label": true,
+   "dur": true,
+   "mfdsName": "파모티딘",
+   "note": ""
+  },
+  {
+   "id": "metoclopramide",
+   "kind": "official",
+   "products": 6,
+   "label": true,
+   "dur": true,
+   "mfdsName": "메토클로프라미드염산염수화물",
+   "note": ""
+  },
+  {
+   "id": "ibuprofen",
+   "kind": "official",
+   "products": 238,
+   "label": true,
+   "dur": true,
+   "mfdsName": "이부프로펜",
+   "note": ""
+  },
+  {
+   "id": "naproxen",
+   "kind": "official",
+   "products": 86,
+   "label": true,
+   "dur": true,
+   "mfdsName": "나프록센",
+   "note": ""
+  },
+  {
+   "id": "celecoxib",
+   "kind": "official",
+   "products": 197,
+   "label": true,
+   "dur": true,
+   "mfdsName": "세레콕시브",
+   "note": ""
+  },
+  {
+   "id": "meloxicam",
+   "kind": "official",
+   "products": 109,
+   "label": true,
+   "dur": true,
+   "mfdsName": "멜록시캄",
+   "note": ""
+  },
+  {
+   "id": "tramadol",
+   "kind": "official",
+   "products": 320,
+   "label": true,
+   "dur": true,
+   "mfdsName": "트라마돌염산염",
+   "note": ""
+  },
+  {
+   "id": "levodopa",
+   "kind": "official",
+   "products": 29,
+   "label": true,
+   "dur": true,
+   "mfdsName": "레보도파",
+   "note": "단일 성분 제품이 없어 이 성분이 든 복합제 중 가장 먼저 허가된 품목을 골랐습니다."
+  },
+  {
+   "id": "ropinirole",
+   "kind": "official",
+   "products": 31,
+   "label": true,
+   "dur": true,
+   "mfdsName": "로피니롤염산염",
+   "note": ""
+  },
+  {
+   "id": "pramipexole",
+   "kind": "official",
+   "products": 25,
+   "label": true,
+   "dur": true,
+   "mfdsName": "프라미펙솔염산염일수화물",
+   "note": ""
+  },
+  {
+   "id": "amantadine",
+   "kind": "official",
+   "products": 2,
+   "label": true,
+   "dur": true,
+   "mfdsName": "아만타딘황산염",
+   "note": ""
+  },
+  {
+   "id": "oxybutynin",
+   "kind": "official",
+   "products": 3,
+   "label": true,
+   "dur": true,
+   "mfdsName": "옥시부티닌염산염",
+   "note": ""
+  },
+  {
+   "id": "solifenacin",
+   "kind": "official",
+   "products": 117,
+   "label": true,
+   "dur": true,
+   "mfdsName": "솔리페나신숙신산염",
+   "note": ""
+  },
+  {
+   "id": "tolterodine",
+   "kind": "official",
+   "products": 6,
+   "label": true,
+   "dur": true,
+   "mfdsName": "톨터로딘-L-타르타르산염",
+   "note": ""
+  },
+  {
+   "id": "mirabegron",
+   "kind": "official",
+   "products": 26,
+   "label": true,
+   "dur": true,
+   "mfdsName": "미라베그론",
+   "note": ""
+  },
+  {
+   "id": "lactulose",
+   "kind": "official",
+   "products": 10,
+   "label": true,
+   "dur": false,
+   "mfdsName": "락툴로오스 농축액",
+   "note": "DUR 공개 파일에 해당 항목이 없습니다."
+  },
+  {
+   "id": "bisacodyl",
+   "kind": "official",
+   "products": 66,
+   "label": true,
+   "dur": true,
+   "mfdsName": "비사코딜",
+   "note": "단일 성분 전문의약품이 없어 단일 성분 일반의약품 중 가장 먼저 허가된 품목을 골랐습니다."
+  },
+  {
+   "id": "magnesium_hydroxide",
+   "kind": "official",
+   "products": 68,
+   "label": true,
+   "dur": true,
+   "mfdsName": "수산화마그네슘",
+   "note": "단일 성분 전문의약품이 없어 단일 성분 일반의약품 중 가장 먼저 허가된 품목을 골랐습니다."
+  },
+  {
+   "id": "nifedipine",
+   "kind": "official",
+   "products": 19,
+   "label": true,
+   "dur": true,
+   "mfdsName": "니페디핀",
+   "note": ""
+  },
+  {
+   "id": "aspirin",
+   "kind": "official",
+   "products": 92,
+   "label": true,
+   "dur": true,
+   "mfdsName": "아스피린",
+   "note": ""
+  },
+  {
+   "id": "acetaminophen",
+   "kind": "official",
+   "products": 500,
+   "label": true,
+   "dur": true,
+   "mfdsName": "아세트아미노펜",
+   "note": "전체 1061개 중 500개만 저장했습니다."
+  },
+  {
+   "id": "diphenhydramine",
+   "kind": "official",
+   "products": 164,
+   "label": true,
+   "dur": true,
+   "mfdsName": "디펜히드라민",
+   "note": ""
+  },
+  {
+   "id": "amisulpride",
+   "kind": "official",
+   "products": 10,
+   "label": true,
+   "dur": true,
+   "mfdsName": "아미설프리드",
+   "note": ""
+  },
+  {
+   "id": "sulpiride",
+   "kind": "official",
+   "products": 4,
+   "label": true,
+   "dur": true,
+   "mfdsName": "설피리드",
+   "note": ""
+  },
+  {
+   "id": "blonanserin",
+   "kind": "official",
+   "products": 8,
+   "label": true,
+   "dur": true,
+   "mfdsName": "블로난세린",
+   "note": ""
+  },
+  {
+   "id": "zotepine",
+   "kind": "official",
+   "products": 3,
+   "label": true,
+   "dur": true,
+   "mfdsName": "죠테핀",
+   "note": ""
+  },
+  {
+   "id": "etizolam",
+   "kind": "official",
+   "products": 3,
+   "label": true,
+   "dur": true,
+   "mfdsName": "에티졸람",
+   "note": ""
+  },
+  {
+   "id": "clotiazepam",
+   "kind": "official",
+   "products": 0,
+   "label": false,
+   "dur": false,
+   "mfdsName": null,
+   "note": "의약품안전나라에서 정상 품목을 찾지 못했습니다(검색: 클로티아제팜, clotiazepam). 의약품안전나라에서 정상 품목을 찾지 못했습니다. DUR 공개 파일에 해당 항목이 없습니다."
+  },
+  {
+   "id": "bromazepam",
+   "kind": "official",
+   "products": 2,
+   "label": true,
+   "dur": true,
+   "mfdsName": "브로마제팜",
+   "note": ""
+  },
+  {
+   "id": "brotizolam",
+   "kind": "official",
+   "products": 0,
+   "label": false,
+   "dur": false,
+   "mfdsName": null,
+   "note": "의약품안전나라에서 정상 품목을 찾지 못했습니다(검색: 브로티졸람, brotizolam). 의약품안전나라에서 정상 품목을 찾지 못했습니다. DUR 공개 파일에 해당 항목이 없습니다."
+  },
+  {
+   "id": "tofisopam",
+   "kind": "official",
+   "products": 4,
+   "label": true,
+   "dur": true,
+   "mfdsName": "토피소팜",
+   "note": ""
+  },
+  {
+   "id": "tianeptine",
+   "kind": "official",
+   "products": 15,
+   "label": true,
+   "dur": false,
+   "mfdsName": "티아넵틴나트륨",
+   "note": "DUR 공개 파일에 해당 항목이 없습니다."
+  },
+  {
+   "id": "agomelatine",
+   "kind": "official",
+   "products": 1,
+   "label": true,
+   "dur": true,
+   "mfdsName": "아고멜라틴",
+   "note": ""
+  },
+  {
+   "id": "milnacipran",
+   "kind": "official",
+   "products": 3,
+   "label": true,
+   "dur": true,
+   "mfdsName": "밀나시프란염산염",
+   "note": ""
+  },
+  {
+   "id": "levosulpiride",
+   "kind": "official",
+   "products": 94,
+   "label": true,
+   "dur": true,
+   "mfdsName": "레보설피리드",
+   "note": ""
+  },
+  {
+   "id": "domperidone",
+   "kind": "official",
+   "products": 45,
+   "label": true,
+   "dur": true,
+   "mfdsName": "돔페리돈말레산염",
+   "note": ""
+  },
+  {
+   "id": "mosapride",
+   "kind": "official",
+   "products": 175,
+   "label": true,
+   "dur": false,
+   "mfdsName": "모사프리드시트르산염수화물",
+   "note": "DUR 공개 파일에 해당 항목이 없습니다."
+  },
+  {
+   "id": "itopride",
+   "kind": "official",
+   "products": 38,
+   "label": true,
+   "dur": false,
+   "mfdsName": "이토프리드염산염",
+   "note": "DUR 공개 파일에 해당 항목이 없습니다."
+  },
+  {
+   "id": "trimebutine",
+   "kind": "official",
+   "products": 125,
+   "label": true,
+   "dur": false,
+   "mfdsName": "트리메부틴말레산염",
+   "note": "DUR 공개 파일에 해당 항목이 없습니다."
+  },
+  {
+   "id": "rebamipide",
+   "kind": "official",
+   "products": 158,
+   "label": true,
+   "dur": false,
+   "mfdsName": "레바미피드",
+   "note": "DUR 공개 파일에 해당 항목이 없습니다."
+  },
+  {
+   "id": "loxoprofen",
+   "kind": "official",
+   "products": 142,
+   "label": true,
+   "dur": true,
+   "mfdsName": "록소프로펜나트륨수화물",
+   "note": ""
+  },
+  {
+   "id": "aceclofenac",
+   "kind": "official",
+   "products": 155,
+   "label": true,
+   "dur": true,
+   "mfdsName": "아세클로페낙",
+   "note": ""
+  },
+  {
+   "id": "teneligliptin",
+   "kind": "official",
+   "products": 155,
+   "label": true,
+   "dur": true,
+   "mfdsName": "테네리글립틴염산염수화물",
+   "note": ""
+  },
+  {
+   "id": "chlorpheniramine",
+   "kind": "official",
+   "products": 500,
+   "label": true,
+   "dur": true,
+   "mfdsName": "클로르페니라민말레산염",
+   "note": "전체 522개 중 500개만 저장했습니다."
+  },
+  {
+   "id": "alfuzosin",
+   "kind": "rule",
+   "products": 16,
+   "label": false,
+   "dur": true,
+   "mfdsName": "알푸조신염산염",
+   "note": ""
+  },
+  {
+   "id": "amiodarone",
+   "kind": "rule",
+   "products": 3,
+   "label": false,
+   "dur": true,
+   "mfdsName": "아미오다론염산염",
+   "note": ""
+  },
+  {
+   "id": "atazanavir",
+   "kind": "rule",
+   "products": 0,
+   "label": false,
+   "dur": true,
+   "mfdsName": null,
+   "note": "의약품안전나라에서 정상 품목을 찾지 못했습니다(검색: 아타자나비르, atazanavir)."
+  },
+  {
+   "id": "azilsartan",
+   "kind": "rule",
+   "products": 13,
+   "label": false,
+   "dur": true,
+   "mfdsName": "아질사르탄메독소밀칼륨",
+   "note": ""
+  },
+  {
+   "id": "azithromycin",
+   "kind": "rule",
+   "products": 20,
+   "label": false,
+   "dur": true,
+   "mfdsName": "아지트로마이신수화물",
+   "note": ""
+  },
+  {
+   "id": "biperiden",
+   "kind": "rule",
+   "products": 1,
+   "label": false,
+   "dur": false,
+   "mfdsName": "비페리덴염산염",
+   "note": "DUR 공개 파일에 해당 항목이 없습니다."
+  },
+  {
+   "id": "buprenorphine",
+   "kind": "rule",
+   "products": 6,
+   "label": false,
+   "dur": true,
+   "mfdsName": "부프레노르핀",
+   "note": ""
+  },
+  {
+   "id": "captopril",
+   "kind": "rule",
+   "products": 12,
+   "label": false,
+   "dur": true,
+   "mfdsName": "캅토프릴",
+   "note": ""
+  },
+  {
+   "id": "chlorthalidone",
+   "kind": "rule",
+   "products": 64,
+   "label": false,
+   "dur": true,
+   "mfdsName": "클로르탈리돈",
+   "note": ""
+  },
+  {
+   "id": "ciprofloxacin",
+   "kind": "rule",
+   "products": 119,
+   "label": false,
+   "dur": true,
+   "mfdsName": "시프로플록사신염산염수화물",
+   "note": ""
+  },
+  {
+   "id": "clarithromycin",
+   "kind": "rule",
+   "products": 194,
+   "label": false,
+   "dur": true,
+   "mfdsName": "클래리트로마이신",
+   "note": ""
+  },
+  {
+   "id": "cobicistat",
+   "kind": "rule",
+   "products": 2,
+   "label": false,
+   "dur": true,
+   "mfdsName": "이산화규소흡착코비시스타트",
+   "note": ""
+  },
+  {
+   "id": "codeine",
+   "kind": "rule",
+   "products": 8,
+   "label": false,
+   "dur": true,
+   "mfdsName": "코데인인산염수화물",
+   "note": ""
+  },
+  {
+   "id": "cyproheptadine",
+   "kind": "rule",
+   "products": 7,
+   "label": false,
+   "dur": true,
+   "mfdsName": "시프로헵타딘오로트산염수화물",
+   "note": ""
+  },
+  {
+   "id": "dabigatran",
+   "kind": "rule",
+   "products": 6,
+   "label": false,
+   "dur": true,
+   "mfdsName": "다비가트란에텍실레이트",
+   "note": ""
+  },
+  {
+   "id": "darunavir",
+   "kind": "rule",
+   "products": 3,
+   "label": false,
+   "dur": true,
+   "mfdsName": "다루나비르에탄올레이트",
+   "note": ""
+  },
+  {
+   "id": "dexibuprofen",
+   "kind": "rule",
+   "products": 120,
+   "label": false,
+   "dur": true,
+   "mfdsName": "덱시부프로펜",
+   "note": ""
+  },
+  {
+   "id": "diclofenac",
+   "kind": "rule",
+   "products": 107,
+   "label": false,
+   "dur": true,
+   "mfdsName": "디클로페낙나트륨",
+   "note": ""
+  },
+  {
+   "id": "digoxin",
+   "kind": "rule",
+   "products": 4,
+   "label": false,
+   "dur": true,
+   "mfdsName": "디곡신",
+   "note": ""
+  },
+  {
+   "id": "doripenem",
+   "kind": "rule",
+   "products": 1,
+   "label": false,
+   "dur": true,
+   "mfdsName": "도리페넴",
+   "note": ""
+  },
+  {
+   "id": "doxylamine",
+   "kind": "rule",
+   "products": 3,
+   "label": false,
+   "dur": true,
+   "mfdsName": "독실아민숙신산염",
+   "note": ""
+  },
+  {
+   "id": "edoxaban",
+   "kind": "rule",
+   "products": 81,
+   "label": false,
+   "dur": true,
+   "mfdsName": "에독사반토실산염수화물",
+   "note": ""
+  },
+  {
+   "id": "ertapenem",
+   "kind": "rule",
+   "products": 1,
+   "label": false,
+   "dur": true,
+   "mfdsName": "에르타페넴나트륨",
+   "note": ""
+  },
+  {
+   "id": "erythromycin",
+   "kind": "rule",
+   "products": 6,
+   "label": false,
+   "dur": false,
+   "mfdsName": "에리트로마이신",
+   "note": "DUR 공개 파일에 해당 항목이 없습니다."
+  },
+  {
+   "id": "fentanyl",
+   "kind": "rule",
+   "products": 57,
+   "label": false,
+   "dur": true,
+   "mfdsName": "펜타닐시트르산염",
+   "note": ""
+  },
+  {
+   "id": "fesoterodine",
+   "kind": "rule",
+   "products": 2,
+   "label": false,
+   "dur": true,
+   "mfdsName": "페소테로딘푸마르산염",
+   "note": ""
+  },
+  {
+   "id": "fluconazole",
+   "kind": "rule",
+   "products": 166,
+   "label": false,
+   "dur": true,
+   "mfdsName": "플루코나졸",
+   "note": ""
+  },
+  {
+   "id": "flunitrazepam",
+   "kind": "rule",
+   "products": 2,
+   "label": false,
+   "dur": true,
+   "mfdsName": "플루니트라제팜",
+   "note": ""
+  },
+  {
+   "id": "glibenclamide",
+   "kind": "rule",
+   "products": 21,
+   "label": false,
+   "dur": true,
+   "mfdsName": "글리벤클라미드",
+   "note": ""
+  },
+  {
+   "id": "gliclazide",
+   "kind": "rule",
+   "products": 9,
+   "label": false,
+   "dur": true,
+   "mfdsName": "글리클라지드",
+   "note": ""
+  },
+  {
+   "id": "hydrocodone",
+   "kind": "rule",
+   "products": 2,
+   "label": false,
+   "dur": true,
+   "mfdsName": "히드로코돈타르타르산염",
+   "note": ""
+  },
+  {
+   "id": "imipenem",
+   "kind": "rule",
+   "products": 10,
+   "label": false,
+   "dur": true,
+   "mfdsName": "이미페넴수화물",
+   "note": ""
+  },
+  {
+   "id": "indapamide",
+   "kind": "rule",
+   "products": 16,
+   "label": false,
+   "dur": true,
+   "mfdsName": "인다파미드",
+   "note": ""
+  },
+  {
+   "id": "isosorbide",
+   "kind": "rule",
+   "products": 20,
+   "label": false,
+   "dur": true,
+   "mfdsName": "묽은이소소르비드이질산염",
+   "note": ""
+  },
+  {
+   "id": "itraconazole",
+   "kind": "rule",
+   "products": 84,
+   "label": false,
+   "dur": true,
+   "mfdsName": "이트라코나졸고체분산체",
+   "note": ""
+  },
+  {
+   "id": "ketoconazole",
+   "kind": "rule",
+   "products": 19,
+   "label": false,
+   "dur": true,
+   "mfdsName": "케토코나졸",
+   "note": ""
+  },
+  {
+   "id": "ketorolac",
+   "kind": "rule",
+   "products": 21,
+   "label": false,
+   "dur": true,
+   "mfdsName": "케토롤락트로메타민염",
+   "note": ""
+  },
+  {
+   "id": "levofloxacin",
+   "kind": "rule",
+   "products": 212,
+   "label": false,
+   "dur": true,
+   "mfdsName": "레보플록사신수화물",
+   "note": ""
+  },
+  {
+   "id": "linezolid",
+   "kind": "rule",
+   "products": 6,
+   "label": false,
+   "dur": true,
+   "mfdsName": "리네졸리드",
+   "note": ""
+  },
+  {
+   "id": "meropenem",
+   "kind": "rule",
+   "products": 58,
+   "label": false,
+   "dur": true,
+   "mfdsName": "메로페넴수화물",
+   "note": ""
+  },
+  {
+   "id": "methadone",
+   "kind": "rule",
+   "products": 0,
+   "label": false,
+   "dur": false,
+   "mfdsName": null,
+   "note": "의약품안전나라에서 정상 품목을 찾지 못했습니다(검색: 메타돈, methadone). DUR 공개 파일에 해당 항목이 없습니다."
+  },
+  {
+   "id": "methotrexate",
+   "kind": "rule",
+   "products": 21,
+   "label": false,
+   "dur": true,
+   "mfdsName": "메토트렉세이트",
+   "note": ""
+  },
+  {
+   "id": "metronidazole",
+   "kind": "rule",
+   "products": 20,
+   "label": false,
+   "dur": true,
+   "mfdsName": "메트로니다졸",
+   "note": ""
+  },
+  {
+   "id": "miconazole",
+   "kind": "rule",
+   "products": 2,
+   "label": false,
+   "dur": false,
+   "mfdsName": "미코나졸질산염",
+   "note": "DUR 공개 파일에 해당 항목이 없습니다."
+  },
+  {
+   "id": "moclobemide",
+   "kind": "rule",
+   "products": 0,
+   "label": false,
+   "dur": false,
+   "mfdsName": null,
+   "note": "의약품안전나라에서 정상 품목을 찾지 못했습니다(검색: 모클로베미드, moclobemide). DUR 공개 파일에 해당 항목이 없습니다."
+  },
+  {
+   "id": "morphine",
+   "kind": "rule",
+   "products": 21,
+   "label": false,
+   "dur": true,
+   "mfdsName": "모르핀황산염수화물",
+   "note": ""
+  },
+  {
+   "id": "moxifloxacin",
+   "kind": "rule",
+   "products": 39,
+   "label": false,
+   "dur": true,
+   "mfdsName": "목시플록사신염산염",
+   "note": ""
+  },
+  {
+   "id": "naftopidil",
+   "kind": "rule",
+   "products": 18,
+   "label": false,
+   "dur": true,
+   "mfdsName": "나프토피딜",
+   "note": ""
+  },
+  {
+   "id": "nitroglycerin",
+   "kind": "rule",
+   "products": 8,
+   "label": false,
+   "dur": true,
+   "mfdsName": "희석니트로글리세린",
+   "note": ""
+  },
+  {
+   "id": "ondansetron",
+   "kind": "rule",
+   "products": 17,
+   "label": false,
+   "dur": true,
+   "mfdsName": "온단세트론염산염수화물",
+   "note": ""
+  },
+  {
+   "id": "oxycodone",
+   "kind": "rule",
+   "products": 32,
+   "label": false,
+   "dur": true,
+   "mfdsName": "옥시코돈염산염",
+   "note": ""
+  },
+  {
+   "id": "perindopril",
+   "kind": "rule",
+   "products": 6,
+   "label": false,
+   "dur": true,
+   "mfdsName": "페린도프릴아르기닌",
+   "note": ""
+  },
+  {
+   "id": "phenytoin",
+   "kind": "rule",
+   "products": 7,
+   "label": false,
+   "dur": true,
+   "mfdsName": "페니토인나트륨",
+   "note": ""
+  },
+  {
+   "id": "pimozide",
+   "kind": "rule",
+   "products": 2,
+   "label": false,
+   "dur": true,
+   "mfdsName": "피모짓",
+   "note": ""
+  },
+  {
+   "id": "posaconazole",
+   "kind": "rule",
+   "products": 2,
+   "label": false,
+   "dur": true,
+   "mfdsName": "포사코나졸(미분화)",
+   "note": ""
+  },
+  {
+   "id": "procyclidine",
+   "kind": "rule",
+   "products": 2,
+   "label": false,
+   "dur": true,
+   "mfdsName": "프로시클리딘염산염",
+   "note": ""
+  },
+  {
+   "id": "propiverine",
+   "kind": "rule",
+   "products": 30,
+   "label": false,
+   "dur": true,
+   "mfdsName": "프로피베린염산염",
+   "note": ""
+  },
+  {
+   "id": "rasagiline",
+   "kind": "rule",
+   "products": 38,
+   "label": false,
+   "dur": true,
+   "mfdsName": "라사길린메실산염",
+   "note": ""
+  },
+  {
+   "id": "ritonavir",
+   "kind": "rule",
+   "products": 2,
+   "label": false,
+   "dur": true,
+   "mfdsName": "리토나비르",
+   "note": ""
+  },
+  {
+   "id": "scopolamine",
+   "kind": "rule",
+   "products": 34,
+   "label": false,
+   "dur": true,
+   "mfdsName": "스코폴라민브롬화수소산염수화물",
+   "note": ""
+  },
+  {
+   "id": "selegiline",
+   "kind": "rule",
+   "products": 1,
+   "label": false,
+   "dur": true,
+   "mfdsName": "셀레길린염산염",
+   "note": ""
+  },
+  {
+   "id": "sildenafil",
+   "kind": "rule",
+   "products": 99,
+   "label": false,
+   "dur": true,
+   "mfdsName": "실데나필시트르산염",
+   "note": ""
+  },
+  {
+   "id": "silodosin",
+   "kind": "rule",
+   "products": 12,
+   "label": false,
+   "dur": true,
+   "mfdsName": "실로도신",
+   "note": ""
+  },
+  {
+   "id": "sulfamethoxazole",
+   "kind": "rule",
+   "products": 17,
+   "label": false,
+   "dur": true,
+   "mfdsName": "설파메톡사졸",
+   "note": ""
+  },
+  {
+   "id": "tadalafil",
+   "kind": "rule",
+   "products": 163,
+   "label": false,
+   "dur": true,
+   "mfdsName": "타다라필",
+   "note": ""
+  },
+  {
+   "id": "tapentadol",
+   "kind": "rule",
+   "products": 4,
+   "label": false,
+   "dur": true,
+   "mfdsName": "타펜타돌염산염",
+   "note": ""
+  },
+  {
+   "id": "terazosin",
+   "kind": "rule",
+   "products": 49,
+   "label": false,
+   "dur": true,
+   "mfdsName": "테라조신염산염수화물",
+   "note": ""
+  },
+  {
+   "id": "torsemide",
+   "kind": "rule",
+   "products": 7,
+   "label": false,
+   "dur": false,
+   "mfdsName": "토르세미드",
+   "note": "DUR 공개 파일에 해당 항목이 없습니다."
+  },
+  {
+   "id": "trimethoprim",
+   "kind": "rule",
+   "products": 1,
+   "label": false,
+   "dur": true,
+   "mfdsName": "트리메토프림",
+   "note": ""
+  },
+  {
+   "id": "trospium",
+   "kind": "rule",
+   "products": 1,
+   "label": false,
+   "dur": true,
+   "mfdsName": "트로스퓸염화물",
+   "note": ""
+  },
+  {
+   "id": "verapamil",
+   "kind": "rule",
+   "products": 5,
+   "label": false,
+   "dur": true,
+   "mfdsName": "베라파밀염산염",
+   "note": ""
+  },
+  {
+   "id": "vildagliptin",
+   "kind": "rule",
+   "products": 43,
+   "label": false,
+   "dur": true,
+   "mfdsName": "빌다글립틴",
+   "note": ""
+  },
+  {
+   "id": "voriconazole",
+   "kind": "rule",
+   "products": 2,
+   "label": false,
+   "dur": true,
+   "mfdsName": "보리코나졸",
+   "note": ""
+  },
+  {
+   "id": "zaltoprofen",
+   "kind": "rule",
+   "products": 16,
+   "label": false,
+   "dur": true,
+   "mfdsName": "잘토프로펜",
+   "note": ""
+  },
+  {
+   "id": "gemigliptin",
+   "kind": "new",
+   "products": 10,
+   "label": true,
+   "dur": true,
+   "mfdsName": "제미글립틴타르타르산염1.5수화물",
+   "note": ""
+  },
+  {
+   "id": "fimasartan",
+   "kind": "new",
+   "products": 124,
+   "label": true,
+   "dur": true,
+   "mfdsName": "피마사르탄칼륨삼수화물",
+   "note": ""
+  },
+  {
+   "id": "evogliptin",
+   "kind": "new",
+   "products": 10,
+   "label": true,
+   "dur": true,
+   "mfdsName": "에보글립틴타르타르산염",
+   "note": ""
+  },
+  {
+   "id": "lobeglitazone",
+   "kind": "new",
+   "products": 16,
+   "label": true,
+   "dur": true,
+   "mfdsName": "로베글리타존황산염",
+   "note": ""
+  },
+  {
+   "id": "pelubiprofen",
+   "kind": "new",
+   "products": 16,
+   "label": true,
+   "dur": true,
+   "mfdsName": "펠루비프로펜",
+   "note": ""
+  },
+  {
+   "id": "tegoprazan",
+   "kind": "new",
+   "products": 66,
+   "label": true,
+   "dur": true,
+   "mfdsName": "테고프라잔",
+   "note": ""
+  },
+  {
+   "id": "fexuprazan",
+   "kind": "new",
+   "products": 12,
+   "label": true,
+   "dur": true,
+   "mfdsName": "펙수프라잔염산염",
+   "note": ""
+  },
+  {
+   "id": "ilaprazole",
+   "kind": "new",
+   "products": 5,
+   "label": true,
+   "dur": true,
+   "mfdsName": "일라프라졸",
+   "note": ""
+  },
+  {
+   "id": "melatonin",
+   "kind": "new",
+   "products": 29,
+   "label": true,
+   "dur": false,
+   "mfdsName": "멜라토닌",
+   "note": "DUR 공개 파일에 해당 항목이 없습니다."
+  },
+  {
+   "id": "levomepromazine",
+   "kind": "new",
+   "products": 3,
+   "label": true,
+   "dur": true,
+   "mfdsName": "레보메프로마진말레산염",
+   "note": ""
+  },
+  {
+   "id": "flupentixol",
+   "kind": "new",
+   "products": 0,
+   "label": false,
+   "dur": false,
+   "mfdsName": null,
+   "note": "의약품안전나라에서 정상 품목을 찾지 못했습니다(검색: 플루펜틱솔, flupentixol). 의약품안전나라에서 정상 품목을 찾지 못했습니다. DUR 공개 파일에 해당 항목이 없습니다."
+  },
+  {
+   "id": "melitracen",
+   "kind": "new",
+   "products": 0,
+   "label": false,
+   "dur": false,
+   "mfdsName": null,
+   "note": "의약품안전나라에서 정상 품목을 찾지 못했습니다(검색: 멜리트라센, melitracen). 의약품안전나라에서 정상 품목을 찾지 못했습니다. DUR 공개 파일에 해당 항목이 없습니다."
+  },
+  {
+   "id": "chlordiazepoxide",
+   "kind": "new",
+   "products": 3,
+   "label": true,
+   "dur": true,
+   "mfdsName": "클로르디아제폭시드염산염",
+   "note": ""
+  },
+  {
+   "id": "eperisone",
+   "kind": "new",
+   "products": 151,
+   "label": true,
+   "dur": false,
+   "mfdsName": "에페리손염산염",
+   "note": "DUR 공개 파일에 해당 항목이 없습니다."
+  },
+  {
+   "id": "acetylcysteine",
+   "kind": "new",
+   "products": 110,
+   "label": true,
+   "dur": true,
+   "mfdsName": "아세틸시스테인",
+   "note": ""
+  },
+  {
+   "id": "levocetirizine",
+   "kind": "new",
+   "products": 129,
+   "label": true,
+   "dur": true,
+   "mfdsName": "레보세티리진염산염",
+   "note": ""
+  },
+  {
+   "id": "ezetimibe",
+   "kind": "new",
+   "products": 500,
+   "label": true,
+   "dur": true,
+   "mfdsName": "에제티미브",
+   "note": "전체 658개 중 500개만 저장했습니다."
+  },
+  {
+   "id": "rabeprazole",
+   "kind": "new",
+   "products": 262,
+   "label": true,
+   "dur": true,
+   "mfdsName": "라베프라졸나트륨",
+   "note": ""
+  },
+  {
+   "id": "magnesium_oxide",
+   "kind": "new",
+   "products": 383,
+   "label": true,
+   "dur": true,
+   "mfdsName": "산화마그네슘",
+   "note": "단일 성분 전문의약품이 없어 단일 성분 일반의약품 중 가장 먼저 허가된 품목을 골랐습니다."
+  },
+  {
+   "id": "sennoside",
+   "kind": "new",
+   "products": 3,
+   "label": true,
+   "dur": true,
+   "mfdsName": "센노시드",
+   "note": "단일 성분 제품이 없어 이 성분이 든 복합제 중 가장 먼저 허가된 품목을 골랐습니다."
+  },
+  {
+   "id": "docusate",
+   "kind": "new",
+   "products": 54,
+   "label": true,
+   "dur": true,
+   "mfdsName": "도큐세이트나트륨",
+   "note": "단일 성분 제품이 없어 이 성분이 든 복합제 중 가장 먼저 허가된 품목을 골랐습니다."
+  },
+  {
+   "id": "cholecalciferol",
+   "kind": "new",
+   "products": 500,
+   "label": true,
+   "dur": true,
+   "mfdsName": "콜레칼시페롤농축분말",
+   "note": "전체 588개 중 500개만 저장했습니다."
+  }
+ ],
+ "failed": [
+  {
+   "id": "cariprazine",
+   "reason": "의약품안전나라에 이 성분의 정상 품목이 없습니다."
+  },
+  {
+   "id": "citalopram",
+   "reason": "의약품안전나라에 이 성분의 정상 품목이 없습니다."
+  },
+  {
+   "id": "fluvoxamine",
+   "reason": "의약품안전나라에 이 성분의 정상 품목이 없습니다."
+  },
+  {
+   "id": "clotiazepam",
+   "reason": "의약품안전나라에 이 성분의 정상 품목이 없습니다."
+  },
+  {
+   "id": "brotizolam",
+   "reason": "의약품안전나라에 이 성분의 정상 품목이 없습니다."
+  },
+  {
+   "id": "atazanavir",
+   "reason": "의약품안전나라에 이 성분의 정상 품목이 없습니다."
+  },
+  {
+   "id": "methadone",
+   "reason": "의약품안전나라에 이 성분의 정상 품목이 없습니다."
+  },
+  {
+   "id": "moclobemide",
+   "reason": "의약품안전나라에 이 성분의 정상 품목이 없습니다."
+  },
+  {
+   "id": "flupentixol",
+   "reason": "의약품안전나라에 이 성분의 정상 품목이 없습니다."
+  },
+  {
+   "id": "melitracen",
+   "reason": "의약품안전나라에 이 성분의 정상 품목이 없습니다."
+  }
+ ]
+}

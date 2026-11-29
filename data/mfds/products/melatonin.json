@@ -1,0 +1,450 @@
+{
+ "id": "melatonin",
+ "query": [
+  "멜라토닌"
+ ],
+ "fetched": "2026-11-29",
+ "total": 29,
+ "kept": 29,
+ "mfdsName": [
+  "멜라토닌",
+  "멜라토닌(미분화)"
+ ],
+ "items": [
+  {
+   "itemSeq": "202001452",
+   "name": "멜라토서방정2밀리그램(멜라토닌)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001452"
+  },
+  {
+   "itemSeq": "202001453",
+   "name": "슬라밸서방정2밀리그램(멜라토닌)",
+   "company": "(주)씨엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001453"
+  },
+  {
+   "itemSeq": "202006549",
+   "name": "라톤서방정2밀리그램(멜라토닌)",
+   "company": "에스케이케미칼(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "2.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-09-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202006549"
+  },
+  {
+   "itemSeq": "202006547",
+   "name": "멜라딘서방정2밀리그램(멜라토닌)",
+   "company": "(주)비보존제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "2.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-09-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202006547"
+  },
+  {
+   "itemSeq": "202006553",
+   "name": "멜라엠서방정2밀리그램(멜라토닌)",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "2.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-09-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202006553"
+  },
+  {
+   "itemSeq": "202006548",
+   "name": "멜핏서방정2밀리그램(멜라토닌)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-09-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202006548"
+  },
+  {
+   "itemSeq": "202006550",
+   "name": "서카레딥서방정2밀리그램(멜라토닌)",
+   "company": "부광약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "2.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-09-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202006550"
+  },
+  {
+   "itemSeq": "202006552",
+   "name": "서카토닌서방정2밀리그램(멜라토닌)",
+   "company": "일동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "2.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-09-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202006552"
+  },
+  {
+   "itemSeq": "202006551",
+   "name": "영진멜라토닌서방정2밀리그램",
+   "company": "영진약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "2.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-09-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202006551"
+  },
+  {
+   "itemSeq": "202006577",
+   "name": "메카딘서방정2밀리그램(멜라토닌)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "2.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-09-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202006577"
+  },
+  {
+   "itemSeq": "202006554",
+   "name": "멜라서방정2밀리그램(멜라토닌)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "2.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-09-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202006554"
+  },
+  {
+   "itemSeq": "202006556",
+   "name": "멜라킹서방정2밀리그램(멜라토닌)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-09-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202006556"
+  },
+  {
+   "itemSeq": "202006555",
+   "name": "멜토원서방정2밀리그램(멜라토닌)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "2.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-09-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202006555"
+  },
+  {
+   "itemSeq": "202006576",
+   "name": "서카톤피알서방정2밀리그램(멜라토닌)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-09-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202006576"
+  },
+  {
+   "itemSeq": "202106894",
+   "name": "멜라원서방정2밀리그램(멜라토닌)",
+   "company": "한올바이오파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "2.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-10-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202106894"
+  },
+  {
+   "itemSeq": "202106884",
+   "name": "멜라웰서방정2밀리그램(멜라토닌)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "2.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-10-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202106884"
+  },
+  {
+   "itemSeq": "202302934",
+   "name": "멜라카서방정2밀리그램(멜라토닌)",
+   "company": "(주)메디카코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "2.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-10-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302934"
+  },
+  {
+   "itemSeq": "202303144",
+   "name": "슬리나이토미니서방정1밀리그램(멜라토닌)",
+   "company": "건일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "멜라토닌(미분화)",
+     "amount": "1.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-11-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202303144"
+  },
+  {
+   "itemSeq": "202303210",
+   "name": "슬리나이토미니서방정5밀리그램(멜라토닌)",
+   "company": "건일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "멜라토닌(미분화)",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-11-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202303210"
+  },
+  {
+   "itemSeq": "202401343",
+   "name": "파마멜라토닌서방정2밀리그램",
+   "company": "(주)한국파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "2.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-05-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401343"
+  },
+  {
+   "itemSeq": "202500106",
+   "name": "멜토닌서방정2밀리그램(멜라토닌)",
+   "company": "(주)이든파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "2.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-01-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202500106"
+  },
+  {
+   "itemSeq": "202500936",
+   "name": "제일멜라토닌서방정2밀리그램(멜라토닌)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "2.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-04-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202500936"
+  },
+  {
+   "itemSeq": "202500950",
+   "name": "드림멜서방정2밀리그램(멜라토닌)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "2.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-04-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202500950"
+  },
+  {
+   "itemSeq": "202500951",
+   "name": "엘라토닌서방정2밀리그램(멜라토닌)",
+   "company": "에이치엘비제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "2.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-04-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202500951"
+  },
+  {
+   "itemSeq": "202602050",
+   "name": "서카딘서방정2mg(멜라토닌)",
+   "company": "건일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "2.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-07-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602050"
+  },
+  {
+   "itemSeq": "202107984",
+   "name": "신신멜라토닌패취(수출용)",
+   "company": "신신제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-12-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202107984"
+  },
+  {
+   "itemSeq": "202201219",
+   "name": "씨엘팜멜라토닌구강붕해필름(수출용)",
+   "company": "(주)씨엘팜",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "5.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-03-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202201219"
+  },
+  {
+   "itemSeq": "202300365",
+   "name": "슬리프웰구강붕해필름3밀리그램(멜라토닌)(수출용)",
+   "company": "(주)씨엘팜",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "3.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300365"
+  },
+  {
+   "itemSeq": "202401139",
+   "name": "바이헬스멜라토닌구강붕해필름3.3밀리그램(수출용)",
+   "company": "(주)씨엘팜",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "멜라토닌",
+     "amount": "3.3",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-05-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401139"
+  }
+ ]
+}

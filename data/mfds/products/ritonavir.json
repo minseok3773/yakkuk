@@ -1,0 +1,49 @@
+{
+ "id": "ritonavir",
+ "query": [
+  "리토나비르"
+ ],
+ "fetched": "2026-11-29",
+ "total": 2,
+ "kept": 2,
+ "mfdsName": [
+  "리토나비르"
+ ],
+ "items": [
+  {
+   "itemSeq": "201106064",
+   "name": "노비르정(리토나비르)",
+   "company": "한국애브비(주)",
+   "type": "전문의약품(희귀)",
+   "ingredients": [
+    {
+     "name": "리토나비르",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-09-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201106064"
+  },
+  {
+   "itemSeq": "202302166",
+   "name": "팍스로비드정(니르마트렐비르, 리토나비르)",
+   "company": "한국화이자제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "니르마트렐비르",
+     "amount": "150.000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리토나비르",
+     "amount": "100.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-07-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302166"
+  }
+ ]
+}

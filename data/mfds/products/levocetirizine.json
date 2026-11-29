@@ -1,0 +1,2089 @@
+{
+ "id": "levocetirizine",
+ "query": [
+  "레보세티리진"
+ ],
+ "fetched": "2026-11-29",
+ "total": 129,
+ "kept": 129,
+ "mfdsName": [
+  "레보세티리진염산염"
+ ],
+ "items": [
+  {
+   "itemSeq": "200604084",
+   "name": "씨잘정5밀리그램(레보세티리진염산염)",
+   "company": "한국유씨비제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-04-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200604084"
+  },
+  {
+   "itemSeq": "200607549",
+   "name": "씨잘액(레보세티리진염산염)",
+   "company": "한국유씨비제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-10-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200607549"
+  },
+  {
+   "itemSeq": "200713032",
+   "name": "자알린정5밀리그램(레보세티리진염산염)",
+   "company": "에이치케이이노엔(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-12-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200713032"
+  },
+  {
+   "itemSeq": "200713679",
+   "name": "레보세잘정5밀리그램(레보세티리진염산염)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-12-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200713679"
+  },
+  {
+   "itemSeq": "200713591",
+   "name": "렙티진정(레보세티리진 염산염)",
+   "company": "한화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-12-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200713591"
+  },
+  {
+   "itemSeq": "200800569",
+   "name": "스타리진정(레보세티리진염산염)",
+   "company": "경동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-01-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200800569"
+  },
+  {
+   "itemSeq": "200803201",
+   "name": "알러잘정(레보세티리진염산염)",
+   "company": "(주)서울제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-03-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200803201"
+  },
+  {
+   "itemSeq": "200803641",
+   "name": "레티잘정(레보세티리진염산염)",
+   "company": "알보젠코리아(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-04-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200803641"
+  },
+  {
+   "itemSeq": "200803721",
+   "name": "레보큐정(레보세티리진염산염)",
+   "company": "광동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-04-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200803721"
+  },
+  {
+   "itemSeq": "200803803",
+   "name": "알세틴정(레보세티리진염산염)",
+   "company": "(주)셀트리온제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-04-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200803803"
+  },
+  {
+   "itemSeq": "200803737",
+   "name": "잘티진정(레보세티리진염산염)",
+   "company": "(주)메디카코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-04-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200803737"
+  },
+  {
+   "itemSeq": "200804288",
+   "name": "레티리진정(레보세티리진염산염)",
+   "company": "동화약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-04-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200804288"
+  },
+  {
+   "itemSeq": "200804360",
+   "name": "세틴잘정5밀리그램(레보세티리진염산염)",
+   "company": "(주)팜젠사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-04-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200804360"
+  },
+  {
+   "itemSeq": "200804797",
+   "name": "쎄티린정(레보세티리진염산염)",
+   "company": "삼천당제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-04-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200804797"
+  },
+  {
+   "itemSeq": "200804779",
+   "name": "씨진정5mg(레보세티리진염산염)(수출용)",
+   "company": "대원제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-04-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200804779"
+  },
+  {
+   "itemSeq": "200804798",
+   "name": "알러반정(레보세티리진염산염)",
+   "company": "제이더블유신약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-04-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200804798"
+  },
+  {
+   "itemSeq": "200805063",
+   "name": "세노바엘정(레보세티리진염산염)",
+   "company": "일동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-05-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200805063"
+  },
+  {
+   "itemSeq": "200805037",
+   "name": "쎄렌잘정(레보세티리진염산염)",
+   "company": "삼일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-05-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200805037"
+  },
+  {
+   "itemSeq": "200805089",
+   "name": "맥씨정(레보세티리진염산염)",
+   "company": "맥널티제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-05-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200805089"
+  },
+  {
+   "itemSeq": "200805122",
+   "name": "레티린정(레보세티리진염산염)",
+   "company": "에이치엘비제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-05-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200805122"
+  },
+  {
+   "itemSeq": "200805142",
+   "name": "엘트리진정(레보세티리진염산염)",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-05-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200805142"
+  },
+  {
+   "itemSeq": "200805175",
+   "name": "레티진정(레보세티리진염산염)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-05-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200805175"
+  },
+  {
+   "itemSeq": "200805265",
+   "name": "네오세틴정(레보세티리진염산염)",
+   "company": "삼아제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-05-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200805265"
+  },
+  {
+   "itemSeq": "200805290",
+   "name": "레티신정(레보세티리진염산염)",
+   "company": "동성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-05-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200805290"
+  },
+  {
+   "itemSeq": "200805263",
+   "name": "베아티린정(레보세티리진염산염)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-05-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200805263"
+  },
+  {
+   "itemSeq": "200805288",
+   "name": "알러탑정(레보세티리진염산염)",
+   "company": "고려제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-05-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200805288"
+  },
+  {
+   "itemSeq": "200805408",
+   "name": "코알비정(레보세티리진염산염)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-05-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200805408"
+  },
+  {
+   "itemSeq": "200805421",
+   "name": "레보코트정5밀리그램(레보세티리진염산염)",
+   "company": "코오롱제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-05-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200805421"
+  },
+  {
+   "itemSeq": "200805680",
+   "name": "레세티잘정(레보세티리진염산염)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-05-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200805680"
+  },
+  {
+   "itemSeq": "200805676",
+   "name": "알레린정(레보세티리진염산염)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-05-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200805676"
+  },
+  {
+   "itemSeq": "200805653",
+   "name": "케트라진정(레보세티리진염산염)",
+   "company": "케이엠에스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-05-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200805653"
+  },
+  {
+   "itemSeq": "200806072",
+   "name": "알씨텍정5mg(레보세티리진염산염)",
+   "company": "오스틴제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-06-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200806072"
+  },
+  {
+   "itemSeq": "200806638",
+   "name": "알레린액(레보세티리진염산염)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "0.05",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2008-06-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200806638"
+  },
+  {
+   "itemSeq": "200806691",
+   "name": "쎄렌잘액(레보세티리진염산염)",
+   "company": "삼일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보세티리진염산염",
+     "amount": "0.05",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2008-06-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200806691"
+  },
+  {
+   "itemSeq": "200806671",
+   "name": "카이잘액(레보세티리진염산염)",
+   "company": "대우제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "0.05",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2008-06-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200806671"
+  },
+  {
+   "itemSeq": "200806733",
+   "name": "레티신액(레보세티리진염산염)",
+   "company": "동성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "0.05",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2008-06-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200806733"
+  },
+  {
+   "itemSeq": "200806730",
+   "name": "세노바엘액(레보세티리진염산염)",
+   "company": "일동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "0.05",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2008-06-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200806730"
+  },
+  {
+   "itemSeq": "200806738",
+   "name": "엘티리진액(레보세티리진염산염)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-06-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200806738"
+  },
+  {
+   "itemSeq": "200806782",
+   "name": "렙티진액(레보세티리진염산염)",
+   "company": "한화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "0.05",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2008-06-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200806782"
+  },
+  {
+   "itemSeq": "200806751",
+   "name": "씨펜액(레보세티리진염산염)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "0.05",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2008-06-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200806751"
+  },
+  {
+   "itemSeq": "200806795",
+   "name": "케트라진액(레보세티리진염산염)",
+   "company": "케이엠에스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "0.05",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2008-06-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200806795"
+  },
+  {
+   "itemSeq": "200806851",
+   "name": "알러잘액(레보세티리진염산염)",
+   "company": "(주)서울제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "0.05",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2008-06-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200806851"
+  },
+  {
+   "itemSeq": "200806913",
+   "name": "네오세틴액(레보세티리진염산염)",
+   "company": "삼아제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-06-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200806913"
+  },
+  {
+   "itemSeq": "200806919",
+   "name": "레보세티린액(레보세티리진염산염)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-06-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200806919"
+  },
+  {
+   "itemSeq": "200806897",
+   "name": "세티날액(레보세티리진염산염)",
+   "company": "영풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "0.05",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2008-06-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200806897"
+  },
+  {
+   "itemSeq": "200806893",
+   "name": "알러반액(레보세티리진염산염)",
+   "company": "제이더블유신약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "0.05",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2008-06-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200806893"
+  },
+  {
+   "itemSeq": "200806892",
+   "name": "엘레틴액(레보세티리진염산염)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "0.05",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2008-06-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200806892"
+  },
+  {
+   "itemSeq": "200807051",
+   "name": "네오리진정(레보세티리진염산염)(수출용)",
+   "company": "(주)하원제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-06-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200807051"
+  },
+  {
+   "itemSeq": "200807052",
+   "name": "레보세린액(레보세티리진염산염)",
+   "company": "영진약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-06-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200807052"
+  },
+  {
+   "itemSeq": "200807018",
+   "name": "레세티잘액(레보세티리진염산염)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "50.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-06-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200807018"
+  },
+  {
+   "itemSeq": "200807005",
+   "name": "세틴잘액(레보세티리진염산염)",
+   "company": "(주)팜젠사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "0.05",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2008-06-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200807005"
+  },
+  {
+   "itemSeq": "200807233",
+   "name": "레보코트액(레보세티리진염산염)",
+   "company": "코오롱제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-06-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200807233"
+  },
+  {
+   "itemSeq": "200807943",
+   "name": "알레세틴정5밀리그램(레보세티리진염산염)",
+   "company": "태극제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-07-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200807943"
+  },
+  {
+   "itemSeq": "200807962",
+   "name": "카이잘정(레보세티리진염산염)",
+   "company": "대우제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-07-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200807962"
+  },
+  {
+   "itemSeq": "200807949",
+   "name": "코세틴정(레보세티리진염산염)",
+   "company": "삼익제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-07-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200807949"
+  },
+  {
+   "itemSeq": "200807986",
+   "name": "레보네스정(레보세티리진염산염)",
+   "company": "(주)제뉴파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-07-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200807986"
+  },
+  {
+   "itemSeq": "200807989",
+   "name": "레티라진정(레보세티리진염산염)",
+   "company": "위더스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-07-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200807989"
+  },
+  {
+   "itemSeq": "200807963",
+   "name": "세티잘정(레보세티리진염산염)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-07-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200807963"
+  },
+  {
+   "itemSeq": "200808150",
+   "name": "엘티리진정5밀리그램(레보세티리진염산염)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-07-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200808150"
+  },
+  {
+   "itemSeq": "200808828",
+   "name": "씨펜정(레보세티리진염산염)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-08-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200808828"
+  },
+  {
+   "itemSeq": "200808915",
+   "name": "쎄잘정5밀리그램(레보세티리진염산염)(수출용)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-08-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200808915"
+  },
+  {
+   "itemSeq": "200809465",
+   "name": "레보틸정(레보세티리진염산염)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-09-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200809465"
+  },
+  {
+   "itemSeq": "200809649",
+   "name": "레보세티정(레보세티리진염산염)",
+   "company": "영풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-09-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200809649"
+  },
+  {
+   "itemSeq": "200906585",
+   "name": "레보세린정(레보세티리진염산염)",
+   "company": "영진약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-08-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200906585"
+  },
+  {
+   "itemSeq": "201300152",
+   "name": "레보세탄정(레보세티리진염산염)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-01-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201300152"
+  },
+  {
+   "itemSeq": "201303236",
+   "name": "알레세트정(레보세티리진염산염)(수출용)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-02-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201303236"
+  },
+  {
+   "itemSeq": "201306549",
+   "name": "레티정(레보세티리진염산염)",
+   "company": "(주)일화",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-04-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201306549"
+  },
+  {
+   "itemSeq": "201308400",
+   "name": "레보세트린정(레보세티리진염산염)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-07-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201308400"
+  },
+  {
+   "itemSeq": "201309743",
+   "name": "케트라정(레보세티리진염산염)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-10-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309743"
+  },
+  {
+   "itemSeq": "201401456",
+   "name": "알레넥스정(레보세티리진염산염)",
+   "company": "(주)바이넥스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-03-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201401456"
+  },
+  {
+   "itemSeq": "201401997",
+   "name": "레보코나진정(레보세티리진염산염)",
+   "company": "알리코제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-04-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201401997"
+  },
+  {
+   "itemSeq": "201402901",
+   "name": "알레난정(레보세티리진염산염)",
+   "company": "(주)화이트생명과학",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-06-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402901"
+  },
+  {
+   "itemSeq": "201403886",
+   "name": "알티리진정(레보세티리진염산염)",
+   "company": "(주)휴비스트제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-08-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403886"
+  },
+  {
+   "itemSeq": "201405423",
+   "name": "네티진정(레보세티리진염산염)",
+   "company": "(주)킵스바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405423"
+  },
+  {
+   "itemSeq": "201405631",
+   "name": "레보티진정(레보세티리진염산염)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-11-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405631"
+  },
+  {
+   "itemSeq": "201406135",
+   "name": "알러세틴정(레보세티리진염산염)",
+   "company": "구주제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-12-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201406135"
+  },
+  {
+   "itemSeq": "201500181",
+   "name": "렙세틴정(레보세티리진염산염)",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-01-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201500181"
+  },
+  {
+   "itemSeq": "201502730",
+   "name": "알레자이정(레보세티리진염산염)",
+   "company": "(주)다산제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-05-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502730"
+  },
+  {
+   "itemSeq": "201502926",
+   "name": "휴니즈레보세티리진염산염정",
+   "company": "(주)휴온스메디텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-05-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502926"
+  },
+  {
+   "itemSeq": "201503771",
+   "name": "레세티정(레보세티리진염산염)",
+   "company": "(주)셀릭스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-06-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201503771"
+  },
+  {
+   "itemSeq": "201504834",
+   "name": "레보세트린액(레보세티리진염산염)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "0.05",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2015-07-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201504834"
+  },
+  {
+   "itemSeq": "201602239",
+   "name": "레보세진정5밀리그램(레보세티리진염산염)",
+   "company": "진양제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-04-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201602239"
+  },
+  {
+   "itemSeq": "201602578",
+   "name": "센레보정(레보세티리진염산염)",
+   "company": "일성아이에스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201602578"
+  },
+  {
+   "itemSeq": "201602577",
+   "name": "엘레틴정(레보세티리진염산염)(수출용)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201602577"
+  },
+  {
+   "itemSeq": "201602663",
+   "name": "센레보액(레보세티리진염산염)",
+   "company": "일성아이에스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "0.05",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2016-05-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201602663"
+  },
+  {
+   "itemSeq": "201606429",
+   "name": "비알세티액(레보세티리진염산염)",
+   "company": "(주)보령바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-11-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201606429"
+  },
+  {
+   "itemSeq": "201606641",
+   "name": "비알세티정(레보세티리진염산염)",
+   "company": "(주)보령바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-11-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201606641"
+  },
+  {
+   "itemSeq": "201700463",
+   "name": "레보트리진정(레보세티리진염산염)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-01-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201700463"
+  },
+  {
+   "itemSeq": "201702469",
+   "name": "잘티진액(레보세티리진염산염)",
+   "company": "(주)메디카코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "0.05",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2017-05-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201702469"
+  },
+  {
+   "itemSeq": "201800071",
+   "name": "뉴세레틴정(레보세티리진염산염)",
+   "company": "안국뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-01-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201800071"
+  },
+  {
+   "itemSeq": "201801235",
+   "name": "코러스레보세티리진염산염정(수출용)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-03-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201801235"
+  },
+  {
+   "itemSeq": "201902533",
+   "name": "인티진정(레보세티리진염산염)",
+   "company": "(주)이든파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902533"
+  },
+  {
+   "itemSeq": "201903085",
+   "name": "세티리온액(레보세티리진염산염)",
+   "company": "(주)제뉴파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "0.05",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2019-05-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903085"
+  },
+  {
+   "itemSeq": "201903600",
+   "name": "레세린액(레보세티리진염산염)",
+   "company": "독립바이오제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "0.05",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2019-05-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903600"
+  },
+  {
+   "itemSeq": "201903601",
+   "name": "레세린정(레보세티리진염산염)",
+   "company": "독립바이오제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903601"
+  },
+  {
+   "itemSeq": "201905541",
+   "name": "비코잘정5밀리그램(레보세티리진염산염)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905541"
+  },
+  {
+   "itemSeq": "201906581",
+   "name": "레보실잔액(레보세티리진염산염)",
+   "company": "성원애드콕제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "0.05",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2019-09-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906581"
+  },
+  {
+   "itemSeq": "201907180",
+   "name": "알티즈액(레보세티리진염산염)",
+   "company": "조아제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "0.05",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2019-10-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907180"
+  },
+  {
+   "itemSeq": "201907892",
+   "name": "레리진액(레보세티리진염산염)",
+   "company": "(주)유한양행",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "0.05",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2019-11-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907892"
+  },
+  {
+   "itemSeq": "201907900",
+   "name": "레리진정5밀리그램(레보세티리진염산염)",
+   "company": "(주)유한양행",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-11-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907900"
+  },
+  {
+   "itemSeq": "201908548",
+   "name": "알레스잘액(레보세티리진염산염)",
+   "company": "주식회사더유제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "0.05",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2019-12-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908548"
+  },
+  {
+   "itemSeq": "202000057",
+   "name": "메가세티리정(레보세티리진염산염)",
+   "company": "(주)엘앤씨바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-01-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000057"
+  },
+  {
+   "itemSeq": "202000038",
+   "name": "알레스잘정(레보세티리진염산염)",
+   "company": "주식회사더유제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-01-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000038"
+  },
+  {
+   "itemSeq": "202001353",
+   "name": "레로진정(레보세티리진염산염)",
+   "company": "(주)넥스팜코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-02-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001353"
+  },
+  {
+   "itemSeq": "202002051",
+   "name": "레보세딘정5밀리그램(레보세티리진염산염)",
+   "company": "한국신텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002051"
+  },
+  {
+   "itemSeq": "201310403",
+   "name": "코싹엘정(레보세티리진,슈도에페드린)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "슈도에페드린염산염",
+     "amount": "120.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보세티리진염산염",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-11-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310403"
+  },
+  {
+   "itemSeq": "201702390",
+   "name": "몬테리진캡슐(몬테루카스트,레보세티리진)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "몬테루카스트나트륨",
+     "amount": "10.40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-05-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201702390"
+  },
+  {
+   "itemSeq": "201706798",
+   "name": "코슈엘정",
+   "company": "코오롱제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "슈도에페드린염산염",
+     "amount": "120.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-08-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201706798"
+  },
+  {
+   "itemSeq": "201801645",
+   "name": "몬테리진츄정",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "몬테루카스트나트륨",
+     "amount": "5.2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-04-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201801645"
+  },
+  {
+   "itemSeq": "202302490",
+   "name": "레보루카정(몬테루카스트나트륨,레보세티리진염산염)",
+   "company": "(주)제뉴파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "몬테루카스트나트륨",
+     "amount": "10.40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-08-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302490"
+  },
+  {
+   "itemSeq": "202302488",
+   "name": "레보카스정(몬테루카스트나트륨,레보세티리진염산염)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "몬테루카스트나트륨",
+     "amount": "10.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-08-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302488"
+  },
+  {
+   "itemSeq": "202302489",
+   "name": "몬테레보정(몬테루카스트나트륨,레보세티리진염산염)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "몬테루카스트나트륨",
+     "amount": "10.40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-08-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302489"
+  },
+  {
+   "itemSeq": "202302518",
+   "name": "루카레보정(몬테루카스트나트륨, 레보세티리진염산염)",
+   "company": "(주)바이넥스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "몬테루카스트나트륨",
+     "amount": "10.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-08-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302518"
+  },
+  {
+   "itemSeq": "202302521",
+   "name": "몬테레플정(몬테루카스트나트륨/레보세티리진염산염)",
+   "company": "대원제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "몬테루카스트나트륨",
+     "amount": "10.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-08-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302521"
+  },
+  {
+   "itemSeq": "202302520",
+   "name": "몬테세티정(몬테루카스트나트륨,레보세티리진염산염)",
+   "company": "(주)메디카코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "몬테루카스트나트륨",
+     "amount": "10.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-08-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302520"
+  },
+  {
+   "itemSeq": "202302551",
+   "name": "레보몬정(몬테루카스트나트륨, 레보세티리진염산염)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "몬테루카스트나트륨",
+     "amount": "10.40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-08-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302551"
+  },
+  {
+   "itemSeq": "202302552",
+   "name": "몬테듀오정(몬테루카스트나트륨, 레보세티리진염산염)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "몬테루카스트나트륨",
+     "amount": "10.40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-08-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302552"
+  },
+  {
+   "itemSeq": "202302553",
+   "name": "싱귤라엘정(몬테루카스트나트륨, 레보세티리진염산염)",
+   "company": "알리코제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "몬테루카스트나트륨",
+     "amount": "10.40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-08-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302553"
+  },
+  {
+   "itemSeq": "202302598",
+   "name": "몬테칸플러스정(몬테루카스트나트륨,레보세티리진염산염)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "몬테루카스트나트륨",
+     "amount": "10.4",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-08-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302598"
+  },
+  {
+   "itemSeq": "202302726",
+   "name": "몬테라젠정10/5밀리그램(몬테루카스트,레보세티리진)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "몬테루카스트나트륨",
+     "amount": "10.4",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-09-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302726"
+  },
+  {
+   "itemSeq": "202302727",
+   "name": "몬테롤플러스정10/5밀리그램(몬테루카스트나트륨, 레보세티리진염산염)",
+   "company": "에이치엘비제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "몬테루카스트나트륨",
+     "amount": "10.4",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-09-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302727"
+  },
+  {
+   "itemSeq": "202303017",
+   "name": "몬카리진정(몬테루카스트나트륨, 레보세티리진염산염)",
+   "company": "현대약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "몬테루카스트나트륨",
+     "amount": "10.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-10-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202303017"
+  },
+  {
+   "itemSeq": "202303015",
+   "name": "몬테로플러스정(몬테루카스트, 레보세티리진)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "몬테루카스트나트륨",
+     "amount": "10.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-10-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202303015"
+  },
+  {
+   "itemSeq": "202303016",
+   "name": "몬테큐플러스정10/5밀리그램(몬테루카스트나트륨, 레보세티리진염산염)",
+   "company": "삼천당제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "몬테루카스트나트륨",
+     "amount": "10.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-10-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202303016"
+  },
+  {
+   "itemSeq": "202303012",
+   "name": "싱귤리엔플러스정(몬테루카스트나트륨,레보세티리진염산염)",
+   "company": "한화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "몬테루카스트나트륨",
+     "amount": "10.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-10-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202303012"
+  },
+  {
+   "itemSeq": "202303129",
+   "name": "몬테레진정(몬테루카스트나트륨,레보세티리진염산염)",
+   "company": "코스맥스파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "몬테루카스트나트륨",
+     "amount": "10.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-11-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202303129"
+  },
+  {
+   "itemSeq": "202303138",
+   "name": "몬테리엠정(몬테루카스트나트륨,레보세티리진염산염)",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "몬테루카스트나트륨",
+     "amount": "10.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-11-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202303138"
+  },
+  {
+   "itemSeq": "202303136",
+   "name": "싱귤레진정(몬테루카스트나트륨, 레보세티리진염산염)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "몬테루카스트나트륨",
+     "amount": "10.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-11-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202303136"
+  },
+  {
+   "itemSeq": "202303137",
+   "name": "패스리진정(몬테루카스트나트륨, 레보세티리진염산염)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "몬테루카스트나트륨",
+     "amount": "10.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보세티리진염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-11-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202303137"
+  }
+ ]
+}

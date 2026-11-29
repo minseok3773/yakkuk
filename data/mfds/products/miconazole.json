@@ -1,0 +1,74 @@
+{
+ "id": "miconazole",
+ "query": [
+  "미코나졸"
+ ],
+ "fetched": "2026-11-29",
+ "total": 2,
+ "kept": 2,
+ "mfdsName": [
+  "미코나졸질산염"
+ ],
+ "items": [
+  {
+   "itemSeq": "199601069",
+   "name": "발무졸크림(수출용)",
+   "company": "명인제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "미코나졸질산염",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리도카인",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "크로타미톤",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리시리진산이칼륨",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-08-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199601069"
+  },
+  {
+   "itemSeq": "199803441",
+   "name": "바르졸크림(수출용)",
+   "company": "(주)서울제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "미코나졸질산염",
+     "amount": "10",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리도카인",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "크로타미톤",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리시리진산이칼륨",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-05-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199803441"
+  }
+ ]
+}

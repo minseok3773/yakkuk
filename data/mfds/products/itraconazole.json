@@ -1,0 +1,1282 @@
+{
+ "id": "itraconazole",
+ "query": [
+  "이트라코나졸"
+ ],
+ "fetched": "2026-11-29",
+ "total": 84,
+ "kept": 84,
+ "mfdsName": [
+  "이트라코나졸고체분산체",
+  "이트라코나졸",
+  "이트라코나졸펠렛",
+  "이트라코나졸제피과립"
+ ],
+ "items": [
+  {
+   "itemSeq": "200003111",
+   "name": "이트라정100밀리그램(이트라코나졸)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-04-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200003111"
+  },
+  {
+   "itemSeq": "200000417",
+   "name": "히트라졸정(이트라코나졸고체분산체)(수출명:CHOONGWAEHITRAZOLEtab.)",
+   "company": "제이더블유중외제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-07-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200000417"
+  },
+  {
+   "itemSeq": "200000913",
+   "name": "코니트라캡슐(이트라코나졸)(수출용)",
+   "company": "코오롱제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-12-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200000913"
+  },
+  {
+   "itemSeq": "200301285",
+   "name": "스파졸캡슐(이트라코나졸)(수출명:IconazoleCaps.100mg,KupitralCaps.100mg)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-03-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200301285"
+  },
+  {
+   "itemSeq": "200300199",
+   "name": "토라코나정(이트라코나졸)(수출용)(수출명:이트라코네트정50mg, 이트라코나졸정50mg)",
+   "company": "제이더블유중외제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-12-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200300199"
+  },
+  {
+   "itemSeq": "200404726",
+   "name": "마이트라캡슐(이트라코나졸)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸펠렛",
+     "amount": "454.55",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-09-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200404726"
+  },
+  {
+   "itemSeq": "200401453",
+   "name": "스포넥스캡슐(이트라코나졸)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸펠렛",
+     "amount": "454.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-09-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401453"
+  },
+  {
+   "itemSeq": "200400037",
+   "name": "이코나졸캡슐(이트라코나졸)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸펠렛",
+     "amount": "454.55",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-09-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400037"
+  },
+  {
+   "itemSeq": "200400129",
+   "name": "티나덤캡슐(이트라코나졸)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸펠렛",
+     "amount": "454.55",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-09-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400129"
+  },
+  {
+   "itemSeq": "200400354",
+   "name": "한올이트라코나졸정",
+   "company": "한올바이오파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-10-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400354"
+  },
+  {
+   "itemSeq": "200400695",
+   "name": "트라녹스정100밀리그람(이트라코나졸고체분산체)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-10-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400695"
+  },
+  {
+   "itemSeq": "200400123",
+   "name": "이펙트라캡슐(이트라코나졸)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸펠렛",
+     "amount": "454.55",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-12-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400123"
+  },
+  {
+   "itemSeq": "200501140",
+   "name": "보라졸캡슐(이트라코나졸)(수출용)",
+   "company": "(주)제뉴파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-03-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200501140"
+  },
+  {
+   "itemSeq": "200500290",
+   "name": "토라코나정100밀리그램(이트라코나졸)(수출용)(수출명:이트라코나졸정100mg)",
+   "company": "제이더블유중외제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-03-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200500290"
+  },
+  {
+   "itemSeq": "200501618",
+   "name": "대원이트라코나졸정(이트라코나졸고체분산체)",
+   "company": "대원제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-05-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200501618"
+  },
+  {
+   "itemSeq": "200500830",
+   "name": "알트라졸정(이트라코나졸고체분산체)",
+   "company": "알리코제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-05-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200500830"
+  },
+  {
+   "itemSeq": "200502065",
+   "name": "에스코졸정(이트라코나졸고체분산체)",
+   "company": "(주)팜젠사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-05-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200502065"
+  },
+  {
+   "itemSeq": "200500239",
+   "name": "이연이트라코나졸정(이트라코나졸고체분산체)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-05-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200500239"
+  },
+  {
+   "itemSeq": "200500815",
+   "name": "이카졸정(이트라코나졸고체분산체)",
+   "company": "(주)일화",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-05-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200500815"
+  },
+  {
+   "itemSeq": "200501895",
+   "name": "이타코나정(이트라코나졸고체분산체)",
+   "company": "고려제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-05-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200501895"
+  },
+  {
+   "itemSeq": "200501151",
+   "name": "이트라센정(이트라코나졸고체분산체)",
+   "company": "광동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-05-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200501151"
+  },
+  {
+   "itemSeq": "200503234",
+   "name": "이트라코정(이트라코나졸)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-05-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200503234"
+  },
+  {
+   "itemSeq": "200500409",
+   "name": "이트라콘정(이트라코나졸고체분산체)",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-05-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200500409"
+  },
+  {
+   "itemSeq": "200502901",
+   "name": "코니트라정100밀리그램(이트라코나졸고체분산체)",
+   "company": "코오롱제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-05-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200502901"
+  },
+  {
+   "itemSeq": "200502017",
+   "name": "스포나졸정(이트라코나졸고체분산체)",
+   "company": "한국넬슨제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-10-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200502017"
+  },
+  {
+   "itemSeq": "200500871",
+   "name": "스포라졸정(이트라코나졸고체분산체)(수출명: 아주졸린정)",
+   "company": "동성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-10-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200500871"
+  },
+  {
+   "itemSeq": "200701874",
+   "name": "이트코나캡슐(이트라코나졸)(수출용)",
+   "company": "(주)메디카코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200701874"
+  },
+  {
+   "itemSeq": "200703125",
+   "name": "에스코졸캡슐(이트라코나졸)(수출용)",
+   "company": "(주)팜젠사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-03-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200703125"
+  },
+  {
+   "itemSeq": "200706874",
+   "name": "스포트라정(이트라코나졸고체분산체)",
+   "company": "케이엠에스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-06-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200706874"
+  },
+  {
+   "itemSeq": "200707879",
+   "name": "이카졸캡슐(이트라코나졸)(수출용)",
+   "company": "(주)일화",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-07-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200707879"
+  },
+  {
+   "itemSeq": "200713887",
+   "name": "트라콘정(이트라코나졸고체분산체)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-12-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200713887"
+  },
+  {
+   "itemSeq": "200901621",
+   "name": "이트라녹스캡슐(이트라코나졸)(수출용)",
+   "company": "영풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸제피과립",
+     "amount": "454.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-03-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200901621"
+  },
+  {
+   "itemSeq": "201206338",
+   "name": "아이트라정(이트라코나졸고체분산체)",
+   "company": "알보젠코리아(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-07-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206338"
+  },
+  {
+   "itemSeq": "201208655",
+   "name": "스포코라정(이트라코나졸고체분산체)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-11-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201208655"
+  },
+  {
+   "itemSeq": "201210740",
+   "name": "글로트라정(이트라코나졸고체분산체)",
+   "company": "(주)킵스바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-12-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201210740"
+  },
+  {
+   "itemSeq": "201210745",
+   "name": "스코나졸정(이트라코나졸)",
+   "company": "(주)한국비엠아이",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-12-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201210745"
+  },
+  {
+   "itemSeq": "201211544",
+   "name": "제이코나정100밀리그램(이트라코나졸고체분산체)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-12-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201211544"
+  },
+  {
+   "itemSeq": "201300139",
+   "name": "휴온스이트라코나졸정(이트라코나졸고체분산체)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-01-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201300139"
+  },
+  {
+   "itemSeq": "201307417",
+   "name": "더이트라정(이트라코나졸고체분산체)",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-05-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201307417"
+  },
+  {
+   "itemSeq": "201308088",
+   "name": "이코졸정(이트라코나졸고체분산체)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-07-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201308088"
+  },
+  {
+   "itemSeq": "201309176",
+   "name": "나코졸정100밀리그램(이트라코나졸)",
+   "company": "위더스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-09-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309176"
+  },
+  {
+   "itemSeq": "201309857",
+   "name": "이트라코나정(이트라코나졸고체분산체)",
+   "company": "에이치엘비제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-10-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309857"
+  },
+  {
+   "itemSeq": "201309931",
+   "name": "대화이트라코나졸정",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-10-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309931"
+  },
+  {
+   "itemSeq": "201310643",
+   "name": "아일로정(이트라코나졸)",
+   "company": "미래바이오제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-12-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310643"
+  },
+  {
+   "itemSeq": "201402364",
+   "name": "이트릭스정(이트라코나졸)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-05-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402364"
+  },
+  {
+   "itemSeq": "201403537",
+   "name": "이라트졸정(이트라코나졸고체분산체)",
+   "company": "(주)하원제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403537"
+  },
+  {
+   "itemSeq": "201404056",
+   "name": "이토졸정(이트라코나졸고체분산체)",
+   "company": "(주)에이프로젠바이오로직스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-08-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404056"
+  },
+  {
+   "itemSeq": "201404497",
+   "name": "이트코젠정(이트라코나졸고체분산체)",
+   "company": "(주)셀릭스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404497"
+  },
+  {
+   "itemSeq": "201404542",
+   "name": "트리코나정(이트라코나졸고체분산체)",
+   "company": "(주)티디에스팜",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404542"
+  },
+  {
+   "itemSeq": "201405193",
+   "name": "이라졸정(이트라코나졸고체분산체)",
+   "company": "(주)한국파비스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-11-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405193"
+  },
+  {
+   "itemSeq": "201405281",
+   "name": "씨코나졸정(이트라코나졸)",
+   "company": "(주)씨엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-11-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405281"
+  },
+  {
+   "itemSeq": "201405797",
+   "name": "셀코나졸정100밀리그램(이트라코나졸)",
+   "company": "(주)텔콘알에프제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-12-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405797"
+  },
+  {
+   "itemSeq": "201500626",
+   "name": "이트랄정(이트라코나졸고체분산체)",
+   "company": "성원애드콕제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-02-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201500626"
+  },
+  {
+   "itemSeq": "201500969",
+   "name": "히트코나졸정(이트라코나졸고체분산체)",
+   "company": "(주)제뉴파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-02-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201500969"
+  },
+  {
+   "itemSeq": "201502332",
+   "name": "이타녹스정100밀리그램(이트라코나졸고체분산체)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-04-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502332"
+  },
+  {
+   "itemSeq": "201502419",
+   "name": "디트라정(이트라코나졸고체분산체)",
+   "company": "(주)셀트리온제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-04-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502419"
+  },
+  {
+   "itemSeq": "201502553",
+   "name": "이트라녹스정(이트라코나졸고체분산체)",
+   "company": "영풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-04-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502553"
+  },
+  {
+   "itemSeq": "201502655",
+   "name": "아트졸정(이트라코나졸고체분산체)",
+   "company": "(주)서울제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-04-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502655"
+  },
+  {
+   "itemSeq": "201503475",
+   "name": "비티코나졸정(이트라코나졸고체분산체)",
+   "company": "(주)휴온스메디텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-05-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201503475"
+  },
+  {
+   "itemSeq": "201503290",
+   "name": "이트코졸정(이트라코나졸고체분산체)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-05-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201503290"
+  },
+  {
+   "itemSeq": "201504954",
+   "name": "트라졸정(이트라코나졸고체분산체)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-07-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201504954"
+  },
+  {
+   "itemSeq": "201600516",
+   "name": "바이트라정100밀리그램(이트라코나졸고체분산체)",
+   "company": "(주)바이넥스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-01-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201600516"
+  },
+  {
+   "itemSeq": "201603675",
+   "name": "비보존이트라코나졸정",
+   "company": "(주)비보존제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603675"
+  },
+  {
+   "itemSeq": "201603957",
+   "name": "이트라엘정(이트라코나졸고체분산체)",
+   "company": "지엘팜텍(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603957"
+  },
+  {
+   "itemSeq": "201702166",
+   "name": "이나졸정100밀리그램(이트라코나졸고체분산체)",
+   "company": "진양제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-04-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201702166"
+  },
+  {
+   "itemSeq": "201707371",
+   "name": "이트라원정100mg(이트라코나졸고체분산체)",
+   "company": "(주)옵투스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-10-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201707371"
+  },
+  {
+   "itemSeq": "201801392",
+   "name": "신신이트라코나졸정100밀리그램(이트라코나졸고체분산체)",
+   "company": "신신제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-03-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201801392"
+  },
+  {
+   "itemSeq": "201803802",
+   "name": "유로나졸정(이트라코나졸고체분산체)",
+   "company": "구주제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-09-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201803802"
+  },
+  {
+   "itemSeq": "201905404",
+   "name": "하이트라졸정100mg(이트라코나졸고체분산체)",
+   "company": "(주)라이트팜텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-07-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905404"
+  },
+  {
+   "itemSeq": "201905813",
+   "name": "이코녹스정100밀리그램(이트라코나졸고체분산체)",
+   "company": "(주)한풍제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905813"
+  },
+  {
+   "itemSeq": "202000374",
+   "name": "이디졸캡슐100밀리그램(이트라코나졸)",
+   "company": "(주)넥스팜코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸펠렛",
+     "amount": "454.55",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-01-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000374"
+  },
+  {
+   "itemSeq": "202001427",
+   "name": "이라코나정(이트라코나졸고체분산체)",
+   "company": "건일바이오팜주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-02-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001427"
+  },
+  {
+   "itemSeq": "202002095",
+   "name": "이트코나졸캡슐(이트라코나졸)",
+   "company": "(주)인트로바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸펠렛",
+     "amount": "454.55",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002095"
+  },
+  {
+   "itemSeq": "202002094",
+   "name": "이트콘졸캡슐(이트라코나졸)",
+   "company": "(주)화이트생명과학",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸펠렛",
+     "amount": "454.55",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002094"
+  },
+  {
+   "itemSeq": "202002867",
+   "name": "이카딘캡슐100밀리그램(이트라코나졸)",
+   "company": "(주)이든파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸펠렛",
+     "amount": "454.55",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002867"
+  },
+  {
+   "itemSeq": "202002963",
+   "name": "이트코나캡슐100밀리그램(이트라코나졸)",
+   "company": "(주)메디카코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸펠렛",
+     "amount": "454.55",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002963"
+  },
+  {
+   "itemSeq": "202003460",
+   "name": "엔코나캡슐100밀리그램(이트라코나졸)",
+   "company": "엔비케이제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸펠렛",
+     "amount": "454.55",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-05-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003460"
+  },
+  {
+   "itemSeq": "202003555",
+   "name": "씨코나졸캡슐(이트라코나졸)",
+   "company": "(주)씨엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸펠렛",
+     "amount": "454.55",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-05-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003555"
+  },
+  {
+   "itemSeq": "202003512",
+   "name": "이트라스정(이트라코나졸고체분산체)",
+   "company": "주식회사케이에스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-05-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003512"
+  },
+  {
+   "itemSeq": "202003621",
+   "name": "메가트라캡슐(이트라코나졸)",
+   "company": "(주)엘앤씨바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸펠렛",
+     "amount": "454.55",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-05-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003621"
+  },
+  {
+   "itemSeq": "202003665",
+   "name": "이트라텍캡슐100밀리그램(이트라코나졸)",
+   "company": "(주)라이트팜텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸펠렛",
+     "amount": "454.55",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-05-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003665"
+  },
+  {
+   "itemSeq": "202003790",
+   "name": "히트졸정(이트라코나졸고체분산체)",
+   "company": "주식회사더유제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-05-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003790"
+  },
+  {
+   "itemSeq": "202105228",
+   "name": "스포라녹스캡슐(이트라코나졸)",
+   "company": "(주)한국얀센",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-07-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202105228"
+  },
+  {
+   "itemSeq": "200501267",
+   "name": "이트코나정(이트라코나졸고체분산체)",
+   "company": "(주)메디카코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이트라코나졸고체분산체",
+     "amount": "253.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "이트라코나졸",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-05-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200501267"
+  }
+ ]
+}

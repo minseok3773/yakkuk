@@ -1,0 +1,600 @@
+{
+ "id": "moxifloxacin",
+ "query": [
+  "목시플록사신"
+ ],
+ "fetched": "2026-11-29",
+ "total": 39,
+ "kept": 39,
+ "mfdsName": [
+  "목시플록사신염산염",
+  "목시플록사신"
+ ],
+ "items": [
+  {
+   "itemSeq": "199906848",
+   "name": "아벨록스정400밀리그람(목시플록사신염산염)",
+   "company": "바이엘코리아(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "436.8",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-11-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199906848"
+  },
+  {
+   "itemSeq": "200209450",
+   "name": "아벨록스주400밀리그람(목시플록사신염산염)(병)",
+   "company": "바이엘코리아(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "1.744",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-11-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200209450"
+  },
+  {
+   "itemSeq": "200307978",
+   "name": "비가목스점안액0.5%(목시플록사신염산염)",
+   "company": "한국노바티스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-10-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200307978"
+  },
+  {
+   "itemSeq": "200908567",
+   "name": "목시스타점안액(목시플록사신염산염)(1회용), 목시스타점안액(목시플록사신염산염)",
+   "company": "삼천당제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-12-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200908567"
+  },
+  {
+   "itemSeq": "200909037",
+   "name": "아이목스점안액0.5%(목시플록사신염산염)",
+   "company": "삼일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-12-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200909037"
+  },
+  {
+   "itemSeq": "201000241",
+   "name": "옵살로신점안액(목시플록사신염산염)(1회용), 옵살로신점안액(목시플록사신염산염)",
+   "company": "(주)옵투스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-01-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201000241"
+  },
+  {
+   "itemSeq": "201002454",
+   "name": "비가룩스점안액0.5%(목시플록사신염산염)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-04-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201002454"
+  },
+  {
+   "itemSeq": "201003464",
+   "name": "목시플로점안액(목시플록사신염산염)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-05-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201003464"
+  },
+  {
+   "itemSeq": "201201789",
+   "name": "퀴녹스정400밀리그램(목시플록사신염산염)",
+   "company": "(주)비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "436.8",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-03-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201201789"
+  },
+  {
+   "itemSeq": "201206595",
+   "name": "모벨록신주400밀리그램(목시플록사신)",
+   "company": "에이치케이이노엔(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신",
+     "amount": "1.60",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-08-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206595"
+  },
+  {
+   "itemSeq": "201207450",
+   "name": "목시플점안액(목시플록사신염산염)",
+   "company": "대우제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-10-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201207450"
+  },
+  {
+   "itemSeq": "201307164",
+   "name": "뉴베민점안액(목시플록사신염산염)(수출용)",
+   "company": "대한약품공업(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-05-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201307164"
+  },
+  {
+   "itemSeq": "201309101",
+   "name": "모록사신점안액0.5%(목시플록사신염산염)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-08-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309101"
+  },
+  {
+   "itemSeq": "201309618",
+   "name": "모록사신정400밀리그램(목시플록사신염산염)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "436.80",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-10-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309618"
+  },
+  {
+   "itemSeq": "201309816",
+   "name": "목시포스점안액0.5%(목시플록사신염산염)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-10-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309816"
+  },
+  {
+   "itemSeq": "201309860",
+   "name": "제이더블유목시플록사신주400mg",
+   "company": "제이더블유생명과학(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신",
+     "amount": "1.6",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-10-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309860"
+  },
+  {
+   "itemSeq": "201310000",
+   "name": "모벨록신정400밀리그램(목시플록사신염산염)",
+   "company": "에이치케이이노엔(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "436.8",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310000"
+  },
+  {
+   "itemSeq": "201400874",
+   "name": "목시록주400밀리그램(목시플록사신)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신",
+     "amount": "1.6",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-02-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201400874"
+  },
+  {
+   "itemSeq": "201404336",
+   "name": "목시카신점안액(목시플록사신염산염),목시카신점안액(목시플록사신염산염)(1회용)",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-09-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404336"
+  },
+  {
+   "itemSeq": "201404849",
+   "name": "목시트라점안액(목시플록사신염산염)",
+   "company": "(주)바이넥스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-10-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404849"
+  },
+  {
+   "itemSeq": "201405430",
+   "name": "비가플로점안액0.5%(목시플록사신염산염)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-11-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405430"
+  },
+  {
+   "itemSeq": "201406133",
+   "name": "조이록신정400밀리그램(목시플록사신염산염)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "436.8",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-12-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201406133"
+  },
+  {
+   "itemSeq": "201501660",
+   "name": "목시아인점안액(목시플록사신염산염)",
+   "company": "(주)넥스팜코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-03-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501660"
+  },
+  {
+   "itemSeq": "201503867",
+   "name": "조이록신주400밀리그램(목시플록사신)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신",
+     "amount": "1.6",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-06-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201503867"
+  },
+  {
+   "itemSeq": "201505724",
+   "name": "아이목시점안액0.5%(목시플록사신염산염)",
+   "company": "신신제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-08-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201505724"
+  },
+  {
+   "itemSeq": "201505885",
+   "name": "오코목스점안액(목시플록사신염산염)(수출용)",
+   "company": "(주)오스코리아제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-08-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201505885"
+  },
+  {
+   "itemSeq": "201506838",
+   "name": "퀴녹스주400밀리그램(목시플록사신)",
+   "company": "(주)비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신",
+     "amount": "1.6",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201506838"
+  },
+  {
+   "itemSeq": "201601637",
+   "name": "코러스목시플록사신정400밀리그램(목시플록사신염산염)(수출용)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "436.8",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-03-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201601637"
+  },
+  {
+   "itemSeq": "201606029",
+   "name": "목시프란점안액(목시플록사신염산염)",
+   "company": "대한약품공업(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-10-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201606029"
+  },
+  {
+   "itemSeq": "201607265",
+   "name": "목시탄점안액(목시플록사신염산염)",
+   "company": "(주)비앤씨코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-12-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201607265"
+  },
+  {
+   "itemSeq": "201700545",
+   "name": "라이트목시점안액(목시플록사신염산염)",
+   "company": "(주)라이트팜텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-01-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201700545"
+  },
+  {
+   "itemSeq": "201900033",
+   "name": "목시휴점안액(목시플록사신염산염)",
+   "company": "(주)휴비스트제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-01-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900033"
+  },
+  {
+   "itemSeq": "201903152",
+   "name": "목시타신점안액(목시플록사신염산염)",
+   "company": "유니메드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903152"
+  },
+  {
+   "itemSeq": "201904236",
+   "name": "플로나신점안액(목시플록사신염산염)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-06-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201904236"
+  },
+  {
+   "itemSeq": "201907585",
+   "name": "목시프로점안액(목시플록사신염산염)",
+   "company": "풍림무약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907585"
+  },
+  {
+   "itemSeq": "202002505",
+   "name": "국제목시플록사신염산염점안액(수출용)",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002505"
+  },
+  {
+   "itemSeq": "202003472",
+   "name": "휴목시점안액(목시플록사신염산염)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-05-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003472"
+  },
+  {
+   "itemSeq": "202003650",
+   "name": "리목신점안액(목시플록사신염산염)",
+   "company": "(주)휴온스메디텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-05-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003650"
+  },
+  {
+   "itemSeq": "202302986",
+   "name": "목시플점안액(목시플록사신염산염)(수출용)",
+   "company": "대우제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "목시플록사신염산염",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-10-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302986"
+  }
+ ]
+}

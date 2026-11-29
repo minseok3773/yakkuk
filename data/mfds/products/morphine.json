@@ -1,0 +1,330 @@
+{
+ "id": "morphine",
+ "query": [
+  "모르핀"
+ ],
+ "fetched": "2026-11-29",
+ "total": 21,
+ "kept": 21,
+ "mfdsName": [
+  "모르핀황산염수화물",
+  "모르핀염산염수화물"
+ ],
+ "items": [
+  {
+   "itemSeq": "198401387",
+   "name": "제일모르핀염산염주사액",
+   "company": "(주)제일제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모르핀염산염수화물",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1984-11-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198401387"
+  },
+  {
+   "itemSeq": "199304456",
+   "name": "명문모르핀염산염수화물주사",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모르핀염산염수화물",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1993-01-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199304456"
+  },
+  {
+   "itemSeq": "199403304",
+   "name": "스토몰주사1밀리그람/밀리리터(모르핀황산염수화물)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모르핀황산염수화물",
+     "amount": "1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1994-11-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199403304"
+  },
+  {
+   "itemSeq": "199704618",
+   "name": "엠에스알서방정10밀리그램(모르핀황산염수화물)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모르핀황산염수화물",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-02-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199704618"
+  },
+  {
+   "itemSeq": "199704619",
+   "name": "엠에스알서방정30밀리그램(모르핀황산염수화물)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모르핀황산염수화물",
+     "amount": "30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-02-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199704619"
+  },
+  {
+   "itemSeq": "199704616",
+   "name": "황몰핀주사1밀리그람/밀리리터(모르핀황산염수화물)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모르핀황산염수화물",
+     "amount": "1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-02-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199704616"
+  },
+  {
+   "itemSeq": "199704621",
+   "name": "염몰핀주사(모르핀염산염수화물)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모르핀염산염수화물",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-03-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199704621"
+  },
+  {
+   "itemSeq": "200210686",
+   "name": "황몰핀정(모르핀황산염수화물)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모르핀황산염수화물",
+     "amount": "15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-07-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200210686"
+  },
+  {
+   "itemSeq": "200308510",
+   "name": "에스몰핀정(모르핀황산염수화물)",
+   "company": "성원애드콕제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모르핀황산염수화물",
+     "amount": "15.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-04-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200308510"
+  },
+  {
+   "itemSeq": "200410843",
+   "name": "하이몰주사20밀리그램(모르핀황산염수화물)",
+   "company": "(주)비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모르핀황산염수화물",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-08-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200410843"
+  },
+  {
+   "itemSeq": "200512156",
+   "name": "한림모르핀황산염수화물주사",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모르핀황산염수화물",
+     "amount": "1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-07-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200512156"
+  },
+  {
+   "itemSeq": "200711277",
+   "name": "스토몰주사20밀리그람(모르핀황산염수화물)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모르핀황산염수화물",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-10-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200711277"
+  },
+  {
+   "itemSeq": "200712832",
+   "name": "비씨모르핀황산염수화물주사10mg",
+   "company": "(주)비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모르핀황산염수화물",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200712832"
+  },
+  {
+   "itemSeq": "200712831",
+   "name": "비씨모르핀황산염수화물주사15mg/ml",
+   "company": "(주)비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모르핀황산염수화물",
+     "amount": "15.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-11-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200712831"
+  },
+  {
+   "itemSeq": "201201173",
+   "name": "황몰핀주사15mg/mL(모르핀황산염수화물)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모르핀황산염수화물",
+     "amount": "15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-02-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201201173"
+  },
+  {
+   "itemSeq": "201405066",
+   "name": "비씨모르핀황산염수화물주사(수출용)",
+   "company": "주|비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모르핀황산염수화물",
+     "amount": "1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405066"
+  },
+  {
+   "itemSeq": "201504507",
+   "name": "비씨모르핀황산염수화물주사5mg(수출용)",
+   "company": "주|비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모르핀황산염수화물",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-07-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201504507"
+  },
+  {
+   "itemSeq": "201504508",
+   "name": "비씨모르핀황산염수화물주사10mg(수출용)",
+   "company": "주|비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모르핀황산염수화물",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-07-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201504508"
+  },
+  {
+   "itemSeq": "201508080",
+   "name": "황몰핀주사10mg/mL(모르핀황산염수화물)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모르핀황산염수화물",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-12-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201508080"
+  },
+  {
+   "itemSeq": "201604036",
+   "name": "비씨모르핀황산염수화물주사10mg/mL(바이알)",
+   "company": "(주)비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모르핀황산염수화물",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201604036"
+  },
+  {
+   "itemSeq": "202005565",
+   "name": "비씨모르핀황산염수화물주사1mg/mL(바이알)",
+   "company": "(주)비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모르핀황산염수화물",
+     "amount": "1.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-07-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202005565"
+  }
+ ]
+}

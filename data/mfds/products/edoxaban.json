@@ -1,0 +1,1231 @@
+{
+ "id": "edoxaban",
+ "query": [
+  "에독사반"
+ ],
+ "fetched": "2026-11-28",
+ "total": 81,
+ "kept": 81,
+ "mfdsName": [
+  "에독사반토실산염수화물",
+  "에독사반베실산염수화물",
+  "에독사반토실산염수화물(미분화)"
+ ],
+ "items": [
+  {
+   "itemSeq": "201506004",
+   "name": "릭시아나정15밀리그램(에독사반토실산염수화물)",
+   "company": "한국다이이찌산쿄(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "20.205",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-08-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201506004"
+  },
+  {
+   "itemSeq": "201506005",
+   "name": "릭시아나정30밀리그램(에독사반토실산염수화물)",
+   "company": "한국다이이찌산쿄(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.410",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-08-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201506005"
+  },
+  {
+   "itemSeq": "201506006",
+   "name": "릭시아나정60밀리그램(에독사반토실산염수화물)",
+   "company": "한국다이이찌산쿄(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.820",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-08-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201506006"
+  },
+  {
+   "itemSeq": "202108049",
+   "name": "에독시아구강붕해정15밀리그램 (에독사반토실산염수화물)",
+   "company": "동아에스티(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "20.205",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-12-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202108049"
+  },
+  {
+   "itemSeq": "202108051",
+   "name": "에독시아구강붕해정30밀리그램 (에독사반토실산염수화물)",
+   "company": "동아에스티(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.41",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-12-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202108051"
+  },
+  {
+   "itemSeq": "202108050",
+   "name": "에독시아구강붕해정60밀리그램 (에독사반토실산염수화물)",
+   "company": "동아에스티(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.82",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-12-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202108050"
+  },
+  {
+   "itemSeq": "202204317",
+   "name": "제독사반정60밀리그램(에독사반베실산염수화물)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반베실산염수화물",
+     "amount": "79.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-12-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202204317"
+  },
+  {
+   "itemSeq": "202204360",
+   "name": "라이트에독사반정60밀리그램(에독사반베실산염수화물)",
+   "company": "(주)라이트팜텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반베실산염수화물",
+     "amount": "79.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-12-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202204360"
+  },
+  {
+   "itemSeq": "202204362",
+   "name": "에독스반정60밀리그램(에독사반베실산염수화물)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반베실산염수화물",
+     "amount": "79.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-12-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202204362"
+  },
+  {
+   "itemSeq": "202204361",
+   "name": "유한에독사반정60밀리그램(에독사반베실산염수화물)",
+   "company": "(주)유한양행",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반베실산염수화물",
+     "amount": "79.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-12-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202204361"
+  },
+  {
+   "itemSeq": "202301022",
+   "name": "제독사반정15밀리그램(에독사반베실산염수화물)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반베실산염수화물",
+     "amount": "19.823",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-03-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301022"
+  },
+  {
+   "itemSeq": "202301021",
+   "name": "제독사반정30밀리그램(에독사반베실산염수화물)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반베실산염수화물",
+     "amount": "39.645",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-03-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301021"
+  },
+  {
+   "itemSeq": "202301206",
+   "name": "라이트에독사반정15밀리그램(에독사반베실산염수화물)",
+   "company": "(주)라이트팜텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반베실산염수화물",
+     "amount": "19.823",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-04-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301206"
+  },
+  {
+   "itemSeq": "202301205",
+   "name": "라이트에독사반정30밀리그램(에독사반베실산염수화물)",
+   "company": "(주)라이트팜텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반베실산염수화물",
+     "amount": "39.645",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-04-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301205"
+  },
+  {
+   "itemSeq": "202301210",
+   "name": "에독스반정15밀리그램(에독사반베실산염수화물)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반베실산염수화물",
+     "amount": "19.823",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-04-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301210"
+  },
+  {
+   "itemSeq": "202301209",
+   "name": "에독스반정30밀리그램(에독사반베실산염수화물)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반베실산염수화물",
+     "amount": "39.645",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-04-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301209"
+  },
+  {
+   "itemSeq": "202301208",
+   "name": "유한에독사반정15밀리그램(에독사반베실산염수화물)",
+   "company": "(주)유한양행",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반베실산염수화물",
+     "amount": "19.823",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-04-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301208"
+  },
+  {
+   "itemSeq": "202301207",
+   "name": "유한에독사반정30밀리그램(에독사반베실산염수화물)",
+   "company": "(주)유한양행",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반베실산염수화물",
+     "amount": "39.645",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-04-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301207"
+  },
+  {
+   "itemSeq": "202301250",
+   "name": "릭시사반정30밀리그램(에독사반토실산염수화물)",
+   "company": "신일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.41",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-04-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301250"
+  },
+  {
+   "itemSeq": "202301235",
+   "name": "릭시사반정60밀리그램(에독사반토실산염수화물)",
+   "company": "신일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.82",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-04-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301235"
+  },
+  {
+   "itemSeq": "202301280",
+   "name": "안국에독사반정30밀리그램(에독사반토실산염수화물)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.41",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-04-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301280"
+  },
+  {
+   "itemSeq": "202301281",
+   "name": "안국에독사반정60밀리그램(에독사반토실산염수화물)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.82",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-04-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301281"
+  },
+  {
+   "itemSeq": "202301349",
+   "name": "에독실정30밀리그램(에독사반토실산염수화물)",
+   "company": "(주)넥스팜코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.41",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-04-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301349"
+  },
+  {
+   "itemSeq": "202301348",
+   "name": "에독실정60밀리그램(에독사반토실산염수화물)",
+   "company": "(주)넥스팜코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.82",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-04-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301348"
+  },
+  {
+   "itemSeq": "202301341",
+   "name": "에릭시아정30밀리그램(에독사반토실산염수화물)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.41",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-04-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301341"
+  },
+  {
+   "itemSeq": "202301340",
+   "name": "에릭시아정60밀리그램(에독사반토실산염수화물)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.82",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-04-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301340"
+  },
+  {
+   "itemSeq": "202301436",
+   "name": "삼성에독사반정30밀리그램(에독사반토실산염수화물)",
+   "company": "삼성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.41",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-05-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301436"
+  },
+  {
+   "itemSeq": "202301435",
+   "name": "삼성에독사반정60밀리그램(에독사반토실산염수화물)",
+   "company": "삼성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.82",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-05-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301435"
+  },
+  {
+   "itemSeq": "202301444",
+   "name": "리독사반정30밀리그램(에독사반토실산염수화물)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.41",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-05-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301444"
+  },
+  {
+   "itemSeq": "202301443",
+   "name": "리독사반정60밀리그램(에독사반토실산염수화물)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.82",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-05-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301443"
+  },
+  {
+   "itemSeq": "202301995",
+   "name": "릭시아반정30밀리그램(에독사반토실산염수화물)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.41",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-06-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301995"
+  },
+  {
+   "itemSeq": "202301996",
+   "name": "릭시아반정60밀리그램(에독사반토실산염수화물)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.82",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-06-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301996"
+  },
+  {
+   "itemSeq": "202600490",
+   "name": "릭사정30mg(에독사반토실산염수화물)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.41",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-02-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600490"
+  },
+  {
+   "itemSeq": "202600491",
+   "name": "릭사정60mg(에독사반토실산염수화물)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.82",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-02-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600491"
+  },
+  {
+   "itemSeq": "202601037",
+   "name": "릭시엔정15밀리그램(에독사반토실산염수화물)",
+   "company": "에이치케이이노엔(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "20.205",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-04-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601037"
+  },
+  {
+   "itemSeq": "202601038",
+   "name": "릭시엔정30밀리그램(에독사반토실산염수화물)",
+   "company": "에이치케이이노엔(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.41",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-04-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601038"
+  },
+  {
+   "itemSeq": "202601039",
+   "name": "릭시엔정60밀리그램(에독사반토실산염수화물)",
+   "company": "에이치케이이노엔(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.82",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-04-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601039"
+  },
+  {
+   "itemSeq": "202601078",
+   "name": "에도가반정60밀리그램(에독사반토실산염수화물)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.82",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-04-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601078"
+  },
+  {
+   "itemSeq": "202601537",
+   "name": "비알에독스정15밀리그램(에독사반토실산염수화물)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "20.205",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-05-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601537"
+  },
+  {
+   "itemSeq": "202601538",
+   "name": "비알에독스정30밀리그램(에독사반토실산염수화물)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.41",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-05-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601538"
+  },
+  {
+   "itemSeq": "202601539",
+   "name": "비알에독스정60밀리그램(에독사반토실산염수화물)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.82",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-05-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601539"
+  },
+  {
+   "itemSeq": "202601690",
+   "name": "에독큐정60밀리그램(에독사반토실산염수화물)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.82",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-06-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601690"
+  },
+  {
+   "itemSeq": "202602003",
+   "name": "엘독사반정60밀리그램(에독사반토실산염수화물)",
+   "company": "에이치엘비제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.82",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-07-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602003"
+  },
+  {
+   "itemSeq": "202602062",
+   "name": "테독사반정60밀리그램(에독사반토실산염수화물)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.82",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-07-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602062"
+  },
+  {
+   "itemSeq": "202602156",
+   "name": "릭시에반정15밀리그램(에독사반토실산염수화물)",
+   "company": "(주)유한양행",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "20.205",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-07-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602156"
+  },
+  {
+   "itemSeq": "202602155",
+   "name": "릭시에반정30밀리그램(에독사반토실산염수화물)",
+   "company": "(주)유한양행",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.41",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-07-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602155"
+  },
+  {
+   "itemSeq": "202602154",
+   "name": "릭시에반정60밀리그램(에독사반토실산염수화물)",
+   "company": "(주)유한양행",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.82",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-07-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602154"
+  },
+  {
+   "itemSeq": "202602190",
+   "name": "에독플로정60밀리그램(에독사반토실산염수화물)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.82",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-07-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602190"
+  },
+  {
+   "itemSeq": "202602211",
+   "name": "에독플로정15밀리그램(에독사반토실산염수화물)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "20.205",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-07-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602211"
+  },
+  {
+   "itemSeq": "202602205",
+   "name": "에독플로정30밀리그램(에독사반토실산염수화물)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.41",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-07-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602205"
+  },
+  {
+   "itemSeq": "202602224",
+   "name": "에도가반정15밀리그램(에독사반토실산염수화물)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "20.205",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-07-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602224"
+  },
+  {
+   "itemSeq": "202602226",
+   "name": "에도가반정30밀리그램(에독사반토실산염수화물)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.41",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-07-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602226"
+  },
+  {
+   "itemSeq": "202602261",
+   "name": "에도반정60밀리그램(에독사반토실산염수화물)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.820",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602261"
+  },
+  {
+   "itemSeq": "202602335",
+   "name": "렉사반정15밀리그램(에독사반토실산염수화물)",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물(미분화)",
+     "amount": "20.205",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602335"
+  },
+  {
+   "itemSeq": "202602334",
+   "name": "렉사반정30밀리그램(에독사반토실산염수화물)",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물(미분화)",
+     "amount": "40.410",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602334"
+  },
+  {
+   "itemSeq": "202602333",
+   "name": "렉사반정60밀리그램(에독사반토실산염수화물)",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물(미분화)",
+     "amount": "80.820",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602333"
+  },
+  {
+   "itemSeq": "202602330",
+   "name": "알릭사반정30밀리그램(에독사반토실산염수화물)",
+   "company": "알리코제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.41",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602330"
+  },
+  {
+   "itemSeq": "202602329",
+   "name": "알릭사반정60밀리그램(에독사반토실산염수화물)",
+   "company": "알리코제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.82",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602329"
+  },
+  {
+   "itemSeq": "202602364",
+   "name": "에독큐정15밀리그램(에독사반토실산염수화물)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "20.205",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602364"
+  },
+  {
+   "itemSeq": "202602365",
+   "name": "에독큐정30밀리그램(에독사반토실산염수화물)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.41",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602365"
+  },
+  {
+   "itemSeq": "202602418",
+   "name": "엘독사반정30밀리그램(에독사반토실산염수화물)",
+   "company": "에이치엘비제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.41",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602418"
+  },
+  {
+   "itemSeq": "202602433",
+   "name": "벨독시아정15밀리그램(에독사반토실산염수화물)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "20.205",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602433"
+  },
+  {
+   "itemSeq": "202602434",
+   "name": "벨독시아정30밀리그램(에독사반토실산염수화물)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.41",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602434"
+  },
+  {
+   "itemSeq": "202602435",
+   "name": "벨독시아정60밀리그램(에독사반토실산염수화물)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.82",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602435"
+  },
+  {
+   "itemSeq": "202602484",
+   "name": "에도반정15밀리그램(에독사반토실산염수화물)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "20.205",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602484"
+  },
+  {
+   "itemSeq": "202602483",
+   "name": "에도반정30밀리그램(에독사반토실산염수화물)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.410",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602483"
+  },
+  {
+   "itemSeq": "202602499",
+   "name": "릭시왕정30밀리그램(에독사반토실산염수화물)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.41",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602499"
+  },
+  {
+   "itemSeq": "202602498",
+   "name": "릭시왕정60밀리그램(에독사반토실산염수화물)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.82",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602498"
+  },
+  {
+   "itemSeq": "202602506",
+   "name": "릭사나반정15밀리그램(에독사반토실산염수화물)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "20.205",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602506"
+  },
+  {
+   "itemSeq": "202602505",
+   "name": "릭사나반정30밀리그램(에독사반토실산염수화물)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.41",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602505"
+  },
+  {
+   "itemSeq": "202602504",
+   "name": "릭사나반정60밀리그램(에독사반토실산염수화물)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.82",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602504"
+  },
+  {
+   "itemSeq": "202602542",
+   "name": "에독신정30밀리그램(에독사반토실산염수화물)",
+   "company": "(주)씨엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.41",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602542"
+  },
+  {
+   "itemSeq": "202602541",
+   "name": "에독신정60밀리그램(에독사반토실산염수화물)",
+   "company": "(주)씨엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.82",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602541"
+  },
+  {
+   "itemSeq": "202602545",
+   "name": "에바원정30밀리그램(에독사반토실산염수화물)",
+   "company": "대원제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.41",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602545"
+  },
+  {
+   "itemSeq": "202602539",
+   "name": "에바원정60밀리그램(에독사반토실산염수화물)",
+   "company": "대원제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.82",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602539"
+  },
+  {
+   "itemSeq": "202602552",
+   "name": "테독사반정15밀리그램(에독사반토실산염수화물)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "20.205",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602552"
+  },
+  {
+   "itemSeq": "202602551",
+   "name": "테독사반정30밀리그램(에독사반토실산염수화물)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.41",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602551"
+  },
+  {
+   "itemSeq": "202602554",
+   "name": "휴독사정30밀리그램(에독사반토실산염수화물)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.41",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602554"
+  },
+  {
+   "itemSeq": "202602547",
+   "name": "휴독사정60밀리그램(에독사반토실산염수화물)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.82",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602547"
+  },
+  {
+   "itemSeq": "202602618",
+   "name": "릭시안정30밀리그램(에독사반토실산염수화물)",
+   "company": "엔비케이제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "40.41",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-09-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602618"
+  },
+  {
+   "itemSeq": "202602648",
+   "name": "릭시안정60밀리그램(에독사반토실산염수화물)",
+   "company": "엔비케이제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에독사반토실산염수화물",
+     "amount": "80.82",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-09-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602648"
+  }
+ ]
+}

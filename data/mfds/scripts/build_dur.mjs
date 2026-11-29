@@ -45,7 +45,8 @@ async function* csvRows(file) {
 
 // 영문 성분명이 대상 성분과 맞는지: 쉼표·+·/·괄호로 나눈 조각이 영문명으로 시작하면 맞음
 const norm = s => s.toLowerCase().replace(/\s+/g, ' ').trim();
-const parts = s => norm(s).split(/[,+/()·ㆍ;]| and /).map(x => x.trim()).filter(Boolean);
+// "Dilute Nitroglycerin"처럼 앞에 붙은 희석 표기는 뗀다.
+const parts = s => norm(s).split(/[,+/()·ㆍ;]| and /).map(x => x.trim().replace(/^dilute(d)? /, '')).filter(Boolean);
 const keys = targets.map(t => ({ id: t.id, k: t.k.map(norm) }));
 const cache = new Map();
 function idsFor(name) {

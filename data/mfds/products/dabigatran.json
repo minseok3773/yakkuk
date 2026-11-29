@@ -1,0 +1,105 @@
+{
+ "id": "dabigatran",
+ "query": [
+  "다비가트란"
+ ],
+ "fetched": "2026-11-28",
+ "total": 6,
+ "kept": 6,
+ "mfdsName": [
+  "다비가트란에텍실레이트",
+  "다비가트란에텍실레이트메실산염"
+ ],
+ "items": [
+  {
+   "itemSeq": "201100749",
+   "name": "프라닥사캡슐110밀리그램(다비가트란에텍실레이트메실산염)",
+   "company": "한국베링거인겔하임(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "다비가트란에텍실레이트메실산염",
+     "amount": "126.83",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-02-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201100749"
+  },
+  {
+   "itemSeq": "201100747",
+   "name": "프라닥사캡슐150밀리그램(다비가트란에텍실레이트메실산염)",
+   "company": "한국베링거인겔하임(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "다비가트란에텍실레이트메실산염",
+     "amount": "172.95",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-02-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201100747"
+  },
+  {
+   "itemSeq": "201804540",
+   "name": "다비란캡슐110mg(다비가트란에텍실레이트)",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "다비가트란에텍실레이트",
+     "amount": "110.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-11-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201804540"
+  },
+  {
+   "itemSeq": "201804541",
+   "name": "다비란캡슐150mg(다비가트란에텍실레이트)",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "다비가트란에텍실레이트",
+     "amount": "150.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-11-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201804541"
+  },
+  {
+   "itemSeq": "201804539",
+   "name": "다비올캡슐110밀리그램(다비가트란에텍실레이트)",
+   "company": "(주)다산제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "다비가트란에텍실레이트",
+     "amount": "110.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-11-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201804539"
+  },
+  {
+   "itemSeq": "201804538",
+   "name": "다비올캡슐150밀리그램(다비가트란에텍실레이트)",
+   "company": "(주)다산제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "다비가트란에텍실레이트",
+     "amount": "150.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-11-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201804538"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "id": "buprenorphine",
+ "query": [
+  "부프레노르핀"
+ ],
+ "fetched": "2026-11-28",
+ "total": 6,
+ "kept": 6,
+ "mfdsName": [
+  "부프레노르핀"
+ ],
+ "items": [
+  {
+   "itemSeq": "200410878",
+   "name": "노스판패취10㎍/h(부프레노르핀)",
+   "company": "한국먼디파마 유한회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "부프레노르핀",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-11-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200410878"
+  },
+  {
+   "itemSeq": "200410879",
+   "name": "노스판패취20㎍/h(부프레노르핀)",
+   "company": "한국먼디파마 유한회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "부프레노르핀",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-11-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200410879"
+  },
+  {
+   "itemSeq": "200410877",
+   "name": "노스판패취5㎍/h(부프레노르핀)",
+   "company": "한국먼디파마 유한회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "부프레노르핀",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-11-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200410877"
+  },
+  {
+   "itemSeq": "201801929",
+   "name": "부프레인패취35㎍/h(부프레노르핀)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "부프레노르핀",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-05-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201801929"
+  },
+  {
+   "itemSeq": "201801928",
+   "name": "부프레인패취52.5㎍/h(부프레노르핀)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "부프레노르핀",
+     "amount": "30.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-05-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201801928"
+  },
+  {
+   "itemSeq": "201801930",
+   "name": "부프레인패취70㎍/h(부프레노르핀)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "부프레노르핀",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-05-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201801930"
+  }
+ ]
+}

@@ -1,0 +1,2389 @@
+{
+ "id": "eperisone",
+ "query": [
+  "에페리손"
+ ],
+ "fetched": "2026-11-29",
+ "total": 151,
+ "kept": 151,
+ "mfdsName": [
+  "에페리손염산염"
+ ],
+ "items": [
+  {
+   "itemSeq": "198902330",
+   "name": "뮤렉스정(에페리손염산염)",
+   "company": "초당약품공업(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1989-05-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198902330"
+  },
+  {
+   "itemSeq": "199302810",
+   "name": "에페신정(에페리손염산염)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1993-01-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199302810"
+  },
+  {
+   "itemSeq": "199700919",
+   "name": "엑손정(에페리손염산염)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199700919"
+  },
+  {
+   "itemSeq": "199800835",
+   "name": "대우에페리손정(에페리손염산염)",
+   "company": "대우제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-02-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199800835"
+  },
+  {
+   "itemSeq": "200009708",
+   "name": "에펜정(에페리손염산염)",
+   "company": "경동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-04-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200009708"
+  },
+  {
+   "itemSeq": "200002572",
+   "name": "에스리손정(에페리손염산염)(수출용)",
+   "company": "영일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-05-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200002572"
+  },
+  {
+   "itemSeq": "200003110",
+   "name": "엑소페린정50밀리그램(에페리손염산염)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-07-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200003110"
+  },
+  {
+   "itemSeq": "200203378",
+   "name": "에피손정(에페리손염산염)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-12-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200203378"
+  },
+  {
+   "itemSeq": "200200642",
+   "name": "에페로신정(에페리손염산염)",
+   "company": "동화약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-12-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200200642"
+  },
+  {
+   "itemSeq": "200301102",
+   "name": "동구에페리손정(에페리손염산염)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-03-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200301102"
+  },
+  {
+   "itemSeq": "200300198",
+   "name": "중외에페리손염산염정",
+   "company": "제이더블유중외제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-04-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200300198"
+  },
+  {
+   "itemSeq": "200301661",
+   "name": "엑소닌정(에페리손염산염)",
+   "company": "에스케이케미칼(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-07-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200301661"
+  },
+  {
+   "itemSeq": "200302187",
+   "name": "에페손정(에페리손염산염)",
+   "company": "(주)유영제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-07-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200302187"
+  },
+  {
+   "itemSeq": "200300260",
+   "name": "에릭손정(에페리손염산염)",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-07-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200300260"
+  },
+  {
+   "itemSeq": "200302039",
+   "name": "에페리정50밀리그램(에페리손염산염)",
+   "company": "영풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-12-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200302039"
+  },
+  {
+   "itemSeq": "200402468",
+   "name": "팜젠에페리손정(에페리손염산염)",
+   "company": "(주)팜젠사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-02-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402468"
+  },
+  {
+   "itemSeq": "200401874",
+   "name": "에페리젠정(에페리손염산염)",
+   "company": "(주)셀릭스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-06-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401874"
+  },
+  {
+   "itemSeq": "200403336",
+   "name": "에펙스정(에페리손염산염)",
+   "company": "알보젠코리아(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-06-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200403336"
+  },
+  {
+   "itemSeq": "200401138",
+   "name": "태극에페리손정(에페리손염산염)",
+   "company": "태극제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-08-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401138"
+  },
+  {
+   "itemSeq": "200402973",
+   "name": "에릭슨정(에페리손염산염)",
+   "company": "(주)하원제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-08-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402973"
+  },
+  {
+   "itemSeq": "200400380",
+   "name": "한올에페리손염산염정",
+   "company": "한올바이오파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-08-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400380"
+  },
+  {
+   "itemSeq": "200401399",
+   "name": "진양에페리손정(에페리손염산염)",
+   "company": "진양제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-08-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401399"
+  },
+  {
+   "itemSeq": "200400065",
+   "name": "에렉신정(에페리손염산염)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-09-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400065"
+  },
+  {
+   "itemSeq": "200410955",
+   "name": "에페릭스정50밀리그램(에페리손염산염)",
+   "company": "신일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-09-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200410955"
+  },
+  {
+   "itemSeq": "200401367",
+   "name": "뮤페신정(에페리손염산염)",
+   "company": "(주)메디카코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-09-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401367"
+  },
+  {
+   "itemSeq": "200402840",
+   "name": "손페리정(에페리손염산염)",
+   "company": "위더스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-09-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402840"
+  },
+  {
+   "itemSeq": "200411033",
+   "name": "에손정(에페리손염산염)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-09-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200411033"
+  },
+  {
+   "itemSeq": "200400651",
+   "name": "안페리손정(에페리손염산염)",
+   "company": "(주)옵투스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-10-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400651"
+  },
+  {
+   "itemSeq": "200404046",
+   "name": "아페손정(에페리손염산염)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-11-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200404046"
+  },
+  {
+   "itemSeq": "200402038",
+   "name": "에페솔정(에페리손염산염)",
+   "company": "오스틴제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-11-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402038"
+  },
+  {
+   "itemSeq": "200401925",
+   "name": "에이치엘비에페리손정(에페리손염산염)",
+   "company": "에이치엘비제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-11-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401925"
+  },
+  {
+   "itemSeq": "200401233",
+   "name": "넬슨에페리손정(에페리손염산염)",
+   "company": "한국넬슨제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-11-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401233"
+  },
+  {
+   "itemSeq": "200500800",
+   "name": "에페릭손정(에페리손염산염)",
+   "company": "(주)일화",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-01-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200500800"
+  },
+  {
+   "itemSeq": "200502298",
+   "name": "대웅바이오에페리손정(에페리손염산염)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-01-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200502298"
+  },
+  {
+   "itemSeq": "200503775",
+   "name": "에이렉스정(에페리손염산염)",
+   "company": "주식회사 노바엠헬스케어",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-05-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200503775"
+  },
+  {
+   "itemSeq": "200503313",
+   "name": "에페론정(에페리손염산염)",
+   "company": "(주)넥스팜코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-05-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200503313"
+  },
+  {
+   "itemSeq": "200503619",
+   "name": "케이페리정(에페리손염산염)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-05-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200503619"
+  },
+  {
+   "itemSeq": "200604180",
+   "name": "미오날정(에페리손염산염)",
+   "company": "(주)한독",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-05-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200604180"
+  },
+  {
+   "itemSeq": "200607915",
+   "name": "대원에페리손염산염정",
+   "company": "대원제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-08-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200607915"
+  },
+  {
+   "itemSeq": "200707723",
+   "name": "알페손정50밀리그램(에페리손염산염)",
+   "company": "유니메드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-07-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200707723"
+  },
+  {
+   "itemSeq": "201206090",
+   "name": "에페시나정(에페리손염산염)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-07-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206090"
+  },
+  {
+   "itemSeq": "201206704",
+   "name": "페리슨정(에페리손염산염)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-09-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206704"
+  },
+  {
+   "itemSeq": "201207217",
+   "name": "에페날정(에페리손염산염)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-10-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201207217"
+  },
+  {
+   "itemSeq": "201207716",
+   "name": "에펠정(에페리손염산염)",
+   "company": "(주)에이프로젠바이오로직스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-11-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201207716"
+  },
+  {
+   "itemSeq": "201304801",
+   "name": "리락손정(에페리손염산염)",
+   "company": "삼천당제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-02-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201304801"
+  },
+  {
+   "itemSeq": "201306044",
+   "name": "에리스정(에페리손염산염)",
+   "company": "미래바이오제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-03-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201306044"
+  },
+  {
+   "itemSeq": "201307233",
+   "name": "글로에리손정(에페리손염산염)",
+   "company": "(주)킵스바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-05-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201307233"
+  },
+  {
+   "itemSeq": "201307947",
+   "name": "뮤프리손정(에페리손염산염)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-06-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201307947"
+  },
+  {
+   "itemSeq": "201308671",
+   "name": "에페리원정(에페리손염산염)",
+   "company": "삼일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-08-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201308671"
+  },
+  {
+   "itemSeq": "201309265",
+   "name": "트리페손정(에페리손염산염)",
+   "company": "(주)화이트생명과학",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-09-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309265"
+  },
+  {
+   "itemSeq": "201309315",
+   "name": "파비스에페리손정(에페리손염산염)",
+   "company": "(주)한국파비스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-09-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309315"
+  },
+  {
+   "itemSeq": "201309696",
+   "name": "이페리손정(에페리손염산염)",
+   "company": "(주)경보제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-10-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309696"
+  },
+  {
+   "itemSeq": "201309808",
+   "name": "에페릴엠정(에페리손염산염)",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-10-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309808"
+  },
+  {
+   "itemSeq": "201310292",
+   "name": "동광에페리손정(에페리손염산염)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-11-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310292"
+  },
+  {
+   "itemSeq": "201310388",
+   "name": "동성에페리손정(에페리손염산염)",
+   "company": "동성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-11-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310388"
+  },
+  {
+   "itemSeq": "201310963",
+   "name": "뉴페리손정(에페리손염산염)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-12-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310963"
+  },
+  {
+   "itemSeq": "201400118",
+   "name": "페덱스정(에페리손염산염)",
+   "company": "삼익제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-01-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201400118"
+  },
+  {
+   "itemSeq": "201400915",
+   "name": "머렉스정(에페리손염산염)",
+   "company": "알리코제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-02-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201400915"
+  },
+  {
+   "itemSeq": "201401235",
+   "name": "산페리정(에페리손염산염)",
+   "company": "(주)아이월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-03-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201401235"
+  },
+  {
+   "itemSeq": "201401374",
+   "name": "뮤렉실정(에페리손염산염)",
+   "company": "성원애드콕제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-03-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201401374"
+  },
+  {
+   "itemSeq": "201401816",
+   "name": "에페렉스정(에페리손염산염)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-04-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201401816"
+  },
+  {
+   "itemSeq": "201402374",
+   "name": "에포린정(에페리손염산염)",
+   "company": "화일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-05-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402374"
+  },
+  {
+   "itemSeq": "201403022",
+   "name": "에페리신정(에페리손염산염)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403022"
+  },
+  {
+   "itemSeq": "201403127",
+   "name": "미오페닐정(에페리손염산염)",
+   "company": "구주제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403127"
+  },
+  {
+   "itemSeq": "201403243",
+   "name": "세페리손정(에페리손염산염)",
+   "company": "(주)셀트리온제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403243"
+  },
+  {
+   "itemSeq": "201403875",
+   "name": "에페노정(에페리손염산염)",
+   "company": "(주)이든파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-08-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403875"
+  },
+  {
+   "itemSeq": "201404319",
+   "name": "에페만정(에페리손염산염)",
+   "company": "케이엠에스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-09-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404319"
+  },
+  {
+   "itemSeq": "201404689",
+   "name": "휴리손정(에페리손염산염)",
+   "company": "(주)휴비스트제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-10-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404689"
+  },
+  {
+   "itemSeq": "201404981",
+   "name": "에페라정(에페리손염산염)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-10-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404981"
+  },
+  {
+   "itemSeq": "201500947",
+   "name": "셀리손정(에페리손염산염)",
+   "company": "(주)텔콘알에프제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-02-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201500947"
+  },
+  {
+   "itemSeq": "201501693",
+   "name": "네렉손서방정(에페리손염산염)",
+   "company": "대원제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501693"
+  },
+  {
+   "itemSeq": "201501695",
+   "name": "에페리날서방정(에페리손염산염)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501695"
+  },
+  {
+   "itemSeq": "201501696",
+   "name": "에페신SR정(에페리손염산염)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501696"
+  },
+  {
+   "itemSeq": "201501694",
+   "name": "엑소닌CR서방정(에페리손염산염)",
+   "company": "에스케이케미칼(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501694"
+  },
+  {
+   "itemSeq": "201501698",
+   "name": "엑손SR정(에페리손염산염)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501698"
+  },
+  {
+   "itemSeq": "201502924",
+   "name": "휴니즈에페리손염산염정",
+   "company": "(주)휴온스메디텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-05-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502924"
+  },
+  {
+   "itemSeq": "201503567",
+   "name": "코베손정(에페리손염산염)(수출용)",
+   "company": "경진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-06-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201503567"
+  },
+  {
+   "itemSeq": "201504704",
+   "name": "경동에페리손염산염정(수출용)",
+   "company": "경동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-07-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201504704"
+  },
+  {
+   "itemSeq": "201507517",
+   "name": "오페리손정(에페리손염산염)",
+   "company": "(주)오스코리아제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-10-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201507517"
+  },
+  {
+   "itemSeq": "201601048",
+   "name": "에리손정(에페리손염산염)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-02-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201601048"
+  },
+  {
+   "itemSeq": "201601123",
+   "name": "이펙손정(에페리손염산염)",
+   "company": "일성아이에스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-02-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201601123"
+  },
+  {
+   "itemSeq": "201601249",
+   "name": "에페프린정(에페리손염산염)",
+   "company": "한화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-03-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201601249"
+  },
+  {
+   "itemSeq": "201602339",
+   "name": "엠페리손정50밀리그램(에페리손염산염)",
+   "company": "(주)바이넥스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-04-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201602339"
+  },
+  {
+   "itemSeq": "201602976",
+   "name": "레페리손정(에페리손염산염)",
+   "company": "(주)바스칸바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201602976"
+  },
+  {
+   "itemSeq": "201603052",
+   "name": "현대에페리손염산염정",
+   "company": "현대약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603052"
+  },
+  {
+   "itemSeq": "201603340",
+   "name": "에스리손정(에페리손염산염)",
+   "company": "영일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603340"
+  },
+  {
+   "itemSeq": "201603481",
+   "name": "로페리손정(에페리손염산염)",
+   "company": "(주)인트로바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603481"
+  },
+  {
+   "itemSeq": "201603890",
+   "name": "에리페정(에페리손염산염)",
+   "company": "아이큐어(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603890"
+  },
+  {
+   "itemSeq": "201604014",
+   "name": "엘페리온정(에페리손염산염)",
+   "company": "조아제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201604014"
+  },
+  {
+   "itemSeq": "201605116",
+   "name": "파비스에페리손정(에페리손염산염)(수출용)",
+   "company": "(주)한국파비스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-08-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201605116"
+  },
+  {
+   "itemSeq": "201801783",
+   "name": "파렉손정(에페리손염산염)",
+   "company": "(주)한국파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-04-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201801783"
+  },
+  {
+   "itemSeq": "201901886",
+   "name": "투페리정(에페리손염산염)",
+   "company": "주식회사케이에스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-03-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901886"
+  },
+  {
+   "itemSeq": "201902141",
+   "name": "에페리드정(에페리손염산염)",
+   "company": "지엘팜텍(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902141"
+  },
+  {
+   "itemSeq": "201902873",
+   "name": "에테리손정(에페리손염산염)",
+   "company": "(주)다산제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902873"
+  },
+  {
+   "itemSeq": "201903029",
+   "name": "에페리스정50mg(에페리손염산염)",
+   "company": "(주)씨엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903029"
+  },
+  {
+   "itemSeq": "201904690",
+   "name": "에페클정(에페리손염산염)",
+   "company": "정우신약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-07-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201904690"
+  },
+  {
+   "itemSeq": "201904725",
+   "name": "에리페손정50밀리그램(에페리손염산염)",
+   "company": "풍림무약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-07-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201904725"
+  },
+  {
+   "itemSeq": "201905484",
+   "name": "뮤리손SR서방정(에페리손염산염)",
+   "company": "(주)제뉴파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905484"
+  },
+  {
+   "itemSeq": "201905623",
+   "name": "대우에페리손SR서방정75mg(에페리손염산염)",
+   "company": "대우제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905623"
+  },
+  {
+   "itemSeq": "201905617",
+   "name": "미오페닐SR서방정(에페리손염산염)",
+   "company": "구주제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905617"
+  },
+  {
+   "itemSeq": "201905622",
+   "name": "아페손SR서방정(에페리손염산염)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905622"
+  },
+  {
+   "itemSeq": "201905597",
+   "name": "에페리손엔티정(에페리손염산염)",
+   "company": "한국신텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905597"
+  },
+  {
+   "itemSeq": "201905616",
+   "name": "에포리스SR서방정(에페리손염산염)",
+   "company": "(주)휴온스메디텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905616"
+  },
+  {
+   "itemSeq": "201905621",
+   "name": "에피손SR서방정(에페리손염산염)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905621"
+  },
+  {
+   "itemSeq": "201905619",
+   "name": "팜젠에페리손서방정(에페리손염산염)",
+   "company": "(주)팜젠사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905619"
+  },
+  {
+   "itemSeq": "201905615",
+   "name": "페리슨SR서방정(에페리손염산염)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905615"
+  },
+  {
+   "itemSeq": "201905632",
+   "name": "에페시나서방정(에페리손염산염)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905632"
+  },
+  {
+   "itemSeq": "201905684",
+   "name": "디페리손서방정(에페리손염산염)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905684"
+  },
+  {
+   "itemSeq": "201905672",
+   "name": "삼성에페리손서방정(에페리손염산염)",
+   "company": "삼성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905672"
+  },
+  {
+   "itemSeq": "201905656",
+   "name": "에페나정(에페리손염산염)",
+   "company": "(주)한풍제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905656"
+  },
+  {
+   "itemSeq": "201905685",
+   "name": "에페릴엠SR서방정(에페리손염산염)",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905685"
+  },
+  {
+   "itemSeq": "201905712",
+   "name": "에페닌서방정75밀리그램(에페리손염산염)",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905712"
+  },
+  {
+   "itemSeq": "201905713",
+   "name": "페렉손서방정(에페리손염산염)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905713"
+  },
+  {
+   "itemSeq": "201905928",
+   "name": "뮤렉신서방정(에페리손염산염)",
+   "company": "(주)비보존제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905928"
+  },
+  {
+   "itemSeq": "201905926",
+   "name": "에렉신서방정(에페리손염산염)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905926"
+  },
+  {
+   "itemSeq": "201905953",
+   "name": "뮤릭손서방정(에페리손염산염)",
+   "company": "(주)라이트팜텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905953"
+  },
+  {
+   "itemSeq": "201905954",
+   "name": "손페리서방정(에페리손염산염)",
+   "company": "위더스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905954"
+  },
+  {
+   "itemSeq": "201905951",
+   "name": "알페손서방정(에페리손염산염)",
+   "company": "유니메드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905951"
+  },
+  {
+   "itemSeq": "201905950",
+   "name": "엠페리손서방정(에페리손염산염)",
+   "company": "(주)바이넥스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905950"
+  },
+  {
+   "itemSeq": "201907018",
+   "name": "아뮤렉정50밀리그램(에페리손염산염)",
+   "company": "(주)셀비온",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907018"
+  },
+  {
+   "itemSeq": "201907461",
+   "name": "에페릿정(에페리손염산염)",
+   "company": "(주)킴스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907461"
+  },
+  {
+   "itemSeq": "201907602",
+   "name": "세카리손SR정(에페리손염산염)",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907602"
+  },
+  {
+   "itemSeq": "201907605",
+   "name": "에릭손SR정(에페리손염산염)",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907605"
+  },
+  {
+   "itemSeq": "201907601",
+   "name": "에페라SR정(에페리손염산염)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907601"
+  },
+  {
+   "itemSeq": "201907606",
+   "name": "에페리신SR정(에페리손염산염)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907606"
+  },
+  {
+   "itemSeq": "201908174",
+   "name": "동구에페리손서방정(에페리손염산염)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-11-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908174"
+  },
+  {
+   "itemSeq": "201908171",
+   "name": "에페날서방정(에페리손염산염)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-11-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908171"
+  },
+  {
+   "itemSeq": "201908173",
+   "name": "에페리스SR정(에페리손염산염)",
+   "company": "(주)씨엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-11-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908173"
+  },
+  {
+   "itemSeq": "201908623",
+   "name": "글로에리손SR서방정(에페리손염산염)",
+   "company": "(주)킵스바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-12-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908623"
+  },
+  {
+   "itemSeq": "201908624",
+   "name": "뮤페리손SR서방정(에페리손염산염)",
+   "company": "(주)한국피엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-12-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908624"
+  },
+  {
+   "itemSeq": "201908627",
+   "name": "에페릭손SR서방정(에페리손염산염)",
+   "company": "(주)일화",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-12-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908627"
+  },
+  {
+   "itemSeq": "201908622",
+   "name": "에펙스SR서방정(에페리손염산염)",
+   "company": "알보젠코리아(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-12-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908622"
+  },
+  {
+   "itemSeq": "201908625",
+   "name": "에펜서방정(에페리손염산염)",
+   "company": "경동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-12-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908625"
+  },
+  {
+   "itemSeq": "201908632",
+   "name": "메가페손정(에페리손염산염)",
+   "company": "(주)엘앤씨바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-12-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908632"
+  },
+  {
+   "itemSeq": "201908699",
+   "name": "대원바이오텍에페리손서방정(에페리손염산염)",
+   "company": "대원바이오텍주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-12-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908699"
+  },
+  {
+   "itemSeq": "201908698",
+   "name": "엔리손SR서방정(에페리손염산염)",
+   "company": "엔비케이제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-12-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908698"
+  },
+  {
+   "itemSeq": "202000443",
+   "name": "뮤페신서방정(에페리손염산염)",
+   "company": "(주)메디카코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-01-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000443"
+  },
+  {
+   "itemSeq": "202000954",
+   "name": "에페노서방정(에페리손염산염)",
+   "company": "(주)이든파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-02-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000954"
+  },
+  {
+   "itemSeq": "202000953",
+   "name": "에페론서방정(에페리손염산염)",
+   "company": "(주)넥스팜코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-02-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000953"
+  },
+  {
+   "itemSeq": "202000955",
+   "name": "에페릿서방정(에페리손염산염)",
+   "company": "(주)킴스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-02-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000955"
+  },
+  {
+   "itemSeq": "202000960",
+   "name": "세페리손서방정(에페리손염산염)",
+   "company": "(주)셀트리온제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-02-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000960"
+  },
+  {
+   "itemSeq": "202001084",
+   "name": "대웅바이오에페리손서방정(에페리손염산염)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-02-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001084"
+  },
+  {
+   "itemSeq": "202003375",
+   "name": "뮤펙손서방정(에페리손염산염)",
+   "company": "(주)보령바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-05-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003375"
+  },
+  {
+   "itemSeq": "202107857",
+   "name": "서울에페리손서방정(에페리손염산염)",
+   "company": "(주)서울제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-12-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202107857"
+  },
+  {
+   "itemSeq": "202303311",
+   "name": "대우에페리손정(에페리손염산염)(수출용)",
+   "company": "대우제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-12-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202303311"
+  },
+  {
+   "itemSeq": "202203562",
+   "name": "아펙손정",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-09-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202203562"
+  },
+  {
+   "itemSeq": "202203632",
+   "name": "에페신에이스정",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-09-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202203632"
+  },
+  {
+   "itemSeq": "202203634",
+   "name": "에페크로닉정",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-09-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202203634"
+  },
+  {
+   "itemSeq": "202203633",
+   "name": "페낙손정",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-09-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202203633"
+  },
+  {
+   "itemSeq": "202203691",
+   "name": "아세리손정",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-09-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202203691"
+  },
+  {
+   "itemSeq": "202203690",
+   "name": "에어페낙듀오정",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에페리손염산염",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세클로페낙",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-09-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202203690"
+  }
+ ]
+}

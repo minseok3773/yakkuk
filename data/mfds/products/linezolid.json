@@ -1,0 +1,104 @@
+{
+ "id": "linezolid",
+ "query": [
+  "리네졸리드"
+ ],
+ "fetched": "2026-11-29",
+ "total": 6,
+ "kept": 6,
+ "mfdsName": [
+  "리네졸리드"
+ ],
+ "items": [
+  {
+   "itemSeq": "200008571",
+   "name": "자이복스정600밀리그람(리네졸리드)",
+   "company": "한국화이자제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "리네졸리드",
+     "amount": "600.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-09-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200008571"
+  },
+  {
+   "itemSeq": "200705482",
+   "name": "자이복스주2밀리그람/밀리리터(리네졸리드)",
+   "company": "한국화이자제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "리네졸리드",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-09-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200705482"
+  },
+  {
+   "itemSeq": "201402275",
+   "name": "씨네졸리드주2밀리그램/밀리리터(리네졸리드)",
+   "company": "에이치케이이노엔(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "리네졸리드",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-05-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402275"
+  },
+  {
+   "itemSeq": "201402365",
+   "name": "리네졸린정600밀리그램(리네졸리드)",
+   "company": "영진약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "리네졸리드",
+     "amount": "600",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-05-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402365"
+  },
+  {
+   "itemSeq": "201402416",
+   "name": "씨네졸리드정600밀리그램(리네졸리드)",
+   "company": "에이치케이이노엔(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "리네졸리드",
+     "amount": "600",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-05-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402416"
+  },
+  {
+   "itemSeq": "201505151",
+   "name": "리네졸린정300밀리그램(리네졸리드)",
+   "company": "영진약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "리네졸리드",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-07-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201505151"
+  }
+ ]
+}

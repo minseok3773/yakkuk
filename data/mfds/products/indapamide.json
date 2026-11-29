@@ -1,0 +1,379 @@
+{
+ "id": "indapamide",
+ "query": [
+  "인다파미드"
+ ],
+ "fetched": "2026-11-29",
+ "total": 16,
+ "kept": 16,
+ "mfdsName": [
+  "인다파미드"
+ ],
+ "items": [
+  {
+   "itemSeq": "199501023",
+   "name": "다피드정2.5밀리그램(인다파미드)",
+   "company": "진양제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "인다파미드",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1995-03-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199501023"
+  },
+  {
+   "itemSeq": "199900835",
+   "name": "나트릭스서방정(인다파미드)",
+   "company": "영진약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "인다파미드",
+     "amount": "1.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-01-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199900835"
+  },
+  {
+   "itemSeq": "200805114",
+   "name": "후루덱스서방정(인다파미드)",
+   "company": "한국세르비에(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "인다파미드",
+     "amount": "1.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-05-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200805114"
+  },
+  {
+   "itemSeq": "200804089",
+   "name": "아서틸플러스아르기닌정",
+   "company": "한국세르비에(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "페린도프릴아르기닌",
+     "amount": "5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "인다파미드",
+     "amount": "1.25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-04-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200804089"
+  },
+  {
+   "itemSeq": "202601268",
+   "name": "레보살탄플러스정2.5/160/2.5밀리그램(에스암로디핀,발사르탄,인다파미드)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "S-암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "발사르탄",
+     "amount": "160.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "인다파미드",
+     "amount": "2.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-04-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601268"
+  },
+  {
+   "itemSeq": "202601269",
+   "name": "레보살탄플러스정2.5/160/1.25밀리그램(에스암로디핀,발사르탄,인다파미드)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "S-암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "발사르탄",
+     "amount": "160.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "인다파미드",
+     "amount": "1.25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-04-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601269"
+  },
+  {
+   "itemSeq": "202601270",
+   "name": "레보살탄플러스정2.5/80/1.25밀리그램(에스암로디핀,발사르탄,인다파미드)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "S-암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "발사르탄",
+     "amount": "80.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "인다파미드",
+     "amount": "1.25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-04-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601270"
+  },
+  {
+   "itemSeq": "202601282",
+   "name": "카포트리정2.5/160/1.25밀리그램(에스암로디핀, 발사르탄, 인다파미드)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "S-암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "발사르탄",
+     "amount": "160.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "인다파미드",
+     "amount": "1.25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-04-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601282"
+  },
+  {
+   "itemSeq": "202601281",
+   "name": "카포트리정2.5/160/2.5밀리그램(에스암로디핀, 발사르탄, 인다파미드)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "S-암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "발사르탄",
+     "amount": "160.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "인다파미드",
+     "amount": "2.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-04-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601281"
+  },
+  {
+   "itemSeq": "202601280",
+   "name": "카포트리정2.5/80/1.25밀리그램(에스암로디핀, 발사르탄, 인다파미드)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "S-암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "발사르탄",
+     "amount": "80.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "인다파미드",
+     "amount": "1.25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-04-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601280"
+  },
+  {
+   "itemSeq": "202601333",
+   "name": "브이포지플러스정2.5/80/1.25밀리그램(에스암로디핀,발사르탄,인다파미드)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "S-암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "발사르탄",
+     "amount": "80.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "인다파미드",
+     "amount": "1.25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-05-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601333"
+  },
+  {
+   "itemSeq": "202601334",
+   "name": "브이포지플러스정2.5/160/2.5밀리그램(에스암로디핀,발사르탄,인다파미드)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "S-암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "발사르탄",
+     "amount": "160.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "인다파미드",
+     "amount": "2.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-05-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601334"
+  },
+  {
+   "itemSeq": "202601335",
+   "name": "브이포지플러스정2.5/160/1.25밀리그램(에스암로디핀,발사르탄,인다파미드)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "S-암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "발사르탄",
+     "amount": "160.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "인다파미드",
+     "amount": "1.25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-05-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601335"
+  },
+  {
+   "itemSeq": "202601338",
+   "name": "엑스듀오플러스정2.5/160/1.25밀리그램(에스암로디핀,발사르탄,인다파미드)",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "S-암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "발사르탄",
+     "amount": "160.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "인다파미드",
+     "amount": "1.25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-05-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601338"
+  },
+  {
+   "itemSeq": "202601337",
+   "name": "엑스듀오플러스정2.5/160/2.5밀리그램(에스암로디핀,발사르탄,인다파미드)",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "S-암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "발사르탄",
+     "amount": "160.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "인다파미드",
+     "amount": "2.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-05-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601337"
+  },
+  {
+   "itemSeq": "202601336",
+   "name": "엑스듀오플러스정2.5/80/1.25밀리그램(에스암로디핀,발사르탄,인다파미드)",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "S-암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "발사르탄",
+     "amount": "80.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "인다파미드",
+     "amount": "1.25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-05-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601336"
+  }
+ ]
+}

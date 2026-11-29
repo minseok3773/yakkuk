@@ -1,0 +1,45 @@
+{
+ "id": "pimozide",
+ "query": [
+  "피모지드",
+  "pimozide"
+ ],
+ "fetched": "2026-11-29",
+ "total": 2,
+ "kept": 2,
+ "mfdsName": [
+  "피모짓"
+ ],
+ "items": [
+  {
+   "itemSeq": "198500620",
+   "name": "명인피모짓정1밀리그램(수출용)",
+   "company": "명인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피모짓",
+     "amount": "1.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1985-05-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198500620"
+  },
+  {
+   "itemSeq": "198500619",
+   "name": "명인피모짓정4밀리그램",
+   "company": "명인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피모짓",
+     "amount": "4.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1985-05-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198500619"
+  }
+ ]
+}

@@ -1,0 +1,2506 @@
+{
+ "id": "fimasartan",
+ "query": [
+  "피마사르탄"
+ ],
+ "fetched": "2026-11-29",
+ "total": 124,
+ "kept": 124,
+ "mfdsName": [
+  "피마사르탄칼륨삼수화물",
+  "피마사르탄칼륨삼수화물과립",
+  "피마사르탄칼륨삼수화물 과립"
+ ],
+ "items": [
+  {
+   "itemSeq": "201005500",
+   "name": "카나브정120밀리그램(피마사르탄칼륨삼수화물)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "132.02",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-09-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201005500"
+  },
+  {
+   "itemSeq": "201005501",
+   "name": "카나브정60밀리그램(피마사르탄칼륨삼수화물)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-09-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201005501"
+  },
+  {
+   "itemSeq": "201207542",
+   "name": "카나브정30밀리그램(피마사르탄칼륨삼수화물)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-10-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201207542"
+  },
+  {
+   "itemSeq": "202402844",
+   "name": "알카나정30밀리그램(피마사르탄칼륨삼수화물)",
+   "company": "알리코제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-12-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402844"
+  },
+  {
+   "itemSeq": "202402843",
+   "name": "알카나정60밀리그램(피마사르탄칼륨삼수화물)",
+   "company": "알리코제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-12-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402843"
+  },
+  {
+   "itemSeq": "202402895",
+   "name": "휴나브정30밀리그램(피마사르탄칼륨삼수화물)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-12-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402895"
+  },
+  {
+   "itemSeq": "202402894",
+   "name": "휴나브정60밀리그램(피마사르탄칼륨삼수화물)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-12-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402894"
+  },
+  {
+   "itemSeq": "202402924",
+   "name": "피마모노정30밀리그램(피마사르탄칼륨삼수화물)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-12-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402924"
+  },
+  {
+   "itemSeq": "202402925",
+   "name": "피마모노정60밀리그램(피마사르탄칼륨삼수화물)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-12-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402925"
+  },
+  {
+   "itemSeq": "202402994",
+   "name": "카나덴정30밀리그램(피마사르탄칼륨삼수화물)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-12-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402994"
+  },
+  {
+   "itemSeq": "202402993",
+   "name": "카나덴정60밀리그램(피마사르탄칼륨삼수화물)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-12-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402993"
+  },
+  {
+   "itemSeq": "202501620",
+   "name": "피마솔로정30밀리그램(피마사르탄칼륨삼수화물)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-06-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202501620"
+  },
+  {
+   "itemSeq": "202501619",
+   "name": "피마솔로정60밀리그램(피마사르탄칼륨삼수화물)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-06-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202501619"
+  },
+  {
+   "itemSeq": "201300049",
+   "name": "카나브플러스정120/12.5mg",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "132.02",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "히드로클로로티아지드",
+     "amount": "12.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-01-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201300049"
+  },
+  {
+   "itemSeq": "201300048",
+   "name": "카나브플러스정60/12.5mg",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "히드로클로로티아지드",
+     "amount": "12.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-01-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201300048"
+  },
+  {
+   "itemSeq": "201307931",
+   "name": "라코르정60/12.5밀리그램",
+   "company": "동화약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "히드로클로로티아지드",
+     "amount": "12.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-06-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201307931"
+  },
+  {
+   "itemSeq": "201309443",
+   "name": "라코르정120/12.5밀리그램",
+   "company": "동화약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "132.02",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "히드로클로로티아지드",
+     "amount": "12.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-09-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309443"
+  },
+  {
+   "itemSeq": "201603069",
+   "name": "듀카브정30/10밀리그램",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "75",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "13.88",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603069"
+  },
+  {
+   "itemSeq": "201603068",
+   "name": "듀카브정30/5밀리그램",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "75",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.94",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603068"
+  },
+  {
+   "itemSeq": "201603072",
+   "name": "듀카브정60/10밀리그램",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "150",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "13.88",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603072"
+  },
+  {
+   "itemSeq": "201603070",
+   "name": "듀카브정60/5밀리그램",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "150",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.94",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603070"
+  },
+  {
+   "itemSeq": "201603157",
+   "name": "카브핀정30/10밀리그램",
+   "company": "(주)보령바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "13.88",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603157"
+  },
+  {
+   "itemSeq": "201603156",
+   "name": "카브핀정30/5밀리그램",
+   "company": "(주)보령바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.94",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603156"
+  },
+  {
+   "itemSeq": "201603155",
+   "name": "카브핀정60/10밀리그램",
+   "company": "(주)보령바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "150",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "13.88",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603155"
+  },
+  {
+   "itemSeq": "201603154",
+   "name": "카브핀정60/5밀리그램",
+   "company": "(주)보령바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "150.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.94",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603154"
+  },
+  {
+   "itemSeq": "201605335",
+   "name": "투베로정120/20밀리그램",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "300.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로수바스타틴칼슘",
+     "amount": "20.80",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-08-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201605335"
+  },
+  {
+   "itemSeq": "201605336",
+   "name": "투베로정30/10밀리그램(피마사르탄칼륨,로수바스타틴)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "75.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로수바스타틴칼슘",
+     "amount": "10.40",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-08-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201605336"
+  },
+  {
+   "itemSeq": "201605337",
+   "name": "투베로정30/5밀리그램(피마사르탄칼륨,로수바스타틴)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "75.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로수바스타틴칼슘",
+     "amount": "5.20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-08-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201605337"
+  },
+  {
+   "itemSeq": "201605333",
+   "name": "투베로정60/10밀리그램(피마사르탄칼륨,로수바스타틴)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "150.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로수바스타틴칼슘",
+     "amount": "10.40",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-08-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201605333"
+  },
+  {
+   "itemSeq": "201605334",
+   "name": "투베로정60/5밀리그램(피마사르탄칼륨,로수바스타틴)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "150.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로수바스타틴칼슘",
+     "amount": "5.20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-08-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201605334"
+  },
+  {
+   "itemSeq": "201700493",
+   "name": "로카브정120/20밀리그램",
+   "company": "(주)보령바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "300.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로수바스타틴칼슘",
+     "amount": "20.80",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-01-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201700493"
+  },
+  {
+   "itemSeq": "201700489",
+   "name": "로카브정30/10밀리그램",
+   "company": "(주)보령바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "75.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로수바스타틴칼슘",
+     "amount": "10.40",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-01-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201700489"
+  },
+  {
+   "itemSeq": "201700490",
+   "name": "로카브정30/5밀리그램",
+   "company": "(주)보령바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "75.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로수바스타틴칼슘",
+     "amount": "5.20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-01-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201700490"
+  },
+  {
+   "itemSeq": "201700491",
+   "name": "로카브정60/10밀리그램",
+   "company": "(주)보령바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "150.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로수바스타틴칼슘",
+     "amount": "10.40",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-01-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201700491"
+  },
+  {
+   "itemSeq": "201700492",
+   "name": "로카브정60/5밀리그램",
+   "company": "(주)보령바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "150.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로수바스타틴칼슘",
+     "amount": "5.20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-01-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201700492"
+  },
+  {
+   "itemSeq": "201907897",
+   "name": "듀카로정30/5/10밀리그램(피마사르탄칼륨,암로디핀,로수바스타틴)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "75.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.94",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로수바스타틴칼슘(미분화)",
+     "amount": "10.40",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-11-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907897"
+  },
+  {
+   "itemSeq": "201907894",
+   "name": "듀카로정30/5/5밀리그램 (피마사르탄칼륨, 암로디핀, 로수바스타틴)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "75.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.94",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로수바스타틴칼슘(미분화)",
+     "amount": "5.20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-11-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907894"
+  },
+  {
+   "itemSeq": "201907896",
+   "name": "듀카로정60/10/20밀리그램(피마사르탄칼륨,암로디핀,로수바스타틴)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "150.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "13.88",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로수바스타틴칼슘(미분화)",
+     "amount": "20.80",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-11-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907896"
+  },
+  {
+   "itemSeq": "201907895",
+   "name": "듀카로정60/5/10밀리그램(피마사르탄칼륨,암로디핀,로수바스타틴)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물 과립",
+     "amount": "150.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.94",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로수바스타틴칼슘(미분화)",
+     "amount": "10.40",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-11-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907895"
+  },
+  {
+   "itemSeq": "201907893",
+   "name": "듀카로정60/5/5밀리그램(피마사르탄칼륨,암로디핀,로수바스타틴)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "150.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.94",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로수바스타틴칼슘(미분화)",
+     "amount": "5.20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-11-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907893"
+  },
+  {
+   "itemSeq": "202003221",
+   "name": "아카브정120/40밀리그램(피마사르탄칼륨,아토르바스타틴)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "300.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아토르바스타틴칼슘삼수화물",
+     "amount": "43.40",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003221"
+  },
+  {
+   "itemSeq": "202003220",
+   "name": "아카브정30/10밀리그램",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "75.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아토르바스타틴칼슘삼수화물",
+     "amount": "10.85",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003220"
+  },
+  {
+   "itemSeq": "202003219",
+   "name": "아카브정30/20밀리그램",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "75.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아토르바스타틴칼슘삼수화물",
+     "amount": "21.70",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003219"
+  },
+  {
+   "itemSeq": "202003218",
+   "name": "아카브정60/10밀리그램",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "150.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아토르바스타틴칼슘삼수화물",
+     "amount": "10.85",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003218"
+  },
+  {
+   "itemSeq": "202003217",
+   "name": "아카브정60/20밀리그램",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "150.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아토르바스타틴칼슘삼수화물",
+     "amount": "21.70",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003217"
+  },
+  {
+   "itemSeq": "202201265",
+   "name": "듀카브플러스정30/5/12.5밀리그램",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물 과립",
+     "amount": "75.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염(미분화)",
+     "amount": "6.94",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "히드로클로로티아지드",
+     "amount": "12.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202201265"
+  },
+  {
+   "itemSeq": "202201266",
+   "name": "듀카브플러스정60/10/25밀리그램",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물 과립",
+     "amount": "150.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "13.88",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "히드로클로로티아지드",
+     "amount": "25.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202201266"
+  },
+  {
+   "itemSeq": "202201263",
+   "name": "듀카브플러스정60/10/12.5밀리그램",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물 과립",
+     "amount": "150.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "13.88",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "히드로클로로티아지드",
+     "amount": "12.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202201263"
+  },
+  {
+   "itemSeq": "202201264",
+   "name": "듀카브플러스정60/5/12.5밀리그램",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물 과립",
+     "amount": "150.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.94",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "히드로클로로티아지드",
+     "amount": "12.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202201264"
+  },
+  {
+   "itemSeq": "202202455",
+   "name": "듀카브플러스정60/5/25밀리그램",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물 과립",
+     "amount": "150.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.94",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "히드로클로로티아지드",
+     "amount": "25.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-06-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202202455"
+  },
+  {
+   "itemSeq": "202204666",
+   "name": "듀나브정30/2.5밀리그램(피마사르탄칼륨, 에스암로디핀)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에스암로디핀베실산염이수화물",
+     "amount": "3.69",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-12-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202204666"
+  },
+  {
+   "itemSeq": "202204667",
+   "name": "듀나브정60/2.5밀리그램(피마사르탄칼륨, 에스암로디핀)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에스암로디핀베실산염이수화물",
+     "amount": "3.69",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-12-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202204667"
+  },
+  {
+   "itemSeq": "202204651",
+   "name": "알듀카정30/2.5밀리그램",
+   "company": "알리코제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에스암로디핀베실산염이수화물",
+     "amount": "3.69",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-12-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202204651"
+  },
+  {
+   "itemSeq": "202204650",
+   "name": "알듀카정60/2.5밀리그램",
+   "company": "알리코제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에스암로디핀베실산염이수화물",
+     "amount": "3.69",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-12-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202204650"
+  },
+  {
+   "itemSeq": "202204661",
+   "name": "피마디핀정30/2.5밀리그램(피마사르탄칼륨, 에스암로디핀)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에스암로디핀베실산염이수화물",
+     "amount": "3.69",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-12-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202204661"
+  },
+  {
+   "itemSeq": "202204662",
+   "name": "피마디핀정60/2.5밀리그램(피마사르탄칼륨, 에스암로디핀)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에스암로디핀베실산염이수화물",
+     "amount": "3.69",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-12-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202204662"
+  },
+  {
+   "itemSeq": "202204663",
+   "name": "피마원에스정30/2.5밀리그램(피마사르탄, 에스암로디핀)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에스암로디핀베실산염이수화물",
+     "amount": "3.69",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-12-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202204663"
+  },
+  {
+   "itemSeq": "202204664",
+   "name": "피마원에스정60/2.5밀리그램(피마사르탄, 에스암로디핀)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에스암로디핀베실산염이수화물",
+     "amount": "3.69",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-12-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202204664"
+  },
+  {
+   "itemSeq": "202300054",
+   "name": "에스카브정30/2.5밀리그램",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300054"
+  },
+  {
+   "itemSeq": "202300055",
+   "name": "에스카브정60/2.5밀리그램",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300055"
+  },
+  {
+   "itemSeq": "202300053",
+   "name": "에스카브정60/5밀리그램",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "7.48",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300053"
+  },
+  {
+   "itemSeq": "202300140",
+   "name": "건카브정30/2.5밀리그램",
+   "company": "건일바이오팜주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300140"
+  },
+  {
+   "itemSeq": "202300111",
+   "name": "건카브정60/2.5밀리그램",
+   "company": "건일바이오팜주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300111"
+  },
+  {
+   "itemSeq": "202300091",
+   "name": "건카브정60/5밀리그램",
+   "company": "건일바이오팜주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "7.48",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300091"
+  },
+  {
+   "itemSeq": "202300087",
+   "name": "듀라브정30/2.5밀리그램(피마사르탄칼륨,에스암로디핀)",
+   "company": "(주)넥스팜코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300087"
+  },
+  {
+   "itemSeq": "202300109",
+   "name": "듀라브정60/2.5밀리그램(피마사르탄칼륨,에스암로디핀)",
+   "company": "(주)넥스팜코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300109"
+  },
+  {
+   "itemSeq": "202300090",
+   "name": "듀라브정60/5밀리그램(피마사르탄칼륨,에스암로디핀)",
+   "company": "(주)넥스팜코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "7.48",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300090"
+  },
+  {
+   "itemSeq": "202300132",
+   "name": "듀얼로우정30/2.5밀리그램",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300132"
+  },
+  {
+   "itemSeq": "202300123",
+   "name": "듀얼로우정60/2.5밀리그램",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300123"
+  },
+  {
+   "itemSeq": "202300131",
+   "name": "듀카나젠정30/2.5밀리그램",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300131"
+  },
+  {
+   "itemSeq": "202300110",
+   "name": "듀카나젠정60/2.5밀리그램",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300110"
+  },
+  {
+   "itemSeq": "202300130",
+   "name": "듀카노바정30/2.5밀리그램(피마사르탄, 에스암로디핀)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300130"
+  },
+  {
+   "itemSeq": "202300115",
+   "name": "듀카노바정60/2.5밀리그램(피마사르탄, 에스암로디핀)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300115"
+  },
+  {
+   "itemSeq": "202300096",
+   "name": "듀카노바정60/5밀리그램(피마사르탄, 에스암로디핀)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "7.48",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300096"
+  },
+  {
+   "itemSeq": "202300136",
+   "name": "듀카디핀정30/2.5밀리그램",
+   "company": "(주)일화",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300136"
+  },
+  {
+   "itemSeq": "202300119",
+   "name": "듀카디핀정60/2.5밀리그램",
+   "company": "(주)일화",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300119"
+  },
+  {
+   "itemSeq": "202300129",
+   "name": "듀카엘비정30/2.5밀리그램",
+   "company": "에이치엘비제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300129"
+  },
+  {
+   "itemSeq": "202300114",
+   "name": "듀카엘비정60/2.5밀리그램",
+   "company": "에이치엘비제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300114"
+  },
+  {
+   "itemSeq": "202300097",
+   "name": "듀카엘비정60/5밀리그램",
+   "company": "에이치엘비제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "7.48",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300097"
+  },
+  {
+   "itemSeq": "202300086",
+   "name": "듀카엠정30/2.5밀리그램",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300086"
+  },
+  {
+   "itemSeq": "202300127",
+   "name": "듀카엠정60/2.5밀리그램",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300127"
+  },
+  {
+   "itemSeq": "202300106",
+   "name": "듀카엠정60/5밀리그램(피마사르탄칼륨,에스암로디핀)",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "7.48",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300106"
+  },
+  {
+   "itemSeq": "202300135",
+   "name": "듀카포지정30/2.5밀리그램",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300135"
+  },
+  {
+   "itemSeq": "202300128",
+   "name": "듀카포지정60/2.5밀리그램",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300128"
+  },
+  {
+   "itemSeq": "202300107",
+   "name": "듀카포지정60/5밀리그램",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "7.48",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300107"
+  },
+  {
+   "itemSeq": "202300085",
+   "name": "듀카핀정30/2.5밀리그램",
+   "company": "(주)에이프로젠바이오로직스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300085"
+  },
+  {
+   "itemSeq": "202300113",
+   "name": "듀카핀정60/2.5밀리그램",
+   "company": "(주)에이프로젠바이오로직스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300113"
+  },
+  {
+   "itemSeq": "202300098",
+   "name": "듀카핀정60/5밀리그램",
+   "company": "(주)에이프로젠바이오로직스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "7.48",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300098"
+  },
+  {
+   "itemSeq": "202300081",
+   "name": "듀코르정30/2.5밀리그램",
+   "company": "엔비케이제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300081"
+  },
+  {
+   "itemSeq": "202300117",
+   "name": "듀코르정60/2.5밀리그램",
+   "company": "한국넬슨제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300117"
+  },
+  {
+   "itemSeq": "202300101",
+   "name": "듀코르정60/5밀리그램",
+   "company": "한국넬슨제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "7.48",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300101"
+  },
+  {
+   "itemSeq": "202300083",
+   "name": "아디카브정30/2.5밀리그램",
+   "company": "(주)킵스바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300083"
+  },
+  {
+   "itemSeq": "202300118",
+   "name": "아디카브정60/2.5밀리그램",
+   "company": "(주)킵스바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300118"
+  },
+  {
+   "itemSeq": "202300093",
+   "name": "아디카브정60/5밀리그램",
+   "company": "(주)킵스바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "7.48",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300093"
+  },
+  {
+   "itemSeq": "202300141",
+   "name": "암디카브큐정30/2.5밀리그램",
+   "company": "영풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300141"
+  },
+  {
+   "itemSeq": "202300124",
+   "name": "암디카브큐정60/2.5밀리그램",
+   "company": "영풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300124"
+  },
+  {
+   "itemSeq": "202300103",
+   "name": "암디카브큐정60/5밀리그램",
+   "company": "영풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "7.48",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300103"
+  },
+  {
+   "itemSeq": "202300139",
+   "name": "피마듀엣정30/2.5밀리그램",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300139"
+  },
+  {
+   "itemSeq": "202300122",
+   "name": "피마듀엣정60/2.5밀리그램",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300122"
+  },
+  {
+   "itemSeq": "202300138",
+   "name": "피마듀오정30/2.5밀리그램",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300138"
+  },
+  {
+   "itemSeq": "202300120",
+   "name": "피마듀오정60/2.5밀리그램",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300120"
+  },
+  {
+   "itemSeq": "202300102",
+   "name": "피마듀오정60/5밀리그램",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "7.48",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300102"
+  },
+  {
+   "itemSeq": "202300084",
+   "name": "피마로핀정30/2.5밀리그램",
+   "company": "(주)바이넥스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300084"
+  },
+  {
+   "itemSeq": "202300126",
+   "name": "피마로핀정60/2.5밀리그램",
+   "company": "(주)바이넥스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300126"
+  },
+  {
+   "itemSeq": "202300099",
+   "name": "피마로핀정60/5밀리그램",
+   "company": "(주)바이넥스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "7.48",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300099"
+  },
+  {
+   "itemSeq": "202300133",
+   "name": "피마사브정30/2.5밀리그램",
+   "company": "일성아이에스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300133"
+  },
+  {
+   "itemSeq": "202300112",
+   "name": "피마사브정60/2.5밀리그램",
+   "company": "일성아이에스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300112"
+  },
+  {
+   "itemSeq": "202300100",
+   "name": "피마사브정60/5밀리그램",
+   "company": "일성아이에스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "7.48",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300100"
+  },
+  {
+   "itemSeq": "202300116",
+   "name": "피마에스정60/2.5밀리그램(피마사르탄칼륨,에스암로디핀)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300116"
+  },
+  {
+   "itemSeq": "202300082",
+   "name": "피마텐정30/2.5밀리그램",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300082"
+  },
+  {
+   "itemSeq": "202300125",
+   "name": "피마텐정60/2.5밀리그램",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300125"
+  },
+  {
+   "itemSeq": "202300105",
+   "name": "피마텐정60/5밀리그램",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "7.48",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300105"
+  },
+  {
+   "itemSeq": "202300088",
+   "name": "핀카브정30/2.5밀리그램(피마사르탄칼륨,에스암로디핀)",
+   "company": "(주)이든파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300088"
+  },
+  {
+   "itemSeq": "202300108",
+   "name": "핀카브정60/2.5밀리그램(피마사르탄칼륨,에스암로디핀)",
+   "company": "(주)이든파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300108"
+  },
+  {
+   "itemSeq": "202300089",
+   "name": "핀카브정60/5밀리그램(피마사르탄칼륨,에스암로디핀)",
+   "company": "(주)이든파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "7.48",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300089"
+  },
+  {
+   "itemSeq": "202300426",
+   "name": "피마에스정30/2.5밀리그램",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염이수화물",
+     "amount": "3.69",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300426"
+  },
+  {
+   "itemSeq": "202300427",
+   "name": "피마에스정60/5밀리그램",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염이수화물",
+     "amount": "7.38",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300427"
+  },
+  {
+   "itemSeq": "202300721",
+   "name": "아카브정30/40밀리그램",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아토르바스타틴칼슘삼수화물",
+     "amount": "43.4",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-02-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300721"
+  },
+  {
+   "itemSeq": "202300720",
+   "name": "아카브정60/40밀리그램",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물과립",
+     "amount": "150.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아토르바스타틴칼슘삼수화물",
+     "amount": "43.4",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-02-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300720"
+  },
+  {
+   "itemSeq": "202600608",
+   "name": "카나브젯정30/10/10밀리그램(피마사르탄칼륨,아토르바스타틴,에제티미브)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에제티미브",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아토르바스타틴칼슘",
+     "amount": "10.85",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-02-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600608"
+  },
+  {
+   "itemSeq": "202600607",
+   "name": "카나브젯정30/20/10밀리그램(피마사르탄칼륨,아토르바스타틴,에제티미브)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에제티미브",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "33.005",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아토르바스타틴칼슘",
+     "amount": "21.70",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-02-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600607"
+  },
+  {
+   "itemSeq": "202600606",
+   "name": "카나브젯정60/10/10밀리그램(피마사르탄칼륨,아토르바스타틴,에제티미브)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에제티미브",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아토르바스타틴칼슘",
+     "amount": "10.85",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-02-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600606"
+  },
+  {
+   "itemSeq": "202600605",
+   "name": "카나브젯정60/20/10밀리그램(피마사르탄칼륨,아토르바스타틴,에제티미브)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에제티미브",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아토르바스타틴칼슘",
+     "amount": "21.70",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-02-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600605"
+  },
+  {
+   "itemSeq": "202602799",
+   "name": "피마트리정60/2.5/10밀리그램(피마사르탄칼륨,에스암로디핀,로수바스타틴)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "피마사르탄칼륨삼수화물",
+     "amount": "66.01",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에스암로디핀베실산염2.5수화물",
+     "amount": "3.74",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "로수바스타틴칼슘",
+     "amount": "10.40",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-09-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602799"
+  }
+ ]
+}

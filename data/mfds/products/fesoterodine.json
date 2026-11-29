@@ -1,0 +1,44 @@
+{
+ "id": "fesoterodine",
+ "query": [
+  "페소테로딘"
+ ],
+ "fetched": "2026-11-28",
+ "total": 2,
+ "kept": 2,
+ "mfdsName": [
+  "페소테로딘푸마르산염"
+ ],
+ "items": [
+  {
+   "itemSeq": "200810113",
+   "name": "토비애즈서방정4밀리그람(페소테로딘푸마르산염)",
+   "company": "한국화이자제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "페소테로딘푸마르산염",
+     "amount": "4.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-10-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200810113"
+  },
+  {
+   "itemSeq": "200810114",
+   "name": "토비애즈서방정8밀리그람(페소테로딘푸마르산염)",
+   "company": "한국화이자제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "페소테로딘푸마르산염",
+     "amount": "8.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-10-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200810114"
+  }
+ ]
+}

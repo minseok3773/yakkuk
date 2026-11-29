@@ -1,0 +1,330 @@
+{
+ "id": "ketorolac",
+ "query": [
+  "케토롤락"
+ ],
+ "fetched": "2026-11-29",
+ "total": 21,
+ "kept": 21,
+ "mfdsName": [
+  "케토롤락트로메타민염",
+  "케토롤락트로메타민"
+ ],
+ "items": [
+  {
+   "itemSeq": "199500043",
+   "name": "케토라신정(케토롤락트로메타민)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토롤락트로메타민",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1995-07-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199500043"
+  },
+  {
+   "itemSeq": "199604999",
+   "name": "트롤락주(케토롤락트로메타민염)",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토롤락트로메타민염",
+     "amount": "30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-07-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199604999"
+  },
+  {
+   "itemSeq": "199700240",
+   "name": "케로라주(케토롤락트로메타민염)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토롤락트로메타민염",
+     "amount": "30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-02-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199700240"
+  },
+  {
+   "itemSeq": "199701415",
+   "name": "타벨주(케토롤락트로메타민염)",
+   "company": "(주)메디카코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토롤락트로메타민염",
+     "amount": "30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-07-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199701415"
+  },
+  {
+   "itemSeq": "200100710",
+   "name": "케토락주(케토롤락트로메타민염)(수출용)",
+   "company": "대우제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토롤락트로메타민염",
+     "amount": "30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-02-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200100710"
+  },
+  {
+   "itemSeq": "200102265",
+   "name": "케토란주(케토롤락트로메타민)",
+   "company": "경동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토롤락트로메타민",
+     "amount": "30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-04-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200102265"
+  },
+  {
+   "itemSeq": "200202727",
+   "name": "케토신주사(케토롤락트로메타민염)(수출명:뉴케토신주사,NEWKETOCININJ)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토롤락트로메타민염",
+     "amount": "30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-10-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200202727"
+  },
+  {
+   "itemSeq": "200302143",
+   "name": "케트로주사(케토롤락트로메타민염)(수출명:HUDORAC Inj., NEWHUDORAC Inj.,CBI antigrain Injection, Huons Ketrolac tromethamine Inj.)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토롤락트로메타민염",
+     "amount": "30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-01-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200302143"
+  },
+  {
+   "itemSeq": "200301719",
+   "name": "케로민주사(케토롤락트로메타민염)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토롤락트로메타민염",
+     "amount": "30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-09-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200301719"
+  },
+  {
+   "itemSeq": "200713001",
+   "name": "키톨락점안액0.5%(케토롤락트로메타민염)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토롤락트로메타민염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-12-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200713001"
+  },
+  {
+   "itemSeq": "200801933",
+   "name": "대한케토롤락트로메타민주",
+   "company": "대한약품공업(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토롤락트로메타민염",
+     "amount": "30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-02-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200801933"
+  },
+  {
+   "itemSeq": "201003391",
+   "name": "케롤민정(케토롤락트로메타민)(수출용)(수출명:①Ketorolac-Asteria Tab. ②Kerolmin Tab.)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토롤락트로메타민",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-05-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201003391"
+  },
+  {
+   "itemSeq": "201100186",
+   "name": "케톨락주(케토롤락트로메타민)(수출용)",
+   "company": "(주)제일제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토롤락트로메타민",
+     "amount": "30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-01-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201100186"
+  },
+  {
+   "itemSeq": "201101934",
+   "name": "아큐베일점안액0.45%(케토롤락트로메타민염)(1회용)",
+   "company": "한국애브비(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토롤락트로메타민염",
+     "amount": "4.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-04-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201101934"
+  },
+  {
+   "itemSeq": "201102310",
+   "name": "케롤민정20밀리그람(케토롤락트로메타민)(수출용)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토롤락트로메타민",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-04-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201102310"
+  },
+  {
+   "itemSeq": "201201370",
+   "name": "케롤민주(케토롤락트로메타민)(수출용)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토롤락트로메타민",
+     "amount": "30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-03-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201201370"
+  },
+  {
+   "itemSeq": "201309291",
+   "name": "유니온케토롤락트로메타민주(수출용)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토롤락트로메타민",
+     "amount": "30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-09-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309291"
+  },
+  {
+   "itemSeq": "201402788",
+   "name": "케트로민주(케토롤락트로메타민염)(수출용)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토롤락트로메타민염",
+     "amount": "30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-06-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402788"
+  },
+  {
+   "itemSeq": "201500216",
+   "name": "케톨민주(케토롤락트로메타민)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토롤락트로메타민",
+     "amount": "30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-01-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201500216"
+  },
+  {
+   "itemSeq": "201700525",
+   "name": "케라신주(케토롤락트로메타민)",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토롤락트로메타민",
+     "amount": "30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-01-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201700525"
+  },
+  {
+   "itemSeq": "201907574",
+   "name": "유니온케토롤락주(케토롤락트로메타민염)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토롤락트로메타민염",
+     "amount": "30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907574"
+  }
+ ]
+}

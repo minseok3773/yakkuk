@@ -1,0 +1,59 @@
+{
+ "id": "levomepromazine",
+ "query": [
+  "레보메프로마진"
+ ],
+ "fetched": "2026-11-29",
+ "total": 3,
+ "kept": 3,
+ "mfdsName": [
+  "레보메프로마진말레산염"
+ ],
+ "items": [
+  {
+   "itemSeq": "200001456",
+   "name": "티세르신정100밀리그램(레보메프로마진말레산염)",
+   "company": "명인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보메프로마진말레산염",
+     "amount": "135.3",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-04-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200001456"
+  },
+  {
+   "itemSeq": "200001433",
+   "name": "티세르신정25밀리그램(레보메프로마진말레산염)",
+   "company": "명인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보메프로마진말레산염",
+     "amount": "33.8",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-04-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200001433"
+  },
+  {
+   "itemSeq": "200001454",
+   "name": "티세르신정50밀리그램(레보메프로마진말레산염)",
+   "company": "명인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보메프로마진말레산염",
+     "amount": "67.7",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-04-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200001454"
+  }
+ ]
+}

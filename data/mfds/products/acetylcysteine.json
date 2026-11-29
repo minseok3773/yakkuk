@@ -1,0 +1,3219 @@
+{
+ "id": "acetylcysteine",
+ "query": [
+  "아세틸시스테인"
+ ],
+ "fetched": "2026-11-29",
+ "total": 110,
+ "kept": 110,
+ "mfdsName": [
+  "아세틸시스테인"
+ ],
+ "items": [
+  {
+   "itemSeq": "199801297",
+   "name": "뮤코스텐주10%(아세틸시스테인)",
+   "company": "(주)메디카코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-12-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199801297"
+  },
+  {
+   "itemSeq": "199901137",
+   "name": "스파탐주10%(아세틸시스테인)",
+   "company": "명인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-06-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199901137"
+  },
+  {
+   "itemSeq": "199903200",
+   "name": "뮤라틱주사(아세틸시스테인)(수출명 : Tusin Forte Inj.)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-10-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199903200"
+  },
+  {
+   "itemSeq": "200102075",
+   "name": "뮤테란주사(수출명: Ateran)(아세틸시스테인)",
+   "company": "한화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-05-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200102075"
+  },
+  {
+   "itemSeq": "201100167",
+   "name": "시스텐주(아세틸시스테인)",
+   "company": "(주)제일제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-01-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201100167"
+  },
+  {
+   "itemSeq": "201500956",
+   "name": "지씨엔에이씨주(아세틸시스테인)",
+   "company": "(주)녹십자웰빙",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-02-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201500956"
+  },
+  {
+   "itemSeq": "202300939",
+   "name": "뮤코나주(아세틸시스테인)(앰플)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-03-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300939"
+  },
+  {
+   "itemSeq": "198600267",
+   "name": "누코미트액(아세틸시스테인)",
+   "company": "(주)셀트리온제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1986-04-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198600267"
+  },
+  {
+   "itemSeq": "198700683",
+   "name": "보령뮤코미스트액(아세틸시스테인)",
+   "company": "(주)보령",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "20",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "1987-03-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198700683"
+  },
+  {
+   "itemSeq": "198701129",
+   "name": "뮤테란과립200밀리그램(아세틸시스테인)",
+   "company": "한화제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1987-08-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198701129"
+  },
+  {
+   "itemSeq": "198801525",
+   "name": "뮤테란캡슐200밀리그램(아세틸시스테인)",
+   "company": "한화제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1988-01-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198801525"
+  },
+  {
+   "itemSeq": "198801531",
+   "name": "뮤테란캡슐100밀리그램(아세틸시스테인)",
+   "company": "한화제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1988-06-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198801531"
+  },
+  {
+   "itemSeq": "198902058",
+   "name": "아제인캡슐(아세틸시스테인)",
+   "company": "알파제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1989-04-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198902058"
+  },
+  {
+   "itemSeq": "198901021",
+   "name": "뮤코스텐캡슐200밀리그램(아세틸시스테인)",
+   "company": "(주)메디카코리아",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1989-09-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198901021"
+  },
+  {
+   "itemSeq": "199001080",
+   "name": "뮤코스텐캡슐100밀리그램(아세틸시스테인)",
+   "company": "(주)메디카코리아",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1990-07-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199001080"
+  },
+  {
+   "itemSeq": "199000139",
+   "name": "시스타인캡슐(아세틸시스테인)",
+   "company": "동광제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1990-12-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199000139"
+  },
+  {
+   "itemSeq": "199100632",
+   "name": "튜란트캡슐100밀리그램(아세틸시스테인)",
+   "company": "코오롱제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1991-10-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199100632"
+  },
+  {
+   "itemSeq": "199100626",
+   "name": "튜란트캡슐200밀리그램(아세틸시스테인)",
+   "company": "코오롱제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1991-10-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199100626"
+  },
+  {
+   "itemSeq": "199201048",
+   "name": "스파탐캡슐200밀리그램(아세틸시스테인)",
+   "company": "명인제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1992-01-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199201048"
+  },
+  {
+   "itemSeq": "199200475",
+   "name": "누코미트캡슐200밀리그램(아세틸시스테인)",
+   "company": "(주)셀트리온제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1992-11-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199200475"
+  },
+  {
+   "itemSeq": "199300928",
+   "name": "아세락캅셀200밀리그람(아세틸시스테인)",
+   "company": "동성제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1993-03-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199300928"
+  },
+  {
+   "itemSeq": "199302666",
+   "name": "뮤텐캡슐200mg(아세틸시스테인)",
+   "company": "구주제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1993-07-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199302666"
+  },
+  {
+   "itemSeq": "199601956",
+   "name": "아시틴캡슐(아세틸시스테인)",
+   "company": "(주)파마킹",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-03-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199601956"
+  },
+  {
+   "itemSeq": "199600913",
+   "name": "소담캡슐200mg(아세틸시스테인)",
+   "company": "삼천당제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-03-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199600913"
+  },
+  {
+   "itemSeq": "199600087",
+   "name": "뮤코세린캅셀(아세틸시스테인)",
+   "company": "한국휴텍스제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-03-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199600087"
+  },
+  {
+   "itemSeq": "199602374",
+   "name": "아세테인캡슐200밀리그램(아세틸시스테인)",
+   "company": "광동제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-04-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199602374"
+  },
+  {
+   "itemSeq": "199603332",
+   "name": "뮤시딘캡슐(아세틸시스테인)(수출용)",
+   "company": "대한뉴팜(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-04-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199603332"
+  },
+  {
+   "itemSeq": "199603333",
+   "name": "뮤시딘캡슐200밀리그램(아세틸시스테인)",
+   "company": "대한뉴팜(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-04-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199603333"
+  },
+  {
+   "itemSeq": "199602082",
+   "name": "팜젠아세틸시스테인캡슐200mg",
+   "company": "(주)팜젠사이언스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-07-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199602082"
+  },
+  {
+   "itemSeq": "199602745",
+   "name": "세틸란캡슐200mg(아세틸시스테인)",
+   "company": "(주)유영제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-09-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199602745"
+  },
+  {
+   "itemSeq": "199602408",
+   "name": "인테스캡슐200mg(아세틸시스테인)",
+   "company": "(주)씨엠지제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-10-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199602408"
+  },
+  {
+   "itemSeq": "199702566",
+   "name": "스테신캡슐(아세틸시스테인)",
+   "company": "(주)셀릭스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-10-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199702566"
+  },
+  {
+   "itemSeq": "199703126",
+   "name": "아티란캡슐200밀리그램(아세틸시스테인)",
+   "company": "알보젠코리아(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-10-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199703126"
+  },
+  {
+   "itemSeq": "199800785",
+   "name": "미리놀캡슐(아세틸시스테인)",
+   "company": "(주)바이넥스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-01-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199800785"
+  },
+  {
+   "itemSeq": "199801389",
+   "name": "아코라마캡슐200밀리그램(아세틸시스테인)",
+   "company": "삼남제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-03-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199801389"
+  },
+  {
+   "itemSeq": "199902656",
+   "name": "목틴캡슐200밀리그램(아세틸시스테인)",
+   "company": "한미약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-04-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199902656"
+  },
+  {
+   "itemSeq": "199903649",
+   "name": "세브론캡슐(아세틸시스테인)",
+   "company": "(주)서울제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-06-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199903649"
+  },
+  {
+   "itemSeq": "200000559",
+   "name": "후루케어캡슐200밀리그램(아세틸시스테인)",
+   "company": "일동제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200000559"
+  },
+  {
+   "itemSeq": "200302275",
+   "name": "세브론시럽(아세틸시스테인)(수출명:뮤시스틴시럽,스파탐시럽)",
+   "company": "(주)서울제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "2000.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-02-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200302275"
+  },
+  {
+   "itemSeq": "200308774",
+   "name": "뮤코다인캡슐200mg(아세틸시스테인)",
+   "company": "(주)테라젠이텍스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-05-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200308774"
+  },
+  {
+   "itemSeq": "200502037",
+   "name": "팜젠아세틸시스테인과립200밀리그램",
+   "company": "(주)팜젠사이언스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-02-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200502037"
+  },
+  {
+   "itemSeq": "200904855",
+   "name": "아스테란캡슐(아세틸시스테인)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-07-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200904855"
+  },
+  {
+   "itemSeq": "201109594",
+   "name": "무코테인캡슐200밀리그램(아세틸시스테인)",
+   "company": "영풍제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-11-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201109594"
+  },
+  {
+   "itemSeq": "201206670",
+   "name": "튜란트시럽(아세틸시스테인)",
+   "company": "코오롱제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "2000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-08-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206670"
+  },
+  {
+   "itemSeq": "201306207",
+   "name": "아세틸캡슐(아세틸시스테인)",
+   "company": "오스틴제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-03-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201306207"
+  },
+  {
+   "itemSeq": "201400681",
+   "name": "해그린캡슐(아세틸시스테인)",
+   "company": "삼익제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-02-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201400681"
+  },
+  {
+   "itemSeq": "201403429",
+   "name": "일양바이오아세틸시스테인캡슐200밀리그램",
+   "company": "일양바이오팜(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403429"
+  },
+  {
+   "itemSeq": "201403596",
+   "name": "일양바이오아세틸시스테인과립200밀리그램",
+   "company": "일양바이오팜(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-08-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403596"
+  },
+  {
+   "itemSeq": "201403697",
+   "name": "아테인캡슐(아세틸시스테인)",
+   "company": "(주)휴비스트제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-08-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403697"
+  },
+  {
+   "itemSeq": "201404707",
+   "name": "뮤코틸캡슐(아세틸시스테인)",
+   "company": "(주)킵스바이오파마",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-10-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404707"
+  },
+  {
+   "itemSeq": "201405100",
+   "name": "오스테인캡슐200밀리그램(아세틸시스테인)",
+   "company": "(주)오스코리아제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405100"
+  },
+  {
+   "itemSeq": "201405457",
+   "name": "뮤스타캡슐200mg(아세틸시스테인)",
+   "company": "일양약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-11-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405457"
+  },
+  {
+   "itemSeq": "201405501",
+   "name": "아세란캡슐200밀리그램(아세틸시스테인)",
+   "company": "(주)화이트생명과학",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-11-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405501"
+  },
+  {
+   "itemSeq": "201500723",
+   "name": "뮤테인캡슐(아세틸시스테인)",
+   "company": "한국코러스(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-02-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201500723"
+  },
+  {
+   "itemSeq": "201502420",
+   "name": "휴니즈아세틸시스테인캡슐200mg",
+   "company": "(주)휴온스메디텍",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-04-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502420"
+  },
+  {
+   "itemSeq": "201502577",
+   "name": "뮤스테인캡슐200mg(아세틸시스테인)",
+   "company": "(주)경보제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-04-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502577"
+  },
+  {
+   "itemSeq": "201502813",
+   "name": "프리아틸정600mg(아세틸시스테인)",
+   "company": "(주)팜젠사이언스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "600.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-05-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502813"
+  },
+  {
+   "itemSeq": "201503911",
+   "name": "튜란트과립200mg(아세틸시스테인)",
+   "company": "코오롱제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-06-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201503911"
+  },
+  {
+   "itemSeq": "201504206",
+   "name": "아세텔린캡슐(아세틸시스테인)",
+   "company": "케이엠에스제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-06-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201504206"
+  },
+  {
+   "itemSeq": "201504721",
+   "name": "세브론과립(아세틸시스테인)",
+   "company": "(주)서울제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-07-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201504721"
+  },
+  {
+   "itemSeq": "201507229",
+   "name": "세티레인캡슐200mg(아세틸시스테인)",
+   "company": "조아제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-10-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201507229"
+  },
+  {
+   "itemSeq": "201507620",
+   "name": "비알뮤코캡슐(아세틸시스테인)",
+   "company": "(주)보령바이오파마",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-11-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201507620"
+  },
+  {
+   "itemSeq": "201507724",
+   "name": "비알뮤코과립(아세틸시스테인)",
+   "company": "(주)보령바이오파마",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-11-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201507724"
+  },
+  {
+   "itemSeq": "201602340",
+   "name": "미리놀과립(아세틸시스테인)",
+   "company": "(주)바이넥스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-04-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201602340"
+  },
+  {
+   "itemSeq": "201602738",
+   "name": "뮤코티아캡슐200밀리그램(아세틸시스테인)",
+   "company": "(주)다산제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201602738"
+  },
+  {
+   "itemSeq": "201705483",
+   "name": "아세틴캡슐(아세틸시스테인)",
+   "company": "아이큐어(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-07-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201705483"
+  },
+  {
+   "itemSeq": "201708295",
+   "name": "뮤코반캡슐200mg(아세틸시스테인)",
+   "company": "(주)넥스팜코리아",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-12-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201708295"
+  },
+  {
+   "itemSeq": "201801561",
+   "name": "뮤트린캡슐200밀리그램(아세틸시스테인)",
+   "company": "에이치엘비제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-04-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201801561"
+  },
+  {
+   "itemSeq": "201802446",
+   "name": "로스테인캡슐(아세틸시스테인)",
+   "company": "(주)인트로바이오파마",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-06-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201802446"
+  },
+  {
+   "itemSeq": "201805119",
+   "name": "이테란과립(아세틸시스테인)",
+   "company": "(주)이든파마",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-12-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201805119"
+  },
+  {
+   "itemSeq": "201900187",
+   "name": "독립목클린캡슐200밀리그램(아세틸시스테인)",
+   "company": "독립바이오제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-01-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900187"
+  },
+  {
+   "itemSeq": "201900598",
+   "name": "뮤테론캡슐200밀리그램(아세틸시스테인)",
+   "company": "풍림무약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-01-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900598"
+  },
+  {
+   "itemSeq": "201900848",
+   "name": "투스테인캡슐(아세틸시스테인)",
+   "company": "코스맥스파마(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-02-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900848"
+  },
+  {
+   "itemSeq": "201901857",
+   "name": "아세틸란캡슐(아세틸시스테인)",
+   "company": "지엘팜텍(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-03-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901857"
+  },
+  {
+   "itemSeq": "201903112",
+   "name": "뮤코나액(아세틸시스테인)",
+   "company": "아주약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "20",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2019-05-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903112"
+  },
+  {
+   "itemSeq": "201904332",
+   "name": "티테인캡슐(아세틸시스테인)",
+   "company": "부광유니파마(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-06-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201904332"
+  },
+  {
+   "itemSeq": "201905600",
+   "name": "뮤코린캡슐200밀리그램(아세틸시스테인)",
+   "company": "한국신텍스제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905600"
+  },
+  {
+   "itemSeq": "201905964",
+   "name": "엔테인캡슐(아세틸시스테인)",
+   "company": "주식회사케이에스제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905964"
+  },
+  {
+   "itemSeq": "201906500",
+   "name": "뮤라텐캡슐100밀리그램(아세틸시스테인)",
+   "company": "주식회사더유제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-09-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906500"
+  },
+  {
+   "itemSeq": "201906501",
+   "name": "뮤라텐캡슐200밀리그램(아세틸시스테인)",
+   "company": "주식회사더유제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-09-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906501"
+  },
+  {
+   "itemSeq": "202001477",
+   "name": "세시텐캡슐(아세틸시스테인)",
+   "company": "엔비케이제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001477"
+  },
+  {
+   "itemSeq": "202001764",
+   "name": "비엘아세틸캡슐(아세틸시스테인)",
+   "company": "(주)라이트팜텍",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001764"
+  },
+  {
+   "itemSeq": "202003464",
+   "name": "뮤카란캡슐200밀리그램(아세틸시스테인)",
+   "company": "대웅바이오(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-05-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003464"
+  },
+  {
+   "itemSeq": "202200263",
+   "name": "보령뮤코미스트액10%(아세틸시스테인)",
+   "company": "(주)보령",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "10",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2022-01-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202200263"
+  },
+  {
+   "itemSeq": "202500117",
+   "name": "아세브론캡슐(아세틸시스테인)",
+   "company": "(주)이든파마",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-01-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202500117"
+  },
+  {
+   "itemSeq": "202502933",
+   "name": "아세나캡슐(아세틸시스테인)",
+   "company": "초당약품공업(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-11-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502933"
+  },
+  {
+   "itemSeq": "198400056",
+   "name": "파미솔주사(수출용)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "L-이소류신",
+     "amount": "6.775",
+     "unit": "그램"
+    },
+    {
+     "name": "L-류신",
+     "amount": "8.275",
+     "unit": "그램"
+    },
+    {
+     "name": "L-리신염산염",
+     "amount": "6.934",
+     "unit": "그램"
+    },
+    {
+     "name": "L-메티오닌",
+     "amount": "0.45",
+     "unit": "그램"
+    },
+    {
+     "name": "L-페닐알라닌",
+     "amount": "0.6",
+     "unit": "그램"
+    },
+    {
+     "name": "L-트레오닌",
+     "amount": "3.375",
+     "unit": "그램"
+    },
+    {
+     "name": "L-트립토판",
+     "amount": "0.375",
+     "unit": "그램"
+    },
+    {
+     "name": "L-발린",
+     "amount": "6.3",
+     "unit": "그램"
+    },
+    {
+     "name": "L-아르기닌",
+     "amount": "4.5",
+     "unit": "그램"
+    },
+    {
+     "name": "L-히스티딘",
+     "amount": "1.875",
+     "unit": "그램"
+    },
+    {
+     "name": "L-알라닌",
+     "amount": "5.475",
+     "unit": "그램"
+    },
+    {
+     "name": "글리신",
+     "amount": "6.75",
+     "unit": "그램"
+    },
+    {
+     "name": "L-프롤린",
+     "amount": "6.0",
+     "unit": "그램"
+    },
+    {
+     "name": "L-세린",
+     "amount": "3.45",
+     "unit": "그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "0.337",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "1984-09-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198400056"
+  },
+  {
+   "itemSeq": "198600518",
+   "name": "리보푸렉스주",
+   "company": "(주)에이프로젠바이오로직스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "L-이소류신",
+     "amount": "677.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-류신",
+     "amount": "827.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-리신염산염",
+     "amount": "693.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-메티오닌",
+     "amount": "45",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-페닐알라닌",
+     "amount": "60",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-트레오닌",
+     "amount": "337.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-트리프토판",
+     "amount": "37.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-발린",
+     "amount": "630",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-아르기닌",
+     "amount": "450",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-히스티딘",
+     "amount": "187.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-알라닌",
+     "amount": "547.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리신",
+     "amount": "675",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-프롤린",
+     "amount": "600",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-세린",
+     "amount": "345",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "33.7",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1986-11-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198600518"
+  },
+  {
+   "itemSeq": "198700578",
+   "name": "영진인트라푸신10%주",
+   "company": "영진약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "글리신",
+     "amount": "10400",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-글루탐산",
+     "amount": "10200",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-류신",
+     "amount": "3800",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-이소류신",
+     "amount": "2800",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-메티오닌",
+     "amount": "3600",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-트립토판",
+     "amount": "1400",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-히스티딘",
+     "amount": "2300",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-프롤린",
+     "amount": "9400",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-세린",
+     "amount": "9400",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-페닐알라닌",
+     "amount": "2700",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-알라닌",
+     "amount": "17300",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-아르기닌",
+     "amount": "9300",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-트레오닌",
+     "amount": "3600",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-발린",
+     "amount": "3100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "700",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "N-아세틸-L-티로신",
+     "amount": "1500",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-글루탐산·L-리신염(1:1)이수화물",
+     "amount": "10100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1987-09-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198700578"
+  },
+  {
+   "itemSeq": "198700580",
+   "name": "에가푸신주",
+   "company": "영진약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "L-이소류신",
+     "amount": "6500",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-트립토판",
+     "amount": "440",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-리신아세트산염",
+     "amount": "6060",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-아르기닌",
+     "amount": "6700",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-프롤린",
+     "amount": "3580",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-발린",
+     "amount": "6300",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "700",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-히스티딘",
+     "amount": "1750",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-알라닌",
+     "amount": "2900",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-세린",
+     "amount": "1400",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-페닐알라닌",
+     "amount": "550",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-트레오닌",
+     "amount": "2750",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-메티오닌",
+     "amount": "400",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-류신",
+     "amount": "8180",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리신",
+     "amount": "3730",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1987-09-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198700580"
+  },
+  {
+   "itemSeq": "199100283",
+   "name": "트로미솔주",
+   "company": "삼성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "L-이소류신",
+     "amount": "6.775",
+     "unit": "그램"
+    },
+    {
+     "name": "L-류신",
+     "amount": "8.275",
+     "unit": "그램"
+    },
+    {
+     "name": "L-리신염산염",
+     "amount": "6.934",
+     "unit": "그램"
+    },
+    {
+     "name": "L-메티오닌",
+     "amount": "0.450",
+     "unit": "그램"
+    },
+    {
+     "name": "L-페닐알라닌",
+     "amount": "0.600",
+     "unit": "그램"
+    },
+    {
+     "name": "L-트레오닌",
+     "amount": "3.375",
+     "unit": "그램"
+    },
+    {
+     "name": "L-트리프토판",
+     "amount": "0.375",
+     "unit": "그램"
+    },
+    {
+     "name": "L-발린",
+     "amount": "6.300",
+     "unit": "그램"
+    },
+    {
+     "name": "L-아르기닌",
+     "amount": "4.500",
+     "unit": "그램"
+    },
+    {
+     "name": "L-히스티딘",
+     "amount": "1.875",
+     "unit": "그램"
+    },
+    {
+     "name": "L-알라닌",
+     "amount": "5.475",
+     "unit": "그램"
+    },
+    {
+     "name": "글리신",
+     "amount": "6.750",
+     "unit": "그램"
+    },
+    {
+     "name": "L-프롤린",
+     "amount": "6.000",
+     "unit": "그램"
+    },
+    {
+     "name": "L-세린",
+     "amount": "3.450",
+     "unit": "그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "0.337",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "1991-06-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199100283"
+  },
+  {
+   "itemSeq": "199200081",
+   "name": "포타솔주",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "L-이소류신",
+     "amount": "6775",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-류신",
+     "amount": "8275",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-리신염산염",
+     "amount": "6934",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-메티오닌",
+     "amount": "450",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-페닐알라닌",
+     "amount": "600",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-트레오닌",
+     "amount": "3375",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-트리프토판",
+     "amount": "375",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-발린",
+     "amount": "6300",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-아르기닌",
+     "amount": "4500",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-히스티딘",
+     "amount": "1875",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-알라닌",
+     "amount": "5475",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리신",
+     "amount": "6750",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-프롤린",
+     "amount": "6000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-세린",
+     "amount": "3450",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "337",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1992-08-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199200081"
+  },
+  {
+   "itemSeq": "199301540",
+   "name": "후라바솔헤파주",
+   "company": "에이치케이이노엔(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "L-프롤린",
+     "amount": "6000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-히스티딘",
+     "amount": "1875",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-발린",
+     "amount": "6300",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "337",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-알라닌",
+     "amount": "5475",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-세린",
+     "amount": "3450",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-페닐알라닌",
+     "amount": "600",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-트레오닌",
+     "amount": "3375",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-이소류신",
+     "amount": "6775",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-메티오닌",
+     "amount": "450",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-류신",
+     "amount": "8275",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리신",
+     "amount": "6750",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-아르기닌",
+     "amount": "4500",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-트리프토판",
+     "amount": "375",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-리신염산염",
+     "amount": "6934",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1993-05-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199301540"
+  },
+  {
+   "itemSeq": "199400125",
+   "name": "루치아솔주(수출용)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "L-알라닌",
+     "amount": "210",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-아르기닌",
+     "amount": "490",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-글루탐산",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리신",
+     "amount": "70",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-히스티딘",
+     "amount": "60",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-이소류신",
+     "amount": "760",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-류신",
+     "amount": "850",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-메티오닌",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-아스파르트산-L-오르니틴무수물",
+     "amount": "751.9",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-페닐알라닌",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-프롤린",
+     "amount": "120",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-세린",
+     "amount": "275",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-트레오닌",
+     "amount": "120",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-트립토판",
+     "amount": "10",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-발린",
+     "amount": "640",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-리신말산염",
+     "amount": "786",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "D-소르비톨",
+     "amount": "2.5",
+     "unit": "그램"
+    },
+    {
+     "name": "자일리톨",
+     "amount": "2.5",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "1994-02-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199400125"
+  },
+  {
+   "itemSeq": "199400747",
+   "name": "에이나민주",
+   "company": "(주)에이프로젠바이오로직스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "글리신",
+     "amount": "5.82",
+     "unit": "그램"
+    },
+    {
+     "name": "L-류신",
+     "amount": "13.09",
+     "unit": "그램"
+    },
+    {
+     "name": "L-메티오닌",
+     "amount": "1.1",
+     "unit": "그램"
+    },
+    {
+     "name": "L-발린",
+     "amount": "10.08",
+     "unit": "그램"
+    },
+    {
+     "name": "L-세린",
+     "amount": "2.24",
+     "unit": "그램"
+    },
+    {
+     "name": "L-아르기닌",
+     "amount": "10.72",
+     "unit": "그램"
+    },
+    {
+     "name": "L-알라닌",
+     "amount": "4.64",
+     "unit": "그램"
+    },
+    {
+     "name": "L-이소류신",
+     "amount": "10.4",
+     "unit": "그램"
+    },
+    {
+     "name": "L-트레오닌",
+     "amount": "4.4",
+     "unit": "그램"
+    },
+    {
+     "name": "L-트리프토판",
+     "amount": "0.7",
+     "unit": "그램"
+    },
+    {
+     "name": "L-페닐알라닌",
+     "amount": "0.88",
+     "unit": "그램"
+    },
+    {
+     "name": "L-프롤린",
+     "amount": "5.73",
+     "unit": "그램"
+    },
+    {
+     "name": "L-히스티딘",
+     "amount": "2.8",
+     "unit": "그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "0.7",
+     "unit": "그램"
+    },
+    {
+     "name": "L-리신아세트산염",
+     "amount": "9.71",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "1994-03-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199400747"
+  },
+  {
+   "itemSeq": "199700383",
+   "name": "제이헤파민주",
+   "company": "제이더블유생명과학(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "L-이소류신",
+     "amount": "0.76",
+     "unit": "그램"
+    },
+    {
+     "name": "L-류신",
+     "amount": "0.85",
+     "unit": "그램"
+    },
+    {
+     "name": "L-리신말산염",
+     "amount": "0.786",
+     "unit": "그램"
+    },
+    {
+     "name": "L-메티오닌",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-페닐알라닌",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-트레오닌",
+     "amount": "0.12",
+     "unit": "그램"
+    },
+    {
+     "name": "L-트립토판",
+     "amount": "10",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-발린",
+     "amount": "0.64",
+     "unit": "그램"
+    },
+    {
+     "name": "L-알라닌",
+     "amount": "0.21",
+     "unit": "그램"
+    },
+    {
+     "name": "L-아르기닌",
+     "amount": "0.49",
+     "unit": "그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-히스티딘",
+     "amount": "60",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-프롤린",
+     "amount": "0.12",
+     "unit": "그램"
+    },
+    {
+     "name": "L-세린",
+     "amount": "0.275",
+     "unit": "그램"
+    },
+    {
+     "name": "L-글루탐산",
+     "amount": "0.1",
+     "unit": "그램"
+    },
+    {
+     "name": "글리신",
+     "amount": "70",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-아스파르트산-L-오르니틴",
+     "amount": "0.752",
+     "unit": "그램"
+    },
+    {
+     "name": "자일리톨",
+     "amount": "2.5",
+     "unit": "그램"
+    },
+    {
+     "name": "D-소르비톨",
+     "amount": "2.5",
+     "unit": "그램"
+    },
+    {
+     "name": "글리세로인산나트륨수화물",
+     "amount": "0.4592",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "1997-02-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199700383"
+  },
+  {
+   "itemSeq": "199700387",
+   "name": "유바솔주",
+   "company": "제이더블유생명과학(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "L-이소류신",
+     "amount": "6.775",
+     "unit": "그램"
+    },
+    {
+     "name": "L-류신",
+     "amount": "8.275",
+     "unit": "그램"
+    },
+    {
+     "name": "L-리신염산염",
+     "amount": "6.934",
+     "unit": "그램"
+    },
+    {
+     "name": "L-메티오닌",
+     "amount": "0.45",
+     "unit": "그램"
+    },
+    {
+     "name": "L-페닐알라닌",
+     "amount": "0.6",
+     "unit": "그램"
+    },
+    {
+     "name": "L-트레오닌",
+     "amount": "3.375",
+     "unit": "그램"
+    },
+    {
+     "name": "L-트립토판",
+     "amount": "0.375",
+     "unit": "그램"
+    },
+    {
+     "name": "L-발린",
+     "amount": "6.3",
+     "unit": "그램"
+    },
+    {
+     "name": "L-아르기닌",
+     "amount": "4.5",
+     "unit": "그램"
+    },
+    {
+     "name": "L-히스티딘",
+     "amount": "1.875",
+     "unit": "그램"
+    },
+    {
+     "name": "L-알라닌",
+     "amount": "5.475",
+     "unit": "그램"
+    },
+    {
+     "name": "글리신",
+     "amount": "6.75",
+     "unit": "그램"
+    },
+    {
+     "name": "L-프롤린",
+     "amount": "6.0",
+     "unit": "그램"
+    },
+    {
+     "name": "L-세린",
+     "amount": "3.45",
+     "unit": "그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "0.337",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "1997-09-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199700387"
+  },
+  {
+   "itemSeq": "199901899",
+   "name": "헬파워솔주(수출명:헬파솔주:HELPASOLInj.)",
+   "company": "에스케이케미칼(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "L-이소류신",
+     "amount": "6.775",
+     "unit": "그램"
+    },
+    {
+     "name": "L-류신",
+     "amount": "8.275",
+     "unit": "그램"
+    },
+    {
+     "name": "L-리신염산염",
+     "amount": "6.934",
+     "unit": "그램"
+    },
+    {
+     "name": "L-메티오닌",
+     "amount": "0.45",
+     "unit": "그램"
+    },
+    {
+     "name": "L-페닐알라닌",
+     "amount": "0.6",
+     "unit": "그램"
+    },
+    {
+     "name": "L-트레오닌",
+     "amount": "3.375",
+     "unit": "그램"
+    },
+    {
+     "name": "L-트립토판",
+     "amount": "0.375",
+     "unit": "그램"
+    },
+    {
+     "name": "L-발린",
+     "amount": "6.3",
+     "unit": "그램"
+    },
+    {
+     "name": "L-아르기닌",
+     "amount": "4.5",
+     "unit": "그램"
+    },
+    {
+     "name": "L-히스티딘",
+     "amount": "1.875",
+     "unit": "그램"
+    },
+    {
+     "name": "L-알라닌",
+     "amount": "5.475",
+     "unit": "그램"
+    },
+    {
+     "name": "글리신",
+     "amount": "6.75",
+     "unit": "그램"
+    },
+    {
+     "name": "L-프롤린",
+     "amount": "6.0",
+     "unit": "그램"
+    },
+    {
+     "name": "L-세린",
+     "amount": "3.45",
+     "unit": "그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "0.337",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "1999-07-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199901899"
+  },
+  {
+   "itemSeq": "199900116",
+   "name": "진보민주",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "L-이소류신",
+     "amount": "384",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-류신",
+     "amount": "645",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-리신아세트산염",
+     "amount": "599.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-메티오닌",
+     "amount": "258",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "51.78",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-페닐알라닌",
+     "amount": "274",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-트레오닌",
+     "amount": "309",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-트립토판",
+     "amount": "110",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-발린",
+     "amount": "425",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-아르기닌",
+     "amount": "384",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-히스티딘",
+     "amount": "248",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리신",
+     "amount": "248",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-알라닌",
+     "amount": "430",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-프롤린",
+     "amount": "971",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-세린",
+     "amount": "542",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "N-아세틸-L-티로신",
+     "amount": "405",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-12-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199900116"
+  },
+  {
+   "itemSeq": "200710940",
+   "name": "아미서플주",
+   "company": "삼성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "L-이소류신",
+     "amount": "1.04",
+     "unit": "그램"
+    },
+    {
+     "name": "L-류신",
+     "amount": "1.309",
+     "unit": "그램"
+    },
+    {
+     "name": "L-리신아세트산염",
+     "amount": "0.971",
+     "unit": "그램"
+    },
+    {
+     "name": "L-메티오닌",
+     "amount": "0.11",
+     "unit": "그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "0.07",
+     "unit": "그램"
+    },
+    {
+     "name": "L-페닐알라닌",
+     "amount": "0.088",
+     "unit": "그램"
+    },
+    {
+     "name": "L-트레오닌",
+     "amount": "0.44",
+     "unit": "그램"
+    },
+    {
+     "name": "L-트리프토판",
+     "amount": "0.07",
+     "unit": "그램"
+    },
+    {
+     "name": "L-발린",
+     "amount": "1.008",
+     "unit": "그램"
+    },
+    {
+     "name": "L-아르기닌",
+     "amount": "1.072",
+     "unit": "그램"
+    },
+    {
+     "name": "L-히스티딘",
+     "amount": "0.28",
+     "unit": "그램"
+    },
+    {
+     "name": "글리신",
+     "amount": "0.582",
+     "unit": "그램"
+    },
+    {
+     "name": "L-알라닌",
+     "amount": "0.464",
+     "unit": "그램"
+    },
+    {
+     "name": "L-프롤린",
+     "amount": "0.573",
+     "unit": "그램"
+    },
+    {
+     "name": "L-세린",
+     "amount": "0.224",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2007-10-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200710940"
+  },
+  {
+   "itemSeq": "200711983",
+   "name": "아미노스테릴엔-헤파8%주",
+   "company": "프레지니우스카비코리아(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "L-이소류신",
+     "amount": "1.04",
+     "unit": "그램"
+    },
+    {
+     "name": "L-류신",
+     "amount": "1.309",
+     "unit": "그램"
+    },
+    {
+     "name": "L-리신아세트산염",
+     "amount": "0.971",
+     "unit": "그램"
+    },
+    {
+     "name": "L-메티오닌",
+     "amount": "0.11",
+     "unit": "그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "0.07",
+     "unit": "그램"
+    },
+    {
+     "name": "L-페닐알라닌",
+     "amount": "0.088",
+     "unit": "그램"
+    },
+    {
+     "name": "L-트레오닌",
+     "amount": "0.44",
+     "unit": "그램"
+    },
+    {
+     "name": "L-트립토판",
+     "amount": "0.07",
+     "unit": "그램"
+    },
+    {
+     "name": "L-발린",
+     "amount": "1.008",
+     "unit": "그램"
+    },
+    {
+     "name": "L-아르기닌",
+     "amount": "1.072",
+     "unit": "그램"
+    },
+    {
+     "name": "L-히스티딘",
+     "amount": "0.28",
+     "unit": "그램"
+    },
+    {
+     "name": "글리신",
+     "amount": "0.582",
+     "unit": "그램"
+    },
+    {
+     "name": "L-알라닌",
+     "amount": "0.464",
+     "unit": "그램"
+    },
+    {
+     "name": "L-프롤린",
+     "amount": "0.573",
+     "unit": "그램"
+    },
+    {
+     "name": "L-세린",
+     "amount": "0.224",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2007-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200711983"
+  },
+  {
+   "itemSeq": "200712772",
+   "name": "네프로스테릴주",
+   "company": "프레지니우스카비코리아(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "L-이소류신",
+     "amount": "0.510",
+     "unit": "그램"
+    },
+    {
+     "name": "L-류신",
+     "amount": "1.030",
+     "unit": "그램"
+    },
+    {
+     "name": "L-리신아세트산염",
+     "amount": "1.001",
+     "unit": "그램"
+    },
+    {
+     "name": "L-메티오닌",
+     "amount": "0.280",
+     "unit": "그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "0.050",
+     "unit": "그램"
+    },
+    {
+     "name": "L-페닐알라닌",
+     "amount": "0.380",
+     "unit": "그램"
+    },
+    {
+     "name": "L-트레오닌",
+     "amount": "0.480",
+     "unit": "그램"
+    },
+    {
+     "name": "L-트립토판",
+     "amount": "0.190",
+     "unit": "그램"
+    },
+    {
+     "name": "L-발린",
+     "amount": "0.620",
+     "unit": "그램"
+    },
+    {
+     "name": "L-아르기닌",
+     "amount": "0.490",
+     "unit": "그램"
+    },
+    {
+     "name": "L-히스티딘",
+     "amount": "0.430",
+     "unit": "그램"
+    },
+    {
+     "name": "글리신",
+     "amount": "0.320",
+     "unit": "그램"
+    },
+    {
+     "name": "L-알라닌",
+     "amount": "0.630",
+     "unit": "그램"
+    },
+    {
+     "name": "L-프롤린",
+     "amount": "0.430",
+     "unit": "그램"
+    },
+    {
+     "name": "L-세린",
+     "amount": "0.450",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2007-11-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200712772"
+  },
+  {
+   "itemSeq": "200805596",
+   "name": "닥터라민주",
+   "company": "제이더블유생명과학(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "L-이소류신",
+     "amount": "0.650",
+     "unit": "그램"
+    },
+    {
+     "name": "L-류신",
+     "amount": "0.818",
+     "unit": "그램"
+    },
+    {
+     "name": "L-리신아세트산염",
+     "amount": "0.606",
+     "unit": "그램"
+    },
+    {
+     "name": "L-메티오닌",
+     "amount": "0.040",
+     "unit": "그램"
+    },
+    {
+     "name": "L-페닐알라닌",
+     "amount": "0.055",
+     "unit": "그램"
+    },
+    {
+     "name": "L-트레오닌",
+     "amount": "0.275",
+     "unit": "그램"
+    },
+    {
+     "name": "L-트립토판",
+     "amount": "0.044",
+     "unit": "그램"
+    },
+    {
+     "name": "L-발린",
+     "amount": "0.630",
+     "unit": "그램"
+    },
+    {
+     "name": "L-알라닌",
+     "amount": "0.290",
+     "unit": "그램"
+    },
+    {
+     "name": "L-아르기닌",
+     "amount": "0.670",
+     "unit": "그램"
+    },
+    {
+     "name": "L-히스티딘",
+     "amount": "0.175",
+     "unit": "그램"
+    },
+    {
+     "name": "L-프롤린",
+     "amount": "0.358",
+     "unit": "그램"
+    },
+    {
+     "name": "글리신",
+     "amount": "0.373",
+     "unit": "그램"
+    },
+    {
+     "name": "L-세린",
+     "amount": "0.140",
+     "unit": "그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "0.070",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2008-05-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200805596"
+  },
+  {
+   "itemSeq": "201708086",
+   "name": "아미파티주",
+   "company": "광동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "L-이소류신",
+     "amount": "1.04",
+     "unit": "그램"
+    },
+    {
+     "name": "L-류신",
+     "amount": "1.309",
+     "unit": "그램"
+    },
+    {
+     "name": "L-리신아세트산염",
+     "amount": "0.971",
+     "unit": "그램"
+    },
+    {
+     "name": "L-메티오닌",
+     "amount": "0.11",
+     "unit": "그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "0.07",
+     "unit": "그램"
+    },
+    {
+     "name": "L-페닐알라닌",
+     "amount": "0.088",
+     "unit": "그램"
+    },
+    {
+     "name": "L-트레오닌",
+     "amount": "0.44",
+     "unit": "그램"
+    },
+    {
+     "name": "L-트리프토판",
+     "amount": "0.07",
+     "unit": "그램"
+    },
+    {
+     "name": "L-발린",
+     "amount": "1.008",
+     "unit": "그램"
+    },
+    {
+     "name": "L-아르기닌",
+     "amount": "1.072",
+     "unit": "그램"
+    },
+    {
+     "name": "L-히스티딘",
+     "amount": "0.28",
+     "unit": "그램"
+    },
+    {
+     "name": "글리신",
+     "amount": "0.582",
+     "unit": "그램"
+    },
+    {
+     "name": "L-알라닌",
+     "amount": "0.464",
+     "unit": "그램"
+    },
+    {
+     "name": "L-프롤린",
+     "amount": "0.573",
+     "unit": "그램"
+    },
+    {
+     "name": "L-세린",
+     "amount": "0.224",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2017-11-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201708086"
+  },
+  {
+   "itemSeq": "201907141",
+   "name": "토비다솔플러스주",
+   "company": "한올바이오파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "L-이소류신",
+     "amount": "0.76",
+     "unit": "그램"
+    },
+    {
+     "name": "L-류신",
+     "amount": "0.85",
+     "unit": "그램"
+    },
+    {
+     "name": "L-리신말산염",
+     "amount": "0.786",
+     "unit": "그램"
+    },
+    {
+     "name": "L-메티오닌",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-페닐알라닌",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-트레오닌",
+     "amount": "0.12",
+     "unit": "그램"
+    },
+    {
+     "name": "L-트립토판",
+     "amount": "10",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-발린",
+     "amount": "0.64",
+     "unit": "그램"
+    },
+    {
+     "name": "L-알라닌",
+     "amount": "0.21",
+     "unit": "그램"
+    },
+    {
+     "name": "L-아르기닌",
+     "amount": "0.49",
+     "unit": "그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-히스티딘",
+     "amount": "60",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-프롤린",
+     "amount": "0.12",
+     "unit": "그램"
+    },
+    {
+     "name": "L-세린",
+     "amount": "0.275",
+     "unit": "그램"
+    },
+    {
+     "name": "L-글루탐산",
+     "amount": "0.1",
+     "unit": "그램"
+    },
+    {
+     "name": "글리신",
+     "amount": "70",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-아스파르트산-L-오르니틴",
+     "amount": "0.752",
+     "unit": "그램"
+    },
+    {
+     "name": "자일리톨",
+     "amount": "2.5",
+     "unit": "그램"
+    },
+    {
+     "name": "D-소르비톨",
+     "amount": "2.5",
+     "unit": "그램"
+    },
+    {
+     "name": "글리세로인산나트륨수화물",
+     "amount": "0.4592",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2019-10-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907141"
+  },
+  {
+   "itemSeq": "202300488",
+   "name": "바이오솔에프주",
+   "company": "한올바이오파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "L-이소류신",
+     "amount": "384",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-류신",
+     "amount": "645",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-리신아세트산염",
+     "amount": "599.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-메티오닌",
+     "amount": "258",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "51.78",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-페닐알라닌",
+     "amount": "274",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-트레오닌",
+     "amount": "309",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-트립토판",
+     "amount": "110",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-발린",
+     "amount": "425",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-아르기닌",
+     "amount": "384",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-히스티딘",
+     "amount": "248",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리신",
+     "amount": "248",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-알라닌",
+     "amount": "430",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-프롤린",
+     "amount": "971",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "L-세린",
+     "amount": "542",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "N-아세틸-L-티로신",
+     "amount": "405",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-02-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300488"
+  },
+  {
+   "itemSeq": "200302278",
+   "name": "세브론에이시럽",
+   "company": "(주)서울제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "2,000.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세틸시스테인",
+     "amount": "2,000.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-05-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200302278"
+  },
+  {
+   "itemSeq": "201804925",
+   "name": "콜로브론캡슐",
+   "company": "정우신약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "4.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-12-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201804925"
+  },
+  {
+   "itemSeq": "202005275",
+   "name": "뮤코에이시럽",
+   "company": "(주)보령바이오파마",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "2000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "40",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-07-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202005275"
+  },
+  {
+   "itemSeq": "202007568",
+   "name": "세코라시럽",
+   "company": "하나제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세틸시스테인",
+     "amount": "2000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "40",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-11-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202007568"
+  }
+ ]
+}

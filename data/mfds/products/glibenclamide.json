@@ -1,0 +1,424 @@
+{
+ "id": "glibenclamide",
+ "query": [
+  "글리벤클라미드"
+ ],
+ "fetched": "2026-11-29",
+ "total": 21,
+ "kept": 21,
+ "mfdsName": [
+  "글리벤클라미드"
+ ],
+ "items": [
+  {
+   "itemSeq": "197000068",
+   "name": "다오닐정(글리벤클라미드)",
+   "company": "(주)한독",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "글리벤클라미드",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1970-06-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=197000068"
+  },
+  {
+   "itemSeq": "200004860",
+   "name": "다이베타정(글리벤클라미드)[수출명 : Nyldao, Bopa Glibenclamida Tab.](수출용)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "글리벤클라미드",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-04-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200004860"
+  },
+  {
+   "itemSeq": "200307793",
+   "name": "글루코반스정500/2.5밀리그램",
+   "company": "머크(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "500",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리벤클라미드",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-02-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200307793"
+  },
+  {
+   "itemSeq": "200307794",
+   "name": "글루코반스정500/5밀리그램",
+   "company": "머크(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "500",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리벤클라미드",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-02-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200307794"
+  },
+  {
+   "itemSeq": "200307866",
+   "name": "글루리아드정500/2.5밀리그람(메트포르민, 글리벤클라미드)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리벤클라미드",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-05-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200307866"
+  },
+  {
+   "itemSeq": "200307867",
+   "name": "글루리아드정500/5밀리그람(메트포르민, 글리벤클라미드)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리벤클라미드",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-05-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200307867"
+  },
+  {
+   "itemSeq": "200710610",
+   "name": "메티벤정 400/2.5mg(수출용)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "400",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리벤클라미드",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-09-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200710610"
+  },
+  {
+   "itemSeq": "200711025",
+   "name": "메티벤정 500/2.5mg(수출용)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "500",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리벤클라미드",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-10-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200711025"
+  },
+  {
+   "itemSeq": "200711026",
+   "name": "메티벤정500/5mg(수출용)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리벤클라미드",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-10-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200711026"
+  },
+  {
+   "itemSeq": "200711837",
+   "name": "메르반정500/2.5밀리그램(수출용)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "500.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리벤클라미드",
+     "amount": "2.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-10-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200711837"
+  },
+  {
+   "itemSeq": "200711838",
+   "name": "메르반정500/5밀리그램(수출용)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "염산메트포민",
+     "amount": "500.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리벤클라미드",
+     "amount": "5.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-10-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200711838"
+  },
+  {
+   "itemSeq": "200711888",
+   "name": "메글미드정500/2.5밀리그람(수출용)",
+   "company": "(주)팜젠사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "염산메트포민",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리벤클라미드",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-10-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200711888"
+  },
+  {
+   "itemSeq": "200711887",
+   "name": "메글미드정500/5밀리그람(수출용)",
+   "company": "(주)팜젠사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "염산메트포민",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리벤클라미드",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-10-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200711887"
+  },
+  {
+   "itemSeq": "200711975",
+   "name": "글루트롤정500/2.5밀리그램(수출용)",
+   "company": "(주)비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "500",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리벤클라미드",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200711975"
+  },
+  {
+   "itemSeq": "200711976",
+   "name": "글루트롤정500/5밀리그램(수출용)",
+   "company": "(주)비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리벤클라미드",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200711976"
+  },
+  {
+   "itemSeq": "200800947",
+   "name": "트리벤정500/2.5mg(수출용)",
+   "company": "(주)셀릭스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리벤클라미드",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-01-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200800947"
+  },
+  {
+   "itemSeq": "200800946",
+   "name": "트리벤정500/5mg(수출용)",
+   "company": "(주)셀릭스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리벤클라미드",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-01-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200800946"
+  },
+  {
+   "itemSeq": "200801019",
+   "name": "메트포미드정500/5.0mg(수출용)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "염산메트포민",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리벤클라미드",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-01-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200801019"
+  },
+  {
+   "itemSeq": "200801046",
+   "name": "메트포미드정500/2.5mg(수출용)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "염산메트포민",
+     "amount": "500",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리벤클라미드",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-01-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200801046"
+  },
+  {
+   "itemSeq": "201401077",
+   "name": "메모트리스정500/5밀리그램(수출용)",
+   "company": "경진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리벤클라미드",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-03-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201401077"
+  },
+  {
+   "itemSeq": "201501225",
+   "name": "포마메트정(수출용)",
+   "company": "(주)한국피엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트포르민염산염",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "글리벤클라미드",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-03-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501225"
+  }
+ ]
+}

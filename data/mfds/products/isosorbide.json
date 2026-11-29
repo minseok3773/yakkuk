@@ -1,0 +1,328 @@
+{
+ "id": "isosorbide",
+ "query": [
+  "이소소르비드"
+ ],
+ "fetched": "2026-11-29",
+ "total": 20,
+ "kept": 20,
+ "mfdsName": [
+  "묽은이소소르비드이질산염",
+  "이소소르비드5모노니트레이트몬탄글리콜왁스혼합물40%",
+  "이소소르비드일질산염",
+  "묽은이소소르비드일질산염",
+  "이소소르비드이질산염지속과립",
+  "희석이소소르비드질산염",
+  "이소소르비드질산염 제피과립",
+  "질산이소소르비드",
+  "이소소르비드일질산염서방과립",
+  "이소소르비드액",
+  "지속성질산이소소르비드펠렛",
+  "이소소르비드-5-모노니트레이트90%",
+  "이소소르비드5모노니트레이트90%",
+  "희석이소소르비드질산염(40%)",
+  "이소소르비드5모노니트레이트"
+ ],
+ "items": [
+  {
+   "itemSeq": "198300603",
+   "name": "부광이소맥지속성캡슐(이소소르비드이질산염지속과립)",
+   "company": "부광약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이소소르비드이질산염지속과립",
+     "amount": "83.8",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1983-07-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198300603"
+  },
+  {
+   "itemSeq": "198601383",
+   "name": "엘로톤정20밀리그램(이소소르비드일질산염)",
+   "company": "현대약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이소소르비드일질산염",
+     "amount": "23.53",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1986-08-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198601383"
+  },
+  {
+   "itemSeq": "198902253",
+   "name": "엘로톤정40밀리그램(이소소르비드일질산염)",
+   "company": "현대약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이소소르비드일질산염",
+     "amount": "47.06",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1989-03-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198902253"
+  },
+  {
+   "itemSeq": "199002097",
+   "name": "엘로톤서방캡슐50밀리그램(이소소르비드일질산염서방과립)",
+   "company": "현대약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이소소르비드일질산염서방과립",
+     "amount": "105.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1990-09-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199002097"
+  },
+  {
+   "itemSeq": "199500442",
+   "name": "임듈지속정60밀리그램(이소소르비드-5-모노니트레이트)",
+   "company": "(주)유한양행",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이소소르비드5모노니트레이트",
+     "amount": "60",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1995-04-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199500442"
+  },
+  {
+   "itemSeq": "199700837",
+   "name": "솔루딘주(희석이소소르비드질산염)(수출용)",
+   "company": "(주)제일제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "희석이소소르비드질산염",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-01-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199700837"
+  },
+  {
+   "itemSeq": "199700262",
+   "name": "이연질산이소소르비드서방캅셀40밀리그램(수출용)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "희석이소소르비드질산염(40%)",
+     "amount": "100.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-09-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199700262"
+  },
+  {
+   "itemSeq": "199700798",
+   "name": "앤지비드서방정40mg(묽은이소소르비드이질산염)",
+   "company": "코오롱제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "묽은이소소르비드이질산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-10-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199700798"
+  },
+  {
+   "itemSeq": "199700808",
+   "name": "이소트릴지속정60밀리그람(이소소르비드-5-모노니트레이트)",
+   "company": "코오롱제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이소소르비드5모노니트레이트90%",
+     "amount": "66.7",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199700808"
+  },
+  {
+   "itemSeq": "199800770",
+   "name": "앤지비드서방캡슐120밀리그램(질산이소소르비드)(수출용)",
+   "company": "코오롱제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이소소르비드질산염 제피과립",
+     "amount": "430",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-07-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199800770"
+  },
+  {
+   "itemSeq": "200200229",
+   "name": "모노맥스서방정(이소소르비드-5-모노니트레이트)(수출용)",
+   "company": "(주)유유제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이소소르비드5모노니트레이트몬탄글리콜왁스혼합물40%",
+     "amount": "250",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-12-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200200229"
+  },
+  {
+   "itemSeq": "200308344",
+   "name": "이소켓서방캡슐120밀리그램(묽은이소소르비드이질산염)",
+   "company": "에리슨제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "묽은이소소르비드이질산염",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200308344"
+  },
+  {
+   "itemSeq": "200500286",
+   "name": "모노맥스서방정50밀리그람(이소소르비드5모노니트레이트)(수출용)",
+   "company": "(주)유유제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이소소르비드5모노니트레이트몬탄글리콜왁스혼합물40%",
+     "amount": "125.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200500286"
+  },
+  {
+   "itemSeq": "200801848",
+   "name": "이소바이드액(이소소르비드액)",
+   "company": "알보젠코리아(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이소소르비드액",
+     "amount": "87.5",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2008-02-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200801848"
+  },
+  {
+   "itemSeq": "201200700",
+   "name": "명문솔비드주사(묽은이소소르비드이질산염)(수출용)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "묽은이소소르비드이질산염",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-02-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201200700"
+  },
+  {
+   "itemSeq": "201310151",
+   "name": "이소비지속성캡슐(지속성질산이소소르비드펠렛)(수출용)",
+   "company": "삼남제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "지속성질산이소소르비드펠렛",
+     "amount": "85.8",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-11-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310151"
+  },
+  {
+   "itemSeq": "202301088",
+   "name": "엘탄서방정60밀리그램(묽은이소소르비드일질산염)",
+   "company": "에리슨제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "묽은이소소르비드일질산염",
+     "amount": "66.67",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301088"
+  },
+  {
+   "itemSeq": "202301694",
+   "name": "엘탄서방정30밀리그램(묽은이소소르비드일질산염)",
+   "company": "에리슨제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "묽은이소소르비드일질산염",
+     "amount": "33.335",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-05-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301694"
+  },
+  {
+   "itemSeq": "202500385",
+   "name": "이소트릴지속정30밀리그람(이소소르비드-5-모노니트레이트)",
+   "company": "코오롱제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이소소르비드-5-모노니트레이트90%",
+     "amount": "33.35",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-02-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202500385"
+  },
+  {
+   "itemSeq": "199500452",
+   "name": "앤지비드주(질산이소소르비드)(수출용)",
+   "company": "코오롱제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "질산이소소르비드/염화나트륨",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1995-03-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199500452"
+  }
+ ]
+}

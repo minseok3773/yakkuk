@@ -1,0 +1,44 @@
+{
+ "id": "flunitrazepam",
+ "query": [
+  "플루니트라제팜"
+ ],
+ "fetched": "2026-11-29",
+ "total": 2,
+ "kept": 2,
+ "mfdsName": [
+  "플루니트라제팜"
+ ],
+ "items": [
+  {
+   "itemSeq": "198301310",
+   "name": "라제팜정(플루니트라제팜)",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "플루니트라제팜",
+     "amount": "1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1983-05-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198301310"
+  },
+  {
+   "itemSeq": "198501814",
+   "name": "루나팜정(플루니트라제팜)",
+   "company": "명인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "플루니트라제팜",
+     "amount": "1.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1985-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198501814"
+  }
+ ]
+}

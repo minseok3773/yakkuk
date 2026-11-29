@@ -1,0 +1,89 @@
+{
+ "id": "verapamil",
+ "query": [
+  "베라파밀"
+ ],
+ "fetched": "2026-11-29",
+ "total": 5,
+ "kept": 5,
+ "mfdsName": [
+  "베라파밀염산염"
+ ],
+ "items": [
+  {
+   "itemSeq": "199400991",
+   "name": "일성이솦틴정40밀리그램(베라파밀염산염)",
+   "company": "일성아이에스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "베라파밀염산염",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1994-08-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199400991"
+  },
+  {
+   "itemSeq": "199400992",
+   "name": "일성이솦틴정80밀리그램(베라파밀염산염)",
+   "company": "일성아이에스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "베라파밀염산염",
+     "amount": "80.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1994-08-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199400992"
+  },
+  {
+   "itemSeq": "199400989",
+   "name": "일성이솦틴주사(베라파밀염산염)",
+   "company": "일성아이에스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "베라파밀염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1994-08-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199400989"
+  },
+  {
+   "itemSeq": "199403325",
+   "name": "일성이솦틴서방정240밀리그람(베라파밀염산염)",
+   "company": "일성아이에스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "베라파밀염산염",
+     "amount": "240.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1994-09-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199403325"
+  },
+  {
+   "itemSeq": "199501060",
+   "name": "일성이솦틴서방정180밀리그람(베라파밀염산염)",
+   "company": "일성아이에스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "베라파밀염산염",
+     "amount": "180.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1995-10-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199501060"
+  }
+ ]
+}

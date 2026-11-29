@@ -1,0 +1,194 @@
+{
+ "id": "fexuprazan",
+ "query": [
+  "펙수프라잔"
+ ],
+ "fetched": "2026-11-29",
+ "total": 12,
+ "kept": 12,
+ "mfdsName": [
+  "펙수프라잔염산염"
+ ],
+ "items": [
+  {
+   "itemSeq": "202108192",
+   "name": "펙수클루정40밀리그램(펙수프라잔염산염)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펙수프라잔염산염",
+     "amount": "40.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-12-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202108192"
+  },
+  {
+   "itemSeq": "202200180",
+   "name": "앱시토정40밀리그램(펙수프라잔염산염)",
+   "company": "한올바이오파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펙수프라잔염산염",
+     "amount": "40.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-01-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202200180"
+  },
+  {
+   "itemSeq": "202200179",
+   "name": "위캡정40밀리그램(펙수프라잔염산염)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펙수프라잔염산염",
+     "amount": "40",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-01-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202200179"
+  },
+  {
+   "itemSeq": "202200229",
+   "name": "벨록스캡정40밀리그램(펙수프라잔염산염)",
+   "company": "주식회사아이엔테라퓨틱스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펙수프라잔염산염",
+     "amount": "40.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-01-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202200229"
+  },
+  {
+   "itemSeq": "202203319",
+   "name": "펙수클루정10밀리그램(펙수프라잔염산염)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펙수프라잔염산염",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-08-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202203319"
+  },
+  {
+   "itemSeq": "202203384",
+   "name": "벨록스캡정10밀리그램(펙수프라잔염산염)",
+   "company": "주식회사아이엔테라퓨틱스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펙수프라잔염산염",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-08-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202203384"
+  },
+  {
+   "itemSeq": "202203386",
+   "name": "앱시토정10밀리그램(펙수프라잔염산염)",
+   "company": "한올바이오파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펙수프라잔염산염",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-08-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202203386"
+  },
+  {
+   "itemSeq": "202203385",
+   "name": "위캡정10밀리그램(펙수프라잔염산염)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펙수프라잔염산염",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-08-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202203385"
+  },
+  {
+   "itemSeq": "202501159",
+   "name": "펙수클루정20밀리그램(펙수프라잔염산염)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펙수프라잔염산염",
+     "amount": "20.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-05-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202501159"
+  },
+  {
+   "itemSeq": "202501244",
+   "name": "벨록스캡정20밀리그램(펙수프라잔염산염)",
+   "company": "주식회사아이엔테라퓨틱스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펙수프라잔염산염",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-05-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202501244"
+  },
+  {
+   "itemSeq": "202501242",
+   "name": "앱시토정20밀리그램(펙수프라잔염산염)",
+   "company": "한올바이오파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펙수프라잔염산염",
+     "amount": "20.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-05-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202501242"
+  },
+  {
+   "itemSeq": "202501243",
+   "name": "위캡정20밀리그램(펙수프라잔염산염)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펙수프라잔염산염",
+     "amount": "20.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-05-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202501243"
+  }
+ ]
+}

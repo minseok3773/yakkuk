@@ -1,0 +1,272 @@
+{
+ "id": "ondansetron",
+ "query": [
+  "온단세트론"
+ ],
+ "fetched": "2026-11-29",
+ "total": 17,
+ "kept": 17,
+ "mfdsName": [
+  "온단세트론염산염수화물",
+  "온단세트론염산염",
+  "온단세트론",
+  "염산온단세트론이수화물"
+ ],
+ "items": [
+  {
+   "itemSeq": "199906878",
+   "name": "조프란자이디스정4밀리그램(온단세트론)",
+   "company": "삼일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "온단세트론",
+     "amount": "4.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-01-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199906878"
+  },
+  {
+   "itemSeq": "199906877",
+   "name": "조프란자이디스정8밀리그램(온단세트론)",
+   "company": "삼일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "온단세트론",
+     "amount": "8.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-01-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199906877"
+  },
+  {
+   "itemSeq": "199902449",
+   "name": "하나온단세트론정(온단세트론염산염수화물)(수출명:도란, 온다8)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "온단세트론염산염수화물",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-11-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199902449"
+  },
+  {
+   "itemSeq": "200002886",
+   "name": "하나온단세트론주사(온단세트론염산염수화물)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "온단세트론염산염수화물",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-11-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200002886"
+  },
+  {
+   "itemSeq": "200100590",
+   "name": "온세란정8mg(온단세트론염산염)",
+   "company": "(주)유한양행",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "온단세트론염산염",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-01-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200100590"
+  },
+  {
+   "itemSeq": "200200479",
+   "name": "온세란주(온단세트론염산염)",
+   "company": "(주)유한양행",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "온단세트론염산염",
+     "amount": "2.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-02-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200200479"
+  },
+  {
+   "itemSeq": "200200963",
+   "name": "온세트론정(온단세트론염산염수화물)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "온단세트론염산염수화물",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-05-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200200963"
+  },
+  {
+   "itemSeq": "200202174",
+   "name": "온단트정8밀리그램(온단세트론)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "온단세트론",
+     "amount": "8",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-10-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200202174"
+  },
+  {
+   "itemSeq": "200201459",
+   "name": "온프란주(온단세트론염산염수화물)(수출명:Alfasetron Inj., Emodan Inj.)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "온단세트론염산염수화물",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200201459"
+  },
+  {
+   "itemSeq": "200300419",
+   "name": "온세란정4mg(온단세트론염산염)",
+   "company": "(주)유한양행",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "온단세트론염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-09-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200300419"
+  },
+  {
+   "itemSeq": "200301829",
+   "name": "온단트주(온단세트론염산염수화물)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "온단세트론염산염수화물",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-11-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200301829"
+  },
+  {
+   "itemSeq": "200512344",
+   "name": "조프란주(온단세트론염산염수화물)",
+   "company": "삼일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "온단세트론염산염수화물",
+     "amount": "2.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-08-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200512344"
+  },
+  {
+   "itemSeq": "200809696",
+   "name": "조프란정8밀리그램(온단세트론염산염수화물)",
+   "company": "삼일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "온단세트론염산염수화물",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-09-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200809696"
+  },
+  {
+   "itemSeq": "200901079",
+   "name": "오트론주(온단세트론염산염수화물)\r\n\r\n(수출명:명문온단세트론주사)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "온단세트론염산염수화물",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-02-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200901079"
+  },
+  {
+   "itemSeq": "201003587",
+   "name": "온다론주(염산온단세트론이수화물)(수출용)(수출명:①Ondaon Inj. ②Ondansetron-Asteria Inj. ③MEDIBILS Ondansetron)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "염산온단세트론이수화물",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-05-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201003587"
+  },
+  {
+   "itemSeq": "201100698",
+   "name": "온세트론주(바이알)(온단세트론염산염수화물)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "온단세트론염산염수화물",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-02-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201100698"
+  },
+  {
+   "itemSeq": "202401855",
+   "name": "온트론주2밀리그램/밀리리터(바이알)(온단세트론염산염)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "온단세트론염산염",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-07-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401855"
+  }
+ ]
+}

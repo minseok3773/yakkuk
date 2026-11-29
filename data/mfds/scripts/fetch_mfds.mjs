@@ -106,13 +106,15 @@ async function searchExcel(field, value, id) {
 }
 
 const norm = s => s.replace(/\s+/g, '').toLowerCase();
+// "희석한니트로글리세린용액", "Dilute Nitroglycerin"처럼 앞에 붙은 희석 표기는 떼고 맞춘다.
+const bare = s => s.replace(/^(희석(한|된)?|묽은|dilute(d)?)/, '');
 function matches(row, t) {
   const ko = row['주성분'].split('/').map(norm), en = row['주성분영문'].split('/').map(norm);
   const kos = t.ko.map(norm), ens = t.k.map(norm);
-  const hit = ko.filter(p => kos.some(k => p.startsWith(k)));
-  const hitEn = en.map((p, i) => ens.some(k => p.startsWith(k)) ? i : -1).filter(i => i >= 0);
+  const hit = ko.filter(p => kos.some(k => bare(p).startsWith(k)));
+  const hitEn = en.map((p, i) => ens.some(k => bare(p).startsWith(k)) ? i : -1).filter(i => i >= 0);
   const names = row['주성분'].split('/').map(s => s.trim());
-  return hit.length || hitEn.length ? [...new Set([...names.filter(n => kos.some(k => norm(n).startsWith(k))), ...hitEn.map(i => names[i]).filter(Boolean)])] : null;
+  return hit.length || hitEn.length ? [...new Set([...names.filter(n => kos.some(k => bare(norm(n)).startsWith(k))), ...hitEn.map(i => names[i]).filter(Boolean)])] : null;
 }
 
 // ---------- 상세 페이지(원료약품 및 분량, 변경이력) ----------

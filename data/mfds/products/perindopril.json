@@ -1,0 +1,110 @@
+{
+ "id": "perindopril",
+ "query": [
+  "페린도프릴"
+ ],
+ "fetched": "2026-11-29",
+ "total": 6,
+ "kept": 6,
+ "mfdsName": [
+  "페린도프릴아르기닌",
+  "페린도프릴-t-부틸아민"
+ ],
+ "items": [
+  {
+   "itemSeq": "200400322",
+   "name": "아서프릴정4밀리그램(페린도프릴-t-부틸아민)",
+   "company": "일동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "페린도프릴-t-부틸아민",
+     "amount": "4.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-08-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400322"
+  },
+  {
+   "itemSeq": "200710634",
+   "name": "아서틸아르기닌정10밀리그램(페린도프릴아르기닌)",
+   "company": "한국세르비에(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "페린도프릴아르기닌",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-09-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200710634"
+  },
+  {
+   "itemSeq": "200710635",
+   "name": "아서틸아르기닌정5밀리그램(페린도프릴아르기닌)",
+   "company": "한국세르비에(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "페린도프릴아르기닌",
+     "amount": "5.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-09-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200710635"
+  },
+  {
+   "itemSeq": "200805159",
+   "name": "아서틸정4밀리그람(페린도프릴-t-부틸아민)",
+   "company": "한국세르비에(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "페린도프릴-t-부틸아민",
+     "amount": "4",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-05-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200805159"
+  },
+  {
+   "itemSeq": "200805988",
+   "name": "아서틸정8밀리그람(페린도프릴-t-부틸아민)",
+   "company": "한국세르비에(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "페린도프릴-t-부틸아민",
+     "amount": "8",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-05-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200805988"
+  },
+  {
+   "itemSeq": "200804089",
+   "name": "아서틸플러스아르기닌정",
+   "company": "한국세르비에(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "페린도프릴아르기닌",
+     "amount": "5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "인다파미드",
+     "amount": "1.25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-04-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200804089"
+  }
+ ]
+}

@@ -1,0 +1,319 @@
+{
+ "id": "ketoconazole",
+ "query": [
+  "케토코나졸"
+ ],
+ "fetched": "2026-11-29",
+ "total": 19,
+ "kept": 19,
+ "mfdsName": [
+  "케토코나졸"
+ ],
+ "items": [
+  {
+   "itemSeq": "199101243",
+   "name": "더마졸정(케토코나졸)(수출용)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토코나졸",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1991-07-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199101243"
+  },
+  {
+   "itemSeq": "199402360",
+   "name": "코러스케토코나졸정(수출용)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토코나졸",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1994-10-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199402360"
+  },
+  {
+   "itemSeq": "199603348",
+   "name": "카코나정(케토코나졸)[수출명 : 케토코나졸정](수출용)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토코나졸",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-08-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199603348"
+  },
+  {
+   "itemSeq": "200302268",
+   "name": "케토코즈정(케토코나졸)(수출용)",
+   "company": "(주)서울제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토코나졸",
+     "amount": "200",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "케토코나졸",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-03-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200302268"
+  },
+  {
+   "itemSeq": "200706915",
+   "name": "토코나졸정(케토코나졸)(수출용)(수출명:TOKONAZOLE Tab)",
+   "company": "미래바이오제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토코나졸",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-06-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200706915"
+  },
+  {
+   "itemSeq": "201000286",
+   "name": "알파케토코나졸정200mg(수출용)",
+   "company": "알파제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "케토코나졸",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-01-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201000286"
+  },
+  {
+   "itemSeq": "199000035",
+   "name": "안타나졸크림(케토코나졸)(수출용)",
+   "company": "신풍제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "케토코나졸",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1990-06-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199000035"
+  },
+  {
+   "itemSeq": "199201802",
+   "name": "코모졸크림(케토코나졸)(수출명:NAZOL)",
+   "company": "대화제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "케토코나졸",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1992-06-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199201802"
+  },
+  {
+   "itemSeq": "199201463",
+   "name": "니토졸액(케토코나졸)(수출용)(수출명 : 니토졸샴푸, 나코나졸샴푸, 니코나졸샴푸)",
+   "company": "(주)한국파마",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "케토코나졸",
+     "amount": "2.0",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "1992-06-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199201463"
+  },
+  {
+   "itemSeq": "199202073",
+   "name": "나졸액(케토코나졸)",
+   "company": "한미약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "케토코나졸",
+     "amount": "2",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "1992-12-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199202073"
+  },
+  {
+   "itemSeq": "199301086",
+   "name": "태극케토코나졸크림",
+   "company": "태극제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "케토코나졸",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1993-05-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199301086"
+  },
+  {
+   "itemSeq": "199501118",
+   "name": "키노랄액(케토코나졸)",
+   "company": "경남제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "케토코나졸",
+     "amount": "2",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "1995-11-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199501118"
+  },
+  {
+   "itemSeq": "199600829",
+   "name": "비가졸액(케토코나졸)",
+   "company": "동성제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "케토코나졸",
+     "amount": "2.0",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "1996-09-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199600829"
+  },
+  {
+   "itemSeq": "199702130",
+   "name": "니트나졸크림(케토코나졸)",
+   "company": "한국넬슨제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "케토코나졸",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-01-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199702130"
+  },
+  {
+   "itemSeq": "200303274",
+   "name": "댄스탑외용액(케토코나졸)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "케토코나졸",
+     "amount": "2.00",
+     "unit": "그램"
+    },
+    {
+     "name": "케토코나졸",
+     "amount": "2.00",
+     "unit": "그램"
+    },
+    {
+     "name": "케토코나졸",
+     "amount": "2.00",
+     "unit": "그램"
+    },
+    {
+     "name": "케토코나졸",
+     "amount": "2.00",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2003-10-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200303274"
+  },
+  {
+   "itemSeq": "201308901",
+   "name": "서울케토코나졸크림(수출용)",
+   "company": "(주)서울제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "케토코나졸",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-08-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201308901"
+  },
+  {
+   "itemSeq": "201802157",
+   "name": "니조랄2%액(케토코나졸)",
+   "company": "(주)휴온스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "케토코나졸",
+     "amount": "0.02",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2018-05-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201802157"
+  },
+  {
+   "itemSeq": "202302848",
+   "name": "모모졸액(케토코나졸)",
+   "company": "주식회사더유제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "케토코나졸",
+     "amount": "2.00",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2023-09-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302848"
+  },
+  {
+   "itemSeq": "202502089",
+   "name": "니조랄1%마일드액(케토코나졸)",
+   "company": "(주)휴온스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "케토코나졸",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-08-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502089"
+  }
+ ]
+}

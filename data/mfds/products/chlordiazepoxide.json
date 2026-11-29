@@ -1,0 +1,65 @@
+{
+ "id": "chlordiazepoxide",
+ "query": [
+  "클로르디아제폭시드"
+ ],
+ "fetched": "2026-11-29",
+ "total": 3,
+ "kept": 3,
+ "mfdsName": [
+  "클로르디아제폭시드염산염",
+  "클로르디아제폭시드"
+ ],
+ "items": [
+  {
+   "itemSeq": "198100697",
+   "name": "리버티정10밀리그램(클로르디아제폭시드염산염)",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "클로르디아제폭시드염산염",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1981-12-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198100697"
+  },
+  {
+   "itemSeq": "199203463",
+   "name": "리버티정5밀리그램(클로르디아제폭시드염산염)",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "클로르디아제폭시드염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1992-10-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199203463"
+  },
+  {
+   "itemSeq": "199907281",
+   "name": "리브락스정(클리디늄브롬화물,클로르디아제폭시드)",
+   "company": "고려제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "클리디늄브롬화물",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르디아제폭시드",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-08-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199907281"
+  }
+ ]
+}

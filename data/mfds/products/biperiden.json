@@ -1,0 +1,29 @@
+{
+ "id": "biperiden",
+ "query": [
+  "비페리덴"
+ ],
+ "fetched": "2026-11-28",
+ "total": 1,
+ "kept": 1,
+ "mfdsName": [
+  "비페리덴염산염"
+ ],
+ "items": [
+  {
+   "itemSeq": "198501452",
+   "name": "비페린정(비페리덴염산염)(수출용)",
+   "company": "(주)유영제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "비페리덴염산염",
+     "amount": "2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1985-03-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198501452"
+  }
+ ]
+}

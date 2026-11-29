@@ -1,0 +1,45 @@
+{
+ "id": "procyclidine",
+ "query": [
+  "프로사이클리딘",
+  "프로시클리딘"
+ ],
+ "fetched": "2026-11-29",
+ "total": 2,
+ "kept": 2,
+ "mfdsName": [
+  "프로시클리딘염산염"
+ ],
+ "items": [
+  {
+   "itemSeq": "201206444",
+   "name": "영프로마정(프로시클리딘염산염)",
+   "company": "영진약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "프로시클리딘염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-08-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206444"
+  },
+  {
+   "itemSeq": "201210742",
+   "name": "파마프로시클리딘정(프로시클리딘염산염)",
+   "company": "(주)한국파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "프로시클리딘염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-12-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201210742"
+  }
+ ]
+}

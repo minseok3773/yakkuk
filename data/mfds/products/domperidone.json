@@ -1,0 +1,776 @@
+{
+ "id": "domperidone",
+ "query": [
+  "돔페리돈"
+ ],
+ "fetched": "2026-11-28",
+ "total": 45,
+ "kept": 45,
+ "mfdsName": [
+  "돔페리돈말레산염",
+  "돔페리돈",
+  "말레인산돔페리돈"
+ ],
+ "items": [
+  {
+   "itemSeq": "198900817",
+   "name": "알보젠돔페리돈정",
+   "company": "알보젠코리아(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1989-03-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198900817"
+  },
+  {
+   "itemSeq": "198900922",
+   "name": "무비돈정(돔페리돈)(수출용)",
+   "company": "명인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1989-12-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198900922"
+  },
+  {
+   "itemSeq": "199000925",
+   "name": "삼천당돔페리돈정(수출명:돔틸룸)(수출용)",
+   "company": "삼천당제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "돔페리돈",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1990-03-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199000925"
+  },
+  {
+   "itemSeq": "199101354",
+   "name": "돔펠정(돔페리돈)(수출용)",
+   "company": "삼남제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1991-09-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199101354"
+  },
+  {
+   "itemSeq": "199200702",
+   "name": "대우돔페리돈정(수출용)(수출명:보미돔정, 가솜펠정)",
+   "company": "대우제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1992-01-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199200702"
+  },
+  {
+   "itemSeq": "199202245",
+   "name": "칸치딘정(돔페리돈)(수출용)",
+   "company": "(주)씨엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈",
+     "amount": "10",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "돔페리돈",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1992-02-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199202245"
+  },
+  {
+   "itemSeq": "199200631",
+   "name": "하미돈현탁액(돔페리돈)",
+   "company": "코오롱제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1992-06-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199200631"
+  },
+  {
+   "itemSeq": "199501562",
+   "name": "마라돈정(돔페리돈)(수출용)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1995-03-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199501562"
+  },
+  {
+   "itemSeq": "199501505",
+   "name": "오스틴돔페리돈정(수출용)",
+   "company": "오스틴제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1995-03-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199501505"
+  },
+  {
+   "itemSeq": "199500021",
+   "name": "돔필정(돔페리돈말레산염)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1995-06-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199500021"
+  },
+  {
+   "itemSeq": "199500470",
+   "name": "하미돈엠정(돔페리돈말레산염)",
+   "company": "코오롱제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1995-09-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199500470"
+  },
+  {
+   "itemSeq": "199504367",
+   "name": "모렘정(돔페리돈말레산염)",
+   "company": "위더스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1995-09-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199504367"
+  },
+  {
+   "itemSeq": "199500061",
+   "name": "디엠정(돔페리돈말레산염)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1995-10-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199500061"
+  },
+  {
+   "itemSeq": "199501299",
+   "name": "부광돔페리돈정10밀리그램",
+   "company": "부광약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1995-11-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199501299"
+  },
+  {
+   "itemSeq": "199602454",
+   "name": "펠돈티정(돔페리돈말레산염)",
+   "company": "영풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-11-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199602454"
+  },
+  {
+   "itemSeq": "199701545",
+   "name": "돔펠엠정(돔페리돈말레산염)",
+   "company": "삼남제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-02-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199701545"
+  },
+  {
+   "itemSeq": "199701401",
+   "name": "몬테스엠정(돔페리돈말레산염)",
+   "company": "(주)메디카코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-08-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199701401"
+  },
+  {
+   "itemSeq": "199703388",
+   "name": "코페리정(돔페리돈)(수출용)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-12-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199703388"
+  },
+  {
+   "itemSeq": "199801954",
+   "name": "영일말레인산돔페리돈정(수출용)",
+   "company": "영일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-03-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199801954"
+  },
+  {
+   "itemSeq": "199900727",
+   "name": "돔피돈정(돔페리돈말레산염)",
+   "company": "동화약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-08-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199900727"
+  },
+  {
+   "itemSeq": "200201978",
+   "name": "페리나돔정(돔페리돈)(수출용)(수출명:DOMPELTabs.)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-10-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200201978"
+  },
+  {
+   "itemSeq": "200401850",
+   "name": "돔페린정(돔페리돈말레산염)",
+   "company": "(주)셀릭스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-05-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401850"
+  },
+  {
+   "itemSeq": "200403060",
+   "name": "돔프린정(돔페리돈말레산염)",
+   "company": "구주제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-06-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200403060"
+  },
+  {
+   "itemSeq": "200403259",
+   "name": "돔페리만정(돔페리돈말레산염)(수출용)",
+   "company": "케이엠에스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-07-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200403259"
+  },
+  {
+   "itemSeq": "200501445",
+   "name": "모티렘정(말레인산돔페리돈)(수출용)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "말레인산돔페리돈",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-02-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200501445"
+  },
+  {
+   "itemSeq": "200701153",
+   "name": "솔티나정(말레인산돔페리돈)(수출용)",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "말레인산돔페리돈",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-01-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200701153"
+  },
+  {
+   "itemSeq": "200704499",
+   "name": "유니온돔페리돈정(수출용)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-04-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200704499"
+  },
+  {
+   "itemSeq": "200713904",
+   "name": "페스돈정(돔페리돈)(수출용)",
+   "company": "(주)한국파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-12-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200713904"
+  },
+  {
+   "itemSeq": "200801689",
+   "name": "타메리돈정(돔페리돈말레산염)(수출용)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-02-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200801689"
+  },
+  {
+   "itemSeq": "200801850",
+   "name": "돈페돈정(말레인산돔페리돈)(수출용)(수출명 : Domperidone-K)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "말레인산돔페리돈",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-02-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200801850"
+  },
+  {
+   "itemSeq": "200908147",
+   "name": "알파돔페리돈정(돔페리돈말레산염)(수출용)",
+   "company": "알파제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-11-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200908147"
+  },
+  {
+   "itemSeq": "201207597",
+   "name": "돔페리움엠정(돔페리돈말레산염)(수출명: Welldom-K Tab.)",
+   "company": "(주)일화",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201207597"
+  },
+  {
+   "itemSeq": "201400453",
+   "name": "삼아돔페리돈말레산염정",
+   "company": "삼아제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-01-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201400453"
+  },
+  {
+   "itemSeq": "202102590",
+   "name": "리돈정(돔페리돈)(수출용)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "돔페리돈",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-03-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202102590"
+  },
+  {
+   "itemSeq": "199300273",
+   "name": "멕시롱액(돔페리돈)",
+   "company": "동아제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "돔페리돈",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1993-11-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199300273"
+  },
+  {
+   "itemSeq": "199601110",
+   "name": "크리맥액(돔페리돈)",
+   "company": "일양약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "돔페리돈",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-04-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199601110"
+  },
+  {
+   "itemSeq": "199600830",
+   "name": "그린큐액(돔페리돈)",
+   "company": "동성제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "돔페리돈",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-08-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199600830"
+  },
+  {
+   "itemSeq": "200301639",
+   "name": "이텍스페리나돔정(말레인산돔페리돈)(수출용)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "말레인산돔페리돈",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-05-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200301639"
+  },
+  {
+   "itemSeq": "200301765",
+   "name": "페르펜정(수출용)",
+   "company": "미래바이오제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세트아미노펜",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "말레인산돔페리돈",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-09-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200301765"
+  },
+  {
+   "itemSeq": "200308632",
+   "name": "타이핀정(수출용)",
+   "company": "영풍제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세트아미노펜",
+     "amount": "500",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "말레인산돔페리돈",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-10-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200308632"
+  },
+  {
+   "itemSeq": "200401471",
+   "name": "미도펜정(수출용)",
+   "company": "(주)동구바이오제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "말레인산돔페리돈",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세트아미노펜",
+     "amount": "500",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-04-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401471"
+  },
+  {
+   "itemSeq": "200709557",
+   "name": "코아펜정(수출용)",
+   "company": "한국코러스(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세트아미노펜",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "말레인산돔페리돈",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-08-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200709557"
+  },
+  {
+   "itemSeq": "200807993",
+   "name": "리노펜정(수출용)",
+   "company": "(주)마더스제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세트아미노펜",
+     "amount": "500",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-07-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200807993"
+  },
+  {
+   "itemSeq": "200905221",
+   "name": "아세리돈정(수출용)",
+   "company": "익수제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세트아미노펜",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-07-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200905221"
+  },
+  {
+   "itemSeq": "200905694",
+   "name": "맥아트디정(수출용)",
+   "company": "맥널티제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세트아미노펜",
+     "amount": "500",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "돔페리돈말레산염",
+     "amount": "12.72",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-07-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200905694"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "darunavir",
+ "query": [
+  "다루나비르"
+ ],
+ "fetched": "2026-11-28",
+ "total": 3,
+ "kept": 3,
+ "mfdsName": [
+  "다루나비르에탄올레이트"
+ ],
+ "items": [
+  {
+   "itemSeq": "201006527",
+   "name": "프레지스타정400밀리그램(다루나비르에탄올레이트)",
+   "company": "(주)한국얀센",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "다루나비르에탄올레이트",
+     "amount": "433.64",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-10-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201006527"
+  },
+  {
+   "itemSeq": "201006372",
+   "name": "프레지스타정600밀리그램(다루나비르에탄올레이트)",
+   "company": "(주)한국얀센",
+   "type": "전문의약품(희귀)",
+   "ingredients": [
+    {
+     "name": "다루나비르에탄올레이트",
+     "amount": "650.46",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-10-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201006372"
+  },
+  {
+   "itemSeq": "201508187",
+   "name": "프레즈코빅스정",
+   "company": "(주)한국얀센",
+   "type": "전문의약품(희귀)",
+   "ingredients": [
+    {
+     "name": "다루나비르에탄올레이트",
+     "amount": "867.28",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "코비시스타트이산화규소",
+     "amount": "288.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-12-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201508187"
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "id": "captopril",
+ "query": [
+  "캅토프릴"
+ ],
+ "fetched": "2026-11-28",
+ "total": 12,
+ "kept": 12,
+ "mfdsName": [
+  "캅토프릴"
+ ],
+ "items": [
+  {
+   "itemSeq": "198600630",
+   "name": "카프릴정12.5밀리그람(캅토프릴)수출명;Captolongtablet12.5mg(captopril)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "캅토프릴",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1986-12-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198600630"
+  },
+  {
+   "itemSeq": "198700705",
+   "name": "카프릴정25mg(캅토프릴)수출명:Captolongtablet25mg(captopril)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "캅토프릴",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1987-05-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198700705"
+  },
+  {
+   "itemSeq": "198800823",
+   "name": "카프릴정50밀리그람(캅토프릴)수출명:captolongtablet50mg(captopril)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "캅토프릴",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1988-05-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198800823"
+  },
+  {
+   "itemSeq": "199500320",
+   "name": "일동캅토프릴정12.5밀리그람(수출용)",
+   "company": "일동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "캅토프릴",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1995-02-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199500320"
+  },
+  {
+   "itemSeq": "199500322",
+   "name": "일동캅토프릴정25밀리그람(수출용)",
+   "company": "일동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "캅토프릴",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1995-02-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199500322"
+  },
+  {
+   "itemSeq": "199703532",
+   "name": "케토닐정(캅토프릴)(수출용)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "캅토프릴",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "캅토프릴",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-03-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199703532"
+  },
+  {
+   "itemSeq": "199703533",
+   "name": "케토닐정50mg(캅토프릴)(수출용)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "캅토프릴",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-03-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199703533"
+  },
+  {
+   "itemSeq": "199703362",
+   "name": "코러스캅토프릴정(수출용)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "캅토프릴",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-04-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199703362"
+  },
+  {
+   "itemSeq": "200402884",
+   "name": "큐토릴정(캅토프릴)(수출용)[수출명:CUTORINTABLET,CATORELTABLET]",
+   "company": "알파제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "캅토프릴",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-02-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402884"
+  },
+  {
+   "itemSeq": "200804337",
+   "name": "파마캅토프릴정25밀리그람(수출용)",
+   "company": "(주)한국파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "캅토프릴",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-04-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200804337"
+  },
+  {
+   "itemSeq": "201403233",
+   "name": "파비스캅토프릴정(수출용)",
+   "company": "(주)한국파비스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "캅토프릴",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403233"
+  },
+  {
+   "itemSeq": "201504524",
+   "name": "카모투스정(캅토프릴)(수출용)",
+   "company": "경진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "캅토프릴",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-07-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201504524"
+  }
+ ]
+}

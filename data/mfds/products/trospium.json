@@ -1,0 +1,29 @@
+{
+ "id": "trospium",
+ "query": [
+  "트로스퓸"
+ ],
+ "fetched": "2026-11-29",
+ "total": 1,
+ "kept": 1,
+ "mfdsName": [
+  "트로스퓸염화물"
+ ],
+ "items": [
+  {
+   "itemSeq": "199201630",
+   "name": "스파스몰리트당의정(트로스퓸염화물)",
+   "company": "부광약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "트로스퓸염화물",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1992-10-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199201630"
+  }
+ ]
+}

@@ -1,0 +1,1535 @@
+{
+ "id": "sildenafil",
+ "query": [
+  "실데나필"
+ ],
+ "fetched": "2026-11-29",
+ "total": 99,
+ "kept": 99,
+ "mfdsName": [
+  "실데나필시트르산염",
+  "실데나필"
+ ],
+ "items": [
+  {
+   "itemSeq": "200410083",
+   "name": "비아그라정100밀리그람(실데나필시트르산염)",
+   "company": "비아트리스코리아(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.450",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-05-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200410083"
+  },
+  {
+   "itemSeq": "200410082",
+   "name": "비아그라정50밀리그람(실데나필시트르산염)",
+   "company": "비아트리스코리아(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.225",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-05-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200410082"
+  },
+  {
+   "itemSeq": "201201694",
+   "name": "유니그라정100밀리그램(실데나필시트르산염)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-03-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201201694"
+  },
+  {
+   "itemSeq": "201201693",
+   "name": "프리야정100밀리그램(실데나필시트르산염)",
+   "company": "알보젠코리아(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-03-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201201693"
+  },
+  {
+   "itemSeq": "201202448",
+   "name": "세리비아세립100밀리그램(실데나필)",
+   "company": "건일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-04-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201202448"
+  },
+  {
+   "itemSeq": "201202447",
+   "name": "세리비아세립50밀리그램(실데나필)",
+   "company": "건일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-04-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201202447"
+  },
+  {
+   "itemSeq": "201203613",
+   "name": "팔팔정100밀리그램(실데나필시트르산염)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-04-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201203613"
+  },
+  {
+   "itemSeq": "201203612",
+   "name": "팔팔정50밀리그램(실데나필시트르산염)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-04-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201203612"
+  },
+  {
+   "itemSeq": "201203744",
+   "name": "누리그라정100밀리그램(실데나필시트르산염)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-05-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201203744"
+  },
+  {
+   "itemSeq": "201203745",
+   "name": "누리그라정50밀리그램(실데나필시트르산염)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-05-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201203745"
+  },
+  {
+   "itemSeq": "201203788",
+   "name": "실비에정100밀리그램(실데나필시트르산염)",
+   "company": "(주)비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-05-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201203788"
+  },
+  {
+   "itemSeq": "201203789",
+   "name": "실비에정50밀리그램(실데나필시트르산염)(수출용)",
+   "company": "(주)비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-05-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201203789"
+  },
+  {
+   "itemSeq": "201204544",
+   "name": "맥시그라정100밀리그램(실데나필시트르산염)",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-05-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201204544"
+  },
+  {
+   "itemSeq": "201204550",
+   "name": "일양실데나필정100밀리그램",
+   "company": "일양약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-05-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201204550"
+  },
+  {
+   "itemSeq": "201204549",
+   "name": "일양실데나필정50밀리그램(실데나필시트르산염)",
+   "company": "일양약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-05-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201204549"
+  },
+  {
+   "itemSeq": "201204602",
+   "name": "비아그라엘구강붕해필름100밀리그램(실데나필시트르산염)",
+   "company": "(주)서울제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-05-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201204602"
+  },
+  {
+   "itemSeq": "201204603",
+   "name": "비아그라엘구강붕해필름50밀리그램(실데나필시트르산염)",
+   "company": "(주)서울제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-05-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201204603"
+  },
+  {
+   "itemSeq": "201204975",
+   "name": "비아맥스정100밀리그램(실데나필시트르산염)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-05-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201204975"
+  },
+  {
+   "itemSeq": "201204971",
+   "name": "아그나필정100mg(실데나필시트르산염)",
+   "company": "대원제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-05-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201204971"
+  },
+  {
+   "itemSeq": "201204970",
+   "name": "이레나필정100밀리그램(실데나필시트르산염)",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-05-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201204970"
+  },
+  {
+   "itemSeq": "201205036",
+   "name": "해피그라정100밀리그램(실데나필시트르산염)",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-05-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201205036"
+  },
+  {
+   "itemSeq": "201205037",
+   "name": "해피그라정50밀리그램(실데나필시트르산염)",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.225",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-05-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201205037"
+  },
+  {
+   "itemSeq": "201205265",
+   "name": "팔팔츄정100밀리그램(실데나필)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-05-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201205265"
+  },
+  {
+   "itemSeq": "201205260",
+   "name": "팔팔츄정25밀리그램(실데나필)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-05-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201205260"
+  },
+  {
+   "itemSeq": "201205264",
+   "name": "팔팔츄정50밀리그램(실데나필)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-05-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201205264"
+  },
+  {
+   "itemSeq": "201205329",
+   "name": "바미라크정100밀리그램(실데나필시트르산염)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-06-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201205329"
+  },
+  {
+   "itemSeq": "201205330",
+   "name": "바미라크정50밀리그램(실데나필시트르산염)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.225",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-06-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201205330"
+  },
+  {
+   "itemSeq": "201205347",
+   "name": "포르테브이정100밀리그램(실데나필시트르산염)",
+   "company": "경동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-06-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201205347"
+  },
+  {
+   "itemSeq": "201205381",
+   "name": "엠슈타인구강용해필름50밀리그램(실데나필)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필",
+     "amount": "50.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-06-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201205381"
+  },
+  {
+   "itemSeq": "201205382",
+   "name": "포르테라구강용해필름 50밀리그램(실데나필)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필",
+     "amount": "50.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-06-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201205382"
+  },
+  {
+   "itemSeq": "201205380",
+   "name": "프리스틴구강용해필름50밀리그램(실데나필)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필",
+     "amount": "50.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-06-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201205380"
+  },
+  {
+   "itemSeq": "201205379",
+   "name": "플리즈구강용해필름50밀리그램(실데나필)",
+   "company": "(주)씨티씨바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필",
+     "amount": "50.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "실데나필",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-06-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201205379"
+  },
+  {
+   "itemSeq": "201205536",
+   "name": "자이그라정100밀리그램(실데나필시트르산염)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-06-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201205536"
+  },
+  {
+   "itemSeq": "201205539",
+   "name": "칸데그라정(실데나필시트르산염)",
+   "company": "(주)경보제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-06-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201205539"
+  },
+  {
+   "itemSeq": "201206020",
+   "name": "비야정100mg(실데나필시트르산염)",
+   "company": "동성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-07-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206020"
+  },
+  {
+   "itemSeq": "201206251",
+   "name": "이그니스구강용해필름50밀리그램(실데나필시트르산염)",
+   "company": "광동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-07-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206251"
+  },
+  {
+   "itemSeq": "201206436",
+   "name": "비닉스구강붕해필름50밀리그램(실데나필시트르산염)",
+   "company": "(주)씨엘팜",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-08-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206436"
+  },
+  {
+   "itemSeq": "201207067",
+   "name": "푸로그라정100밀리그램(실데나필시트르산염)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-10-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201207067"
+  },
+  {
+   "itemSeq": "201207507",
+   "name": "비아리스정(실데나필시트르산염)",
+   "company": "오스틴제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-10-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201207507"
+  },
+  {
+   "itemSeq": "201208193",
+   "name": "보그라정100밀리그램(실데나필시트르산염)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-11-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201208193"
+  },
+  {
+   "itemSeq": "201209444",
+   "name": "발탁스정100mg(실데나필시트르산염)",
+   "company": "삼익제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-12-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201209444"
+  },
+  {
+   "itemSeq": "201210161",
+   "name": "코오롱실데나필시트르산염정25mg(실데나필시트르산염)(수출용)",
+   "company": "코오롱제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "35.120",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-12-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201210161"
+  },
+  {
+   "itemSeq": "201210162",
+   "name": "코오롱실데나필시트르산염정50mg(실데나필시트르산염)(수출용)",
+   "company": "코오롱제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.240",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-12-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201210162"
+  },
+  {
+   "itemSeq": "201301617",
+   "name": "부광실데나필정100밀리그램",
+   "company": "부광약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-01-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201301617"
+  },
+  {
+   "itemSeq": "201301655",
+   "name": "부광실데나필정50밀리그램",
+   "company": "부광약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-01-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201301655"
+  },
+  {
+   "itemSeq": "201302166",
+   "name": "뉴비그라정100밀리그램(실데나필시트르산염)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-01-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201302166"
+  },
+  {
+   "itemSeq": "201305399",
+   "name": "포르테브이정50밀리그램(실데나필시트르산염)",
+   "company": "경동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-02-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201305399"
+  },
+  {
+   "itemSeq": "201305533",
+   "name": "프리스틴정100mg(실데나필시트르산염)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-02-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201305533"
+  },
+  {
+   "itemSeq": "201306331",
+   "name": "애니그라정50밀리그램(실데나필시트르산염)(수출용)",
+   "company": "미래바이오제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-03-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201306331"
+  },
+  {
+   "itemSeq": "201307881",
+   "name": "프리야정50밀리그램(실데나필시트르산염)",
+   "company": "알보젠코리아(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-06-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201307881"
+  },
+  {
+   "itemSeq": "201308208",
+   "name": "아네르츄정50밀리그램(실데나필시트르산염)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-07-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201308208"
+  },
+  {
+   "itemSeq": "201308845",
+   "name": "맥시그라구강붕해정50밀리그램(실데나필시트르산염)",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-08-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201308845"
+  },
+  {
+   "itemSeq": "201309162",
+   "name": "자이그라정50밀리그램(실데나필시트르산염)(수출용)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.225",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-09-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309162"
+  },
+  {
+   "itemSeq": "201309277",
+   "name": "플리즈구강용해필름100밀리그램(실데나필)",
+   "company": "(주)씨티씨바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필",
+     "amount": "100.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "실데나필",
+     "amount": "100.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-09-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309277"
+  },
+  {
+   "itemSeq": "201309457",
+   "name": "자이그라구강붕해필름50mg(실데나필시트르산염)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-09-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309457"
+  },
+  {
+   "itemSeq": "201310150",
+   "name": "실라드라구강붕해필름50밀리그램(실데나필시트르산염)(수출용)",
+   "company": "태극제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-11-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310150"
+  },
+  {
+   "itemSeq": "201310897",
+   "name": "누리그라정25밀리그램(실데나필시트르산염)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "35.11",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-12-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310897"
+  },
+  {
+   "itemSeq": "201400635",
+   "name": "불티스구강붕해필름25밀리그램(실데나필시트르산염)(수출용)",
+   "company": "(주)서울제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "35.11",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-02-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201400635"
+  },
+  {
+   "itemSeq": "201403869",
+   "name": "나비그라정100밀리그램(실데나필시트르산염)",
+   "company": "(주)킵스바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-08-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403869"
+  },
+  {
+   "itemSeq": "201403868",
+   "name": "나비그라정50밀리그램(실데나필시트르산염)",
+   "company": "(주)킵스바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-08-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403868"
+  },
+  {
+   "itemSeq": "201405495",
+   "name": "누리그라구강붕해필름50밀리그램(실데나필시트르산염)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-11-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405495"
+  },
+  {
+   "itemSeq": "201503486",
+   "name": "대웅바이오실데나필정100밀리그램(실데나필시트르산염)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-05-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201503486"
+  },
+  {
+   "itemSeq": "201503487",
+   "name": "대웅바이오실데나필정50밀리그램(실데나필시트르산염)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-05-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201503487"
+  },
+  {
+   "itemSeq": "201506541",
+   "name": "올앳스정100밀리그램(실데나필시트르산염)",
+   "company": "주식회사더유제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-09-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201506541"
+  },
+  {
+   "itemSeq": "201506540",
+   "name": "올앳스정50밀리그램(실데나필시트르산염)",
+   "company": "주식회사더유제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-09-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201506540"
+  },
+  {
+   "itemSeq": "201700149",
+   "name": "비닉스구강붕해필름100밀리그램(실데나필시트르산염)(수출용)",
+   "company": "(주)씨엘팜",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-01-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201700149"
+  },
+  {
+   "itemSeq": "201702295",
+   "name": "센글라정100밀리그램(실데나필시트르산염)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-05-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201702295"
+  },
+  {
+   "itemSeq": "201702566",
+   "name": "센글라정50밀리그램(실데나필시트르산염)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-05-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201702566"
+  },
+  {
+   "itemSeq": "201704021",
+   "name": "발그리아정100밀리그램(실데나필시트르산염)",
+   "company": "제이더블유신약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-06-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201704021"
+  },
+  {
+   "itemSeq": "201704022",
+   "name": "발그리아정50밀리그램(실데나필시트르산염)",
+   "company": "제이더블유신약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-06-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201704022"
+  },
+  {
+   "itemSeq": "201708276",
+   "name": "보그라정50밀리그램(실데나필시트르산염)(수출용)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.225",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-12-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201708276"
+  },
+  {
+   "itemSeq": "202000499",
+   "name": "오바램정100밀리그램(실데나필시트르산염)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-01-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000499"
+  },
+  {
+   "itemSeq": "202000498",
+   "name": "오바램정50밀리그램(실데나필시트르산염)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-01-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000498"
+  },
+  {
+   "itemSeq": "202004637",
+   "name": "큐데나필정100밀리그램(실데나필시트르산염)",
+   "company": "주식회사큐엘파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-06-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202004637"
+  },
+  {
+   "itemSeq": "202004638",
+   "name": "큐데나필정50밀리그램(실데나필시트르산염)",
+   "company": "주식회사큐엘파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-06-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202004638"
+  },
+  {
+   "itemSeq": "202009186",
+   "name": "토르에스정100밀리그램(실데나필시트르산염)",
+   "company": "(주)인트로바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-12-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202009186"
+  },
+  {
+   "itemSeq": "202009185",
+   "name": "토르에스정50밀리그램(실데나필시트르산염)",
+   "company": "(주)인트로바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-12-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202009185"
+  },
+  {
+   "itemSeq": "202106331",
+   "name": "케이그라정100밀리그램(실데나필시트르산염)",
+   "company": "주식회사케이에스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-09-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202106331"
+  },
+  {
+   "itemSeq": "202106761",
+   "name": "그대로필정100밀리그램(실데나필시트르산염)",
+   "company": "(주)씨엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-10-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202106761"
+  },
+  {
+   "itemSeq": "202106760",
+   "name": "그대로필정50밀리그램(실데나필시트르산염)",
+   "company": "(주)씨엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-10-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202106760"
+  },
+  {
+   "itemSeq": "202107022",
+   "name": "한올포미스터정100밀리그램(실데나필시트르산염)",
+   "company": "한올바이오파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-10-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202107022"
+  },
+  {
+   "itemSeq": "202107302",
+   "name": "엠슈타인정100밀리그램(실데나필시트르산염)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-11-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202107302"
+  },
+  {
+   "itemSeq": "202107303",
+   "name": "엠슈타인정50밀리그램(실데나필시트르산염)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-11-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202107303"
+  },
+  {
+   "itemSeq": "202302896",
+   "name": "다나그라정100밀리그램(실데나필시트르산염)",
+   "company": "대원바이오텍주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-10-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302896"
+  },
+  {
+   "itemSeq": "202400275",
+   "name": "엠슈타인구강용해필름100밀리그램(실데나필)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필",
+     "amount": "100.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-02-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202400275"
+  },
+  {
+   "itemSeq": "202400773",
+   "name": "실데그라정100밀리그램(실데나필시트르산염)",
+   "company": "신일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-04-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202400773"
+  },
+  {
+   "itemSeq": "202400774",
+   "name": "실데그라정50밀리그램(실데나필시트르산염)",
+   "company": "신일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-04-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202400774"
+  },
+  {
+   "itemSeq": "202401366",
+   "name": "브이그라정100밀리그램(실데나필시트르산염)",
+   "company": "(주)비보존제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-05-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401366"
+  },
+  {
+   "itemSeq": "202401367",
+   "name": "브이그라정50밀리그램(실데나필시트르산염)",
+   "company": "(주)비보존제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.225",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-05-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401367"
+  },
+  {
+   "itemSeq": "202401479",
+   "name": "이너프구강용해필름100밀리그램(실데나필시트르산염)",
+   "company": "(주)씨티씨바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-06-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401479"
+  },
+  {
+   "itemSeq": "202401725",
+   "name": "자이그라정50밀리그램(실데나필시트르산염)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.225",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-07-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401725"
+  },
+  {
+   "itemSeq": "202402295",
+   "name": "타오필구강용해필름50밀리그램(실데나필)",
+   "company": "코오롱제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-09-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402295"
+  },
+  {
+   "itemSeq": "202601721",
+   "name": "아이그라정100밀리그램(실데나필시트르산염)",
+   "company": "(주)아이월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "140.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-06-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601721"
+  },
+  {
+   "itemSeq": "202601720",
+   "name": "아이그라정50밀리그램(실데나필시트르산염)",
+   "company": "(주)아이월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.225",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-06-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601720"
+  },
+  {
+   "itemSeq": "201207301",
+   "name": "파텐션정20밀리그램(실데나필시트르산염)",
+   "company": "한미약품(주)",
+   "type": "전문의약품(희귀)",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "28.09",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-10-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201207301"
+  },
+  {
+   "itemSeq": "201300339",
+   "name": "파데나필정20밀리그램(실데나필시트르산염)",
+   "company": "한올바이오파마(주)",
+   "type": "전문의약품(희귀)",
+   "ingredients": [
+    {
+     "name": "실데나필시트르산염",
+     "amount": "28.09",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-01-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201300339"
+  },
+  {
+   "itemSeq": "202401196",
+   "name": "구세정15/50밀리그램(클로미프라민염산염,실데나필시트르산염)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "클로미프라민염산염",
+     "amount": "15.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-05-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401196"
+  },
+  {
+   "itemSeq": "202401189",
+   "name": "원투정15/50밀리그램(클로미프라민염산염,실데나필시트르산염)",
+   "company": "(주)씨티씨바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "클로미프라민염산염",
+     "amount": "15.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-05-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401189"
+  },
+  {
+   "itemSeq": "202402179",
+   "name": "원투정15/50밀리그램(클로미프라민염산염,실데나필시트르산염)(수출용)",
+   "company": "(주)씨티씨바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "클로미프라민염산염",
+     "amount": "15.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "실데나필시트르산염",
+     "amount": "70.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-09-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402179"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "posaconazole",
+ "query": [
+  "포사코나졸"
+ ],
+ "fetched": "2026-11-29",
+ "total": 2,
+ "kept": 2,
+ "mfdsName": [
+  "포사코나졸(미분화)"
+ ],
+ "items": [
+  {
+   "itemSeq": "200711475",
+   "name": "녹사필현탁액(포사코나졸(미분화))",
+   "company": "한국엠에스디(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "포사코나졸(미분화)",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-10-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200711475"
+  },
+  {
+   "itemSeq": "201502727",
+   "name": "녹사필장용정100밀리그램(포사코나졸(미분화))",
+   "company": "한국엠에스디(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "포사코나졸(미분화)",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-05-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502727"
+  }
+ ]
+}

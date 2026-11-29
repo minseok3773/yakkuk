@@ -1,0 +1,109 @@
+{
+ "id": "ilaprazole",
+ "query": [
+  "일라프라졸"
+ ],
+ "fetched": "2026-11-29",
+ "total": 5,
+ "kept": 5,
+ "mfdsName": [
+  "일라프라졸"
+ ],
+ "items": [
+  {
+   "itemSeq": "200810688",
+   "name": "놀텍정10밀리그램(일라프라졸)",
+   "company": "일양약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "일라프라졸",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-10-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200810688"
+  },
+  {
+   "itemSeq": "201604386",
+   "name": "놀텍정20밀리그램(수출용)",
+   "company": "일양약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "일라프라졸",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "일라프라졸",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-07-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201604386"
+  },
+  {
+   "itemSeq": "201701111",
+   "name": "놀텍정10밀리그램(일라프라졸)(수출용)",
+   "company": "일양약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "일라프라졸",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "일라프라졸",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-02-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201701111"
+  },
+  {
+   "itemSeq": "202500485",
+   "name": "놀텍플러스정20/500밀리그램(일라프라졸,탄산수소나트륨)",
+   "company": "일양약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "일라프라졸",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "500",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-03-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202500485"
+  },
+  {
+   "itemSeq": "202602946",
+   "name": "놀텍플러스미니정10/250밀리그램(일라프라졸, 탄산수소나트륨)",
+   "company": "일양약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "일라프라졸",
+     "amount": "10",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "250",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602946"
+  }
+ ]
+}

@@ -1,0 +1,519 @@
+{
+ "id": "oxycodone",
+ "query": [
+  "옥시코돈"
+ ],
+ "fetched": "2026-11-29",
+ "total": 32,
+ "kept": 32,
+ "mfdsName": [
+  "옥시코돈염산염"
+ ],
+ "items": [
+  {
+   "itemSeq": "200009386",
+   "name": "옥시콘틴서방정10밀리그램(옥시코돈염산염)",
+   "company": "한국먼디파마 유한회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-09-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200009386"
+  },
+  {
+   "itemSeq": "200009387",
+   "name": "옥시콘틴서방정20밀리그램(옥시코돈염산염)",
+   "company": "한국먼디파마 유한회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-09-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200009387"
+  },
+  {
+   "itemSeq": "200009388",
+   "name": "옥시콘틴서방정40밀리그램(옥시코돈염산염)",
+   "company": "한국먼디파마 유한회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-09-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200009388"
+  },
+  {
+   "itemSeq": "200109958",
+   "name": "아이알코돈정5밀리그램(옥시코돈염산염)",
+   "company": "유니메드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-10-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200109958"
+  },
+  {
+   "itemSeq": "200210687",
+   "name": "오코돈정5밀리그램(옥시코돈염산염)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-10-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200210687"
+  },
+  {
+   "itemSeq": "200902334",
+   "name": "옥시넘주사10mg/ml(옥시코돈염산염)",
+   "company": "한국먼디파마 유한회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200902334"
+  },
+  {
+   "itemSeq": "200902333",
+   "name": "옥시콘틴서방정80mg(옥시코돈염산염)",
+   "company": "한국먼디파마 유한회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "80.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200902333"
+  },
+  {
+   "itemSeq": "201103944",
+   "name": "엠피돈정5mg(옥시코돈염산염)(수출용)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-06-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201103944"
+  },
+  {
+   "itemSeq": "201200682",
+   "name": "아이알코돈정10밀리그램(옥시코돈염산염)",
+   "company": "유니메드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-02-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201200682"
+  },
+  {
+   "itemSeq": "201306040",
+   "name": "엠피돈서방정20mg(옥시코돈염산염)(수출용)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-03-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201306040"
+  },
+  {
+   "itemSeq": "201307450",
+   "name": "오코돈서방정10밀리그램(옥시코돈염산염)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-05-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201307450"
+  },
+  {
+   "itemSeq": "201307451",
+   "name": "오코돈서방정20밀리그램(옥시코돈염산염)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-05-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201307451"
+  },
+  {
+   "itemSeq": "201400848",
+   "name": "오코돈서방정40밀리그램(옥시코돈염산염)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-02-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201400848"
+  },
+  {
+   "itemSeq": "201405885",
+   "name": "엠피돈서방정20mg(옥시코돈염산염)(수출용)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-12-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405885"
+  },
+  {
+   "itemSeq": "201604157",
+   "name": "엠피돈서방정10mg(옥시코돈염산염)(수출용)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-07-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201604157"
+  },
+  {
+   "itemSeq": "201604156",
+   "name": "엠피돈서방정40mg(옥시코돈염산염)(수출용)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "40.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-07-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201604156"
+  },
+  {
+   "itemSeq": "201604320",
+   "name": "엠피돈서방정10mg(옥시코돈염산염)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-07-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201604320"
+  },
+  {
+   "itemSeq": "201604319",
+   "name": "엠피돈서방정40mg(옥시코돈염산염)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "40.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-07-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201604319"
+  },
+  {
+   "itemSeq": "201605077",
+   "name": "오코돈정10밀리그램(옥시코돈염산염)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-08-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201605077"
+  },
+  {
+   "itemSeq": "201706519",
+   "name": "오코돈주사10mg/mL(옥시코돈염산염)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-08-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201706519"
+  },
+  {
+   "itemSeq": "202005937",
+   "name": "아이알코돈정20밀리그램(옥시코돈염산염)",
+   "company": "유니메드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-08-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202005937"
+  },
+  {
+   "itemSeq": "202502524",
+   "name": "유니코돈정10밀리그램(옥시코돈염산염)(수출용)",
+   "company": "유니메드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-09-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502524"
+  },
+  {
+   "itemSeq": "202502523",
+   "name": "유니코돈정20밀리그램(옥시코돈염산염)(수출용)",
+   "company": "유니메드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-09-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502523"
+  },
+  {
+   "itemSeq": "202502522",
+   "name": "유니코돈정5밀리그램(옥시코돈염산염)(수출용)",
+   "company": "유니메드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-09-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502522"
+  },
+  {
+   "itemSeq": "202602182",
+   "name": "오코돈서방정40밀리그램(옥시코돈염산염)(수출용)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-07-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602182"
+  },
+  {
+   "itemSeq": "202603461",
+   "name": "오코돈서방정10밀리그램(옥시코돈염산염)(수출용)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-11-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202603461"
+  },
+  {
+   "itemSeq": "202603460",
+   "name": "오코돈서방정20밀리그램(옥시코돈염산염)(수출용)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-11-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202603460"
+  },
+  {
+   "itemSeq": "200904275",
+   "name": "타진서방정 10/5mg",
+   "company": "한국먼디파마 유한회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "10.50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "날록손염산염이수화물",
+     "amount": "5.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-06-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200904275"
+  },
+  {
+   "itemSeq": "200904276",
+   "name": "타진서방정 20/10mg",
+   "company": "한국먼디파마 유한회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "21.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "날록손염산염이수화물",
+     "amount": "10.90",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-06-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200904276"
+  },
+  {
+   "itemSeq": "201104437",
+   "name": "타진서방정 40/20mg",
+   "company": "한국먼디파마 유한회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "42.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "날록손염산염이수화물",
+     "amount": "21.80",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-07-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201104437"
+  },
+  {
+   "itemSeq": "201104436",
+   "name": "타진서방정 5/2.5mg",
+   "company": "한국먼디파마 유한회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "5.25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "날록손염산염이수화물",
+     "amount": "2.73",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-07-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201104436"
+  },
+  {
+   "itemSeq": "201708261",
+   "name": "타진서방정80/40mg",
+   "company": "한국먼디파마 유한회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "옥시코돈염산염",
+     "amount": "84.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "날록손염산염이수화물",
+     "amount": "43.60",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-12-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201708261"
+  }
+ ]
+}

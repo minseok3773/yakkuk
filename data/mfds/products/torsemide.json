@@ -1,0 +1,119 @@
+{
+ "id": "torsemide",
+ "query": [
+  "토르세미드"
+ ],
+ "fetched": "2026-11-29",
+ "total": 7,
+ "kept": 7,
+ "mfdsName": [
+  "토르세미드"
+ ],
+ "items": [
+  {
+   "itemSeq": "200401256",
+   "name": "보령토르세미드정10밀리그람(수출명:DUREMID 10mg Tablet)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "토르세미드",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-04-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401256"
+  },
+  {
+   "itemSeq": "200402618",
+   "name": "토르셈정5밀리그램(토르세미드)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "토르세미드",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-04-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402618"
+  },
+  {
+   "itemSeq": "200501170",
+   "name": "보령토르세미드정5밀리그람(수출명: DUREMID 5mg Tablet)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "토르세미드",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200501170"
+  },
+  {
+   "itemSeq": "200604259",
+   "name": "토르신정10밀리그람(토르세미드)",
+   "company": "오스틴제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "토르세미드",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-05-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200604259"
+  },
+  {
+   "itemSeq": "200604260",
+   "name": "토르신정5밀리그람(토르세미드)",
+   "company": "오스틴제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "토르세미드",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-05-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200604260"
+  },
+  {
+   "itemSeq": "200611121",
+   "name": "토르셈정10밀리그램(토르세미드)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "토르세미드",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200611121"
+  },
+  {
+   "itemSeq": "200811428",
+   "name": "토르셈정2.5밀리그램(토르세미드)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "토르세미드",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-12-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200811428"
+  }
+ ]
+}

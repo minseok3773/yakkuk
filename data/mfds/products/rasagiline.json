@@ -1,0 +1,584 @@
+{
+ "id": "rasagiline",
+ "query": [
+  "라사길린"
+ ],
+ "fetched": "2026-11-29",
+ "total": 38,
+ "kept": 38,
+ "mfdsName": [
+  "라사길린메실산염"
+ ],
+ "items": [
+  {
+   "itemSeq": "201309347",
+   "name": "아질렉트정(라사길린메실산염)",
+   "company": "한국룬드벡(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "1.56",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-09-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309347"
+  },
+  {
+   "itemSeq": "201803579",
+   "name": "아질렉트정0.5밀리그램(라사길린메실산염)",
+   "company": "한국룬드벡(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "0.78",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-09-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201803579"
+  },
+  {
+   "itemSeq": "201907386",
+   "name": "길렉트정0.5밀리그램(라사길린메실산염)",
+   "company": "삼일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "0.78",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907386"
+  },
+  {
+   "itemSeq": "201907387",
+   "name": "길렉트정1밀리그램(라사길린메실산염)",
+   "company": "삼일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "1.56",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907387"
+  },
+  {
+   "itemSeq": "201907385",
+   "name": "라사린정0.5밀리그램(라사길린메실산염)",
+   "company": "명인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "0.78",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907385"
+  },
+  {
+   "itemSeq": "201907384",
+   "name": "라사린정1밀리그램(라사길린메실산염)",
+   "company": "명인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "1.56",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907384"
+  },
+  {
+   "itemSeq": "201907379",
+   "name": "에도파벨정0.5밀리그램(라사길린메실산염)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "0.78",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907379"
+  },
+  {
+   "itemSeq": "201907378",
+   "name": "에도파벨정1밀리그램(라사길린메실산염)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "1.56",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907378"
+  },
+  {
+   "itemSeq": "201907465",
+   "name": "라자렉트정(라사길린메실산염)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "1.56",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907465"
+  },
+  {
+   "itemSeq": "201907466",
+   "name": "라자렉트정0.5밀리그램(라사길린메실산염)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "0.78",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907466"
+  },
+  {
+   "itemSeq": "201907569",
+   "name": "라사민정(라사길린메실산염)",
+   "company": "(주)킵스바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "1.56",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907569"
+  },
+  {
+   "itemSeq": "201907568",
+   "name": "라사민정0.5밀리그램(라사길린메실산염)",
+   "company": "(주)킵스바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "0.78",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907568"
+  },
+  {
+   "itemSeq": "201907567",
+   "name": "라사질트정0.5밀리그램(라사길린메실산염)",
+   "company": "현대약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "0.78",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907567"
+  },
+  {
+   "itemSeq": "201907566",
+   "name": "라사질트정1밀리그램(라사길린메실산염)",
+   "company": "현대약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "1.56",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907566"
+  },
+  {
+   "itemSeq": "201907615",
+   "name": "뉴질렉트정1밀리그램(라사길린메실산염)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "1.56",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907615"
+  },
+  {
+   "itemSeq": "201907621",
+   "name": "라사원정0.5밀리그램(라사길린메실산염)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "0.78",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907621"
+  },
+  {
+   "itemSeq": "201907622",
+   "name": "라사원정1.0밀리그램(라사길린메실산염)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "1.56",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907622"
+  },
+  {
+   "itemSeq": "201907625",
+   "name": "라사핀정0.5밀리그램(라사길린메실산염)",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "0.78",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907625"
+  },
+  {
+   "itemSeq": "201907624",
+   "name": "라사핀정1밀리그램(라사길린메실산염)",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "1.56",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907624"
+  },
+  {
+   "itemSeq": "201907626",
+   "name": "보령라사길린정0.5밀리그램(라사길린메실산염)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "0.78",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907626"
+  },
+  {
+   "itemSeq": "201907627",
+   "name": "보령라사길린정1밀리그램(라사길린메실산염)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "1.56",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907627"
+  },
+  {
+   "itemSeq": "201907987",
+   "name": "아질라사정0.5밀리그램(라사길린메실산염)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "0.78",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-11-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907987"
+  },
+  {
+   "itemSeq": "201907988",
+   "name": "아질라사정1밀리그램(라사길린메실산염)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "1.56",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-11-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907988"
+  },
+  {
+   "itemSeq": "201908145",
+   "name": "이지렉트정0.5밀리그램(라사길린메실산염)",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "0.78",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-11-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908145"
+  },
+  {
+   "itemSeq": "201908146",
+   "name": "이지렉트정1.0밀리그램(라사길린메실산염)",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "1.56",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-11-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908146"
+  },
+  {
+   "itemSeq": "201908165",
+   "name": "유렉트정1밀리그램(라사길린메실산염)",
+   "company": "(주)유유제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "1.56",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-11-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908165"
+  },
+  {
+   "itemSeq": "201908458",
+   "name": "한화라사길린정0.5밀리그램(라사길린메실산염)",
+   "company": "한화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "0.78",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-12-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908458"
+  },
+  {
+   "itemSeq": "201908457",
+   "name": "한화라사길린정1밀리그램(라사길린메실산염)",
+   "company": "한화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "1.56",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-12-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908457"
+  },
+  {
+   "itemSeq": "201908566",
+   "name": "마오렉스정1밀리그램(라사길린메실산염)",
+   "company": "초당약품공업(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "1.56",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-12-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908566"
+  },
+  {
+   "itemSeq": "201908720",
+   "name": "라질렌정0.5밀리그램(라사길린메실산염)",
+   "company": "고려제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "0.78",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-12-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908720"
+  },
+  {
+   "itemSeq": "201908719",
+   "name": "라질렌정1밀리그램(라사길린메실산염)",
+   "company": "고려제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "1.56",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-12-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908719"
+  },
+  {
+   "itemSeq": "202000219",
+   "name": "유니온라사길린정0.5밀리그램(라사길린메실산염)(수출용)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "0.78",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-01-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000219"
+  },
+  {
+   "itemSeq": "202000220",
+   "name": "유니온라사길린정1밀리그램(라사길린메실산염)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "1.56",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-01-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000220"
+  },
+  {
+   "itemSeq": "202001914",
+   "name": "라사길정0.5밀리그램(라사길린메실산염)",
+   "company": "(주)메디카코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "0.78",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001914"
+  },
+  {
+   "itemSeq": "202001915",
+   "name": "라사길정1밀리그램(라사길린메실산염)",
+   "company": "(주)메디카코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "1.56",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001915"
+  },
+  {
+   "itemSeq": "202002217",
+   "name": "유렉트정0.5밀리그램(라사길린메실산염)",
+   "company": "(주)유유제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "0.78",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002217"
+  },
+  {
+   "itemSeq": "202003580",
+   "name": "라시렉트정0.5밀리그램(라사길린메실산염)",
+   "company": "안국뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "0.78",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-05-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003580"
+  },
+  {
+   "itemSeq": "202003581",
+   "name": "라시렉트정1.0밀리그램(라사길린메실산염)",
+   "company": "안국뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "라사길린메실산염",
+     "amount": "1.56",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-05-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003581"
+  }
+ ]
+}

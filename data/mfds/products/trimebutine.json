@@ -1,0 +1,2956 @@
+{
+ "id": "trimebutine",
+ "query": [
+  "트리메부틴"
+ ],
+ "fetched": "2026-11-28",
+ "total": 125,
+ "kept": 125,
+ "mfdsName": [
+  "트리메부틴말레산염",
+  "말레인산트리메부틴",
+  "트리메부틴"
+ ],
+ "items": [
+  {
+   "itemSeq": "198000169",
+   "name": "포리부틴드라이시럽(트리메부틴)",
+   "company": "삼일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "트리메부틴",
+     "amount": "787",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1980-11-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198000169"
+  },
+  {
+   "itemSeq": "199200653",
+   "name": "포리부틴서방정(트리메부틴말레산염)",
+   "company": "삼일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1992-01-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199200653"
+  },
+  {
+   "itemSeq": "200110048",
+   "name": "뉴부틴서방정(트리메부틴말레산염)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-10-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200110048"
+  },
+  {
+   "itemSeq": "200202410",
+   "name": "티어링정200mg(말레인산트리메부틴)(수출용)[수출명:MODIGESTTABLET200mg]",
+   "company": "알파제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "말레인산트리메부틴",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-08-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200202410"
+  },
+  {
+   "itemSeq": "200301882",
+   "name": "트리앤정200밀리그램(트리메부틴말레산염)(수출용)",
+   "company": "(주)바스칸바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-09-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200301882"
+  },
+  {
+   "itemSeq": "200300589",
+   "name": "모트릭에스알서방정(트리메부틴말레산염)",
+   "company": "삼아제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "105.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "195.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-11-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200300589"
+  },
+  {
+   "itemSeq": "200501490",
+   "name": "포부틴정100mg(트리메부틴말레산염)(수출용)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-05-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200501490"
+  },
+  {
+   "itemSeq": "200701932",
+   "name": "애니틴서방정(트리메부틴말레산염)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "105.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "195.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200701932"
+  },
+  {
+   "itemSeq": "200702583",
+   "name": "네오부틴서방정(트리메부틴말레산염)",
+   "company": "(주)씨엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-03-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702583"
+  },
+  {
+   "itemSeq": "200702584",
+   "name": "메리톤서방정(트리메부틴말레산염)",
+   "company": "(주)하원제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "300.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-03-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702584"
+  },
+  {
+   "itemSeq": "200708207",
+   "name": "포부틴정200mg(말레인산트리메부틴)(수출용)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "말레인산트리메부틴",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-07-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200708207"
+  },
+  {
+   "itemSeq": "201101154",
+   "name": "탐부틴서방정(트리메부틴말레산염)(수출용)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "말레인산트리메부틴",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-03-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201101154"
+  },
+  {
+   "itemSeq": "201603531",
+   "name": "뉴트레부틴서방정(트리메부틴말레산염)",
+   "company": "안국뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "105.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "195.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603531"
+  },
+  {
+   "itemSeq": "198000170",
+   "name": "포리부틴정(트리메부틴말레산염)",
+   "company": "삼일제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1980-11-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198000170"
+  },
+  {
+   "itemSeq": "198100428",
+   "name": "스파부틴정100밀리그램(트리메부틴말레산염)",
+   "company": "한미약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1981-12-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198100428"
+  },
+  {
+   "itemSeq": "198200120",
+   "name": "타라부틴정(트리메부틴말레산염)(수출명:뉴트리소젠정)",
+   "company": "국제약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1982-04-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198200120"
+  },
+  {
+   "itemSeq": "198200504",
+   "name": "베부틴정(트리메부틴말레산염)(수출용)(수출명:영일트리메부틴정,TRISPASMTab)",
+   "company": "영일제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1982-10-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198200504"
+  },
+  {
+   "itemSeq": "198601210",
+   "name": "신일트리메부틴말레산염정",
+   "company": "신일제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1986-05-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198601210"
+  },
+  {
+   "itemSeq": "198601478",
+   "name": "토레스정(트리메부틴말레산염)",
+   "company": "(주)서울제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1986-12-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198601478"
+  },
+  {
+   "itemSeq": "198700476",
+   "name": "벤즈날정(트리메부틴말레산염)",
+   "company": "(주)마더스제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1987-02-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198700476"
+  },
+  {
+   "itemSeq": "198700060",
+   "name": "레큐틴정(트리메부틴말레산염)",
+   "company": "한국휴텍스제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1987-02-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198700060"
+  },
+  {
+   "itemSeq": "198801648",
+   "name": "메리틴정(트리메부틴말레산염)",
+   "company": "대화제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1988-03-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198801648"
+  },
+  {
+   "itemSeq": "198800902",
+   "name": "트리마정200밀리그램(트리메부틴말레산염)",
+   "company": "진양제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1988-07-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198800902"
+  },
+  {
+   "itemSeq": "198901918",
+   "name": "신일트리메부틴말레산염정200밀리그램(수출명 : PERASTINE200mg)",
+   "company": "신일제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1989-03-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198901918"
+  },
+  {
+   "itemSeq": "198900578",
+   "name": "크로부틴정(트리메부틴말레산염)",
+   "company": "대우제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1989-09-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198900578"
+  },
+  {
+   "itemSeq": "199102270",
+   "name": "말릭스정(트리메부틴말레산염)",
+   "company": "(주)한국파비스제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1991-04-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199102270"
+  },
+  {
+   "itemSeq": "199100968",
+   "name": "삼천당트리메부틴정(트리메부틴말레산염)(수출용)",
+   "company": "삼천당제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1991-10-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199100968"
+  },
+  {
+   "itemSeq": "199300835",
+   "name": "마부탄정(트리메부틴말레산염)(수출용)",
+   "company": "아주약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1993-04-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199300835"
+  },
+  {
+   "itemSeq": "199501748",
+   "name": "바이메틴정(트리메부틴말레산염)",
+   "company": "(주)테라젠이텍스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1995-04-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199501748"
+  },
+  {
+   "itemSeq": "199500530",
+   "name": "크로부틴정200밀리그램(트리메부틴말레산염)(수출용)",
+   "company": "대우제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1995-12-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199500530"
+  },
+  {
+   "itemSeq": "199603318",
+   "name": "탐부틴정(말레인산트리메부틴)(수출용)",
+   "company": "대한뉴팜(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-04-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199603318"
+  },
+  {
+   "itemSeq": "199001559",
+   "name": "말레부틴정(트리메부틴말레산염)",
+   "company": "하이플생명과학(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-07-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199001559"
+  },
+  {
+   "itemSeq": "199801625",
+   "name": "트리부틴정200밀리그램(트리메부틴말레산염)",
+   "company": "(주)셀릭스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-04-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199801625"
+  },
+  {
+   "itemSeq": "199806931",
+   "name": "메부라틴정(트리메부틴말레산염)",
+   "company": "(주)넥스팜코리아",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-07-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199806931"
+  },
+  {
+   "itemSeq": "199801502",
+   "name": "메코스파정(트리메부틴말레산염)(수출용)",
+   "company": "삼진제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-12-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199801502"
+  },
+  {
+   "itemSeq": "199900591",
+   "name": "마빈정(트리메부틴말레산염)(수출용)",
+   "company": "(주)바이넥스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-11-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199900591"
+  },
+  {
+   "itemSeq": "200003409",
+   "name": "리메부틴정(트리메부틴말레산염)",
+   "company": "(주)씨엠지제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-03-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200003409"
+  },
+  {
+   "itemSeq": "200004636",
+   "name": "트리메다트정(말레인산트리메부틴)(수출용)(수출명: 데리엣정, 유니오다트정)",
+   "company": "유니메드제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "말레인산트리메부틴",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-10-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200004636"
+  },
+  {
+   "itemSeq": "200100431",
+   "name": "셀트리온트리메부틴말레산염정",
+   "company": "(주)셀트리온제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-09-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200100431"
+  },
+  {
+   "itemSeq": "200204369",
+   "name": "트리엠정100밀리그램(트리메부틴말레산염)",
+   "company": "(주)휴온스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-10-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200204369"
+  },
+  {
+   "itemSeq": "200202928",
+   "name": "제스부틴정(트리메부틴말레산염)",
+   "company": "(주)알피바이오",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-11-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200202928"
+  },
+  {
+   "itemSeq": "200302521",
+   "name": "탐부틴정200밀리그램(트리메부틴말레산염)",
+   "company": "대한뉴팜(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "200",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "200",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "200",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-03-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200302521"
+  },
+  {
+   "itemSeq": "200300470",
+   "name": "포리부틴정150mg(트리메부틴말레산염)",
+   "company": "삼일제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "150",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-03-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200300470"
+  },
+  {
+   "itemSeq": "200301645",
+   "name": "바이메틴정200밀리그램(트리메부틴말레산염)(수출용)",
+   "company": "(주)테라젠이텍스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-06-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200301645"
+  },
+  {
+   "itemSeq": "200301069",
+   "name": "마이부틴정(트리메부틴말레산염)",
+   "company": "(주)동구바이오제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-07-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200301069"
+  },
+  {
+   "itemSeq": "200301181",
+   "name": "포부틴정(트리메부틴말레산염)",
+   "company": "부광유니파마(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "150",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-12-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200301181"
+  },
+  {
+   "itemSeq": "200401210",
+   "name": "진트로이에프정(트리메부틴말레산염)",
+   "company": "(주)비보존제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "150",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-03-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401210"
+  },
+  {
+   "itemSeq": "200404205",
+   "name": "메부라틴정150밀리그람(트리메부틴말레산염)(수출명:MEBURATIN Tablet 150mg)",
+   "company": "(주)넥스팜코리아",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "150",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "150",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-04-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200404205"
+  },
+  {
+   "itemSeq": "200403052",
+   "name": "메부틴정(트리메부틴말레산염)(수출명: Supertrim Tab.)",
+   "company": "구주제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-06-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200403052"
+  },
+  {
+   "itemSeq": "200400752",
+   "name": "티알부틴정(트리메부틴말레산염)",
+   "company": "조아제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-06-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400752"
+  },
+  {
+   "itemSeq": "200404692",
+   "name": "제뉴원트리메부틴말레산염정",
+   "company": "주식회사제뉴원사이언스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-06-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200404692"
+  },
+  {
+   "itemSeq": "200400364",
+   "name": "한올트리메부틴말레산염정",
+   "company": "한올바이오파마(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-06-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400364"
+  },
+  {
+   "itemSeq": "200402069",
+   "name": "삼메틴정(트리메부틴말레산염)",
+   "company": "오스틴제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "150",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-08-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402069"
+  },
+  {
+   "itemSeq": "200503218",
+   "name": "마메틴정100밀리그램(트리메부틴말레산염)(수출용)",
+   "company": "한국프라임제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-04-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200503218"
+  },
+  {
+   "itemSeq": "200607006",
+   "name": "미래트리메부틴정(트리메부틴말레산염)",
+   "company": "미래바이오제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-07-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200607006"
+  },
+  {
+   "itemSeq": "200708039",
+   "name": "포리스탈정(트리메부틴말레산염)",
+   "company": "명문제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-07-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200708039"
+  },
+  {
+   "itemSeq": "200802685",
+   "name": "엠부틴정200mg(트리메부틴말레산염)(수출용)",
+   "company": "삼익제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-03-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200802685"
+  },
+  {
+   "itemSeq": "200806723",
+   "name": "맨포틴정(트리메부틴말레산염)(수출용)",
+   "company": "케이엠에스제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-06-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200806723"
+  },
+  {
+   "itemSeq": "200904777",
+   "name": "트라부틴정(트리메부틴말레산염)",
+   "company": "경남제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-07-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200904777"
+  },
+  {
+   "itemSeq": "200905758",
+   "name": "씨트메틴정(트리메부틴말레산염)",
+   "company": "에이치엘비제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-07-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200905758"
+  },
+  {
+   "itemSeq": "200906097",
+   "name": "알리코트리메부틴말레산염정(수출용)",
+   "company": "알리코제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-08-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200906097"
+  },
+  {
+   "itemSeq": "201109433",
+   "name": "말부친정(말레인산트리메부틴)(수출용)",
+   "company": "영풍제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "말레인산트리메부틴",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-11-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201109433"
+  },
+  {
+   "itemSeq": "201308260",
+   "name": "위더스트리메부틴정200mg(트리메부틴말레산염)(수출용)",
+   "company": "위더스제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "200",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "200",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-07-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201308260"
+  },
+  {
+   "itemSeq": "201404706",
+   "name": "트리멘정(트리메부틴말레산염)",
+   "company": "(주)이든파마",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "150",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-10-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404706"
+  },
+  {
+   "itemSeq": "201405783",
+   "name": "제이부틴정(트리메부틴말레산염)",
+   "company": "태극제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-12-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405783"
+  },
+  {
+   "itemSeq": "201501469",
+   "name": "바이메틴정150밀리그램(트리메부틴말레산염)",
+   "company": "(주)테라젠이텍스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "150",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-03-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501469"
+  },
+  {
+   "itemSeq": "201501578",
+   "name": "마리부틴정150mg(트리메부틴말레산염)",
+   "company": "경방신약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "150",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-03-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501578"
+  },
+  {
+   "itemSeq": "201502862",
+   "name": "휴니즈트리메부틴말레산염정",
+   "company": "(주)휴온스메디텍",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-05-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502862"
+  },
+  {
+   "itemSeq": "201606922",
+   "name": "프로부틴정(트리메부틴말레산염)",
+   "company": "(주)경보제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-12-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201606922"
+  },
+  {
+   "itemSeq": "201708196",
+   "name": "트리메틴정(트리메부틴말레산염)(수출용)",
+   "company": "한국코러스(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "150.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-11-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201708196"
+  },
+  {
+   "itemSeq": "201800125",
+   "name": "서하림정200mg(트리메부틴말레산염)(수출명: Seohalim Tablet 200mg)(수출용)",
+   "company": "(주)넥스팜코리아",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-01-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201800125"
+  },
+  {
+   "itemSeq": "201801085",
+   "name": "엘부틴정(트리메부틴말레산염)",
+   "company": "(주)인트로바이오파마",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "150",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-03-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201801085"
+  },
+  {
+   "itemSeq": "201802103",
+   "name": "탈리부틴정200밀리그램(트리메부틴말레산염)",
+   "company": "국제약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "200",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-05-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201802103"
+  },
+  {
+   "itemSeq": "201901113",
+   "name": "트리원정100밀리그램(트리메부틴말레산염)",
+   "company": "하나제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-02-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901113"
+  },
+  {
+   "itemSeq": "201904326",
+   "name": "메부란정(트리메부틴말레산염)",
+   "company": "엔비케이제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "150.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-06-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201904326"
+  },
+  {
+   "itemSeq": "201907458",
+   "name": "트리싹정200밀리그램(트리메부틴말레산염)",
+   "company": "제일헬스사이언스(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907458"
+  },
+  {
+   "itemSeq": "201908017",
+   "name": "위메부틴정150밀리그램(트리메부틴말레산염)",
+   "company": "(주)경보제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "150",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908017"
+  },
+  {
+   "itemSeq": "201908292",
+   "name": "가스부틴정100mg(트리메부틴말레산염)",
+   "company": "주식회사케이에스제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-12-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908292"
+  },
+  {
+   "itemSeq": "202000108",
+   "name": "애린쏙정(트리메부틴말레산염)",
+   "company": "일양약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "150",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-01-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000108"
+  },
+  {
+   "itemSeq": "202001792",
+   "name": "트리가정(트리메부틴말레산염)",
+   "company": "(주)보령바이오파마",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001792"
+  },
+  {
+   "itemSeq": "202002166",
+   "name": "라파부틴정100밀리그램(트리메부틴말레산염)",
+   "company": "(주)라이트팜텍",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002166"
+  },
+  {
+   "itemSeq": "202004192",
+   "name": "트리멘정100밀리그램(트리메부틴말레산염)",
+   "company": "(주)이든파마",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-06-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202004192"
+  },
+  {
+   "itemSeq": "202006970",
+   "name": "말릭스정(트리메부틴말레산염)(수출용)",
+   "company": "(주)한국파비스제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-10-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202006970"
+  },
+  {
+   "itemSeq": "202009424",
+   "name": "트리엘정100밀리그램(트리메부틴말레산염)",
+   "company": "경방신약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-12-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202009424"
+  },
+  {
+   "itemSeq": "202107050",
+   "name": "위엔부틴정(트리메부틴말레산염) (수출명 : Spasmocalm® Tab.)",
+   "company": "주식회사 노바엠헬스케어",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-10-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202107050"
+  },
+  {
+   "itemSeq": "202203495",
+   "name": "트리탄정150밀리그램(트리메부틴말레산염)",
+   "company": "맥널티제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "150",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-09-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202203495"
+  },
+  {
+   "itemSeq": "202203583",
+   "name": "코러스트리메부틴정100밀리그램(트리메부틴말레산염)(수출용)",
+   "company": "한국코러스(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-09-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202203583"
+  },
+  {
+   "itemSeq": "202203922",
+   "name": "파마트리메부틴정100mg(수출용)(수출명:아마타제정100mg)",
+   "company": "(주)한국파마",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-10-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202203922"
+  },
+  {
+   "itemSeq": "202300310",
+   "name": "위트리정150밀리그램(트리메부틴말레산염)",
+   "company": "동국제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "150",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300310"
+  },
+  {
+   "itemSeq": "202300629",
+   "name": "제이부틴더블정(트리메부틴말레산염)",
+   "company": "태극제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-02-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300629"
+  },
+  {
+   "itemSeq": "202302597",
+   "name": "메부란정100mg(트리메부틴말레산염)",
+   "company": "엔비케이제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-08-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302597"
+  },
+  {
+   "itemSeq": "202303191",
+   "name": "차마트리제정(트리메부틴말레산염)",
+   "company": "메딕스제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-11-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202303191"
+  },
+  {
+   "itemSeq": "202400125",
+   "name": "쓰담정200밀리그램(트리메부틴말레산염)",
+   "company": "메딕스제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-01-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202400125"
+  },
+  {
+   "itemSeq": "202400212",
+   "name": "트라부틴정200밀리그램(트리메부틴말레산염)",
+   "company": "경남제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-01-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202400212"
+  },
+  {
+   "itemSeq": "202402193",
+   "name": "메라부틴정(트리메부틴말레산염)",
+   "company": "한솔신약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-09-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402193"
+  },
+  {
+   "itemSeq": "202500339",
+   "name": "바로부틴정200밀리그램(트리메부틴말레산염)",
+   "company": "코오롱제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-02-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202500339"
+  },
+  {
+   "itemSeq": "202600200",
+   "name": "노바부틴정150밀리그램(트리메부틴말레산염)",
+   "company": "한올바이오파마(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "150",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-01-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600200"
+  },
+  {
+   "itemSeq": "202602459",
+   "name": "트리앤정(트리메부틴말레산염)",
+   "company": "(주)바스칸바이오제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602459"
+  },
+  {
+   "itemSeq": "200301091",
+   "name": "마이부틴에프연질캡슐(수출용)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "브로멜라인",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "시메치콘",
+     "amount": "300.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "판크레아틴",
+     "amount": "150.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "데히드로콜린산",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "말레인산트리메부틴",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-10-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200301091"
+  },
+  {
+   "itemSeq": "200703164",
+   "name": "그랑파제에프정(수출용)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "브로멜라인",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "판크레아틴",
+     "amount": "150.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "시메티콘",
+     "amount": "300.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "데히드로콜산",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-03-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200703164"
+  },
+  {
+   "itemSeq": "201307819",
+   "name": "그랑파제에스정(수출용)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "브로멜라인",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "판크레아틴",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "시메티콘",
+     "amount": "150.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "데히드로콜산",
+     "amount": "12.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-06-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201307819"
+  },
+  {
+   "itemSeq": "199701224",
+   "name": "애니탈정",
+   "company": "안국약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "메타규산알루민산마그네슘",
+     "amount": "40.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "50.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "100.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디아스타제·프로테아제·셀룰라제",
+     "amount": "20.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리파제",
+     "amount": "7.50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "감초가루",
+     "amount": "25.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "50.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴리아엑스",
+     "amount": "5.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-08-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199701224"
+  },
+  {
+   "itemSeq": "199901332",
+   "name": "유니자임정",
+   "company": "(주)동구바이오제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "메타규산알루민산마그네슘 (건조물로서)",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디아스타제·프로테아제·셀룰라제",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴리아엑스",
+     "amount": "5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리파제",
+     "amount": "7.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "감초가루",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-11-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199901332"
+  },
+  {
+   "itemSeq": "200103049",
+   "name": "하이스탈정",
+   "company": "명문제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "메타규산알루민산마그네슘 (건조물로서)",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디아스타제·프로테아제·셀룰라제",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴리아엑스",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리파제",
+     "amount": "7.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "감초가루",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-02-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200103049"
+  },
+  {
+   "itemSeq": "200301805",
+   "name": "소하자임플러스정",
+   "company": "한미약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "메타규산알루민산마그네슘",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디아스타제·프로테아제·셀룰라제",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴리아엑스",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리파제",
+     "amount": "7.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "감초가루",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-01-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200301805"
+  },
+  {
+   "itemSeq": "200905163",
+   "name": "윈탈정",
+   "company": "(주)마더스제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "메타규산알루민산마그네슘",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디아스타제·프로테아제·셀룰라제",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴리아엑스",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리파제",
+     "amount": "7.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "감초가루",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-07-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200905163"
+  },
+  {
+   "itemSeq": "201606067",
+   "name": "더블자임정",
+   "company": "에스케이케미칼(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "침강탄산칼슘",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메타규산알루민산마그네슘",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "감초가루",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디아스타제·프로테아제·셀룰라제",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리파제",
+     "amount": "7.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴리아엑스",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-10-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201606067"
+  },
+  {
+   "itemSeq": "201700907",
+   "name": "위엔탑정",
+   "company": "일양바이오팜(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "메타규산알루민산마그네슘",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디아스타제·프로테아제·셀룰라제",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴리아엑스",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리파제",
+     "amount": "7.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "감초가루",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-02-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201700907"
+  },
+  {
+   "itemSeq": "201706160",
+   "name": "위소탈정",
+   "company": "(주)에이프로젠바이오로직스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "메타규산알루민산마그네슘",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디아스타제·프로테아제·셀룰라제",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴리아엑스",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리파제",
+     "amount": "7.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "감초가루",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-07-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201706160"
+  },
+  {
+   "itemSeq": "201707822",
+   "name": "뉴믹스탈정",
+   "company": "안국뉴팜(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "메타규산알루민산마그네슘",
+     "amount": "40.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "50.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "100.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디아스타제·프로테아제·셀룰라제",
+     "amount": "20.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리파제",
+     "amount": "7.50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "감초가루",
+     "amount": "25.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "50.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴리아엑스",
+     "amount": "5.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-11-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201707822"
+  },
+  {
+   "itemSeq": "201804166",
+   "name": "속이쿨정",
+   "company": "경방신약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "메타규산알루민산마그네슘",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디아스타제·프로테아제·셀룰라제",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴리아엑스",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리파제",
+     "amount": "7.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "감초가루",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-10-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201804166"
+  },
+  {
+   "itemSeq": "201907633",
+   "name": "라니탄큐정",
+   "company": "미래바이오제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "메타규산알루민산마그네슘",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디아스타제·프로테아제·셀룰라제",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴리아엑스",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리파제",
+     "amount": "7.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "감초가루",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907633"
+  },
+  {
+   "itemSeq": "202001961",
+   "name": "속시탈정",
+   "company": "현대약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "메타규산알루민산마그네슘",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디아스타제·프로테아제·셀룰라제",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴리아엑스",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리파제",
+     "amount": "7.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "감초가루",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001961"
+  },
+  {
+   "itemSeq": "202009163",
+   "name": "팜편안디정",
+   "company": "코스맥스파마(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "메타규산알루민산마그네슘",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디아스타제·프로테아제·셀룰라제",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴리아엑스",
+     "amount": "5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리파제",
+     "amount": "7.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "감초가루",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-12-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202009163"
+  },
+  {
+   "itemSeq": "202102295",
+   "name": "위속엔정",
+   "company": "부광약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "메타규산알루민산마그네슘",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디아스타제·프로테아제·셀룰라제",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴리아엑스",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리파제",
+     "amount": "7.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "감초가루",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "침강탄산칼슘",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-03-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202102295"
+  },
+  {
+   "itemSeq": "202105289",
+   "name": "위엔스탈정",
+   "company": "주식회사 노바엠헬스케어",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "침강탄산칼슘",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메타규산알루민산마그네슘",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "감초가루",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디아스타제·프로테아제·셀룰라제",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리파제",
+     "amount": "7.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴리아엑스",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-07-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202105289"
+  },
+  {
+   "itemSeq": "202107042",
+   "name": "배가나정",
+   "company": "대원제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "침강탄산칼슘",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메타규산알루민산마그네슘",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "감초 가루",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디아스타제·프로테아제·셀룰라제",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리파제",
+     "amount": "7.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴리아 엑스",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-10-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202107042"
+  },
+  {
+   "itemSeq": "202302185",
+   "name": "속펜하겐정",
+   "company": "경남제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "침강탄산칼슘",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메타규산알루민산마그네슘",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "감초가루",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디아스타제·프로테아제·셀룰라제",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리파제",
+     "amount": "7.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴리아엑스",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-07-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302185"
+  },
+  {
+   "itemSeq": "202302687",
+   "name": "더판디탈정",
+   "company": "신일제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "침강탄산칼슘",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메타규산알루민산마그네슘",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "감초 가루",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디아스타제·프로테아제·셀룰라제",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리파제",
+     "amount": "7.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴리아 엑스",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-09-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302687"
+  },
+  {
+   "itemSeq": "202303134",
+   "name": "위앤프레쉬정",
+   "company": "태극제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "침강탄산칼슘",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메타규산알루민산마그네슘",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "감초가루",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디아스타제·프로테아제·셀룰라제",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리파제",
+     "amount": "7.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴리아엑스",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-11-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202303134"
+  },
+  {
+   "itemSeq": "202400177",
+   "name": "멀티속정",
+   "company": "일양약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "침강탄산칼슘",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메타규산알루민산마그네슘",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "감초 가루",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디아스타제·프로테아제·셀룰라제",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리파제",
+     "amount": "7.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴리아 엑스",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-01-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202400177"
+  },
+  {
+   "itemSeq": "202400816",
+   "name": "위엔탈정",
+   "company": "(주)넥스팜코리아",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "침강탄산칼슘",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메타규산알루민산마그네슘",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "감초가루",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디아스타제·프로테아제·셀룰라제",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리파제",
+     "amount": "7.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴리아엑스",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-04-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202400816"
+  },
+  {
+   "itemSeq": "202400830",
+   "name": "위아파인정",
+   "company": "(주)이든파마",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "침강탄산칼슘",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메타규산알루민산마그네슘",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "감초 가루",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디아스타제·프로테아제·셀룰라제",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리파제",
+     "amount": "7.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴리아 엑스",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-04-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202400830"
+  },
+  {
+   "itemSeq": "202401649",
+   "name": "제스그린정",
+   "company": "코오롱제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "침강탄산칼슘",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메타규산알루민산마그네슘",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "감초가루",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디아스타제·프로테아제·셀룰라제",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리파제",
+     "amount": "7.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴리아엑스",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-07-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401649"
+  },
+  {
+   "itemSeq": "202602461",
+   "name": "제스판맥스정",
+   "company": "(주)종근당",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "침강탄산칼슘",
+     "amount": "100.000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "탄산수소나트륨",
+     "amount": "50.000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트리메부틴말레산염",
+     "amount": "50.000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메타규산알루민산마그네슘",
+     "amount": "40.000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "감초 가루",
+     "amount": "25.000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디아스타제·프로테아제·셀룰라제",
+     "amount": "20.000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리파제",
+     "amount": "7.500",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴리아 엑스",
+     "amount": "5.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602461"
+  }
+ ]
+}

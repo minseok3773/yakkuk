@@ -1,0 +1,59 @@
+{
+ "id": "amiodarone",
+ "query": [
+  "아미오다론"
+ ],
+ "fetched": "2026-11-28",
+ "total": 3,
+ "kept": 3,
+ "mfdsName": [
+  "아미오다론염산염"
+ ],
+ "items": [
+  {
+   "itemSeq": "200603929",
+   "name": "코다론주사(아미오다론염산염)",
+   "company": "(주)사노피-아벤티스코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아미오다론염산염",
+     "amount": "150",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-03-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200603929"
+  },
+  {
+   "itemSeq": "200701021",
+   "name": "코다론정(아미오다론염산염)",
+   "company": "(주)한독",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아미오다론염산염",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-01-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200701021"
+  },
+  {
+   "itemSeq": "202400261",
+   "name": "아모다르주150밀리그램(아미오다론염산염)(수출용)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아미오다론염산염",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-02-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202400261"
+  }
+ ]
+}

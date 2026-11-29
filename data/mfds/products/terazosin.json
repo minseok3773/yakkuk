@@ -1,0 +1,752 @@
+{
+ "id": "terazosin",
+ "query": [
+  "테라조신"
+ ],
+ "fetched": "2026-11-29",
+ "total": 49,
+ "kept": 49,
+ "mfdsName": [
+  "테라조신염산염수화물",
+  "테라조신염산염",
+  "염산테라조신",
+  "테라조신염산염수화물(이수화물)"
+ ],
+ "items": [
+  {
+   "itemSeq": "199101124",
+   "name": "일양하이트린정1밀리그램(테라조신염산염수화물)",
+   "company": "일양약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "1.187",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1991-06-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199101124"
+  },
+  {
+   "itemSeq": "199101125",
+   "name": "일양하이트린정2밀리그램(테라조신염산염수화물)",
+   "company": "일양약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1991-06-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199101125"
+  },
+  {
+   "itemSeq": "199301235",
+   "name": "일양하이트린정5밀리그램(테라조신염산염수화물)",
+   "company": "일양약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "5.935",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1993-11-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199301235"
+  },
+  {
+   "itemSeq": "199901558",
+   "name": "테라신정(테라조신염산염수화물)",
+   "company": "대원제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-01-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199901558"
+  },
+  {
+   "itemSeq": "199903837",
+   "name": "히드린정2밀리그램(테라조신염산염수화물)",
+   "company": "유니메드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-11-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199903837"
+  },
+  {
+   "itemSeq": "199900349",
+   "name": "테라팜정2밀리그램(테라조신염산염수화물)",
+   "company": "일동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-11-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199900349"
+  },
+  {
+   "itemSeq": "200001896",
+   "name": "유로트린정(테라조신염산염수화물)수출명:테라넥스정(수출명:테라넥스정,KUPTERANEXTabs.)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-10-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200001896"
+  },
+  {
+   "itemSeq": "200102845",
+   "name": "테로스정2밀리그램(테라조신염산염수화물)",
+   "company": "(주)하원제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-10-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200102845"
+  },
+  {
+   "itemSeq": "200200074",
+   "name": "비판티정2mg(테라조신염산염수화물)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-04-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200200074"
+  },
+  {
+   "itemSeq": "200201339",
+   "name": "유니트린정2밀리그램(테라조신염산염수화물)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-05-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200201339"
+  },
+  {
+   "itemSeq": "200301107",
+   "name": "푸로조신정2밀리그램(테라조신염산염수화물)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-03-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200301107"
+  },
+  {
+   "itemSeq": "200300567",
+   "name": "티지씨정2밀리그램(테라조신염산염수화물)",
+   "company": "동화약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-07-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200300567"
+  },
+  {
+   "itemSeq": "200300708",
+   "name": "테라졸정2밀리그램(테라조신염산염수화물)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-10-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200300708"
+  },
+  {
+   "itemSeq": "200301836",
+   "name": "한미염산테라조신정2밀리그램",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-10-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200301836"
+  },
+  {
+   "itemSeq": "200400946",
+   "name": "테라딘정(테라조신염산염수화물)",
+   "company": "(주)에이프로젠바이오로직스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-02-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400946"
+  },
+  {
+   "itemSeq": "200404677",
+   "name": "테조신정2밀리그램(테라조신염산염수화물)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-02-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200404677"
+  },
+  {
+   "itemSeq": "200403847",
+   "name": "테트린정2밀리그램(테라조신염산염수화물)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-02-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200403847"
+  },
+  {
+   "itemSeq": "200403335",
+   "name": "트라신정(테라조신염산염수화물)",
+   "company": "알보젠코리아(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-06-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200403335"
+  },
+  {
+   "itemSeq": "200400798",
+   "name": "바소조신정2밀리그람(테라조신염산염수화물)",
+   "company": "(주)일화",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-08-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400798"
+  },
+  {
+   "itemSeq": "200411086",
+   "name": "테라메드정(테라조신염산염수화물)",
+   "company": "구주제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-08-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200411086"
+  },
+  {
+   "itemSeq": "200411062",
+   "name": "테레신정2밀리그람(테라조신염산염수화물)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-08-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200411062"
+  },
+  {
+   "itemSeq": "200411042",
+   "name": "테라젠정2mg(테라조신염산염수화물)",
+   "company": "(주)셀릭스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-09-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200411042"
+  },
+  {
+   "itemSeq": "200402943",
+   "name": "하이조신정2mg(테라조신염산염수화물)",
+   "company": "영풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물(이수화물)",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402943"
+  },
+  {
+   "itemSeq": "200503303",
+   "name": "네오트린정(테라조신염산염수화물)",
+   "company": "(주)넥스팜코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-12-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200503303"
+  },
+  {
+   "itemSeq": "200608210",
+   "name": "하이조신정1mg(테라조신염산염)(수출용)",
+   "company": "영풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염",
+     "amount": "1.187",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200608210"
+  },
+  {
+   "itemSeq": "200608345",
+   "name": "코러스염산테라조신정(수출용)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200608345"
+  },
+  {
+   "itemSeq": "200706034",
+   "name": "유니트린정5밀리그램(염산테라조신)(수출용)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "염산테라조신",
+     "amount": "5.935",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-05-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200706034"
+  },
+  {
+   "itemSeq": "201004643",
+   "name": "코조신정(테라조신염산염수화물)(수출용)(수출명:①Kozosin Tab.②Korus Terazosin HCl Tab.③ Terosin Tab.)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "1.187",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-07-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201004643"
+  },
+  {
+   "itemSeq": "201210746",
+   "name": "테라온정2밀리그램(테라조신염산염수화물)",
+   "company": "오스틴제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-12-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201210746"
+  },
+  {
+   "itemSeq": "201403941",
+   "name": "테라조정2밀리그램(테라조신염산염수화물)",
+   "company": "(주)이든파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-08-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403941"
+  },
+  {
+   "itemSeq": "201500429",
+   "name": "하이테신정2밀리그램(테라조신염산염수화물)",
+   "company": "(주)휴비스트제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-01-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201500429"
+  },
+  {
+   "itemSeq": "201501548",
+   "name": "테로핀정2밀리그램(테라조신염산염수화물)",
+   "company": "(주)아이월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-03-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501548"
+  },
+  {
+   "itemSeq": "201504729",
+   "name": "테라엘정2밀리그램(테라조신염산염수화물)",
+   "company": "지엘팜텍(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-07-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201504729"
+  },
+  {
+   "itemSeq": "201505004",
+   "name": "테라존정2밀리그램(테라조신염산염수화물)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-07-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201505004"
+  },
+  {
+   "itemSeq": "201506179",
+   "name": "테라포스정2밀리그램(테라조신염산염수화물)",
+   "company": "익수제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-08-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201506179"
+  },
+  {
+   "itemSeq": "201506894",
+   "name": "테라루신정2밀리그램(테라조신염산염수화물)",
+   "company": "(주)셀트리온제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-10-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201506894"
+  },
+  {
+   "itemSeq": "201601554",
+   "name": "테라산정2mg(테라조신염산염수화물)",
+   "company": "아이큐어(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-03-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201601554"
+  },
+  {
+   "itemSeq": "201603090",
+   "name": "하이소린정2mg(테라조신염산염수화물)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603090"
+  },
+  {
+   "itemSeq": "201604568",
+   "name": "테로신정(테라조신염산염수화물)",
+   "company": "정우신약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-07-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201604568"
+  },
+  {
+   "itemSeq": "202001911",
+   "name": "텔라조신정2밀리그램(테라조신염산염수화물)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001911"
+  },
+  {
+   "itemSeq": "202002182",
+   "name": "뉴라조신정2밀리그램(테라조신염산염수화물)",
+   "company": "(주)다산제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002182"
+  },
+  {
+   "itemSeq": "202002855",
+   "name": "테로조신정(테라조신염산염수화물)",
+   "company": "주식회사더유제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "2.374",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002855"
+  },
+  {
+   "itemSeq": "202400436",
+   "name": "테라엘정5밀리그램(테라조신염산염수화물)",
+   "company": "지엘팜텍(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "5.935",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-02-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202400436"
+  },
+  {
+   "itemSeq": "202402553",
+   "name": "오트린정5밀리그램(테라조신염산염수화물)",
+   "company": "주식회사큐엘파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "5.935",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-10-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402553"
+  },
+  {
+   "itemSeq": "202402552",
+   "name": "테라지트정5밀리그램(테라조신염산염수화물)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "5.935",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-10-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402552"
+  },
+  {
+   "itemSeq": "202402741",
+   "name": "트라조신정5밀리그램(테라조신염산염수화물)",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "5.935",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-11-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402741"
+  },
+  {
+   "itemSeq": "202501775",
+   "name": "푸로조신정5밀리그램(테라조신염산염수화물)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "5.935",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-07-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202501775"
+  },
+  {
+   "itemSeq": "202600550",
+   "name": "테라조정5밀리그램(테라조신염산염수화물)",
+   "company": "(주)이든파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "5.935",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-02-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600550"
+  },
+  {
+   "itemSeq": "202600758",
+   "name": "뉴라조신정5밀리그램(테라조신염산염수화물)",
+   "company": "(주)다산제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "테라조신염산염수화물",
+     "amount": "5.935",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-03-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600758"
+  }
+ ]
+}

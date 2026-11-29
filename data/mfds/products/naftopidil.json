@@ -1,0 +1,284 @@
+{
+ "id": "naftopidil",
+ "query": [
+  "나프토피딜"
+ ],
+ "fetched": "2026-11-29",
+ "total": 18,
+ "kept": 18,
+ "mfdsName": [
+  "나프토피딜"
+ ],
+ "items": [
+  {
+   "itemSeq": "201102767",
+   "name": "플리바스정25mg(나프토피딜)",
+   "company": "동아에스티(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "나프토피딜",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-04-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201102767"
+  },
+  {
+   "itemSeq": "201102769",
+   "name": "플리바스정50mg(나프토피딜)",
+   "company": "동아에스티(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "나프토피딜",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-04-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201102769"
+  },
+  {
+   "itemSeq": "201102768",
+   "name": "플리바스정75mg(나프토피딜)",
+   "company": "동아에스티(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "나프토피딜",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-04-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201102768"
+  },
+  {
+   "itemSeq": "201705175",
+   "name": "나프딜정75밀리그램(나프토피딜)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "나프토피딜",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-06-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201705175"
+  },
+  {
+   "itemSeq": "201705158",
+   "name": "유로바스정75mg(나프토피딜)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "나프토피딜",
+     "amount": "75.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-06-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201705158"
+  },
+  {
+   "itemSeq": "201705254",
+   "name": "나토딜정75밀리그램(나프토피딜)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "나프토피딜",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-07-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201705254"
+  },
+  {
+   "itemSeq": "201705255",
+   "name": "유로피딜정75밀리그램(나프토피딜)",
+   "company": "(주)제뉴파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "나프토피딜",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-07-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201705255"
+  },
+  {
+   "itemSeq": "201706143",
+   "name": "나프바스정75mg(나프토피딜)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "나프토피딜",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-07-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201706143"
+  },
+  {
+   "itemSeq": "201706161",
+   "name": "나스타정75밀리그램(나프토피딜)",
+   "company": "(주)유유제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "나프토피딜",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-07-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201706161"
+  },
+  {
+   "itemSeq": "201706189",
+   "name": "오스나프토정75mg(나프토피딜)(수출용)",
+   "company": "(주)오스코리아제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "나프토피딜",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-07-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201706189"
+  },
+  {
+   "itemSeq": "201706188",
+   "name": "유니바스정75mg(나프토피딜)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "나프토피딜",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-07-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201706188"
+  },
+  {
+   "itemSeq": "201707274",
+   "name": "플리탑정75밀리그램(나프토피딜)(수출용)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "나프토피딜",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-09-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201707274"
+  },
+  {
+   "itemSeq": "201800964",
+   "name": "나스타정50밀리그램(나프토피딜)",
+   "company": "(주)유유제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "나프토피딜",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-02-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201800964"
+  },
+  {
+   "itemSeq": "201803677",
+   "name": "플리스반정75밀리그램(나프토피딜)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "나프토피딜",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-09-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201803677"
+  },
+  {
+   "itemSeq": "201902430",
+   "name": "플로리스정(나프토피딜)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "나프토피딜",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902430"
+  },
+  {
+   "itemSeq": "201903446",
+   "name": "나포피딜정75밀리그램(나프토피딜)",
+   "company": "건일바이오팜주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "나프토피딜",
+     "amount": "75.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903446"
+  },
+  {
+   "itemSeq": "201905961",
+   "name": "일성나프토피딜정75밀리그램",
+   "company": "일성아이에스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "나프토피딜",
+     "amount": "75.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905961"
+  },
+  {
+   "itemSeq": "201906290",
+   "name": "나프토엠정75밀리그램(나프토피딜)",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "나프토피딜",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-09-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906290"
+  }
+ ]
+}

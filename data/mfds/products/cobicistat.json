@@ -1,0 +1,65 @@
+{
+ "id": "cobicistat",
+ "query": [
+  "코비시스타트"
+ ],
+ "fetched": "2026-11-28",
+ "total": 2,
+ "kept": 2,
+ "mfdsName": [
+  "이산화규소흡착코비시스타트",
+  "코비시스타트이산화규소"
+ ],
+ "items": [
+  {
+   "itemSeq": "201605531",
+   "name": "젠보야정",
+   "company": "길리어드사이언스코리아(유)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "엘비테그라비르(미분화)",
+     "amount": "150.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "엠트리시타빈",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "테노포비르알라페나미드헤미푸마르산염",
+     "amount": "11.2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "이산화규소흡착코비시스타트",
+     "amount": "288.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-09-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201605531"
+  },
+  {
+   "itemSeq": "201508187",
+   "name": "프레즈코빅스정",
+   "company": "(주)한국얀센",
+   "type": "전문의약품(희귀)",
+   "ingredients": [
+    {
+     "name": "다루나비르에탄올레이트",
+     "amount": "867.28",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "코비시스타트이산화규소",
+     "amount": "288.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-12-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201508187"
+  }
+ ]
+}

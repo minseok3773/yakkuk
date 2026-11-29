@@ -1,0 +1,2877 @@
+{
+ "id": "mosapride",
+ "query": [
+  "모사프리드"
+ ],
+ "fetched": "2026-11-28",
+ "total": 175,
+ "kept": 175,
+ "mfdsName": [
+  "모사프리드시트르산염수화물",
+  "모사프리드시트르산염이수화물",
+  "모사프리드시트산염이수화물",
+  "모사프리드시트르산염"
+ ],
+ "items": [
+  {
+   "itemSeq": "200100564",
+   "name": "가스모틴산제(모사프리드시트르산염수화물)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-08-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200100564"
+  },
+  {
+   "itemSeq": "200100565",
+   "name": "가스모틴정5밀리그램(모사프리드시트르산염수화물)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-10-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200100565"
+  },
+  {
+   "itemSeq": "200606321",
+   "name": "모사무라정(모사프리드시트르산염수화물)",
+   "company": "오스틴제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-06-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200606321"
+  },
+  {
+   "itemSeq": "200606318",
+   "name": "모사프론정(모사프리드시트르산염수화물)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-06-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200606318"
+  },
+  {
+   "itemSeq": "200606308",
+   "name": "프라임모사프리드정5밀리그램(모사프리드시트르산염수화물)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-06-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200606308"
+  },
+  {
+   "itemSeq": "200608458",
+   "name": "게스트란정(모사프리드시트르산염수화물)",
+   "company": "(주)킵스바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200608458"
+  },
+  {
+   "itemSeq": "200608232",
+   "name": "모사리드정(모사프리드시트르산염이수화물)",
+   "company": "구주제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염이수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200608232"
+  },
+  {
+   "itemSeq": "200608261",
+   "name": "모사모틴정(모사프리드시트르산염수화물)",
+   "company": "케이엠에스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200608261"
+  },
+  {
+   "itemSeq": "200608133",
+   "name": "모티브정(모사프리드시트르산염수화물)",
+   "company": "일양약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200608133"
+  },
+  {
+   "itemSeq": "200611120",
+   "name": "가모피드정5밀리그램(모사프리드시트르산염수화물)",
+   "company": "신일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200611120"
+  },
+  {
+   "itemSeq": "200700849",
+   "name": "가스프리드정(모사프리드시트르산염수화물)",
+   "company": "태극제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-01-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200700849"
+  },
+  {
+   "itemSeq": "200700845",
+   "name": "가스피드정(모사프리드시트르산염이수화물)",
+   "company": "성원애드콕제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-01-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200700845"
+  },
+  {
+   "itemSeq": "200700850",
+   "name": "모사드정(모사프리드시트르산염수화물)",
+   "company": "미래바이오제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-01-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200700850"
+  },
+  {
+   "itemSeq": "200700836",
+   "name": "모사렌정(모사프리드시트르산염수화물)",
+   "company": "(주)메디카코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-01-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200700836"
+  },
+  {
+   "itemSeq": "200700846",
+   "name": "모사비스정(모사프리드시트르산염수화물)",
+   "company": "(주)한국파비스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-01-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200700846"
+  },
+  {
+   "itemSeq": "200700844",
+   "name": "씨엠지모사프리드정(모사프리드시트르산염수화물)",
+   "company": "(주)씨엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-01-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200700844"
+  },
+  {
+   "itemSeq": "200700790",
+   "name": "모프리드정5밀리그램(모사프리드시트르산염수화물)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-01-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200700790"
+  },
+  {
+   "itemSeq": "200700562",
+   "name": "가스피란정5밀리그람(모사프리드시트르산염수화물)",
+   "company": "영진약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-01-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200700562"
+  },
+  {
+   "itemSeq": "200700540",
+   "name": "디스펩틴정5mg(모사프리드시트르산염수화물)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-01-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200700540"
+  },
+  {
+   "itemSeq": "200700539",
+   "name": "모사렉스정(모사프리드시트르산염수화물)",
+   "company": "삼아제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-01-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200700539"
+  },
+  {
+   "itemSeq": "200701242",
+   "name": "가나모티정(모사프리드시트르산염수화물)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-01-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200701242"
+  },
+  {
+   "itemSeq": "200701238",
+   "name": "가스프라이드정(모사프리드시트르산염수화물)",
+   "company": "고려제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-01-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200701238"
+  },
+  {
+   "itemSeq": "200701236",
+   "name": "가스핀정(모사프리드시트르산염수화물)",
+   "company": "위더스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-01-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200701236"
+  },
+  {
+   "itemSeq": "200701235",
+   "name": "모사린정(모사프리드시트르산염수화물)",
+   "company": "알리코제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-01-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200701235"
+  },
+  {
+   "itemSeq": "200701243",
+   "name": "모사프린정(모사프리드시트르산염수화물)",
+   "company": "(주)에이프로젠바이오로직스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-01-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200701243"
+  },
+  {
+   "itemSeq": "200701246",
+   "name": "모사핀정(모사프리드시트르산염수화물)",
+   "company": "(주)셀트리온제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-01-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200701246"
+  },
+  {
+   "itemSeq": "200701915",
+   "name": "모사딜정(모사프리드시트르산염수화물)",
+   "company": "대우제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200701915"
+  },
+  {
+   "itemSeq": "200701913",
+   "name": "모사피드정(모사프리드시트르산염이수화물)",
+   "company": "동화약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염이수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200701913"
+  },
+  {
+   "itemSeq": "200702172",
+   "name": "가스몬정(모사프리드시트르산염수화물)",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702172"
+  },
+  {
+   "itemSeq": "200702171",
+   "name": "가스탄정(모사프리드시트르산염수화물)",
+   "company": "영일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702171"
+  },
+  {
+   "itemSeq": "200702170",
+   "name": "모사론정(모사프리드시트르산염수화물)",
+   "company": "(주)파마킹",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702170"
+  },
+  {
+   "itemSeq": "200702168",
+   "name": "모사큐정(모사프리드시트르산염수화물)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702168"
+  },
+  {
+   "itemSeq": "200702169",
+   "name": "모사톤정(모사프리드시트르산염수화물)",
+   "company": "(주)태준제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702169"
+  },
+  {
+   "itemSeq": "200702173",
+   "name": "모사티딘정(모사프리드시트르산염수화물)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702173"
+  },
+  {
+   "itemSeq": "200702166",
+   "name": "코사모틴정(모사프리드시트르산염수화물)",
+   "company": "코오롱제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702166"
+  },
+  {
+   "itemSeq": "200702101",
+   "name": "가나티란정(모사프리드시트르산염수화물)",
+   "company": "진양제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702101"
+  },
+  {
+   "itemSeq": "200702108",
+   "name": "모사피트정5밀리그램(모사프리드시트르산염수화물)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702108"
+  },
+  {
+   "itemSeq": "200702091",
+   "name": "아나모틴정(모사프리드시트르산염이수화물)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702091"
+  },
+  {
+   "itemSeq": "200702135",
+   "name": "위모틴정(모사프리드시트르산염수화물)",
+   "company": "대원제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702135"
+  },
+  {
+   "itemSeq": "200702314",
+   "name": "가스프린정(모사프리드시트르산염수화물)",
+   "company": "삼성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702314"
+  },
+  {
+   "itemSeq": "200702296",
+   "name": "모사로정(모사프리드시트르산염수화물)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702296"
+  },
+  {
+   "itemSeq": "200702309",
+   "name": "모사르정(모사프리드시트르산염수화물)",
+   "company": "(주)유영제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702309"
+  },
+  {
+   "itemSeq": "200702312",
+   "name": "모사피아정(모사프리드시트르산염수화물)",
+   "company": "에이치엘비제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702312"
+  },
+  {
+   "itemSeq": "200702313",
+   "name": "에이드정(모사프리드시트르산염이수화물)",
+   "company": "(주)휴메딕스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702313"
+  },
+  {
+   "itemSeq": "200702969",
+   "name": "모사딘정5밀리그램(모사프리드시트르산염수화물)",
+   "company": "(주)하원제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-03-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702969"
+  },
+  {
+   "itemSeq": "200702966",
+   "name": "모사탄정(모사프리드시트르산염수화물)",
+   "company": "(주)셀릭스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-03-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702966"
+  },
+  {
+   "itemSeq": "200702968",
+   "name": "모사프라딘정(모사프리드시트르산염수화물)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-03-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702968"
+  },
+  {
+   "itemSeq": "200702965",
+   "name": "모푸렌정(모사프리드시트르산염)",
+   "company": "삼천당제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-03-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702965"
+  },
+  {
+   "itemSeq": "200702967",
+   "name": "휴모리드정5mg(모사프리드시트르산염수화물)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-03-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702967"
+  },
+  {
+   "itemSeq": "200703076",
+   "name": "넥스모틴정(모사프리드시트르산염수화물)",
+   "company": "(주)넥스팜코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-03-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200703076"
+  },
+  {
+   "itemSeq": "200703077",
+   "name": "속시틴정(모사프리드시트르산염이수화물)",
+   "company": "현대약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염이수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-03-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200703077"
+  },
+  {
+   "itemSeq": "200703075",
+   "name": "케이모틴정(모사프리드시트르산염이수화물)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염이수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-03-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200703075"
+  },
+  {
+   "itemSeq": "200705392",
+   "name": "모사잘정5밀리그램(모사프리드시트르산염수화물)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-05-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200705392"
+  },
+  {
+   "itemSeq": "200805944",
+   "name": "모사원정5밀리그램(모사프리드시트르산염수화물)",
+   "company": "에이치케이이노엔(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-05-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200805944"
+  },
+  {
+   "itemSeq": "200806255",
+   "name": "모사메드정5밀리그램(모사프리드시트르산염수화물)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-06-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200806255"
+  },
+  {
+   "itemSeq": "200809076",
+   "name": "가스프렌정(모사프리드시트르산염이수화물)",
+   "company": "경동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염이수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-08-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200809076"
+  },
+  {
+   "itemSeq": "201007612",
+   "name": "가모시드정5밀리그램(모사프리드시트르산염수화물)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-12-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201007612"
+  },
+  {
+   "itemSeq": "201100026",
+   "name": "모노틴정(모사프리드시트르산염수화물)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-01-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201100026"
+  },
+  {
+   "itemSeq": "201100168",
+   "name": "모프롤정(모사프리드시트르산염수화물)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-01-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201100168"
+  },
+  {
+   "itemSeq": "201207713",
+   "name": "휴모사정(모사프리드시트르산염수화물)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-11-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201207713"
+  },
+  {
+   "itemSeq": "201208452",
+   "name": "가스루정(모사프리드시트르산염이수화물)",
+   "company": "한올바이오파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염이수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-11-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201208452"
+  },
+  {
+   "itemSeq": "201208723",
+   "name": "가스잘정(모사프리드시트르산염이수화물)",
+   "company": "삼익제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-11-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201208723"
+  },
+  {
+   "itemSeq": "201209717",
+   "name": "가스티인정(모사프리드시트르산염이수화물)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-12-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201209717"
+  },
+  {
+   "itemSeq": "201211107",
+   "name": "모사정(모사프리드시트르산염이수화물)",
+   "company": "(주)서울제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-12-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201211107"
+  },
+  {
+   "itemSeq": "201306230",
+   "name": "모사드린정(모사프리드시트르산염이수화물)",
+   "company": "(주)제뉴파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트산염이수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-03-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201306230"
+  },
+  {
+   "itemSeq": "201307121",
+   "name": "가모틴정(모사프리드시트르산염수화물)",
+   "company": "(주)일화",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-04-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201307121"
+  },
+  {
+   "itemSeq": "201307231",
+   "name": "위렉스정(모사프리드시트르산염수화물)",
+   "company": "(주)비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-05-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201307231"
+  },
+  {
+   "itemSeq": "201307885",
+   "name": "모사피큐정5mg(모사프리드시트르산염수화물)",
+   "company": "조아제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-06-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201307885"
+  },
+  {
+   "itemSeq": "201308186",
+   "name": "알피모피드정(모사프리드시트르산염수화물)",
+   "company": "(주)알피바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-07-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201308186"
+  },
+  {
+   "itemSeq": "201308223",
+   "name": "모사틴정(모사프리드시트르산염수화물)",
+   "company": "(주)팜젠사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-07-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201308223"
+  },
+  {
+   "itemSeq": "201310203",
+   "name": "파마모사프리드정(모사프리드시트르산염수화물)",
+   "company": "(주)한국파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310203"
+  },
+  {
+   "itemSeq": "201400117",
+   "name": "한림모사프리드정5밀리그램(모사프리드시트르산염수화물)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-01-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201400117"
+  },
+  {
+   "itemSeq": "201400875",
+   "name": "모사프딘정(모사프리드시트르산염수화물)",
+   "company": "(주)한국피엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-02-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201400875"
+  },
+  {
+   "itemSeq": "201400917",
+   "name": "모사케이정(모사프리드시트르산염수화물)",
+   "company": "(주)경보제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-02-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201400917"
+  },
+  {
+   "itemSeq": "201403122",
+   "name": "모이드정(모사프리드시트르산염수화물)",
+   "company": "(주)화이트생명과학",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403122"
+  },
+  {
+   "itemSeq": "201403693",
+   "name": "휴사드정(모사프리드시트르산염수화물)",
+   "company": "(주)휴비스트제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-08-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403693"
+  },
+  {
+   "itemSeq": "201404480",
+   "name": "모사콜린정(모사프리드시트르산염이수화물)",
+   "company": "주식회사큐엘파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염이수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404480"
+  },
+  {
+   "itemSeq": "201405608",
+   "name": "모사가틴정(모사프리드시트르산염수화물)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-11-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405608"
+  },
+  {
+   "itemSeq": "201406033",
+   "name": "가스모빌정(모사프리드시트르산염수화물)",
+   "company": "유니메드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-12-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201406033"
+  },
+  {
+   "itemSeq": "201406167",
+   "name": "모메릭정5밀리그램(모사프리드시트르산염수화물)",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-12-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201406167"
+  },
+  {
+   "itemSeq": "201501103",
+   "name": "보리모사정(모사프리드시트르산염수화물)",
+   "company": "경진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-03-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501103"
+  },
+  {
+   "itemSeq": "201501739",
+   "name": "모스프리정(모사프리드시트르산염수화물)",
+   "company": "주식회사더유제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501739"
+  },
+  {
+   "itemSeq": "201501783",
+   "name": "바이모틴정5밀리그램(모사프리드시트르산염수화물)",
+   "company": "(주)바이넥스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-04-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501783"
+  },
+  {
+   "itemSeq": "201502715",
+   "name": "휴니즈모사프리드시트르산염수화물정",
+   "company": "(주)휴온스메디텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-04-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502715"
+  },
+  {
+   "itemSeq": "201507474",
+   "name": "모사포트정(모사프리드시트르산염수화물)",
+   "company": "익수제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-10-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201507474"
+  },
+  {
+   "itemSeq": "201507615",
+   "name": "모사굿정(모사프리드시트르산염이수화물)",
+   "company": "화일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염이수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-11-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201507615"
+  },
+  {
+   "itemSeq": "201507997",
+   "name": "씨트렌정(모사프리드시트르산염수화물)",
+   "company": "(주)씨티씨바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-11-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201507997"
+  },
+  {
+   "itemSeq": "201601347",
+   "name": "비보존모사프리드정5mg(모사프리드시트르산염수화물)",
+   "company": "(주)비보존제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-03-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201601347"
+  },
+  {
+   "itemSeq": "201601738",
+   "name": "다나피트정(모사프리드시트르산염수화물)",
+   "company": "(주)옵투스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201601738"
+  },
+  {
+   "itemSeq": "201602154",
+   "name": "안국모사프리드정(모사프리드시트르산염수화물)(수출용)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-04-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201602154"
+  },
+  {
+   "itemSeq": "201602977",
+   "name": "레바모틴정5밀리그램(모사프리드시트르산염수화물)",
+   "company": "(주)바스칸바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201602977"
+  },
+  {
+   "itemSeq": "201603029",
+   "name": "아이모사정(모사프리드시트르산염수화물)",
+   "company": "(주)아이월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603029"
+  },
+  {
+   "itemSeq": "201603089",
+   "name": "모사프로진정(모사프리드시트르산염수화물)",
+   "company": "(주)새한제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603089"
+  },
+  {
+   "itemSeq": "201603161",
+   "name": "오코티딘정(모사프리드시트르산염수화물)",
+   "company": "(주)오스코리아제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603161"
+  },
+  {
+   "itemSeq": "201603476",
+   "name": "뉴모사플드정(모사프리드시트르산염수화물)",
+   "company": "안국뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603476"
+  },
+  {
+   "itemSeq": "201603724",
+   "name": "라이트모사정(모사프리드시트르산염수화물)",
+   "company": "(주)라이트팜텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603724"
+  },
+  {
+   "itemSeq": "201603721",
+   "name": "메가프리드정(모사프리드시트르산염수화물)",
+   "company": "(주)엘앤씨바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603721"
+  },
+  {
+   "itemSeq": "201604113",
+   "name": "가스티인씨알정(모사프리드시트르산염수화물)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "10.58",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201604113"
+  },
+  {
+   "itemSeq": "201604888",
+   "name": "바로모틴정(모사프리드시트르산염수화물)",
+   "company": "일양바이오팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-08-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201604888"
+  },
+  {
+   "itemSeq": "201706675",
+   "name": "모라드정(모사프리드시트르산염수화물)",
+   "company": "(주)중헌제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-08-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201706675"
+  },
+  {
+   "itemSeq": "201706888",
+   "name": "모사프리정(모사프리드시트르산염수화물)",
+   "company": "오스템파마주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-08-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201706888"
+  },
+  {
+   "itemSeq": "201707998",
+   "name": "코러스모사프리드정(모사프리드시트르산염수화물)(수출용)(수출명:①Mosapil Tab. ②Mosacit Tab.)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-11-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201707998"
+  },
+  {
+   "itemSeq": "201708018",
+   "name": "모사트린정(모사프리드시트르산염이수화물)",
+   "company": "한화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염이수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-11-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201708018"
+  },
+  {
+   "itemSeq": "201708142",
+   "name": "가모드정(모사프리드시트르산염수화물)",
+   "company": "(주)이든파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-11-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201708142"
+  },
+  {
+   "itemSeq": "201708204",
+   "name": "가스모틴에스알정(모사프리드시트르산염수화물)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-12-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201708204"
+  },
+  {
+   "itemSeq": "201800745",
+   "name": "모사프로정5밀리그램(모사프리드시트르산염수화물)",
+   "company": "코스맥스파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-02-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201800745"
+  },
+  {
+   "itemSeq": "201801328",
+   "name": "모사그린정(모사프리드시트르산염수화물)",
+   "company": "(주)시어스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-03-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201801328"
+  },
+  {
+   "itemSeq": "201803146",
+   "name": "가스모핀정(모사프리드시트르산염수화물)",
+   "company": "에스피씨(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-07-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201803146"
+  },
+  {
+   "itemSeq": "201804690",
+   "name": "모사킴정(모사프리드시트르산염수화물)",
+   "company": "(주)킴스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-11-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201804690"
+  },
+  {
+   "itemSeq": "201804851",
+   "name": "가모사드정(모사프리드시트르산염수화물)",
+   "company": "풍림무약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-11-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201804851"
+  },
+  {
+   "itemSeq": "201805358",
+   "name": "모사윈정5밀리그램(모사프리드시트르산염수화물)",
+   "company": "주식회사케이에스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-12-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201805358"
+  },
+  {
+   "itemSeq": "201900301",
+   "name": "모사프리온정(모사프리드시트르산염수화물)",
+   "company": "맥널티제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-01-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900301"
+  },
+  {
+   "itemSeq": "201900694",
+   "name": "모사프틴정(모사프리드시트르산염수화물)",
+   "company": "(주)보령바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-01-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900694"
+  },
+  {
+   "itemSeq": "201901023",
+   "name": "가스모사씨알정(모사프리드시트르산염수화물)",
+   "company": "한국바이오켐제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "10.58",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-02-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901023"
+  },
+  {
+   "itemSeq": "201902605",
+   "name": "모사피딘정(모사프리드시트르산염수화물)",
+   "company": "지엘팜텍(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902605"
+  },
+  {
+   "itemSeq": "201903038",
+   "name": "모사롤정5밀리그램(모사프리드시트르산염수화물)",
+   "company": "정우신약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903038"
+  },
+  {
+   "itemSeq": "201903329",
+   "name": "다림모사프리드정5mg(모사프리드시트르산염수화물)",
+   "company": "(주)다림바이오텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903329"
+  },
+  {
+   "itemSeq": "201904244",
+   "name": "가스모프정(모사프리드시트르산염이수화물)",
+   "company": "(주)한풍제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염이수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-06-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201904244"
+  },
+  {
+   "itemSeq": "201904497",
+   "name": "사프리드정(모사프리드시트르산염수화물)",
+   "company": "동성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-07-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201904497"
+  },
+  {
+   "itemSeq": "201904554",
+   "name": "모사미르정(모사프리드시트르산염수화물)",
+   "company": "삼남제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-07-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201904554"
+  },
+  {
+   "itemSeq": "201905074",
+   "name": "모사프라드정(모사프리드시트르산염이수화물)",
+   "company": "독립바이오제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염이수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-07-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905074"
+  },
+  {
+   "itemSeq": "201905481",
+   "name": "모사프리엠정(모사프리드시트르산염수화물)",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905481"
+  },
+  {
+   "itemSeq": "201906366",
+   "name": "건스모틴정5밀리그램(모사프리드시트르산염수화물)",
+   "company": "건일바이오팜주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-09-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906366"
+  },
+  {
+   "itemSeq": "201906856",
+   "name": "아모사정5밀리그램(모사프리드시트르산염수화물)",
+   "company": "(주)아리제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-09-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906856"
+  },
+  {
+   "itemSeq": "201907365",
+   "name": "모사엔티정5밀리그램(모사프리드시트르산염수화물)",
+   "company": "한국신텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907365"
+  },
+  {
+   "itemSeq": "201907932",
+   "name": "모사에이블정5밀리그램(모사프리드시트르산염수화물)",
+   "company": "에스에스팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-11-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907932"
+  },
+  {
+   "itemSeq": "202001338",
+   "name": "다모사정(모사프리드시트르산염수화물)",
+   "company": "대원바이오텍주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-02-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001338"
+  },
+  {
+   "itemSeq": "202001433",
+   "name": "모나칸정(모사프리드시트르산염이수화물)",
+   "company": "제이더블유신약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-02-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001433"
+  },
+  {
+   "itemSeq": "202001793",
+   "name": "모사모픽정5밀리그램(모사프리드시트르산염수화물)",
+   "company": "(주)다산제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001793"
+  },
+  {
+   "itemSeq": "202002749",
+   "name": "가스젯에스알정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002749"
+  },
+  {
+   "itemSeq": "202002745",
+   "name": "가스티젠에스알정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "(주)비보존제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002745"
+  },
+  {
+   "itemSeq": "202002748",
+   "name": "가스피란에스알정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "영진약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002748"
+  },
+  {
+   "itemSeq": "202002747",
+   "name": "건스모틴에스알정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "건일바이오팜주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002747"
+  },
+  {
+   "itemSeq": "202002750",
+   "name": "모노틴에스알정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002750"
+  },
+  {
+   "itemSeq": "202002746",
+   "name": "모사틴서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "(주)팜젠사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002746"
+  },
+  {
+   "itemSeq": "202002825",
+   "name": "가나모티에스알정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002825"
+  },
+  {
+   "itemSeq": "202002899",
+   "name": "가모드서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "(주)이든파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002899"
+  },
+  {
+   "itemSeq": "202002901",
+   "name": "국제모사라이드서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002901"
+  },
+  {
+   "itemSeq": "202002896",
+   "name": "모사렌서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "(주)메디카코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002896"
+  },
+  {
+   "itemSeq": "202002868",
+   "name": "모사원서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "케이엠에스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002868"
+  },
+  {
+   "itemSeq": "202002897",
+   "name": "모사큐서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002897"
+  },
+  {
+   "itemSeq": "202002898",
+   "name": "모프롤에스알정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002898"
+  },
+  {
+   "itemSeq": "202002869",
+   "name": "프라임모사프리드에스알정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002869"
+  },
+  {
+   "itemSeq": "202002909",
+   "name": "모사잘서방정(모사프리드시트르산염수화물)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002909"
+  },
+  {
+   "itemSeq": "202002908",
+   "name": "제이더블유모사프리드서방정(모사프리드시트르산염수화물)",
+   "company": "제이더블유중외제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002908"
+  },
+  {
+   "itemSeq": "202003035",
+   "name": "가모텍에스알서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "일양약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003035"
+  },
+  {
+   "itemSeq": "202003034",
+   "name": "가스프렌씨알정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "경동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003034"
+  },
+  {
+   "itemSeq": "202003033",
+   "name": "가스프린서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "삼성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003033"
+  },
+  {
+   "itemSeq": "202002987",
+   "name": "가스핀서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "위더스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002987"
+  },
+  {
+   "itemSeq": "202002992",
+   "name": "모사넬서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "한국넬슨제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002992"
+  },
+  {
+   "itemSeq": "202002991",
+   "name": "모사드린서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "(주)제뉴파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002991"
+  },
+  {
+   "itemSeq": "202003032",
+   "name": "모사메드에스알정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003032"
+  },
+  {
+   "itemSeq": "202002990",
+   "name": "모사프라딘서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002990"
+  },
+  {
+   "itemSeq": "202002989",
+   "name": "모사프로드서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "(주)녹십자",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002989"
+  },
+  {
+   "itemSeq": "202002993",
+   "name": "모사피드에스알정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "동화약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002993"
+  },
+  {
+   "itemSeq": "202002988",
+   "name": "모푸렌에스알정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "삼천당제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002988"
+  },
+  {
+   "itemSeq": "202003104",
+   "name": "가모시드에스알정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003104"
+  },
+  {
+   "itemSeq": "202003107",
+   "name": "모사가틴서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003107"
+  },
+  {
+   "itemSeq": "202003165",
+   "name": "모사린서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "알리코제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003165"
+  },
+  {
+   "itemSeq": "202003106",
+   "name": "모사엘서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "(주)인트로바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003106"
+  },
+  {
+   "itemSeq": "202003142",
+   "name": "모사윈에스알서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "주식회사케이에스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003142"
+  },
+  {
+   "itemSeq": "202003143",
+   "name": "모사프론에스알서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003143"
+  },
+  {
+   "itemSeq": "202003103",
+   "name": "모사피트서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003103"
+  },
+  {
+   "itemSeq": "202003105",
+   "name": "모이드에스알정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "(주)화이트생명과학",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003105"
+  },
+  {
+   "itemSeq": "202003166",
+   "name": "파마모사프리드에스알서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "(주)한국파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003166"
+  },
+  {
+   "itemSeq": "202003182",
+   "name": "가모피드서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "신일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003182"
+  },
+  {
+   "itemSeq": "202003307",
+   "name": "모메릭에스알서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003307"
+  },
+  {
+   "itemSeq": "202003190",
+   "name": "모사프리엠에스알서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003190"
+  },
+  {
+   "itemSeq": "202003184",
+   "name": "씨엠지모사프리드에스알서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "(주)씨엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003184"
+  },
+  {
+   "itemSeq": "202003178",
+   "name": "휴모사서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003178"
+  },
+  {
+   "itemSeq": "202003554",
+   "name": "디스모틴정5밀리그램(모사프리드시트르산염수화물)",
+   "company": "일성아이에스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-05-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003554"
+  },
+  {
+   "itemSeq": "202003664",
+   "name": "모사엔정(모사프리드시트르산염수화물)",
+   "company": "엔비케이제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-05-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003664"
+  },
+  {
+   "itemSeq": "202003937",
+   "name": "넥스모틴서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "(주)넥스팜코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-05-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003937"
+  },
+  {
+   "itemSeq": "202003938",
+   "name": "모사프라서방정15밀리그램(모사프리드시트르산염수화물)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "11.65",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "4.23",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-05-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003938"
+  },
+  {
+   "itemSeq": "202004434",
+   "name": "모사엘정(모사프리드시트르산염수화물)",
+   "company": "(주)인트로바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "모사프리드시트르산염수화물",
+     "amount": "5.29",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-06-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202004434"
+  }
+ ]
+}

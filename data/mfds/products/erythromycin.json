@@ -1,0 +1,127 @@
+{
+ "id": "erythromycin",
+ "query": [
+  "에리스로마이신",
+  "erythromycin"
+ ],
+ "fetched": "2026-11-28",
+ "total": 6,
+ "kept": 6,
+ "mfdsName": [
+  "에리트로마이신",
+  "에리트로마이신스테아르산염",
+  "에리트로마이신스티노프레이트"
+ ],
+ "items": [
+  {
+   "itemSeq": "199400035",
+   "name": "스테리신정(스테아린산에리스로마이신)(수출용)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에리트로마이신스테아르산염",
+     "amount": "250",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1994-07-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199400035"
+  },
+  {
+   "itemSeq": "200704461",
+   "name": "에리시스정(에리트로마이신스티노프레이트)(수출용)",
+   "company": "(주)유영제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에리트로마이신스티노프레이트",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-04-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200704461"
+  },
+  {
+   "itemSeq": "199800853",
+   "name": "하이틴겔(수출용)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "트레티노인",
+     "amount": "0.25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에리트로마이신",
+     "amount": "40",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-12-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199800853"
+  },
+  {
+   "itemSeq": "199901996",
+   "name": "퓨어겔(수출용)(수출명:ERYTACNE)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "에리트로마이신",
+     "amount": "40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "트레티노인",
+     "amount": "0.25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-07-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199901996"
+  },
+  {
+   "itemSeq": "200711978",
+   "name": "아큐어겔(트레티노인·에리트로마이신)(수출용)",
+   "company": "(주)에이프로젠바이오로직스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "트레티노인",
+     "amount": "0.25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에리트로마이신",
+     "amount": "40.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200711978"
+  },
+  {
+   "itemSeq": "201503563",
+   "name": "트렉마이겔(수출용)",
+   "company": "(주)제뉴파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "이소트레티노인",
+     "amount": "0.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "에리트로마이신",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-06-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201503563"
+  }
+ ]
+}

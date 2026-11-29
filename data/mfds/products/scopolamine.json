@@ -1,0 +1,882 @@
+{
+ "id": "scopolamine",
+ "query": [
+  "스코폴라민"
+ ],
+ "fetched": "2026-11-29",
+ "total": 34,
+ "kept": 34,
+ "mfdsName": [
+  "스코폴라민브롬화수소산염수화물",
+  "부틸스코폴라민브롬화물",
+  "브롬화부틸스코폴라민",
+  "스코폴라민"
+ ],
+ "items": [
+  {
+   "itemSeq": "197800294",
+   "name": "코스판주(부틸스코폴라민브롬화물)(수출용)",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "부틸스코폴라민브롬화물",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1978-02-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=197800294"
+  },
+  {
+   "itemSeq": "198701643",
+   "name": "히스판주(부틸스코폴라민브롬화물)(수출명:부스판주,디스코판주,DISPANInj.)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "부틸스코폴라민브롬화물",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1987-03-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198701643"
+  },
+  {
+   "itemSeq": "200100633",
+   "name": "프리판주(부틸스코폴라민브롬화물)",
+   "company": "(주)제일제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "부틸스코폴라민브롬화물",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-04-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200100633"
+  },
+  {
+   "itemSeq": "200001443",
+   "name": "부스콘주(브롬화부틸스코폴라민)(수출용)",
+   "company": "명인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "브롬화부틸스코폴라민",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-10-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200001443"
+  },
+  {
+   "itemSeq": "198501415",
+   "name": "키미테패취(스코폴라민)(수출명:可弥特止暈貼濟)",
+   "company": "명문제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "스코폴라민",
+     "amount": "1.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1985-07-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198501415"
+  },
+  {
+   "itemSeq": "200705419",
+   "name": "알파부틸스코폴라민브롬화물정(수출용)",
+   "company": "알파제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "부틸스코폴라민브롬화물",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-05-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200705419"
+  },
+  {
+   "itemSeq": "200901181",
+   "name": "부스코판당의정(부틸스코폴라민브롬화물)",
+   "company": "오펠라헬스케어코리아(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "부틸스코폴라민브롬화물",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-02-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200901181"
+  },
+  {
+   "itemSeq": "199100996",
+   "name": "메카인정",
+   "company": "태극제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "메클리진염산염수화물",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴라민브롬화수소산염수화물",
+     "amount": "0.2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "카페인무수물",
+     "amount": "20",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1991-02-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199100996"
+  },
+  {
+   "itemSeq": "199602668",
+   "name": "무스판정",
+   "company": "지엘팜텍(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "부틸스코폴라민브롬화물",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세트아미노펜",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-09-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199602668"
+  },
+  {
+   "itemSeq": "199800924",
+   "name": "토스롱액",
+   "company": "동성제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디멘히드리네이트",
+     "amount": "116.67",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴라민브롬화수소산염수화물",
+     "amount": "0.83",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "니코틴산아미드",
+     "amount": "66.67",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "카페인무수물",
+     "amount": "100.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피리독신염산염",
+     "amount": "16.67",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디멘히드리네이트",
+     "amount": "116.67",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴라민브롬화수소산염수화물",
+     "amount": "0.83",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "니코틴산아미드",
+     "amount": "66.67",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "카페인무수물",
+     "amount": "100.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피리독신염산염",
+     "amount": "16.67",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-04-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199800924"
+  },
+  {
+   "itemSeq": "200001102",
+   "name": "샤이닝정",
+   "company": "동화약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세트아미노펜",
+     "amount": "500",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "부틸스코폴라민브롬화물",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-11-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200001102"
+  },
+  {
+   "itemSeq": "200102653",
+   "name": "스카이정",
+   "company": "(주)한국파비스제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "부틸스코폴라민브롬화물",
+     "amount": "10",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세트아미노펜",
+     "amount": "500",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-03-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200102653"
+  },
+  {
+   "itemSeq": "200101555",
+   "name": "포나민정",
+   "company": "삼진제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세트아미노펜",
+     "amount": "500",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "부틸스코폴라민브롬화물",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-07-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200101555"
+  },
+  {
+   "itemSeq": "200901257",
+   "name": "부스코판플러스정",
+   "company": "오펠라헬스케어코리아(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "부틸스코폴라민브롬화물",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아세트아미노펜",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-02-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200901257"
+  },
+  {
+   "itemSeq": "200903579",
+   "name": "카이로정",
+   "company": "한솔신약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "아세트아미노펜",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "부틸스코폴라민브롬화물",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-05-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200903579"
+  },
+  {
+   "itemSeq": "201600779",
+   "name": "보나링츄어블정",
+   "company": "일양약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디멘히드리네이트",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴라민브롬화수소산염수화물",
+     "amount": "0.125",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-02-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201600779"
+  },
+  {
+   "itemSeq": "201901046",
+   "name": "키미테정",
+   "company": "명문제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디멘히드리네이트",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴라민브롬화수소산염수화물",
+     "amount": "0.125",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-02-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901046"
+  },
+  {
+   "itemSeq": "202008047",
+   "name": "오네론액",
+   "company": "경방신약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디멘히드리네이트",
+     "amount": "175.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴라민브롬화수소산염수화물",
+     "amount": "1.2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "카페인무수물",
+     "amount": "150.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "니코틴산아미드",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피리독신염산염",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202008047"
+  },
+  {
+   "itemSeq": "202300042",
+   "name": "노량캡슐",
+   "company": "(주)한풍제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "1",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴라민브롬화수소산염수화물",
+     "amount": "0.1",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피리독신염산염",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아미노벤조산에틸",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "카페인무수물",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300042"
+  },
+  {
+   "itemSeq": "202301116",
+   "name": "토스롱에스액",
+   "company": "동성제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디멘히드리네이트",
+     "amount": "175.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴라민브롬화수소산염수화물",
+     "amount": "1.2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "니코틴산아미드",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "카페인무수물",
+     "amount": "150.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피리독신염산염",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-04-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301116"
+  },
+  {
+   "itemSeq": "202302853",
+   "name": "보나링스피드액",
+   "company": "일양약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디멘히드리네이트",
+     "amount": "175.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴라민브롬화수소산염수화물",
+     "amount": "1.2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "카페인무수물",
+     "amount": "150.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "니코틴산아미드",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피리독신염산염",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-10-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302853"
+  },
+  {
+   "itemSeq": "202400104",
+   "name": "자메인정",
+   "company": "(주)바이넥스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디페니돌염산염",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴라민브롬화수소산염수화물",
+     "amount": "0.15",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리보플라빈",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-01-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202400104"
+  },
+  {
+   "itemSeq": "202401211",
+   "name": "타고가고액",
+   "company": "(주)넥스팜코리아",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디멘히드리네이트",
+     "amount": "35.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴라민브롬화수소산염수화물",
+     "amount": "0.24",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "카페인무수물",
+     "amount": "30.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "니코틴산아미드",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피리독신염산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-05-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401211"
+  },
+  {
+   "itemSeq": "202501101",
+   "name": "디페라민정",
+   "company": "(주)팜젠사이언스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디페니돌염산염",
+     "amount": "25",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴라민브롬화수소산염수화물",
+     "amount": "0.15",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리보플라빈",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-05-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202501101"
+  },
+  {
+   "itemSeq": "202501360",
+   "name": "엘리아이정",
+   "company": "(주)아이월드제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디페니돌염산염",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리보플라빈",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴라민브롬화수소산염수화물",
+     "amount": "0.15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-06-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202501360"
+  },
+  {
+   "itemSeq": "202501941",
+   "name": "키드고액",
+   "company": "경진제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "1.2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴라민브롬화수소산염수화물",
+     "amount": "0.1",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "카페인무수물",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "니코틴산아미드",
+     "amount": "20",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피리독신염산염",
+     "amount": "10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-07-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202501941"
+  },
+  {
+   "itemSeq": "202502853",
+   "name": "신신이지모션정",
+   "company": "신신제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디페니돌염산염",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "리보플라빈",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴라민브롬화수소산염수화물",
+     "amount": "0.15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-11-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502853"
+  },
+  {
+   "itemSeq": "202502895",
+   "name": "바로쿨액",
+   "company": "경진제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "8",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴라민브롬화수소산염수화물",
+     "amount": "0.67",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "니코틴산아미드",
+     "amount": "133.3",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피리독신염산염",
+     "amount": "66.7",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-11-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502895"
+  },
+  {
+   "itemSeq": "202503244",
+   "name": "무빙스탑츄어블정",
+   "company": "경남제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디멘히드리네이트",
+     "amount": "20.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴라민브롬화수소산염수화물",
+     "amount": "0.125",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-12-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202503244"
+  },
+  {
+   "itemSeq": "202600354",
+   "name": "이지트립시럽",
+   "company": "(주)퍼슨",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴라민브롬화수소산염수화물",
+     "amount": "0.160",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-02-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600354"
+  },
+  {
+   "itemSeq": "202600397",
+   "name": "메카인큐액",
+   "company": "태극제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디멘히드리네이트",
+     "amount": "175.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴라민브롬화수소산염수화물",
+     "amount": "1.2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "카페인무수물",
+     "amount": "150.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "니코틴산아미드",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피리독신염산염",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-02-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600397"
+  },
+  {
+   "itemSeq": "202600435",
+   "name": "멀리가때액",
+   "company": "(주)녹십자",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디멘히드리네이트",
+     "amount": "175.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴라민브롬화수소산염수화물",
+     "amount": "1.2",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "카페인무수물",
+     "amount": "150.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "니코틴산아미드",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피리독신염산염",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-02-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600435"
+  },
+  {
+   "itemSeq": "202602508",
+   "name": "노량액",
+   "company": "(주)한풍제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "카페인무수물",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "0.60",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피리독신염산염",
+     "amount": "5.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴라민브롬화수소산염수화물",
+     "amount": "0.05",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "니코틴산아미드",
+     "amount": "10.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-08-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602508"
+  },
+  {
+   "itemSeq": "202603216",
+   "name": "트립쿠울액",
+   "company": "익수제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "클로르페니라민말레산염",
+     "amount": "8",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스코폴라민브롬화수소산염수화물",
+     "amount": "0.67",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "니코틴산아미드",
+     "amount": "133.3",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "피리독신염산염",
+     "amount": "66.7",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-10-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202603216"
+  }
+ ]
+}

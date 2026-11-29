@@ -1,0 +1,1838 @@
+{
+ "id": "dexibuprofen",
+ "query": [
+  "덱시부프로펜"
+ ],
+ "fetched": "2026-11-28",
+ "total": 120,
+ "kept": 120,
+ "mfdsName": [
+  "덱시부프로펜",
+  "덱시부프로펜 디.씨.",
+  "덱시부프로펜 디.씨",
+  "덱시부프로펜디.씨",
+  "덱시부프로펜디씨"
+ ],
+ "items": [
+  {
+   "itemSeq": "200302482",
+   "name": "디부루펜정400밀리그램(덱시부프로펜디.씨)",
+   "company": "유니메드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜 디.씨",
+     "amount": "400.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-11-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200302482"
+  },
+  {
+   "itemSeq": "200502035",
+   "name": "덱시부정400mg(덱시부프로펜디.씨)",
+   "company": "(주)팜젠사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜 디.씨",
+     "amount": "400.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-02-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200502035"
+  },
+  {
+   "itemSeq": "200708961",
+   "name": "덱시펜정(덱시부프로펜디.씨)",
+   "company": "(주)셀릭스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜 디.씨",
+     "amount": "400.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-08-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200708961"
+  },
+  {
+   "itemSeq": "200709010",
+   "name": "다산덱시부프로펜정400밀리그램(덱시부프로펜디.씨)",
+   "company": "(주)다산제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜 디.씨.",
+     "amount": "400.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-08-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200709010"
+  },
+  {
+   "itemSeq": "200709253",
+   "name": "덱스리펜정(덱시부프로펜 디.씨.)",
+   "company": "알리코제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜 디.씨.",
+     "amount": "400",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-08-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200709253"
+  },
+  {
+   "itemSeq": "200709318",
+   "name": "아이소펜정(덱시부프로펜)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "400",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-08-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200709318"
+  },
+  {
+   "itemSeq": "200709249",
+   "name": "자이펜정(덱시부프로펜 디.씨.)",
+   "company": "(주)일화",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜 디.씨.",
+     "amount": "400",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-08-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200709249"
+  },
+  {
+   "itemSeq": "200709527",
+   "name": "올스펜정(덱시부프로펜 디.씨)",
+   "company": "(주)아이월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜 디.씨",
+     "amount": "400.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-08-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200709527"
+  },
+  {
+   "itemSeq": "200709908",
+   "name": "덱타론정400밀리그램(덱시부프로펜 디.씨.)",
+   "company": "(주)넥스팜코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜 디.씨.",
+     "amount": "400",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-08-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200709908"
+  },
+  {
+   "itemSeq": "200709915",
+   "name": "덱시핀정(덱시부프로펜디.씨)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜 디.씨.",
+     "amount": "400.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-08-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200709915"
+  },
+  {
+   "itemSeq": "200905162",
+   "name": "덱시로그펜정(덱시부프로펜디.씨)(수출용)",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜디씨",
+     "amount": "400",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-07-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200905162"
+  },
+  {
+   "itemSeq": "201404202",
+   "name": "덱스론정400밀리그램(덱시부프로펜 디.씨.)",
+   "company": "(주)이든파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜 디.씨.",
+     "amount": "400",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-09-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404202"
+  },
+  {
+   "itemSeq": "201500245",
+   "name": "비알덱시펜정(덱시부프로펜디.씨)",
+   "company": "(주)보령바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜 디.씨",
+     "amount": "400.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-01-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201500245"
+  },
+  {
+   "itemSeq": "201602338",
+   "name": "덱시디펜정400밀리그램(덱시부프로펜디.씨.)",
+   "company": "경동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜 디.씨.",
+     "amount": "400.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-04-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201602338"
+  },
+  {
+   "itemSeq": "201602517",
+   "name": "덱시딜정400mg(덱시부프로펜디.씨.)",
+   "company": "조아제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜 디.씨.",
+     "amount": "400.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201602517"
+  },
+  {
+   "itemSeq": "201802579",
+   "name": "애니펜정400밀리그램(덱시부프로펜디.씨)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜 디.씨.",
+     "amount": "400.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-06-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201802579"
+  },
+  {
+   "itemSeq": "200000930",
+   "name": "닥스펜정(덱시부프로펜)",
+   "company": "(주)바이넥스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-04-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200000930"
+  },
+  {
+   "itemSeq": "200001368",
+   "name": "애니펜정300밀리그램(덱시부프로펜)",
+   "company": "안국약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-10-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200001368"
+  },
+  {
+   "itemSeq": "200101016",
+   "name": "데코라펜정(덱시부프로펜)",
+   "company": "(주)비보존제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-02-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200101016"
+  },
+  {
+   "itemSeq": "200100323",
+   "name": "팍스정(덱시부프로펜)",
+   "company": "(주)에이프로젠바이오로직스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-03-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200100323"
+  },
+  {
+   "itemSeq": "200100915",
+   "name": "애니펜정150밀리그램(덱시부프로펜)",
+   "company": "안국약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "150.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-04-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200100915"
+  },
+  {
+   "itemSeq": "200101683",
+   "name": "덱스핀정(덱시부프로펜디.씨)",
+   "company": "한국유나이티드제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜디.씨",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-06-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200101683"
+  },
+  {
+   "itemSeq": "200100922",
+   "name": "로노펜정(덱시부프로펜)",
+   "company": "태극제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-07-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200100922"
+  },
+  {
+   "itemSeq": "200100417",
+   "name": "덱사펜정(덱시부프로펜)",
+   "company": "하나제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-07-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200100417"
+  },
+  {
+   "itemSeq": "200100960",
+   "name": "펜타우드정(덱시부프로펜)",
+   "company": "(주)제뉴파마",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-07-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200100960"
+  },
+  {
+   "itemSeq": "200103882",
+   "name": "프리메정(덱시부프로펜디.씨)",
+   "company": "한국프라임제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜 디.씨",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-08-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200103882"
+  },
+  {
+   "itemSeq": "200103343",
+   "name": "팬스타정(덱시부프로펜)",
+   "company": "(주)서울제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-10-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200103343"
+  },
+  {
+   "itemSeq": "200201695",
+   "name": "맥스펜정(덱시부프로펜)",
+   "company": "오스틴제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-03-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200201695"
+  },
+  {
+   "itemSeq": "200202148",
+   "name": "그리펜-에스정(덱시부프로펜)",
+   "company": "신일제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-08-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200202148"
+  },
+  {
+   "itemSeq": "200201784",
+   "name": "쎄락틸정300밀리그람(덱시부프로펜디.씨.)",
+   "company": "고려제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜 디.씨.",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-08-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200201784"
+  },
+  {
+   "itemSeq": "200202755",
+   "name": "에스프로펜정(덱시부프로펜)",
+   "company": "(주)유영제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-10-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200202755"
+  },
+  {
+   "itemSeq": "200201329",
+   "name": "디프로펜정300밀리그램(덱시부프로펜디.씨.)",
+   "company": "부광유니파마(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜 디.씨.",
+     "amount": "300.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-10-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200201329"
+  },
+  {
+   "itemSeq": "200201831",
+   "name": "애스펜정(덱시부프로펜)",
+   "company": "영일제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-12-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200201831"
+  },
+  {
+   "itemSeq": "200302371",
+   "name": "에스빌연질캡슐(덱시부프로펜)",
+   "company": "(주)알피바이오",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-10-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200302371"
+  },
+  {
+   "itemSeq": "200400135",
+   "name": "덱시로펜정(덱시부프로펜)",
+   "company": "동광제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-07-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400135"
+  },
+  {
+   "itemSeq": "200400485",
+   "name": "이지엔6프로연질캡슐(덱시부프로펜)(수출명:DAUFENSoftCapsule,SPEEDFEN)",
+   "company": "(주)대웅제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-10-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400485"
+  },
+  {
+   "itemSeq": "200401219",
+   "name": "데코라펜연질캡슐(덱시부프로펜)",
+   "company": "(주)비보존제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-10-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401219"
+  },
+  {
+   "itemSeq": "200512203",
+   "name": "솔루펜연질캡슐(덱시부프로펜)",
+   "company": "현대약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-11-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200512203"
+  },
+  {
+   "itemSeq": "200608160",
+   "name": "맥시부펜시럽(덱시부프로펜)",
+   "company": "한미약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "1.2",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2006-07-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200608160"
+  },
+  {
+   "itemSeq": "200700876",
+   "name": "파날디정(덱시부프로펜)",
+   "company": "초당약품공업(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-01-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200700876"
+  },
+  {
+   "itemSeq": "200710817",
+   "name": "맥시부펜이알정300밀리그램(덱시부프로펜)",
+   "company": "한미약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-09-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200710817"
+  },
+  {
+   "itemSeq": "200808462",
+   "name": "덱시원연질캡슐(덱시부프로펜)",
+   "company": "한국코러스(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-08-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200808462"
+  },
+  {
+   "itemSeq": "200809274",
+   "name": "덱시부펜연질캡슐(덱시부프로펜)",
+   "company": "제일헬스사이언스(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-09-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200809274"
+  },
+  {
+   "itemSeq": "200900041",
+   "name": "덱시엔연질캡슐(덱시부프로펜)",
+   "company": "에스케이케미칼(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-01-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200900041"
+  },
+  {
+   "itemSeq": "200900682",
+   "name": "굿스펜연질캡슐(덱시부프로펜)",
+   "company": "광동제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-01-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200900682"
+  },
+  {
+   "itemSeq": "200902364",
+   "name": "이프렌에스연질캡슐(덱시부프로펜)",
+   "company": "삼진제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-04-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200902364"
+  },
+  {
+   "itemSeq": "200903482",
+   "name": "릴리펜덱시연질캡슐(덱시부프로펜)",
+   "company": "(주)동구바이오제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-05-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200903482"
+  },
+  {
+   "itemSeq": "200903668",
+   "name": "에스빈연질캡슐(덱시부프로펜)",
+   "company": "한솔신약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-05-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200903668"
+  },
+  {
+   "itemSeq": "200904082",
+   "name": "로노펜300연질캡슐(덱시부프로펜)",
+   "company": "태극제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-06-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200904082"
+  },
+  {
+   "itemSeq": "200904441",
+   "name": "프로펜디연질캡슐(덱시부프로펜)",
+   "company": "(주)서흥",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-06-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200904441"
+  },
+  {
+   "itemSeq": "200904632",
+   "name": "맥시쿨펜연질캡슐(덱시부프로펜)",
+   "company": "(주)에이프로젠바이오로직스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-06-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200904632"
+  },
+  {
+   "itemSeq": "200904881",
+   "name": "페인엔젤-프로연질캡슐(덱시부프로펜)",
+   "company": "제이더블유중외제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-07-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200904881"
+  },
+  {
+   "itemSeq": "200905055",
+   "name": "디퓨텐연질캡슐(덱시부프로펜)",
+   "company": "동성제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-07-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200905055"
+  },
+  {
+   "itemSeq": "200905196",
+   "name": "프리엔연질캡슐(덱시부프로펜)",
+   "company": "동국제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-07-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200905196"
+  },
+  {
+   "itemSeq": "200905351",
+   "name": "덱스쿨연질캡슐(덱시부프로펜)",
+   "company": "일양약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-07-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200905351"
+  },
+  {
+   "itemSeq": "200905315",
+   "name": "자이펜연질캡슐300mg(덱시부프로펜)",
+   "company": "(주)일화",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-07-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200905315"
+  },
+  {
+   "itemSeq": "201000953",
+   "name": "애니펜시럽(덱시부프로펜)",
+   "company": "안국약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "1.2",
+     "unit": "그램"
+    },
+    {
+     "name": "덱시부프로펜",
+     "amount": "1.2",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2010-01-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201000953"
+  },
+  {
+   "itemSeq": "201005606",
+   "name": "키즈부펜시럽(덱시부프로펜)",
+   "company": "(주)유유제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "1200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-09-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201005606"
+  },
+  {
+   "itemSeq": "201005694",
+   "name": "덱시탑시럽(덱시부프로펜)",
+   "company": "건일제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "1.2",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2010-09-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201005694"
+  },
+  {
+   "itemSeq": "201005697",
+   "name": "맥스프로시럽(덱시부프로펜)",
+   "company": "일성아이에스(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "1.2",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2010-09-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201005697"
+  },
+  {
+   "itemSeq": "201005692",
+   "name": "소니펜시럽(덱시부프로펜)",
+   "company": "제이더블유신약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "1.2",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2010-09-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201005692"
+  },
+  {
+   "itemSeq": "201005753",
+   "name": "맥시펜시럽(덱시부프로펜)",
+   "company": "진양제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "1.2",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2010-09-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201005753"
+  },
+  {
+   "itemSeq": "201005795",
+   "name": "닥스펜시럽(덱시부프로펜)",
+   "company": "(주)바이넥스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "1.2",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2010-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201005795"
+  },
+  {
+   "itemSeq": "201005800",
+   "name": "코코페디시럽(덱시부프로펜)",
+   "company": "삼아제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "1200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201005800"
+  },
+  {
+   "itemSeq": "201006494",
+   "name": "덱시부시럽(덱시부프로펜)",
+   "company": "(주)팜젠사이언스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "1.20",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2010-10-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201006494"
+  },
+  {
+   "itemSeq": "201100502",
+   "name": "터논연질캡슐(덱시부프로펜)",
+   "company": "(주)종근당",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-01-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201100502"
+  },
+  {
+   "itemSeq": "201107084",
+   "name": "맥스프로펜시럽(덱시부프로펜)",
+   "company": "(주)테라젠이텍스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "1.2",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2011-09-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201107084"
+  },
+  {
+   "itemSeq": "201110516",
+   "name": "덱시푸루펜연질캡슐(덱시부프로펜)",
+   "company": "영진약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-11-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201110516"
+  },
+  {
+   "itemSeq": "201110646",
+   "name": "덱스피드연질캡슐(덱시부프로펜)",
+   "company": "(주)유한양행",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-12-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201110646"
+  },
+  {
+   "itemSeq": "201206383",
+   "name": "바로소펜연질캡슐(덱시부프로펜)",
+   "company": "(주)유유제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-08-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206383"
+  },
+  {
+   "itemSeq": "201207377",
+   "name": "글로덱시정300mg(덱시부프로펜)",
+   "company": "(주)킵스바이오파마",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-10-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201207377"
+  },
+  {
+   "itemSeq": "201305834",
+   "name": "디프로펜시럽(덱시부프로펜)",
+   "company": "부광유니파마(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "1.2",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2013-02-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201305834"
+  },
+  {
+   "itemSeq": "201308922",
+   "name": "에스부펜정(덱시부프로펜)",
+   "company": "삼천당제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-08-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201308922"
+  },
+  {
+   "itemSeq": "201309080",
+   "name": "코키즈펜시럽(덱시부프로펜)",
+   "company": "코오롱제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "1200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-08-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309080"
+  },
+  {
+   "itemSeq": "201310950",
+   "name": "이지펜연질캡슐(덱시부프로펜)",
+   "company": "신신제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-12-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310950"
+  },
+  {
+   "itemSeq": "201401248",
+   "name": "덱쎈연질캡슐(덱시부프로펜)",
+   "company": "(주)마더스제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-03-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201401248"
+  },
+  {
+   "itemSeq": "201403363",
+   "name": "소니펜정300mg(덱시부프로펜)",
+   "company": "제이더블유신약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403363"
+  },
+  {
+   "itemSeq": "201403460",
+   "name": "리드펜플러스연질캡슐(덱시부프로펜)",
+   "company": "명문제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403460"
+  },
+  {
+   "itemSeq": "201406120",
+   "name": "비알덱시펜시럽(덱시부프로펜)",
+   "company": "(주)보령바이오파마",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "1.20",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2014-12-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201406120"
+  },
+  {
+   "itemSeq": "201501315",
+   "name": "캐롤디연질캡슐(덱시부프로펜)",
+   "company": "일동제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-03-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501315"
+  },
+  {
+   "itemSeq": "201502386",
+   "name": "덱스트론정300밀리그램(덱시부프로펜)",
+   "company": "대화제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-04-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502386"
+  },
+  {
+   "itemSeq": "201503809",
+   "name": "덱시프렌드연질캡슐(덱시부프로펜)",
+   "company": "부광약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-06-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201503809"
+  },
+  {
+   "itemSeq": "201507100",
+   "name": "펜스톱연질캡슐(덱시부프로펜)",
+   "company": "고려제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-10-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201507100"
+  },
+  {
+   "itemSeq": "201602068",
+   "name": "덱스렌정(덱시부프로펜디.씨.)",
+   "company": "(주)오스코리아제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜 디.씨.",
+     "amount": "300.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-04-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201602068"
+  },
+  {
+   "itemSeq": "201603768",
+   "name": "엑스펜시럽(덱시부프로펜)",
+   "company": "(주)동구바이오제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "1.2",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2016-06-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603768"
+  },
+  {
+   "itemSeq": "201701383",
+   "name": "덱펜정(덱시부프로펜)",
+   "company": "(주)경보제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-03-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201701383"
+  },
+  {
+   "itemSeq": "201702324",
+   "name": "코스빌연질캡슐(덱시부프로펜)",
+   "company": "코스맥스파마(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-05-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201702324"
+  },
+  {
+   "itemSeq": "201708249",
+   "name": "덱시디펜시럽(덱시부프로펜)",
+   "company": "경동제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "1.2",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2017-12-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201708249"
+  },
+  {
+   "itemSeq": "201800862",
+   "name": "아이소펜시럽(덱시부프로펜)",
+   "company": "한국휴텍스제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "1.2",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2018-02-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201800862"
+  },
+  {
+   "itemSeq": "201801763",
+   "name": "펜타우드연질캡슐(덱시부프로펜)",
+   "company": "(주)제뉴파마",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-04-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201801763"
+  },
+  {
+   "itemSeq": "201802592",
+   "name": "바이펜연질캡슐300mg(덱시부프로펜)",
+   "company": "구주제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-06-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201802592"
+  },
+  {
+   "itemSeq": "201802676",
+   "name": "판콜아이시럽(덱시부프로펜)",
+   "company": "동화약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "1.2",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2018-06-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201802676"
+  },
+  {
+   "itemSeq": "201900282",
+   "name": "옵티제로연질캡슐(덱시부프로펜)",
+   "company": "경진제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-01-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900282"
+  },
+  {
+   "itemSeq": "201900852",
+   "name": "휴덱시연질캡슐(덱시부프로펜)",
+   "company": "(주)휴온스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-02-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900852"
+  },
+  {
+   "itemSeq": "201900962",
+   "name": "파나덱스정300밀리그램(덱시부프로펜)",
+   "company": "아주약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-02-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900962"
+  },
+  {
+   "itemSeq": "201900986",
+   "name": "디뉴펜정(덱시부프로펜)",
+   "company": "동국제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-02-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900986"
+  },
+  {
+   "itemSeq": "201902982",
+   "name": "덱스원큐연질캡슐(덱시부프로펜)",
+   "company": "동아제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902982"
+  },
+  {
+   "itemSeq": "201903015",
+   "name": "그날엔덱스연질캡슐(덱시부프로펜)",
+   "company": "경동제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903015"
+  },
+  {
+   "itemSeq": "201903568",
+   "name": "독립덱시부펜시럽(덱시부프로펜)",
+   "company": "독립바이오제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "1200",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903568"
+  },
+  {
+   "itemSeq": "201904806",
+   "name": "덱스프리연질캡슐(덱시부프로펜)",
+   "company": "(주)필인터내셔널",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-07-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201904806"
+  },
+  {
+   "itemSeq": "201905840",
+   "name": "덱브펜정300밀리그램(덱시부프로펜)",
+   "company": "이연제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905840"
+  },
+  {
+   "itemSeq": "201905836",
+   "name": "덱시네정(덱시부프로펜)",
+   "company": "(주)한풍제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905836"
+  },
+  {
+   "itemSeq": "201906058",
+   "name": "팜페인프로연질캡슐(덱시부프로펜)",
+   "company": "이연제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906058"
+  },
+  {
+   "itemSeq": "201907915",
+   "name": "맥시부키즈시럽(덱시부프로펜)",
+   "company": "(주)퍼슨",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "1.2",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2019-11-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907915"
+  },
+  {
+   "itemSeq": "201908438",
+   "name": "덱시파인정(덱시부프로펜)",
+   "company": "대한뉴팜(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-12-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908438"
+  },
+  {
+   "itemSeq": "202000676",
+   "name": "덱시딜시럽(덱시부프로펜)",
+   "company": "조아제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "1.20",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2020-02-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000676"
+  },
+  {
+   "itemSeq": "202001495",
+   "name": "탁센덱시연질캡슐(덱시부프로펜)",
+   "company": "(주)녹십자",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001495"
+  },
+  {
+   "itemSeq": "202002074",
+   "name": "페인엔젤키즈시럽(덱시부프로펜)",
+   "company": "제이더블유중외제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "1.2",
+     "unit": "그램"
+    },
+    {
+     "name": "덱시부프로펜",
+     "amount": "1.2",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2020-03-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002074"
+  },
+  {
+   "itemSeq": "202003405",
+   "name": "보령펜시럽(덱시부프로펜)",
+   "company": "(주)보령",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "1.2",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2020-05-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003405"
+  },
+  {
+   "itemSeq": "202003642",
+   "name": "대웅바이오덱시부프로펜정300밀리그램",
+   "company": "대웅바이오(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-05-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003642"
+  },
+  {
+   "itemSeq": "202003788",
+   "name": "덱스원큐에스연질캡슐(덱시부프로펜)",
+   "company": "동아제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-05-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003788"
+  },
+  {
+   "itemSeq": "202006074",
+   "name": "파날디분산정(덱시부프로펜)(수출용)",
+   "company": "초당약품공업(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "200.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-08-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202006074"
+  },
+  {
+   "itemSeq": "202401446",
+   "name": "펜다나프로연질캡슐(덱시부프로펜)",
+   "company": "신일제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-06-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401446"
+  },
+  {
+   "itemSeq": "202401681",
+   "name": "다펜덱시연질캡슐(덱시부프로펜)",
+   "company": "조아제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-07-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401681"
+  },
+  {
+   "itemSeq": "202401742",
+   "name": "덱시센연질캡슐(덱시부프로펜)",
+   "company": "(주)씨엠지제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-07-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401742"
+  },
+  {
+   "itemSeq": "202401765",
+   "name": "마이펜덱시연질캡슐(덱시부프로펜)",
+   "company": "코오롱제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-07-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401765"
+  },
+  {
+   "itemSeq": "202402740",
+   "name": "이지페인덱시연질캡슐(덱시부프로펜)",
+   "company": "경방신약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-11-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402740"
+  },
+  {
+   "itemSeq": "202500677",
+   "name": "덱센펜연질캡슐(덱시부프로펜)",
+   "company": "경남제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-03-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202500677"
+  },
+  {
+   "itemSeq": "202502479",
+   "name": "엠덱스정(덱시부프로펜디.씨)",
+   "company": "메딕스제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜 디.씨.",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-09-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502479"
+  },
+  {
+   "itemSeq": "202600946",
+   "name": "뇌신퀵연질캡슐(덱시부프로펜)",
+   "company": "씨에이치디제약주식회사",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "덱시부프로펜",
+     "amount": "300",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-04-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600946"
+  }
+ ]
+}

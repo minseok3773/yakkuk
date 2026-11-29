@@ -1,0 +1,1865 @@
+{
+ "id": "diclofenac",
+ "query": [
+  "디클로페낙"
+ ],
+ "fetched": "2026-11-28",
+ "total": 107,
+ "kept": 107,
+ "mfdsName": [
+  "디클로페낙나트륨",
+  "디클로페낙β-디메틸아미노에탄올",
+  "디클로페낙디에틸암모늄",
+  "디클로페낙",
+  "디클로페낙베타디메틸아미노에탄올",
+  "디클로페낙디에틸아민",
+  "디클로페낙에폴아민"
+ ],
+ "items": [
+  {
+   "itemSeq": "198000058",
+   "name": "디페인정(디클로페낙나트륨)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1980-03-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198000058"
+  },
+  {
+   "itemSeq": "198200559",
+   "name": "하나디클로페낙나트륨정(수출용)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1982-04-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198200559"
+  },
+  {
+   "itemSeq": "198601164",
+   "name": "하나디클로페낙나트륨정50밀리그램(수출용)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1986-03-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198601164"
+  },
+  {
+   "itemSeq": "198600666",
+   "name": "바렌탁주(디클로페낙나트륨)",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "37.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1986-06-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198600666"
+  },
+  {
+   "itemSeq": "198600424",
+   "name": "소페낙주사(디클로페낙나트륨)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1986-06-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198600424"
+  },
+  {
+   "itemSeq": "198601054",
+   "name": "레틸론정(디클로페낙나트륨)(수출용)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1986-11-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198601054"
+  },
+  {
+   "itemSeq": "198701676",
+   "name": "디낙스정25밀리그램(디클로페낙나트륨)",
+   "company": "지엘팜텍(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1987-05-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198701676"
+  },
+  {
+   "itemSeq": "198701689",
+   "name": "토라렌주(디클로페낙나트륨)(수출명:토페라렌주사(Toferareninjection))",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "37.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "37.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1987-12-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198701689"
+  },
+  {
+   "itemSeq": "198801647",
+   "name": "레틸론주(디클로페낙나트륨)(수출용)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "37.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1988-08-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198801647"
+  },
+  {
+   "itemSeq": "198902280",
+   "name": "디크놀주사(디클로페낙β-디메틸아미노에탄올)(수출용)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙β-디메틸아미노에탄올",
+     "amount": "90",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1989-09-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198902280"
+  },
+  {
+   "itemSeq": "199102335",
+   "name": "카덱신정(디클로페낙나트륨)(수출용)",
+   "company": "위더스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1991-06-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199102335"
+  },
+  {
+   "itemSeq": "199102473",
+   "name": "하원디클로페낙정25밀리그람(수출용)",
+   "company": "(주)하원제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1991-12-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199102473"
+  },
+  {
+   "itemSeq": "199200652",
+   "name": "제일제약디클로페낙나트륨주사액",
+   "company": "(주)제일제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "37.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1992-01-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199200652"
+  },
+  {
+   "itemSeq": "199301972",
+   "name": "레틸론정50밀리그람(디클로페낙나트륨)(수출용)(수출명:디클로페낙50)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1993-02-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199301972"
+  },
+  {
+   "itemSeq": "199302664",
+   "name": "구주디클로페낙주사액(수출명: JINTES)",
+   "company": "구주제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "75.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1993-10-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199302664"
+  },
+  {
+   "itemSeq": "199501223",
+   "name": "킨포인주(디클로페낙나트륨)",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "37.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1995-03-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199501223"
+  },
+  {
+   "itemSeq": "199500508",
+   "name": "옵타낙점안액(디클로페낙나트륨)(수출명: Optanac 옵타낙, Saminlac 사민락)",
+   "company": "삼일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "1",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1995-04-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199500508"
+  },
+  {
+   "itemSeq": "199501947",
+   "name": "신일디클로페낙나트륨정",
+   "company": "신일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1995-09-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199501947"
+  },
+  {
+   "itemSeq": "199501950",
+   "name": "신일디클로페낙나트륨정50밀리그람",
+   "company": "신일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1995-09-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199501950"
+  },
+  {
+   "itemSeq": "199501666",
+   "name": "영일디클로페낙나트륨정50밀리그람(수출명:디볼타렌정,메디타렌정)(수출용)",
+   "company": "영일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1995-09-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199501666"
+  },
+  {
+   "itemSeq": "199600297",
+   "name": "에스페낙주(디클로페낙나트륨)",
+   "company": "삼성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-01-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199600297"
+  },
+  {
+   "itemSeq": "199603117",
+   "name": "코러스디클로페낙주(디클로페낙나트륨)(수출명:TELOFENINJ)(수출용)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "37.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-04-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199603117"
+  },
+  {
+   "itemSeq": "199600344",
+   "name": "대한디클로페낙주(디클로페낙나트륨)(수출용)",
+   "company": "대한약품공업(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "37.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-09-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199600344"
+  },
+  {
+   "itemSeq": "199702363",
+   "name": "카페낙주사(디클로페낙나트륨)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "37.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-02-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199702363"
+  },
+  {
+   "itemSeq": "199703386",
+   "name": "디페트정(디클로페낙나트륨)(수출명 : Korus Diclofenac Tab.)(수출용)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-12-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199703386"
+  },
+  {
+   "itemSeq": "199803485",
+   "name": "디크란점안액(디클로페낙나트륨)(수출명:디클점안액)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-07-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199803485"
+  },
+  {
+   "itemSeq": "199800441",
+   "name": "아이펙신점안액(디클로페낙나트륨)",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "1",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "1.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-09-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199800441"
+  },
+  {
+   "itemSeq": "199801499",
+   "name": "삼진디클로페낙나트륨주사(수출용)",
+   "company": "삼진제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199801499"
+  },
+  {
+   "itemSeq": "199901324",
+   "name": "동구디클로페낙나트륨주75mg(수출용)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-05-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199901324"
+  },
+  {
+   "itemSeq": "200001758",
+   "name": "파마디클로페낙나트륨정100밀리그램(수출용)",
+   "company": "(주)한국파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-05-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200001758"
+  },
+  {
+   "itemSeq": "200004637",
+   "name": "오스베타주2밀리리터(디클로페낙베타디메틸아미노에탄올)",
+   "company": "유니메드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙베타디메틸아미노에탄올",
+     "amount": "45.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-07-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200004637"
+  },
+  {
+   "itemSeq": "200002445",
+   "name": "디베타씨주(디클로페낙β-디메틸아미노에탄올)(수출용)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙β-디메틸아미노에탄올",
+     "amount": "45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-11-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200002445"
+  },
+  {
+   "itemSeq": "200001074",
+   "name": "뉴페낙주사2밀리리터(디클로페낙β-디메틸아미노에탄올)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙β-디메틸아미노에탄올",
+     "amount": "45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-11-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200001074"
+  },
+  {
+   "itemSeq": "200004912",
+   "name": "크낙주2밀리리터(디클로페낙베타디메틸아미노에탄올)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙β-디메틸아미노에탄올",
+     "amount": "45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-12-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200004912"
+  },
+  {
+   "itemSeq": "200102371",
+   "name": "페나카주사2ml(디클로페낙β-디메틸아미노에탄올)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙β-디메틸아미노에탄올",
+     "amount": "45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-01-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200102371"
+  },
+  {
+   "itemSeq": "200103036",
+   "name": "디크놀주사2밀리리터(디클로페낙β-디메틸아미노에탄올)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙β-디메틸아미노에탄올",
+     "amount": "45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-02-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200103036"
+  },
+  {
+   "itemSeq": "200101500",
+   "name": "유니페낙주(디클로페낙나트륨) (수출명:ALFENAL Inj)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "37.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-04-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200101500"
+  },
+  {
+   "itemSeq": "200102280",
+   "name": "다이크론주2ml(디클로페낙베타-디메틸아미노에탄올)",
+   "company": "한국넬슨제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙베타디메틸아미노에탄올",
+     "amount": "45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-05-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200102280"
+  },
+  {
+   "itemSeq": "200100154",
+   "name": "로페낙주2㎖(디클로페낙나트륨)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "37.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-07-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200100154"
+  },
+  {
+   "itemSeq": "200100155",
+   "name": "미노브이주2mL(디클로페낙β-디메틸아미노에탄올)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙β-디메틸아미노에탄올",
+     "amount": "45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-07-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200100155"
+  },
+  {
+   "itemSeq": "200202677",
+   "name": "휴온스디클로페낙나트륨주사(수출용)(수출명:DICOLONInj.,KMDICLOFENACSODIUMInj.,DICLOFENACSODIUMInj.)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-12-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200202677"
+  },
+  {
+   "itemSeq": "200301867",
+   "name": "클로페낙점안액(디클로페낙나트륨)",
+   "company": "삼천당제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-01-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200301867"
+  },
+  {
+   "itemSeq": "200400583",
+   "name": "제일제약디클로페낙나트륨주사액2.5%(수출용)",
+   "company": "(주)제일제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-02-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400583"
+  },
+  {
+   "itemSeq": "200502687",
+   "name": "뉴베타주2mL(디클로페낙β-디메틸아미노에탄올)",
+   "company": "케이엠에스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙β-디메틸아미노에탄올",
+     "amount": "45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-04-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200502687"
+  },
+  {
+   "itemSeq": "200600327",
+   "name": "유니페낙에프주(디클로페낙β-디메틸아미노에탄올)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙β-디메틸아미노에탄올",
+     "amount": "45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-01-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200600327"
+  },
+  {
+   "itemSeq": "200802500",
+   "name": "타이페낙정50밀리그람(디클로페낙나트륨)(수출용)",
+   "company": "알파제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-03-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200802500"
+  },
+  {
+   "itemSeq": "200804331",
+   "name": "파마디클로페낙나트륨정(수출용)",
+   "company": "(주)한국파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-04-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200804331"
+  },
+  {
+   "itemSeq": "200806883",
+   "name": "디페트정50mg(디클로페낙나트륨)(수출용)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-06-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200806883"
+  },
+  {
+   "itemSeq": "200807225",
+   "name": "디페트정100mg(디클로페낙나트륨)(수출용)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-06-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200807225"
+  },
+  {
+   "itemSeq": "200807920",
+   "name": "코페낙주3밀리리터(디클로페낙나트륨)(수출용)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-07-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200807920"
+  },
+  {
+   "itemSeq": "201001927",
+   "name": "휴메딕스디클로페낙나트륨주사(수출용)",
+   "company": "(주)휴메딕스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "37.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-03-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201001927"
+  },
+  {
+   "itemSeq": "201100681",
+   "name": "디페인주3ml(디클로페낙나트륨)(수출용)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-02-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201100681"
+  },
+  {
+   "itemSeq": "201604657",
+   "name": "오스타렌에프주(디클로페낙β-디메틸아미노에탄올)",
+   "company": "(주)오스코리아제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙β-디메틸아미노에탄올",
+     "amount": "45.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-07-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201604657"
+  },
+  {
+   "itemSeq": "201604658",
+   "name": "오스타렌주(디클로페낙나트륨)",
+   "company": "(주)오스코리아제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "37.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-07-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201604658"
+  },
+  {
+   "itemSeq": "201606539",
+   "name": "세로페낙주(디클로페낙나트륨)",
+   "company": "(주)화이트생명과학",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "37.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-11-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201606539"
+  },
+  {
+   "itemSeq": "201606827",
+   "name": "글로페낙주(디클로페낙나트륨)",
+   "company": "(주)킵스바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "37.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-11-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201606827"
+  },
+  {
+   "itemSeq": "201707880",
+   "name": "경동디클로페낙주(디클로페낙나트륨)(수출용)",
+   "company": "경동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "37.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-11-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201707880"
+  },
+  {
+   "itemSeq": "201707913",
+   "name": "리페낙점안액(디클로페낙나트륨)",
+   "company": "(주)휴온스메디텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "1.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-11-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201707913"
+  },
+  {
+   "itemSeq": "201900709",
+   "name": "휴클로점안액(디클로페낙나트륨)",
+   "company": "(주)휴메딕스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "1.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-01-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900709"
+  },
+  {
+   "itemSeq": "202003874",
+   "name": "휴디낙점안액(디클로페낙나트륨)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "1.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-05-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003874"
+  },
+  {
+   "itemSeq": "202106009",
+   "name": "디낙스정50밀리그램 (디클로페낙나트륨)",
+   "company": "지엘팜텍(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "50.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-08-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202106009"
+  },
+  {
+   "itemSeq": "199904095",
+   "name": "디펜겔(디클로페낙나트륨)",
+   "company": "신일제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-06-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199904095"
+  },
+  {
+   "itemSeq": "199900298",
+   "name": "나바론크림(디클로페낙디에틸암모늄)",
+   "company": "(주)에이프로젠바이오로직스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙디에틸암모늄",
+     "amount": "11.6",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-07-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199900298"
+  },
+  {
+   "itemSeq": "200004251",
+   "name": "스팅겔(디클로페낙나트륨)",
+   "company": "(주)서울제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-09-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200004251"
+  },
+  {
+   "itemSeq": "200108778",
+   "name": "볼타렌에멀겔(디클로페낙디에틸암모늄)",
+   "company": "헤일리온코리아주식회사",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙디에틸암모늄",
+     "amount": "11.6",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-12-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200108778"
+  },
+  {
+   "itemSeq": "200501177",
+   "name": "맨담디클론첩부제(디클로페낙디에틸암모늄)",
+   "company": "(주)보령",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙디에틸암모늄",
+     "amount": "120.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-02-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200501177"
+  },
+  {
+   "itemSeq": "200600735",
+   "name": "에폴민카타플라스마(디클로페낙에폴아민)",
+   "company": "대화제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙에폴아민",
+     "amount": "150.40",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-01-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200600735"
+  },
+  {
+   "itemSeq": "200705800",
+   "name": "노펜24첩부제(디클로페낙디에틸암모늄)",
+   "company": "제이더블유중외제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙디에틸암모늄",
+     "amount": "120.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-05-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200705800"
+  },
+  {
+   "itemSeq": "200906982",
+   "name": "디펜플라스타(디클로페낙나트륨)",
+   "company": "신일제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "15",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "15",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "15",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "6.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "6.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "30.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "30.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "25.179",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-09-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200906982"
+  },
+  {
+   "itemSeq": "201307879",
+   "name": "디나펜플라스타(디클로페낙나트륨)",
+   "company": "현대약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "15.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-06-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201307879"
+  },
+  {
+   "itemSeq": "201500494",
+   "name": "디클로메드액0.074%(디클로페낙)",
+   "company": "코오롱제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙",
+     "amount": "0.074",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2015-01-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201500494"
+  },
+  {
+   "itemSeq": "201501112",
+   "name": "코디톱플라스타(디클로페낙디에틸암모늄)",
+   "company": "코오롱제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙디에틸암모늄",
+     "amount": "120",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-03-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501112"
+  },
+  {
+   "itemSeq": "201503763",
+   "name": "아티벡스겔(디클로페낙디에틸암모늄)",
+   "company": "부광약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙디에틸암모늄",
+     "amount": "11.6",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-06-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201503763"
+  },
+  {
+   "itemSeq": "201505730",
+   "name": "아프니벤큐액(디클로페낙)",
+   "company": "코오롱제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙",
+     "amount": "0.074",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2015-08-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201505730"
+  },
+  {
+   "itemSeq": "201604278",
+   "name": "신신디펜쿨플라스타(디클로페낙나트륨)",
+   "company": "신신제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "15.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "30.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "22.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-07-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201604278"
+  },
+  {
+   "itemSeq": "201708500",
+   "name": "게보핏파워플라스타(디클로페낙나트륨)",
+   "company": "삼진제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "15.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "15.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "21.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "21.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "22.50",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "22.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-12-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201708500"
+  },
+  {
+   "itemSeq": "201800106",
+   "name": "제일디쿨24플라스타(디클로페낙나트륨)",
+   "company": "제일헬스사이언스(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "15.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-01-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201800106"
+  },
+  {
+   "itemSeq": "201800891",
+   "name": "그날엔딥24플라스타(디클로페낙나트륨)",
+   "company": "경동제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "15",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-02-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201800891"
+  },
+  {
+   "itemSeq": "201801390",
+   "name": "류펜프리플라스타(디클로페낙나트륨)",
+   "company": "대화제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "15.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "21.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-03-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201801390"
+  },
+  {
+   "itemSeq": "201802469",
+   "name": "아프머스엘플라스타(디클로페낙나트륨)",
+   "company": "영진약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "15.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-06-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201802469"
+  },
+  {
+   "itemSeq": "201802608",
+   "name": "코디톱쿨플라스타(디클로페낙나트륨)",
+   "company": "코오롱제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "15.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "21.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-06-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201802608"
+  },
+  {
+   "itemSeq": "201803842",
+   "name": "노펜24쿨플라스타(디클로페낙나트륨)",
+   "company": "제이더블유중외제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "15.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "21.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-09-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201803842"
+  },
+  {
+   "itemSeq": "201902572",
+   "name": "디로펜24쿨플라스타(디클로페낙나트륨)",
+   "company": "(주)시어스제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902572"
+  },
+  {
+   "itemSeq": "201905649",
+   "name": "맨담디클로엔플라스타(디클로페낙나트륨)",
+   "company": "진양제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "21.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905649"
+  },
+  {
+   "itemSeq": "201908027",
+   "name": "캐롤24더블파워플라스타(디클로페낙나트륨)",
+   "company": "일동제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "15.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-11-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908027"
+  },
+  {
+   "itemSeq": "202000733",
+   "name": "제놀롱플라스타(디클로페낙나트륨)",
+   "company": "(주)녹십자",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "15.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "21.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-02-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000733"
+  },
+  {
+   "itemSeq": "202002110",
+   "name": "디센플러스카타플라스마(디클로페낙나트륨)",
+   "company": "(주)티디에스팜",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "140.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "140.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "70.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "70.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "96.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "96.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "96.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002110"
+  },
+  {
+   "itemSeq": "202002817",
+   "name": "트라스트디펜플라스타(디클로페낙나트륨)",
+   "company": "에스케이케미칼(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "15",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002817"
+  },
+  {
+   "itemSeq": "202008404",
+   "name": "오라센업액(디클로페낙)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙",
+     "amount": "0.074",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2020-12-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202008404"
+  },
+  {
+   "itemSeq": "202008458",
+   "name": "조아구강청액(디클로페낙)",
+   "company": "조아제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙",
+     "amount": "74",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-12-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202008458"
+  },
+  {
+   "itemSeq": "202008503",
+   "name": "이바니싹액(디클로페낙)",
+   "company": "(주)마더스제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙",
+     "amount": "0.074",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2020-12-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202008503"
+  },
+  {
+   "itemSeq": "202101212",
+   "name": "아프모겐큐인후스프레이(디클로페낙)",
+   "company": "코오롱제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙",
+     "amount": "0.148",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2021-02-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202101212"
+  },
+  {
+   "itemSeq": "202101198",
+   "name": "이바넨큐액(디클로페낙)",
+   "company": "(주)씨엠지제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙",
+     "amount": "0.074",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2021-02-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202101198"
+  },
+  {
+   "itemSeq": "202103144",
+   "name": "디쿨파워플라스타(디클로페낙나트륨)",
+   "company": "(주)티디에스팜",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "140.000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "70.000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "70.000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "105.000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "35.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-04-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202103144"
+  },
+  {
+   "itemSeq": "202202254",
+   "name": "디나펜카타플라스마(디클로페낙나트륨)",
+   "company": "현대약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "96.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-05-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202202254"
+  },
+  {
+   "itemSeq": "202301761",
+   "name": "사라펜쿨카타플라스마(디클로페낙나트륨)",
+   "company": "동국제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "96.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-06-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301761"
+  },
+  {
+   "itemSeq": "202302480",
+   "name": "디클로맥스플라스타(디클로페낙나트륨)",
+   "company": "신신제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "140",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "70",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "6.157",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "0.785",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-08-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302480"
+  },
+  {
+   "itemSeq": "202302836",
+   "name": "디클로하이카타플라스마(디클로페낙나트륨)",
+   "company": "(주)다산제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "96.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-09-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302836"
+  },
+  {
+   "itemSeq": "202400559",
+   "name": "게보핏스트롱카타플라스마(디클로페낙나트륨)",
+   "company": "삼진제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "96.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-03-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202400559"
+  },
+  {
+   "itemSeq": "202401785",
+   "name": "류마스탑파워플라스타(디클로페낙나트륨)",
+   "company": "(주)삼양바이오팜",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "70.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-07-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401785"
+  },
+  {
+   "itemSeq": "202501065",
+   "name": "디클로맥스겔(디클로페낙디에틸암모늄)",
+   "company": "신신제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙디에틸암모늄",
+     "amount": "11.60",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-04-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202501065"
+  },
+  {
+   "itemSeq": "202501608",
+   "name": "안티푸라민쿨겔(디클로페낙디에틸암모늄)",
+   "company": "(주)유한양행",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙디에틸암모늄",
+     "amount": "11.60",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-06-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202501608"
+  },
+  {
+   "itemSeq": "202502368",
+   "name": "팜파스카타플라스마(디클로페낙나트륨)",
+   "company": "대화제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "140.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "117.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-09-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502368"
+  },
+  {
+   "itemSeq": "202503121",
+   "name": "삭시네플라스타(디클로페낙나트륨)",
+   "company": "대원제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "140.000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "70.000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "70.000",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "105.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-11-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202503121"
+  },
+  {
+   "itemSeq": "202503128",
+   "name": "쎈디펜플라스타(디클로페낙나트륨)",
+   "company": "신일제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "70.000",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-12-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202503128"
+  },
+  {
+   "itemSeq": "202503165",
+   "name": "삭시네카타플라스마(디클로페낙나트륨)",
+   "company": "대원제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "140.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "140.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "70.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "70.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "96.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "96.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙나트륨",
+     "amount": "96.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-12-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202503165"
+  },
+  {
+   "itemSeq": "201501386",
+   "name": "디페낙겔1%(디클로페낙디에틸암모늄)",
+   "company": "태극제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "디클로페낙디에틸암모늄",
+     "amount": "11.6",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "디클로페낙디에틸아민",
+     "amount": "11.6",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-03-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501386"
+  }
+ ]
+}

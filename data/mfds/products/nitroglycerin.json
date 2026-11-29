@@ -1,0 +1,138 @@
+{
+ "id": "nitroglycerin",
+ "query": [
+  "니트로글리세린"
+ ],
+ "fetched": "2026-11-29",
+ "total": 8,
+ "kept": 8,
+ "mfdsName": [
+  "희석니트로글리세린",
+  "묽은니트로글리세린",
+  "희석한니트로글리세린용액",
+  "희석된니트로글리세린",
+  "희석된니트로글리세린(니트로글리세린2%유당)"
+ ],
+ "items": [
+  {
+   "itemSeq": "198601406",
+   "name": "명문니트로글리세린0.6밀리그램설하정",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "묽은니트로글리세린",
+     "amount": "30.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1986-04-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198601406"
+  },
+  {
+   "itemSeq": "199302773",
+   "name": "니트로주사(묽은니트로글리세린)(수출용)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "묽은니트로글리세린",
+     "amount": "524.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1993-01-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199302773"
+  },
+  {
+   "itemSeq": "199302790",
+   "name": "니트로주사1퍼센트(희석된니트로글리세린)-수출용",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "희석니트로글리세린",
+     "amount": "1000.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1993-06-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199302790"
+  },
+  {
+   "itemSeq": "199702380",
+   "name": "하나니트로글리세린0.6밀리그람설하정",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "희석된니트로글리세린(니트로글리세린2%유당)",
+     "amount": "30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-03-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199702380"
+  },
+  {
+   "itemSeq": "199806670",
+   "name": "니트로링구알주사(희석된니트로글리세린)",
+   "company": "(주)한국유니팜",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "희석된니트로글리세린",
+     "amount": "50.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-12-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199806670"
+  },
+  {
+   "itemSeq": "199907071",
+   "name": "니트로링구알스프레이(희석한니트로글리세린용액)",
+   "company": "(주)한국유니팜",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "희석한니트로글리세린용액",
+     "amount": "15.24",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "1999-03-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199907071"
+  },
+  {
+   "itemSeq": "200808565",
+   "name": "렉토제식연고(희석니트로글리세린)",
+   "company": "(주)글로벌데이몬파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "희석니트로글리세린",
+     "amount": "40",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-08-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200808565"
+  },
+  {
+   "itemSeq": "200906091",
+   "name": "파사렉트연고(희석니트로글리세린)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "희석니트로글리세린",
+     "amount": "40",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-08-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200906091"
+  }
+ ]
+}

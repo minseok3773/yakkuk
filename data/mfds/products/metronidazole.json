@@ -1,0 +1,330 @@
+{
+ "id": "metronidazole",
+ "query": [
+  "메트로니다졸"
+ ],
+ "fetched": "2026-11-29",
+ "total": 20,
+ "kept": 20,
+ "mfdsName": [
+  "메트로니다졸",
+  "메트로니다졸벤조산염"
+ ],
+ "items": [
+  {
+   "itemSeq": "196500004",
+   "name": "후라시닐정(메트로니다졸)",
+   "company": "에이치케이이노엔(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트로니다졸",
+     "amount": "250",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1965-08-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=196500004"
+  },
+  {
+   "itemSeq": "198400094",
+   "name": "트리젤주(메트로니다졸)",
+   "company": "제이더블유중외제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트로니다졸",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1984-09-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198400094"
+  },
+  {
+   "itemSeq": "199500289",
+   "name": "메트리날주(메트로니다졸제제)",
+   "company": "대한약품공업(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트로니다졸",
+     "amount": "500",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1995-03-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199500289"
+  },
+  {
+   "itemSeq": "199907229",
+   "name": "로섹스겔0.75%(메트로니다졸)",
+   "company": "갈더마코리아(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트로니다졸",
+     "amount": "0.75",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "1999-03-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199907229"
+  },
+  {
+   "itemSeq": "199902024",
+   "name": "메로겔(메트로니다졸)",
+   "company": "(주)비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트로니다졸",
+     "amount": "7.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-06-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199902024"
+  },
+  {
+   "itemSeq": "199900910",
+   "name": "후라니졸주(메트로니다졸)",
+   "company": "알보젠코리아(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트로니다졸",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-10-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199900910"
+  },
+  {
+   "itemSeq": "200308640",
+   "name": "메로졸정(메트로니다졸)(수출용)(수출명:Merozole Tablets)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트로니다졸",
+     "amount": "250",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-03-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200308640"
+  },
+  {
+   "itemSeq": "200703651",
+   "name": "메티다졸주사(메트로니다졸)(수출용)",
+   "company": "천우신약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트로니다졸",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-03-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200703651"
+  },
+  {
+   "itemSeq": "200708766",
+   "name": "알파메트로니다졸정(수출용)",
+   "company": "알파제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트로니다졸",
+     "amount": "250",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-07-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200708766"
+  },
+  {
+   "itemSeq": "201003807",
+   "name": "아스테리아정250밀리그램(메트로니다졸)(수출용)(수출명:METRONIDAZOLE-ASTERIA TAB.250mg)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트로니다졸",
+     "amount": "250",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-05-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201003807"
+  },
+  {
+   "itemSeq": "201003808",
+   "name": "아스테리아정500밀리그램(메트로니다졸)(수출용)(수출명:METRONIDAZOLE-ASTERIA TAB.500mg)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트로니다졸",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트로니다졸",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-05-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201003808"
+  },
+  {
+   "itemSeq": "201500344",
+   "name": "프라임메트로니다졸정500밀리그램(수출용)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트로니다졸",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-01-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201500344"
+  },
+  {
+   "itemSeq": "201905935",
+   "name": "로멕스겔(메트로니다졸)",
+   "company": "주식회사더유제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트로니다졸",
+     "amount": "7.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905935"
+  },
+  {
+   "itemSeq": "202004447",
+   "name": "메트로킴분산정500밀리그램(메트로니다졸벤조산염)(수출용)(수출명:Metro-Kim Dispersible Tablets 500mg)",
+   "company": "초당약품공업(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트로니다졸벤조산염",
+     "amount": "804.19",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-06-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202004447"
+  },
+  {
+   "itemSeq": "202106400",
+   "name": "메트라겔(메트로니다졸)(수출용)",
+   "company": "시믹씨엠오코리아주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트로니다졸",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-09-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202106400"
+  },
+  {
+   "itemSeq": "202202494",
+   "name": "메트로킴분산정250밀리그램(메트로니다졸벤조산염)(수출용)(수출명:Metro-Kim Dispersible Tablets 250mg)",
+   "company": "초당약품공업(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트로니다졸벤조산염",
+     "amount": "402.10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-06-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202202494"
+  },
+  {
+   "itemSeq": "202402169",
+   "name": "메트로킴캡슐250밀리그램(메트로니다졸)(수출용)",
+   "company": "초당약품공업(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트로니다졸",
+     "amount": "250.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-09-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402169"
+  },
+  {
+   "itemSeq": "202402170",
+   "name": "메트로킴캡슐500밀리그램(메트로니다졸)(수출용)",
+   "company": "초당약품공업(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트로니다졸",
+     "amount": "500.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-09-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402170"
+  },
+  {
+   "itemSeq": "199701456",
+   "name": "오라덴정(수출용)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메트로니다졸",
+     "amount": "125",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "스피라마이신",
+     "amount": "750000",
+     "unit": "아이.유"
+    }
+   ],
+   "permitDate": "1997-09-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199701456"
+  },
+  {
+   "itemSeq": "202601108",
+   "name": "페리메디치과용연고(미노사이클린염산염이수화물, 메트로니다졸벤조산염)",
+   "company": "엠엑스바이오주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "미노사이클린염산염이수화물",
+     "amount": "21.6",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메트로니다졸벤조산염",
+     "amount": "402.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-04-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601108"
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "id": "zaltoprofen",
+ "query": [
+  "잘토프로펜"
+ ],
+ "fetched": "2026-11-29",
+ "total": 16,
+ "kept": 16,
+ "mfdsName": [
+  "잘토프로펜"
+ ],
+ "items": [
+  {
+   "itemSeq": "199701525",
+   "name": "솔레톤정(잘토프로펜)",
+   "company": "에이치케이이노엔(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "잘토프로펜",
+     "amount": "80.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-05-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199701525"
+  },
+  {
+   "itemSeq": "200500992",
+   "name": "라보펜정(잘토프로펜)",
+   "company": "삼천당제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "잘토프로펜",
+     "amount": "80.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-06-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200500992"
+  },
+  {
+   "itemSeq": "200502711",
+   "name": "자이로펜정(잘토프로펜)",
+   "company": "(주)유영제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "잘토프로펜",
+     "amount": "80.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-10-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200502711"
+  },
+  {
+   "itemSeq": "200702615",
+   "name": "잘트론정(잘토프로펜)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "잘토프로펜",
+     "amount": "80",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-02-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702615"
+  },
+  {
+   "itemSeq": "200802328",
+   "name": "유러펜정(잘토프로펜)",
+   "company": "(주)한국피엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "잘토프로펜",
+     "amount": "80",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-02-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200802328"
+  },
+  {
+   "itemSeq": "201404541",
+   "name": "잘트로펜정(잘토프로펜)",
+   "company": "일양바이오팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "잘토프로펜",
+     "amount": "80",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404541"
+  },
+  {
+   "itemSeq": "201501437",
+   "name": "잘토프정(잘토프로펜)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "잘토프로펜",
+     "amount": "80.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-03-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501437"
+  },
+  {
+   "itemSeq": "201602274",
+   "name": "잘레톤정(잘토프로펜)",
+   "company": "(주)셀트리온제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "잘토프로펜",
+     "amount": "80",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-04-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201602274"
+  },
+  {
+   "itemSeq": "201800173",
+   "name": "잘토맥정(잘토프로펜)",
+   "company": "맥널티제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "잘토프로펜",
+     "amount": "80",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-01-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201800173"
+  },
+  {
+   "itemSeq": "201804287",
+   "name": "삼성잘토프로펜정",
+   "company": "삼성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "잘토프로펜",
+     "amount": "80.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-10-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201804287"
+  },
+  {
+   "itemSeq": "201901893",
+   "name": "잘토맥스정(잘토프로펜)",
+   "company": "코스맥스파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "잘토프로펜",
+     "amount": "80.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-03-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901893"
+  },
+  {
+   "itemSeq": "201902799",
+   "name": "와이잘토프로펜정",
+   "company": "(주)옵투스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "잘토프로펜",
+     "amount": "80.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902799"
+  },
+  {
+   "itemSeq": "201904396",
+   "name": "잘토젠정(잘토프로펜)",
+   "company": "(주)새한제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "잘토프로펜",
+     "amount": "80.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-06-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201904396"
+  },
+  {
+   "itemSeq": "201904651",
+   "name": "잘프로펜정(잘토프로펜)",
+   "company": "익수제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "잘토프로펜",
+     "amount": "80",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-07-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201904651"
+  },
+  {
+   "itemSeq": "202000620",
+   "name": "잘프펜정(잘토프로펜)",
+   "company": "건일바이오팜주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "잘토프로펜",
+     "amount": "80.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-02-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000620"
+  },
+  {
+   "itemSeq": "202001798",
+   "name": "일성잘토프로펜정80밀리그램",
+   "company": "일성아이에스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "잘토프로펜",
+     "amount": "80.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001798"
+  }
+ ]
+}

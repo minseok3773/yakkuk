@@ -1,0 +1,887 @@
+{
+ "id": "fentanyl",
+ "query": [
+  "펜타닐"
+ ],
+ "fetched": "2026-11-28",
+ "total": 57,
+ "kept": 57,
+ "mfdsName": [
+  "펜타닐시트르산염",
+  "펜타닐",
+  "펜타닐시트르산염(미분화)",
+  "구연산펜타닐"
+ ],
+ "items": [
+  {
+   "itemSeq": "198601875",
+   "name": "명문구연산펜타닐주사",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "0.0785",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1986-09-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198601875"
+  },
+  {
+   "itemSeq": "198802974",
+   "name": "제일펜타닐시트르산염주사(수출용)",
+   "company": "(주)제일제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐",
+     "amount": "78.5",
+     "unit": "마이크로그램"
+    }
+   ],
+   "permitDate": "1988-10-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198802974"
+  },
+  {
+   "itemSeq": "199403310",
+   "name": "비씨펜타닐시트르산염주사",
+   "company": "(주)비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "78.5",
+     "unit": "마이크로그램"
+    }
+   ],
+   "permitDate": "1994-01-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199403310"
+  },
+  {
+   "itemSeq": "199604972",
+   "name": "구주구연산펜타닐주사",
+   "company": "구주제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "0.0785",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1996-11-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199604972"
+  },
+  {
+   "itemSeq": "199704613",
+   "name": "하나구연산펜타닐주사",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "0.0785",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-02-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199704613"
+  },
+  {
+   "itemSeq": "200410834",
+   "name": "한림펜타닐주사(펜타닐시트르산염)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "78.5",
+     "unit": "마이크로그램"
+    },
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "78.5",
+     "unit": "마이크로그램"
+    }
+   ],
+   "permitDate": "2004-01-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200410834"
+  },
+  {
+   "itemSeq": "200605327",
+   "name": "액틱구강정200마이크로그램(펜타닐시트르산염)",
+   "company": "현대약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "0.3142",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-05-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200605327"
+  },
+  {
+   "itemSeq": "200605328",
+   "name": "액틱구강정400마이크로그램(펜타닐시트르산염)",
+   "company": "현대약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "0.6284",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-05-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200605328"
+  },
+  {
+   "itemSeq": "200605329",
+   "name": "액틱구강정600마이크로그램(펜타닐시트르산염)",
+   "company": "현대약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "0.9426",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-05-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200605329"
+  },
+  {
+   "itemSeq": "200605330",
+   "name": "액틱구강정800마이크로그램(펜타닐시트르산염)",
+   "company": "현대약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "1.2568",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-05-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200605330"
+  },
+  {
+   "itemSeq": "201200585",
+   "name": "대원펜타닐시트르산염주사액",
+   "company": "대원제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "78.5",
+     "unit": "마이크로그램"
+    }
+   ],
+   "permitDate": "2012-01-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201200585"
+  },
+  {
+   "itemSeq": "201201125",
+   "name": "펜타듀르패취100μg/h(펜타닐)",
+   "company": "(주)한국팜비오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐",
+     "amount": "11.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-02-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201201125"
+  },
+  {
+   "itemSeq": "201201129",
+   "name": "펜타듀르패취12ug/h(펜타닐)",
+   "company": "(주)한국팜비오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐",
+     "amount": "1.375",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-02-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201201129"
+  },
+  {
+   "itemSeq": "201201128",
+   "name": "펜타듀르패취25μg/h(펜타닐)",
+   "company": "(주)한국팜비오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐",
+     "amount": "2.75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-02-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201201128"
+  },
+  {
+   "itemSeq": "201201127",
+   "name": "펜타듀르패취50μg/h(펜타닐)",
+   "company": "(주)한국팜비오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐",
+     "amount": "5.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-02-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201201127"
+  },
+  {
+   "itemSeq": "201300115",
+   "name": "명문펜타닐시트르산염주사(앰플)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "0.0785",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-01-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201300115"
+  },
+  {
+   "itemSeq": "201302208",
+   "name": "명문펜타닐패취12㎍/h(펜타닐)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐",
+     "amount": "2.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-01-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201302208"
+  },
+  {
+   "itemSeq": "201302209",
+   "name": "명문펜타닐패취25㎍/h(펜타닐)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐",
+     "amount": "4.2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-01-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201302209"
+  },
+  {
+   "itemSeq": "201302210",
+   "name": "명문펜타닐패취50㎍/h(펜타닐)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐",
+     "amount": "8.4",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-01-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201302210"
+  },
+  {
+   "itemSeq": "201305188",
+   "name": "펜타덤패취12μg/h(펜타닐)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐",
+     "amount": "1.26",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-02-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201305188"
+  },
+  {
+   "itemSeq": "201305187",
+   "name": "펜타덤패취25μg/h(펜타닐)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐",
+     "amount": "2.52",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-02-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201305187"
+  },
+  {
+   "itemSeq": "201305189",
+   "name": "펜타덤패취50μg/h(펜타닐)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐",
+     "amount": "5.04",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-02-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201305189"
+  },
+  {
+   "itemSeq": "201307775",
+   "name": "펜토라박칼정800마이크로그램(펜타닐시트르산염)",
+   "company": "(주)한독테바",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "1.257",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-06-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201307775"
+  },
+  {
+   "itemSeq": "201307940",
+   "name": "펜토라박칼정100마이크로그램(펜타닐시트르산염)",
+   "company": "(주)한독테바",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "0.157",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-06-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201307940"
+  },
+  {
+   "itemSeq": "201307941",
+   "name": "펜토라박칼정200마이크로그램(펜타닐시트르산염)",
+   "company": "(주)한독테바",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "0.314",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-06-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201307941"
+  },
+  {
+   "itemSeq": "201307942",
+   "name": "펜토라박칼정400마이크로그램(펜타닐시트르산염)",
+   "company": "(주)한독테바",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "0.628",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-06-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201307942"
+  },
+  {
+   "itemSeq": "201307943",
+   "name": "펜토라박칼정600마이크로그램(펜타닐시트르산염)",
+   "company": "(주)한독테바",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "0.943",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-06-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201307943"
+  },
+  {
+   "itemSeq": "201400641",
+   "name": "인스타닐나잘스프레이50마이크로그램(펜타닐시트르산염)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "0.785",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-02-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201400641"
+  },
+  {
+   "itemSeq": "201400643",
+   "name": "인스타닐나잘스프레이200마이크로그램(펜타닐시트르산염)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "3.140",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-02-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201400643"
+  },
+  {
+   "itemSeq": "201400642",
+   "name": "인스타닐나잘스프레이100마이크로그램(펜타닐시트르산염)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "1.570",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-02-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201400642"
+  },
+  {
+   "itemSeq": "201402208",
+   "name": "앱스트랄설하정100마이크로그램(펜타닐시트르산염)",
+   "company": "한국메나리니(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염(미분화)",
+     "amount": "157.1",
+     "unit": "마이크로그램"
+    }
+   ],
+   "permitDate": "2014-05-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402208"
+  },
+  {
+   "itemSeq": "201402209",
+   "name": "앱스트랄설하정200마이크로그램(펜타닐시트르산염)",
+   "company": "한국메나리니(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염(미분화)",
+     "amount": "314.2",
+     "unit": "마이크로그램"
+    }
+   ],
+   "permitDate": "2014-05-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402209"
+  },
+  {
+   "itemSeq": "201402210",
+   "name": "앱스트랄설하정300마이크로그램(펜타닐시트르산염)",
+   "company": "한국메나리니(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염(미분화)",
+     "amount": "471.3",
+     "unit": "마이크로그램"
+    }
+   ],
+   "permitDate": "2014-05-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402210"
+  },
+  {
+   "itemSeq": "201402211",
+   "name": "앱스트랄설하정400마이크로그램(펜타닐시트르산염)",
+   "company": "한국메나리니(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염(미분화)",
+     "amount": "628.4",
+     "unit": "마이크로그램"
+    }
+   ],
+   "permitDate": "2014-05-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402211"
+  },
+  {
+   "itemSeq": "201403360",
+   "name": "명문펜타닐패취12㎍/h(펜타닐)(수출용)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐",
+     "amount": "2.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403360"
+  },
+  {
+   "itemSeq": "201403355",
+   "name": "명문펜타닐패취25㎍/h(펜타닐)(수출용)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐",
+     "amount": "4.2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403355"
+  },
+  {
+   "itemSeq": "201403356",
+   "name": "명문펜타닐패취50㎍/h(펜타닐)(수출용)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐",
+     "amount": "8.4",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403356"
+  },
+  {
+   "itemSeq": "201504512",
+   "name": "비씨펜타닐시트르산염주사(수출용)",
+   "company": "주|비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "78.5",
+     "unit": "마이크로그램"
+    }
+   ],
+   "permitDate": "2015-07-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201504512"
+  },
+  {
+   "itemSeq": "201506803",
+   "name": "펜타덤패취100㎍/h(펜타닐)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐",
+     "amount": "10.08",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-09-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201506803"
+  },
+  {
+   "itemSeq": "201508432",
+   "name": "한림펜타닐시트르산염주사(수출용)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "78.5",
+     "unit": "마이크로그램"
+    }
+   ],
+   "permitDate": "2015-12-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201508432"
+  },
+  {
+   "itemSeq": "201601710",
+   "name": "펜타칸설하정 133마이크로그램(펜타닐시트르산염)",
+   "company": "(주)한국팜비오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "0.21",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201601710"
+  },
+  {
+   "itemSeq": "201601706",
+   "name": "펜타칸설하정 267마이크로그램(펜타닐시트르산염)",
+   "company": "(주)한국팜비오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "0.42",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201601706"
+  },
+  {
+   "itemSeq": "201601707",
+   "name": "펜타칸설하정 400마이크로그램 (펜타닐시트르산염)",
+   "company": "(주)한국팜비오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "0.63",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201601707"
+  },
+  {
+   "itemSeq": "201601708",
+   "name": "펜타칸설하정 533마이크로그램(펜타닐시트르산염)",
+   "company": "(주)한국팜비오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "0.84",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201601708"
+  },
+  {
+   "itemSeq": "201707583",
+   "name": "나르코설하정100마이크로그램(펜타닐시트르산염)",
+   "company": "(주)비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "157.1",
+     "unit": "마이크로그램"
+    }
+   ],
+   "permitDate": "2017-10-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201707583"
+  },
+  {
+   "itemSeq": "201804098",
+   "name": "나르코설하정200마이크로그램(펜타닐시트르산염)",
+   "company": "(주)비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "314.2",
+     "unit": "마이크로그램"
+    }
+   ],
+   "permitDate": "2018-10-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201804098"
+  },
+  {
+   "itemSeq": "201804456",
+   "name": "나르코설하정300마이크로그램(펜타닐시트르산염)",
+   "company": "(주)비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "471.3",
+     "unit": "마이크로그램"
+    }
+   ],
+   "permitDate": "2018-11-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201804456"
+  },
+  {
+   "itemSeq": "202000148",
+   "name": "팩펜트나잘스프레이100마이크로그램(펜타닐시트르산염)",
+   "company": "한국메나리니(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "1.570",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-01-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000148"
+  },
+  {
+   "itemSeq": "202000149",
+   "name": "팩펜트나잘스프레이400마이크로그램(펜타닐시트르산염)",
+   "company": "한국메나리니(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "6.280",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-01-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000149"
+  },
+  {
+   "itemSeq": "202004529",
+   "name": "비씨펜타닐시트르산염주사(바이알)(수출용)",
+   "company": "주|비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "78.5",
+     "unit": "마이크로그램"
+    }
+   ],
+   "permitDate": "2020-06-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202004529"
+  },
+  {
+   "itemSeq": "202004965",
+   "name": "구주구연산펜타닐주사(수출용)",
+   "company": "구주제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "0.0785",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-07-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202004965"
+  },
+  {
+   "itemSeq": "202100400",
+   "name": "펜타덤패취100μg/h(펜타닐)(수출용)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐",
+     "amount": "10.08",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-01-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202100400"
+  },
+  {
+   "itemSeq": "202100397",
+   "name": "펜타덤패취12μg/h(펜타닐)(수출용)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐",
+     "amount": "1.26",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-01-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202100397"
+  },
+  {
+   "itemSeq": "202100398",
+   "name": "펜타덤패취25μg/h(펜타닐)(수출용)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐",
+     "amount": "2.52",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-01-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202100398"
+  },
+  {
+   "itemSeq": "202100399",
+   "name": "펜타덤패취50μg/h(펜타닐)(수출용)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐",
+     "amount": "5.04",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-01-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202100399"
+  },
+  {
+   "itemSeq": "202601936",
+   "name": "하나구연산펜타닐주사(수출용)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펜타닐시트르산염",
+     "amount": "0.0785",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-07-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601936"
+  },
+  {
+   "itemSeq": "200009385",
+   "name": "일리움아자닐주사",
+   "company": "(주)보람농산",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "구연산펜타닐",
+     "amount": "0.8",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "아자페론",
+     "amount": "6.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "염산싸이라진",
+     "amount": "116.6",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-06-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200009385"
+  }
+ ]
+}

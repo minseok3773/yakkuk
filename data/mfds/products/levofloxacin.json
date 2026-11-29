@@ -1,0 +1,3286 @@
+{
+ "id": "levofloxacin",
+ "query": [
+  "레보플록사신"
+ ],
+ "fetched": "2026-11-29",
+ "total": 212,
+ "kept": 212,
+ "mfdsName": [
+  "레보플록사신수화물",
+  "레보플록사신",
+  "레보플록사신½수화물"
+ ],
+ "items": [
+  {
+   "itemSeq": "199400461",
+   "name": "제일크라비트정(레보플록사신)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1994-04-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199400461"
+  },
+  {
+   "itemSeq": "199400369",
+   "name": "레보펙신정(레보플록사신수화물)",
+   "company": "일동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1994-08-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199400369"
+  },
+  {
+   "itemSeq": "199701979",
+   "name": "레보파정(레보플록사신수화물)(수출명:VOLEXINTABLET)",
+   "company": "영일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보플록사신",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-12-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199701979"
+  },
+  {
+   "itemSeq": "199800903",
+   "name": "레사신정(레보플록사신수화물)(수출명:LESACIN,LENTACIN)",
+   "company": "(주)일화",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "102.49",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-04-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199800903"
+  },
+  {
+   "itemSeq": "199801012",
+   "name": "레보탐정(레보플록사신)",
+   "company": "에스에스팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-09-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199801012"
+  },
+  {
+   "itemSeq": "199800676",
+   "name": "크라비트주(레보플록사신)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신",
+     "amount": "5.1246",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199800676"
+  },
+  {
+   "itemSeq": "199800454",
+   "name": "레보카신정(레보플록사신수화물)",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-10-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199800454"
+  },
+  {
+   "itemSeq": "199801473",
+   "name": "레브록신정(레보플록사신수화물)",
+   "company": "(주)한국파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "102.49",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-10-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199801473"
+  },
+  {
+   "itemSeq": "199806978",
+   "name": "레폭신정(레보플록사신수화물)",
+   "company": "경동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-11-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199806978"
+  },
+  {
+   "itemSeq": "199803884",
+   "name": "레비신정100mg(레보플록사신)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199803884"
+  },
+  {
+   "itemSeq": "199801522",
+   "name": "원플록신정(레보플록사신수화물)",
+   "company": "대원제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-12-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199801522"
+  },
+  {
+   "itemSeq": "199801901",
+   "name": "카바스타정(레보플록사신수화물)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-12-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199801901"
+  },
+  {
+   "itemSeq": "199802234",
+   "name": "레바록스정100밀리그램(레보플록사신수화물)(수출명:레보플록스, 레바닉정)",
+   "company": "(주)팜젠사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "102.49",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보플록사신수화물",
+     "amount": "102.49",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-12-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199802234"
+  },
+  {
+   "itemSeq": "199801298",
+   "name": "레록신정(레보플록사신수화물)",
+   "company": "(주)메디카코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-12-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199801298"
+  },
+  {
+   "itemSeq": "199801068",
+   "name": "레보스타정(레보플록사신)",
+   "company": "삼천당제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "102.49",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-12-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199801068"
+  },
+  {
+   "itemSeq": "199903254",
+   "name": "레보푸라신정(레보플록사신수화물)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-01-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199903254"
+  },
+  {
+   "itemSeq": "199900886",
+   "name": "레보프록신정(레보플록사신수화물)",
+   "company": "(주)에이프로젠바이오로직스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-04-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199900886"
+  },
+  {
+   "itemSeq": "199900121",
+   "name": "레펙신정(레보플록사신수화물)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-05-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199900121"
+  },
+  {
+   "itemSeq": "199901759",
+   "name": "네보락신정(레보플록사신수화물)",
+   "company": "(주)셀릭스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-06-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199901759"
+  },
+  {
+   "itemSeq": "200001521",
+   "name": "노팍신정(레보플록사신수화물)",
+   "company": "일양약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-03-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200001521"
+  },
+  {
+   "itemSeq": "200103330",
+   "name": "레보박터정(레보플록사신수화물)",
+   "company": "(주)서울제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-01-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200103330"
+  },
+  {
+   "itemSeq": "200109567",
+   "name": "크라비트점안액(레보플록사신 수화물)",
+   "company": "한국산텐제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-04-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200109567"
+  },
+  {
+   "itemSeq": "200101393",
+   "name": "라이록사신정(레보플록사신수화물)",
+   "company": "제이더블유신약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "102.49",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-07-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200101393"
+  },
+  {
+   "itemSeq": "200200715",
+   "name": "동성레보플록사신정(레보플록사신수화물)",
+   "company": "동성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-03-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200200715"
+  },
+  {
+   "itemSeq": "200202476",
+   "name": "레프로신정(레보플록사신수화물)",
+   "company": "영풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-03-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200202476"
+  },
+  {
+   "itemSeq": "200202193",
+   "name": "레복사신정100밀리그램(레보플록사신수화물)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-09-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200202193"
+  },
+  {
+   "itemSeq": "200201176",
+   "name": "동구레보플록사신수화물정100mg",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "102.49",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-12-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200201176"
+  },
+  {
+   "itemSeq": "200302725",
+   "name": "레폭사신정(레보플록사신수화물)(수출명:LEFOXACINTablet)",
+   "company": "(주)넥스팜코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-01-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200302725"
+  },
+  {
+   "itemSeq": "200301937",
+   "name": "위더스레보플록사신정100밀리그램(레보플록사신수화물)",
+   "company": "위더스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "102.49",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-05-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200301937"
+  },
+  {
+   "itemSeq": "200300626",
+   "name": "레보파신정(레보플록사신수화물)(수출명: LEVOGEM)",
+   "company": "알리코제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-09-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200300626"
+  },
+  {
+   "itemSeq": "200400700",
+   "name": "크록사신정(레보플록사신수화물)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-02-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400700"
+  },
+  {
+   "itemSeq": "200402430",
+   "name": "레포리아정250mg(레보플록사신수화물)(수출용)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "256.2",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-05-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402430"
+  },
+  {
+   "itemSeq": "200404008",
+   "name": "레보플정(레보플록사신)(수출용)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-07-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200404008"
+  },
+  {
+   "itemSeq": "200403041",
+   "name": "유니레보정(레보플록사신수화물)",
+   "company": "구주제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-09-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200403041"
+  },
+  {
+   "itemSeq": "200401810",
+   "name": "레보록신주(레보플록사신수화물)(수출명: Uniloxin inj.5mg/mL)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.1246",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-11-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401810"
+  },
+  {
+   "itemSeq": "200400330",
+   "name": "레보펙신주(레보플록사신수화물)",
+   "company": "일동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.1246",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.1246",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-11-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400330"
+  },
+  {
+   "itemSeq": "200400034",
+   "name": "레포신주(레보플록사신수화물)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.1246",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-11-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400034"
+  },
+  {
+   "itemSeq": "200401544",
+   "name": "이노엔레보플록사신주",
+   "company": "에이치케이이노엔(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신",
+     "amount": "5.1246",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-12-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401544"
+  },
+  {
+   "itemSeq": "200401767",
+   "name": "레복스주(레보플록사신수화물)",
+   "company": "(주)오스코리아제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.1246",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-12-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401767"
+  },
+  {
+   "itemSeq": "200400314",
+   "name": "레보카신주(레보플록사신수화물)",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.46",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-12-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400314"
+  },
+  {
+   "itemSeq": "200501434",
+   "name": "프로신주(레보플록사신수화물)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.1246",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-01-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200501434"
+  },
+  {
+   "itemSeq": "200500187",
+   "name": "레펙신주(레보플록사신수화물)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.46",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-01-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200500187"
+  },
+  {
+   "itemSeq": "200501546",
+   "name": "레브록신주(레보플록사신수화물)",
+   "company": "(주)한국파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.1246",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-02-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200501546"
+  },
+  {
+   "itemSeq": "200500919",
+   "name": "레보프록신주(레보플록사신수화물)",
+   "company": "(주)씨엘팜",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.1246",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-02-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200500919"
+  },
+  {
+   "itemSeq": "200503079",
+   "name": "렉타신주(레보플록사신수화물)",
+   "company": "유니메드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.1246",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-03-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200503079"
+  },
+  {
+   "itemSeq": "200704488",
+   "name": "크라비트정250밀리그람(레보플록사신)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신",
+     "amount": "256.15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-01-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200704488"
+  },
+  {
+   "itemSeq": "200600109",
+   "name": "크라비트정500밀리그람(레보플록사신)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신",
+     "amount": "512.3",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-01-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200600109"
+  },
+  {
+   "itemSeq": "200608214",
+   "name": "네오록스정100mg(레보플록사신)(수출용)",
+   "company": "(주)하원제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-07-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200608214"
+  },
+  {
+   "itemSeq": "200703280",
+   "name": "레보펙신정500밀리그램\n(레보플록사신수화물)",
+   "company": "일동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.30",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-03-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200703280"
+  },
+  {
+   "itemSeq": "200704412",
+   "name": "큐레복스점안액(레보플록사신수화물)",
+   "company": "(주)태준제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-04-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200704412"
+  },
+  {
+   "itemSeq": "200705151",
+   "name": "레이보신정(레보플록사신)(수출용)",
+   "company": "천우신약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신",
+     "amount": "500",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-05-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200705151"
+  },
+  {
+   "itemSeq": "200705180",
+   "name": "레보트라점안액\n(레보플록사신수화물)",
+   "company": "(주)바이넥스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-05-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200705180"
+  },
+  {
+   "itemSeq": "200705246",
+   "name": "레보스타점안액(레보플록사신수화물)",
+   "company": "삼천당제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-05-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200705246"
+  },
+  {
+   "itemSeq": "200705239",
+   "name": "성원애드콕레보플록사신500mg정(레보플록사신)(수출용)",
+   "company": "성원애드콕제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-05-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200705239"
+  },
+  {
+   "itemSeq": "200705542",
+   "name": "레보크라점안액(레보플록사신수화물)",
+   "company": "풍림무약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-05-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200705542"
+  },
+  {
+   "itemSeq": "200705554",
+   "name": "렉타신점안액(레보플록사신수화물)(1회용), 렉타신점안액(레보플록사신수화물)",
+   "company": "유니메드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-05-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200705554"
+  },
+  {
+   "itemSeq": "200705611",
+   "name": "레보펙신점안액(레보플록사신수화물)",
+   "company": "일동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-05-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200705611"
+  },
+  {
+   "itemSeq": "200706886",
+   "name": "오큐레보점안액0.5%(레보플록사신수화물)",
+   "company": "삼일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-06-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200706886"
+  },
+  {
+   "itemSeq": "200707488",
+   "name": "레보틴점안액(레보플록사신수화물)",
+   "company": "대우제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-06-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200707488"
+  },
+  {
+   "itemSeq": "200709888",
+   "name": "레보플레쉬점안액(레보플록사신수화물)",
+   "company": "(주)옵투스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-08-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200709888"
+  },
+  {
+   "itemSeq": "200709873",
+   "name": "레복사신점안액0.5%(레보플록사신수화물)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-08-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200709873"
+  },
+  {
+   "itemSeq": "200710767",
+   "name": "레트록신점안액(레보플록사신수화물)",
+   "company": "케이엠에스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-09-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200710767"
+  },
+  {
+   "itemSeq": "200710882",
+   "name": "레보펙신정250밀리그램\n(레보플록사신수화물)",
+   "company": "일동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "256.15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-09-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200710882"
+  },
+  {
+   "itemSeq": "200800333",
+   "name": "동구레보플록사신수화물정500mg",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.3",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-01-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200800333"
+  },
+  {
+   "itemSeq": "200800332",
+   "name": "동구레보플록사신수화물정250mg",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "256.15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-01-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200800332"
+  },
+  {
+   "itemSeq": "200800506",
+   "name": "삼익레보플록사신정(레보플록사신수화물)(수출명 : Beeocuracin Tab.)(수출용)",
+   "company": "삼익제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-01-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200800506"
+  },
+  {
+   "itemSeq": "200801708",
+   "name": "레보킹점안액(레보플록사신수화물)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-02-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200801708"
+  },
+  {
+   "itemSeq": "200804034",
+   "name": "뉴모신정750mg(레보플록사신)(수출용)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신",
+     "amount": "768.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-04-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200804034"
+  },
+  {
+   "itemSeq": "200804144",
+   "name": "레보스타정500mg(레보플록사신)(수출용)",
+   "company": "삼천당제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신",
+     "amount": "512.3",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보플록사신",
+     "amount": "512.3",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-04-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200804144"
+  },
+  {
+   "itemSeq": "200804225",
+   "name": "렉타신정250밀리그램(레보플록사신수화물)",
+   "company": "유니메드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "256.15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-04-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200804225"
+  },
+  {
+   "itemSeq": "200805811",
+   "name": "레복사신정500밀리그램(레보플록사신수화물)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-05-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200805811"
+  },
+  {
+   "itemSeq": "200806028",
+   "name": "레포신정100밀리그램(레보플록사신)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-05-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200806028"
+  },
+  {
+   "itemSeq": "200903888",
+   "name": "레프퀸인퓨전주(레보플록사신수화물)",
+   "company": "대한약품공업(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.1246",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-06-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200903888"
+  },
+  {
+   "itemSeq": "200905257",
+   "name": "프로신정250밀리그램(레보플록사신)(수출용)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신",
+     "amount": "256.15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-07-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200905257"
+  },
+  {
+   "itemSeq": "200905938",
+   "name": "레복사신정250밀리그램(레보플록사신수화물)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "256.25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-07-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200905938"
+  },
+  {
+   "itemSeq": "201003399",
+   "name": "렉사신정(레보플록사신)(수출용)(수출명: ① Lexacin Tab. ② Levorex Tab. ③ Levofloxacin-Asteria Tab.)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신",
+     "amount": "500",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-05-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201003399"
+  },
+  {
+   "itemSeq": "201003392",
+   "name": "렉사신정100mg(레보플록사신)(수출용)(수출명: ① Lexacin Tab. 100mg ② Levorex Tab.100mg ③ Levofloxacin-Asteria Tab.100mg)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-05-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201003392"
+  },
+  {
+   "itemSeq": "201003822",
+   "name": "안국레보플록사신주(수출용)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신",
+     "amount": "5.1246",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-06-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201003822"
+  },
+  {
+   "itemSeq": "201004128",
+   "name": "렉사신정250mg(레보플록사신)(수출용)(수출명: ① Lexacin Tab.250mg ② Levorex Tab.250mg ③ Levofloxacin-Asteria Tab.250mg)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신",
+     "amount": "250.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-06-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201004128"
+  },
+  {
+   "itemSeq": "201105697",
+   "name": "위더스레보플록사신정500밀리그램(레보플록사신수화물)",
+   "company": "위더스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.30",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-08-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201105697"
+  },
+  {
+   "itemSeq": "201108601",
+   "name": "안국레보플록사신점안액(수출용)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-10-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201108601"
+  },
+  {
+   "itemSeq": "201203044",
+   "name": "제이더블유레보플록사신주",
+   "company": "제이더블유생명과학(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신½수화물",
+     "amount": "0.51246",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2012-04-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201203044"
+  },
+  {
+   "itemSeq": "201207060",
+   "name": "글로비트정(레보플록사신수화물)",
+   "company": "(주)킵스바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-10-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201207060"
+  },
+  {
+   "itemSeq": "201207113",
+   "name": "레보카신점안액(레보플록사신수화물)",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-10-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201207113"
+  },
+  {
+   "itemSeq": "201207402",
+   "name": "레보라신정(레보플록사신수화물)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-10-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201207402"
+  },
+  {
+   "itemSeq": "201210744",
+   "name": "레나신정(레보플록사신수화물)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-12-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201210744"
+  },
+  {
+   "itemSeq": "201302165",
+   "name": "레보바이정(레보플록사신수화물)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "102.49",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-01-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201302165"
+  },
+  {
+   "itemSeq": "201302619",
+   "name": "환인레보플록사신정100밀리그램(레보플록사신수화물)",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-01-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201302619"
+  },
+  {
+   "itemSeq": "201306830",
+   "name": "아티라점안액(레보플록사신)(수출용)",
+   "company": "대한약품공업(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-04-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201306830"
+  },
+  {
+   "itemSeq": "201306988",
+   "name": "레포리아주(레보플록사신수화물)(수출용)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.1246",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-04-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201306988"
+  },
+  {
+   "itemSeq": "201307951",
+   "name": "리레보점안액(레보플록사신수화물)",
+   "company": "(주)휴온스메디텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-06-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201307951"
+  },
+  {
+   "itemSeq": "201307960",
+   "name": "크라박터정(레보플록사신수화물)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-07-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201307960"
+  },
+  {
+   "itemSeq": "201308471",
+   "name": "카바스타점안액(레보플록사신수화물)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-07-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201308471"
+  },
+  {
+   "itemSeq": "201309123",
+   "name": "레노보정(레보플록사신수화물)",
+   "company": "(주)퍼슨",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-08-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309123"
+  },
+  {
+   "itemSeq": "201309314",
+   "name": "대웅레보플록사신점안액0.5%(레보플록사신수화물)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-09-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309314"
+  },
+  {
+   "itemSeq": "201309425",
+   "name": "대웅레보플록사신정100밀리그램(레보플록사신수화물)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-09-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309425"
+  },
+  {
+   "itemSeq": "201309833",
+   "name": "하이록신정500mg(레보플록사신수화물)",
+   "company": "(주)화이트생명과학",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-10-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309833"
+  },
+  {
+   "itemSeq": "201310598",
+   "name": "프로신점안액(레보플록사신수화물)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-12-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310598"
+  },
+  {
+   "itemSeq": "201310716",
+   "name": "크라프록신정100mg(레보플록사신수화물)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-12-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310716"
+  },
+  {
+   "itemSeq": "201401011",
+   "name": "레지닌주(레보플록사신수화물)(수출용)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.1246",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-03-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201401011"
+  },
+  {
+   "itemSeq": "201401334",
+   "name": "레보트라정(레보플록사신수화물)",
+   "company": "(주)바이넥스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "102.49",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-03-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201401334"
+  },
+  {
+   "itemSeq": "201401406",
+   "name": "크라보신점안액(레보플록사신수화물)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-03-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201401406"
+  },
+  {
+   "itemSeq": "201402142",
+   "name": "레보프란점안액(레보플록사신수화물)",
+   "company": "대한약품공업(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-05-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402142"
+  },
+  {
+   "itemSeq": "201402851",
+   "name": "하이록신정250mg(레보플록사신수화물)",
+   "company": "(주)화이트생명과학",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "256.15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-06-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402851"
+  },
+  {
+   "itemSeq": "201402876",
+   "name": "레보아인점안액(레보플록사신수화물)",
+   "company": "(주)넥스팜코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-06-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402876"
+  },
+  {
+   "itemSeq": "201403017",
+   "name": "아이레보점안액0.5%(레보플록사신수화물)",
+   "company": "(주)제뉴파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403017"
+  },
+  {
+   "itemSeq": "201403115",
+   "name": "화일레보플록사신점안액(레보플록사신수화물)",
+   "company": "화일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403115"
+  },
+  {
+   "itemSeq": "201403186",
+   "name": "알피레보플록사신정100밀리그램(레보플록사신수화물)",
+   "company": "(주)알피바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403186"
+  },
+  {
+   "itemSeq": "201403287",
+   "name": "하이록신정100mg(레보플록사신수화물)",
+   "company": "(주)화이트생명과학",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "102.49",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403287"
+  },
+  {
+   "itemSeq": "201403322",
+   "name": "아이레보신점안액(레보플록사신수화물)",
+   "company": "신신제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403322"
+  },
+  {
+   "itemSeq": "201403940",
+   "name": "레보플로정(레보플록사신수화물)",
+   "company": "(주)이든파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-08-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403940"
+  },
+  {
+   "itemSeq": "201403944",
+   "name": "휴록사신정100mg(레보플록사신수화물)",
+   "company": "(주)휴비스트제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "102.49",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-08-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403944"
+  },
+  {
+   "itemSeq": "201404445",
+   "name": "레포리아정100mg(레보플록사신수화물)(수출용)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "102.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-09-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404445"
+  },
+  {
+   "itemSeq": "201404444",
+   "name": "레포리아정500mg(레보플록사신수화물)(수출용)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-09-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404444"
+  },
+  {
+   "itemSeq": "201404678",
+   "name": "레크로신정(레보플록사신수화물)",
+   "company": "한화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "102.49",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-10-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404678"
+  },
+  {
+   "itemSeq": "201404833",
+   "name": "에이프로젠레보플록사신정500밀리그램(레보플록사신수화물)(수출용)",
+   "company": "(주)에이프로젠바이오로직스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-10-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404833"
+  },
+  {
+   "itemSeq": "201404998",
+   "name": "레보프록스점안액(레보플록사신수화물)",
+   "company": "(주)비앤씨코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-10-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404998"
+  },
+  {
+   "itemSeq": "201404979",
+   "name": "리플록신정100밀리그램(레보플록사신수화물)",
+   "company": "건일바이오팜주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-10-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404979"
+  },
+  {
+   "itemSeq": "201405442",
+   "name": "레보파신정500mg(레보플록사신수화물)(수출용) (수출명:BORAFLOX tab.)",
+   "company": "알리코제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.3",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-11-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405442"
+  },
+  {
+   "itemSeq": "201405594",
+   "name": "레보플정500밀리그램(레보플록사신수화물)(수출용)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.3",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-11-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405594"
+  },
+  {
+   "itemSeq": "201406037",
+   "name": "레보카신정750밀리그램(레보플록사신수화물)",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "768.70",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-12-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201406037"
+  },
+  {
+   "itemSeq": "201406125",
+   "name": "레보플러스정750밀리그램(레보플록사신수화물)",
+   "company": "코오롱제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "768.45",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-12-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201406125"
+  },
+  {
+   "itemSeq": "201406317",
+   "name": "그라벨라점안액(레보플록사신수화물)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-12-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201406317"
+  },
+  {
+   "itemSeq": "201502450",
+   "name": "레사크라정100밀리그램(레보플록사신수화물)",
+   "company": "익수제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "102.49",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-04-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502450"
+  },
+  {
+   "itemSeq": "201502781",
+   "name": "레보하이점안액(레보플록사신수화물)",
+   "company": "(주)킵스바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-05-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502781"
+  },
+  {
+   "itemSeq": "201503031",
+   "name": "라이트레보점안액(레보플록사신수화물)",
+   "company": "(주)라이트팜텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-05-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201503031"
+  },
+  {
+   "itemSeq": "201504161",
+   "name": "타레린주500밀리그램(레보플록사신수화물)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.12",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-06-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201504161"
+  },
+  {
+   "itemSeq": "201504243",
+   "name": "셀비텐주(레보플록사신수화물)(수출용)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.1246",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-06-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201504243"
+  },
+  {
+   "itemSeq": "201506122",
+   "name": "레프렉스정100mg(레보플록사신수화물)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-08-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201506122"
+  },
+  {
+   "itemSeq": "201506488",
+   "name": "삼성레보플록사신주(레보플록사신수화물)",
+   "company": "삼성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.1246",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-09-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201506488"
+  },
+  {
+   "itemSeq": "201506689",
+   "name": "하원레보플록사신주(레보플록사신수화물)",
+   "company": "(주)하원제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.1246",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-09-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201506689"
+  },
+  {
+   "itemSeq": "201508138",
+   "name": "레플록신정500mg(레보플록사신)",
+   "company": "(주)씨엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.30",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-12-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201508138"
+  },
+  {
+   "itemSeq": "201602214",
+   "name": "레포리아정750mg(레보플록사신수화물)(수출용)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "768.70",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-04-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201602214"
+  },
+  {
+   "itemSeq": "201603130",
+   "name": "셀트리온레보플록사신정100밀리그램(레보플록사신수화물)",
+   "company": "(주)셀트리온제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603130"
+  },
+  {
+   "itemSeq": "201607032",
+   "name": "유로레보정250mg(레보플록사신수화물)",
+   "company": "신신제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "256.15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-12-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201607032"
+  },
+  {
+   "itemSeq": "201607197",
+   "name": "크라보신정250밀리그램(레보플록사신수화물)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "256.15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-12-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201607197"
+  },
+  {
+   "itemSeq": "201700257",
+   "name": "유영레보플록사신주(레보플록사신수화물)",
+   "company": "(주)유영제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.1246",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-01-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201700257"
+  },
+  {
+   "itemSeq": "201701431",
+   "name": "크라프록신정500mg(레보플록사신수화물)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.3",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-03-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201701431"
+  },
+  {
+   "itemSeq": "201701554",
+   "name": "레보에프정500밀리그램(레보플록사신수화물)",
+   "company": "주식회사더유제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-03-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201701554"
+  },
+  {
+   "itemSeq": "201701601",
+   "name": "레보푸라신정250밀리그램(레보플록사신수화물)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "256.15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-04-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201701601"
+  },
+  {
+   "itemSeq": "201702139",
+   "name": "루체엘점안액(레보플록사신)",
+   "company": "(주)씨엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-04-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201702139"
+  },
+  {
+   "itemSeq": "201702349",
+   "name": "알피레보플록사신정250mg(레보플록사신수화물)",
+   "company": "(주)알피바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "256.15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-05-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201702349"
+  },
+  {
+   "itemSeq": "201704746",
+   "name": "크라비트점안액1.5%(레보플록사신수화물)",
+   "company": "한국산텐제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-06-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201704746"
+  },
+  {
+   "itemSeq": "201707114",
+   "name": "케이레보주(레보플록사신수화물)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.1246",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-09-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201707114"
+  },
+  {
+   "itemSeq": "201708021",
+   "name": "레비신정500mg(레보플록사신수화물)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.3",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-11-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201708021"
+  },
+  {
+   "itemSeq": "201708129",
+   "name": "레보아점안액0.5%(레보플록사신수화물)",
+   "company": "(주)인트로바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-11-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201708129"
+  },
+  {
+   "itemSeq": "201800126",
+   "name": "레보타신정250밀리그램(레보플록사신수화물)(수출용)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "256.15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-01-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201800126"
+  },
+  {
+   "itemSeq": "201800127",
+   "name": "레보타신정500밀리그램(레보플록사신수화물)(수출용)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.3",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-01-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201800127"
+  },
+  {
+   "itemSeq": "201800278",
+   "name": "레폭사신정500mg(레보플록사신수화물)(수출용)(수출명: Huritan Tablet)",
+   "company": "(주)넥스팜코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-01-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201800278"
+  },
+  {
+   "itemSeq": "201801057",
+   "name": "레보건정500밀리그램(레보플록사신수화물)",
+   "company": "건일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.3",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-03-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201801057"
+  },
+  {
+   "itemSeq": "201801895",
+   "name": "레보타신정100밀리그램(레보플록사신수화물)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "102.49",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-05-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201801895"
+  },
+  {
+   "itemSeq": "201802504",
+   "name": "크록사신점안액(레보플록사신수화물)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-06-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201802504"
+  },
+  {
+   "itemSeq": "201803262",
+   "name": "레폭사신주(레보플록사신수화물)",
+   "company": "(주)넥스팜코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.1246",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-08-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201803262"
+  },
+  {
+   "itemSeq": "201804599",
+   "name": "크라프록신점안액(레보플록사신수화물)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-11-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201804599"
+  },
+  {
+   "itemSeq": "201900159",
+   "name": "레보플주(레보플록사신수화물)",
+   "company": "코스맥스파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.1246",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-01-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900159"
+  },
+  {
+   "itemSeq": "201900775",
+   "name": "휴레신점안액(레보플록사신수화물)",
+   "company": "(주)휴메딕스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-01-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900775"
+  },
+  {
+   "itemSeq": "201901016",
+   "name": "휴록사신점안액(레보플록사신수화물)",
+   "company": "(주)휴비스트제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-02-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901016"
+  },
+  {
+   "itemSeq": "201901190",
+   "name": "레보텔라점안액(레보플록사신수화물)",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-02-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901190"
+  },
+  {
+   "itemSeq": "201901699",
+   "name": "레플로신정100밀리그램(레보플록사신수화물)",
+   "company": "에이치엘비제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "102.49",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-03-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901699"
+  },
+  {
+   "itemSeq": "201901897",
+   "name": "레보투정100밀리그램(레보플록사신수화물)",
+   "company": "코스맥스파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "102.49",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-03-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901897"
+  },
+  {
+   "itemSeq": "201901896",
+   "name": "레보투정500밀리그램(레보플록사신수화물)",
+   "company": "코스맥스파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-03-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901896"
+  },
+  {
+   "itemSeq": "201902151",
+   "name": "레보바이정250밀리그램(레보플록사신수화물)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "256.15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902151"
+  },
+  {
+   "itemSeq": "201902152",
+   "name": "레보바이정500밀리그램(레보플록사신수화물)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.3",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902152"
+  },
+  {
+   "itemSeq": "201902167",
+   "name": "레보에이블정500밀리그램(레보플록사신수화물)",
+   "company": "(주)인트로바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902167"
+  },
+  {
+   "itemSeq": "201902168",
+   "name": "크라보신정100밀리그램(레보플록사신수화물)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "102.49",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902168"
+  },
+  {
+   "itemSeq": "201902439",
+   "name": "유로펜타정500mg(레보플록사신수화물)",
+   "company": "주식회사큐엘파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.3",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902439"
+  },
+  {
+   "itemSeq": "201903771",
+   "name": "크레보트정(레보플록사신수화물)",
+   "company": "(주)보령바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-06-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903771"
+  },
+  {
+   "itemSeq": "201903825",
+   "name": "레보건정100밀리그램(레보플록사신수화물)",
+   "company": "건일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "100",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-06-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903825"
+  },
+  {
+   "itemSeq": "201903868",
+   "name": "레보나정100밀리그램(레보플록사신수화물)",
+   "company": "(주)한풍제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "102.49",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-06-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903868"
+  },
+  {
+   "itemSeq": "201903867",
+   "name": "레보나정500밀리그램(레보플록사신수화물)",
+   "company": "(주)한풍제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-06-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903867"
+  },
+  {
+   "itemSeq": "201904402",
+   "name": "레나신점안액(레보플록사신수화물)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-06-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201904402"
+  },
+  {
+   "itemSeq": "201905641",
+   "name": "제뉴원레보플록사신주(레보플록사신수화물)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.46",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-08-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905641"
+  },
+  {
+   "itemSeq": "201906213",
+   "name": "레보플라정500밀리그램(레보플록사신수화물)",
+   "company": "일성아이에스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-09-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906213"
+  },
+  {
+   "itemSeq": "201906311",
+   "name": "레보플라정100밀리그램(레보플록사신수화물)",
+   "company": "일성아이에스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "102.49",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-09-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906311"
+  },
+  {
+   "itemSeq": "201906844",
+   "name": "레보건정250밀리그램(레보플록사신수화물)",
+   "company": "건일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "256.15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-09-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906844"
+  },
+  {
+   "itemSeq": "201906940",
+   "name": "레보사신정250밀리그램(레보플록사신수화물)",
+   "company": "풍림무약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "256.15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906940"
+  },
+  {
+   "itemSeq": "201908038",
+   "name": "휴라비트주(레보플록사신수화물)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.46",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-11-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201908038"
+  },
+  {
+   "itemSeq": "202000924",
+   "name": "하이레보주(레보플록사신수화물)",
+   "company": "(주)다산제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5.1246",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-02-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000924"
+  },
+  {
+   "itemSeq": "202001332",
+   "name": "레복스점안액(레보플록사신수화물)(수출명:Levox-E Eye Drops)(수출용)",
+   "company": "(주)오스코리아제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-02-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001332"
+  },
+  {
+   "itemSeq": "202001383",
+   "name": "레보스타점안액1.5%(레보플록사신수화물)",
+   "company": "삼천당제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "15.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-02-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001383"
+  },
+  {
+   "itemSeq": "202001396",
+   "name": "리플록신정250밀리그램(레보플록사신수화물)",
+   "company": "건일바이오팜주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "256.15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-02-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001396"
+  },
+  {
+   "itemSeq": "202001902",
+   "name": "하이레보정100밀리그램(레보플록사신수화물)",
+   "company": "(주)다산제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "102.49",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001902"
+  },
+  {
+   "itemSeq": "202002669",
+   "name": "리플록신정500밀리그램(레보플록사신수화물)",
+   "company": "건일바이오팜주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.3",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002669"
+  },
+  {
+   "itemSeq": "202002964",
+   "name": "레보클점안액1.5%(레보플록사신수화물)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "15.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002964"
+  },
+  {
+   "itemSeq": "202003099",
+   "name": "레보프사정100밀리그램(레보플록사신수화물)",
+   "company": "주식회사케이에스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "102.49",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003099"
+  },
+  {
+   "itemSeq": "202003289",
+   "name": "국제레보플록사신수화물점안액(수출용)",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-05-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003289"
+  },
+  {
+   "itemSeq": "202003276",
+   "name": "레보플레쉬에프점안액(레보플록사신수화물),  레보플레쉬에프점안액(레보플록사신수화물)(1회용)",
+   "company": "(주)옵투스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "15.00",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보플록사신수화물",
+     "amount": "15.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-05-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003276"
+  },
+  {
+   "itemSeq": "202003279",
+   "name": "휴레보점안액(레보플록사신수화물)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-05-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003279"
+  },
+  {
+   "itemSeq": "202003832",
+   "name": "레보아점안액1.5%(레보플록사신수화물)",
+   "company": "(주)인트로바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "15.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-05-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003832"
+  },
+  {
+   "itemSeq": "202003807",
+   "name": "오큐레보점안액1.5%(레보플록사신수화물)",
+   "company": "삼일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-05-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202003807"
+  },
+  {
+   "itemSeq": "202004060",
+   "name": "레보킹점안액1.5%(레보플록사신수화물)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "15.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-05-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202004060"
+  },
+  {
+   "itemSeq": "202004754",
+   "name": "레보트라점안액1.5%(레보플록사신수화물)",
+   "company": "(주)바이넥스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-06-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202004754"
+  },
+  {
+   "itemSeq": "202004914",
+   "name": "하이레보정500밀리그램(레보플록사신수화물)",
+   "company": "(주)다산제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-07-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202004914"
+  },
+  {
+   "itemSeq": "202005561",
+   "name": "레보틴점안액1.5%(레보플록사신수화물),레보틴점안액1.5%(레보플록사신수화물)(1회용)",
+   "company": "대우제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "15",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보플록사신수화물",
+     "amount": "15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-07-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202005561"
+  },
+  {
+   "itemSeq": "202005609",
+   "name": "라이트레보점안액1.5%(레보플록사신수화물)",
+   "company": "(주)라이트팜텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-08-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202005609"
+  },
+  {
+   "itemSeq": "202005744",
+   "name": "레보프란점안액1.5%(레보플록사신수화물)",
+   "company": "대한약품공업(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-08-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202005744"
+  },
+  {
+   "itemSeq": "202006287",
+   "name": "레보플로점안액(레보플록사신수화물)",
+   "company": "(주)이든파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-09-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202006287"
+  },
+  {
+   "itemSeq": "202100015",
+   "name": "레보하이점안액1.5%(레보플록사신수화물)",
+   "company": "(주)킵스바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-01-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202100015"
+  },
+  {
+   "itemSeq": "202105195",
+   "name": "레보크라점안액1.5%(레보플록사신수화물)",
+   "company": "풍림무약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-07-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202105195"
+  },
+  {
+   "itemSeq": "202105452",
+   "name": "레보아인점안액(레보플록사신수화물)(수출명: Shiny Eye Drops)(수출용)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-07-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202105452"
+  },
+  {
+   "itemSeq": "202202084",
+   "name": "휴레보점안액1.5%(레보플록사신수화물)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "15.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2022-05-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202202084"
+  },
+  {
+   "itemSeq": "202300326",
+   "name": "레복사신점안액1.5%(레보플록사신수화물)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "15.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-01-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202300326"
+  },
+  {
+   "itemSeq": "202301688",
+   "name": "렉타신점안액1.5%(레보플록사신수화물)",
+   "company": "유니메드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-05-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301688"
+  },
+  {
+   "itemSeq": "202303177",
+   "name": "레보틴점안액(레보플록사신수화물)(수출용)",
+   "company": "대우제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-11-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202303177"
+  },
+  {
+   "itemSeq": "202303209",
+   "name": "크록사신점안액1.5%(레보플록사신수화물)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "15.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-11-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202303209"
+  },
+  {
+   "itemSeq": "202401153",
+   "name": "레보카신점안액1.5%(레보플록사신수화물)(1회용)",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "15.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-05-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401153"
+  },
+  {
+   "itemSeq": "202500766",
+   "name": "아이레보점안액1.5%(레보플록사신수화물)",
+   "company": "(주)제뉴파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "15.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-04-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202500766"
+  },
+  {
+   "itemSeq": "202501122",
+   "name": "동구레보신정250mg(레보플록사신)(수출용)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신",
+     "amount": "250.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-05-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202501122"
+  },
+  {
+   "itemSeq": "202600847",
+   "name": "그라벨라1.5%에스디점안액(레보플록사신수화물)(1회용)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "15",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-03-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600847"
+  },
+  {
+   "itemSeq": "200704550",
+   "name": "레보클점안액(레보플록사신수화물)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보플록사신",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-04-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200704550"
+  },
+  {
+   "itemSeq": "200711322",
+   "name": "디안플록스정(레보플록사신)(수출용)\n(Dianflox tab.)",
+   "company": "영풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신",
+     "amount": "500",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보플록사신수화물",
+     "amount": "512.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-09-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200711322"
+  },
+  {
+   "itemSeq": "201206102",
+   "name": "비스낭점안액(레보플록사신수화물)(수출용)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "레보플록사신",
+     "amount": "5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "레보플록사신수화물",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-07-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206102"
+  }
+ ]
+}

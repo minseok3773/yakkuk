@@ -1,0 +1,239 @@
+{
+ "id": "azilsartan",
+ "query": [
+  "아질사르탄"
+ ],
+ "fetched": "2026-11-28",
+ "total": 13,
+ "kept": 13,
+ "mfdsName": [
+  "아질사르탄메독소밀칼륨"
+ ],
+ "items": [
+  {
+   "itemSeq": "202303419",
+   "name": "이달비정40밀리그램(아질사르탄메독소밀칼륨)",
+   "company": "(주)셀트리온제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아질사르탄메독소밀칼륨",
+     "amount": "42.68",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-12-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202303419"
+  },
+  {
+   "itemSeq": "202303420",
+   "name": "이달비정80밀리그램(아질사르탄메독소밀칼륨)",
+   "company": "(주)셀트리온제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아질사르탄메독소밀칼륨",
+     "amount": "85.36",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2023-12-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202303420"
+  },
+  {
+   "itemSeq": "202401116",
+   "name": "이달비정20밀리그램(아질사르탄메독소밀칼륨)",
+   "company": "(주)셀트리온제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아질사르탄메독소밀칼륨",
+     "amount": "21.34",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-05-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401116"
+  },
+  {
+   "itemSeq": "202403074",
+   "name": "환인아질사르탄정20밀리그램(아질사르탄메독소밀칼륨)(수출용)",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아질사르탄메독소밀칼륨",
+     "amount": "21.34",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-12-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202403074"
+  },
+  {
+   "itemSeq": "202403073",
+   "name": "환인아질사르탄정40밀리그램(아질사르탄메독소밀칼륨)(수출용)",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아질사르탄메독소밀칼륨",
+     "amount": "42.68",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-12-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202403073"
+  },
+  {
+   "itemSeq": "202403072",
+   "name": "환인아질사르탄정80밀리그램(아질사르탄메독소밀칼륨)(수출용)",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아질사르탄메독소밀칼륨",
+     "amount": "85.36",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-12-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202403072"
+  },
+  {
+   "itemSeq": "202602656",
+   "name": "휴달비정80밀리그램(아질사르탄메독소밀칼륨)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아질사르탄메독소밀칼륨",
+     "amount": "85.36",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-09-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602656"
+  },
+  {
+   "itemSeq": "202400975",
+   "name": "이달비클로정40/12.5밀리그램(아질사르탄메독소밀칼륨,클로르탈리돈)",
+   "company": "(주)셀트리온제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아질사르탄메독소밀칼륨",
+     "amount": "42.68",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "12.50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-04-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202400975"
+  },
+  {
+   "itemSeq": "202400976",
+   "name": "이달비클로정40/25밀리그램(아질사르탄메독소밀칼륨,클로르탈리돈)",
+   "company": "(주)셀트리온제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아질사르탄메독소밀칼륨",
+     "amount": "42.68",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "클로르탈리돈",
+     "amount": "25.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-04-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202400976"
+  },
+  {
+   "itemSeq": "202502799",
+   "name": "이달디핀정40/10밀리그램(아질사르탄메독소밀칼륨,암로디핀베실산염)",
+   "company": "(주)셀트리온",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아질사르탄메독소밀칼륨",
+     "amount": "42.68",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "13.889",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-10-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502799"
+  },
+  {
+   "itemSeq": "202502800",
+   "name": "이달디핀정40/5밀리그램(아질사르탄메독소밀칼륨,암로디핀베실산염)",
+   "company": "(주)셀트리온",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아질사르탄메독소밀칼륨",
+     "amount": "42.68",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.945",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-10-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502800"
+  },
+  {
+   "itemSeq": "202502797",
+   "name": "이달디핀정80/10밀리그램(아질사르탄메독소밀칼륨,암로디핀베실산염)",
+   "company": "(주)셀트리온",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아질사르탄메독소밀칼륨",
+     "amount": "85.36",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "13.889",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-10-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502797"
+  },
+  {
+   "itemSeq": "202502798",
+   "name": "이달디핀정80/5밀리그램(아질사르탄메독소밀칼륨,암로디핀베실산염)",
+   "company": "(주)셀트리온",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아질사르탄메독소밀칼륨",
+     "amount": "85.36",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "암로디핀베실산염",
+     "amount": "6.945",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-10-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502798"
+  }
+ ]
+}

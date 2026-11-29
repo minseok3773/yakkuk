@@ -1,0 +1,349 @@
+{
+ "id": "methotrexate",
+ "query": [
+  "메토트렉세이트"
+ ],
+ "fetched": "2026-11-29",
+ "total": 21,
+ "kept": 21,
+ "mfdsName": [
+  "메토트렉세이트"
+ ],
+ "items": [
+  {
+   "itemSeq": "197900070",
+   "name": "엠티엑스주(메토트렉세이트)",
+   "company": "제이더블유중외제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메토트렉세이트",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1979-01-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=197900070"
+  },
+  {
+   "itemSeq": "197900145",
+   "name": "유한메토트렉세이트정",
+   "company": "(주)유한양행",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메토트렉세이트",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1979-11-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=197900145"
+  },
+  {
+   "itemSeq": "198801192",
+   "name": "한국유나이티드메토트렉세이트정(수출명:Methotrexate-VHB2.5mgTab.,UnitrexateTabs.,ALLTREXTabs.,PterinTabs.2.5mg)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메토트렉세이트",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메토트렉세이트",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메토트렉세이트",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1988-06-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198801192"
+  },
+  {
+   "itemSeq": "199000548",
+   "name": "유한메토트렉세이트주사액25밀리그램/밀리리터",
+   "company": "(주)유한양행",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메토트렉세이트",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1990-01-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199000548"
+  },
+  {
+   "itemSeq": "199001013",
+   "name": "네오메토주(메토트렉세이트)(수출명:MethotrexateKalbe)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메토트렉세이트",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1990-07-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199001013"
+  },
+  {
+   "itemSeq": "199101496",
+   "name": "유니트렉세이트주25mg/ml(메토트렉세이트)(수출명:PterinInj)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메토트렉세이트",
+     "amount": "25",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1991-07-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199101496"
+  },
+  {
+   "itemSeq": "199901596",
+   "name": "유니트렉세이트정10밀리그램(메토트렉세이트)(수출용)(수출명:Methotrexate-VBH Tabs. 10mg, ALLTREX Tabs. 10mg)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메토트렉세이트",
+     "amount": "10.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-10-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199901596"
+  },
+  {
+   "itemSeq": "199904137",
+   "name": "메트렉스정(메토트렉세이트)[수출명 : DHMTX tablet](수출용)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메토트렉세이트",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-12-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199904137"
+  },
+  {
+   "itemSeq": "200210229",
+   "name": "화이자메토트렉세이트주5g",
+   "company": "한국화이자제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메토트렉세이트",
+     "amount": "5.0",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2002-07-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200210229"
+  },
+  {
+   "itemSeq": "200210230",
+   "name": "화이자메토트렉세이트주1g",
+   "company": "한국화이자제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메토트렉세이트",
+     "amount": "1.0",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2002-07-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200210230"
+  },
+  {
+   "itemSeq": "200210231",
+   "name": "화이자메토트렉세이트주25mg/mL",
+   "company": "한국화이자제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메토트렉세이트",
+     "amount": "25.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-07-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200210231"
+  },
+  {
+   "itemSeq": "200402413",
+   "name": "메트릭정(메토트렉세이트)(수출용)(수출명:Mericstabs.,Merexatabs.2.5mg)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메토트렉세이트",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-06-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402413"
+  },
+  {
+   "itemSeq": "200501453",
+   "name": "유니온메토트렉세이트정(수출용)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메토트렉세이트",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-03-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200501453"
+  },
+  {
+   "itemSeq": "200501179",
+   "name": "네오메토주5mg/2mL(메토트렉세이트)(수출명:NeomethoInj.5mg/2mL)(수출용)",
+   "company": "(주)보령",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메토트렉세이트",
+     "amount": "5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-03-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200501179"
+  },
+  {
+   "itemSeq": "201306447",
+   "name": "메토젝트주50mg/mL(메토트렉세이트)",
+   "company": "(주)한국팜비오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메토트렉세이트",
+     "amount": "50",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-03-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201306447"
+  },
+  {
+   "itemSeq": "201501405",
+   "name": "메토렉스정(메토트렉세이트)(수출용)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메토트렉세이트",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-03-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501405"
+  },
+  {
+   "itemSeq": "201601003",
+   "name": "한국바이오켐메토트렉세이트정",
+   "company": "한국바이오켐제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메토트렉세이트",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메토트렉세이트",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "메토트렉세이트",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-02-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201601003"
+  },
+  {
+   "itemSeq": "201606074",
+   "name": "제일메토트렉세이트정(수출용)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메토트렉세이트",
+     "amount": "2.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-10-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201606074"
+  },
+  {
+   "itemSeq": "201701839",
+   "name": "제일메토트렉세이트정2밀리그램(수출용)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메토트렉세이트",
+     "amount": "2.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-04-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201701839"
+  },
+  {
+   "itemSeq": "201707100",
+   "name": "제일메토트렉세이트정4밀리그램(수출용)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메토트렉세이트",
+     "amount": "4.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-09-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201707100"
+  },
+  {
+   "itemSeq": "201707099",
+   "name": "제일메토트렉세이트정1밀리그램(수출용)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "메토트렉세이트",
+     "amount": "1.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-09-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201707099"
+  }
+ ]
+}

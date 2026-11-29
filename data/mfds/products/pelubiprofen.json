@@ -1,0 +1,256 @@
+{
+ "id": "pelubiprofen",
+ "query": [
+  "펠루비프로펜"
+ ],
+ "fetched": "2026-11-29",
+ "total": 16,
+ "kept": 16,
+ "mfdsName": [
+  "펠루비프로펜",
+  "펠루비프로펜(미분화)",
+  "펠루비프로펜트로메타민(미분화)"
+ ],
+ "items": [
+  {
+   "itemSeq": "200704590",
+   "name": "펠루비정(펠루비프로펜)",
+   "company": "대원제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펠루비프로펜",
+     "amount": "30.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-04-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200704590"
+  },
+  {
+   "itemSeq": "201501350",
+   "name": "펠루비서방정(펠루비프로펜)",
+   "company": "대원제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펠루비프로펜",
+     "amount": "45.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-03-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501350"
+  },
+  {
+   "itemSeq": "202104003",
+   "name": "펠루비에스정(펠루비프로펜트로메타민)",
+   "company": "대원제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펠루비프로펜트로메타민(미분화)",
+     "amount": "36.73",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-05-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202104003"
+  },
+  {
+   "itemSeq": "202104060",
+   "name": "펠로엔정(펠루비프로펜(미분화))",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펠루비프로펜(미분화)",
+     "amount": "30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-05-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202104060"
+  },
+  {
+   "itemSeq": "202104053",
+   "name": "펠프스정(펠루비프로펜)",
+   "company": "영진약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펠루비프로펜",
+     "amount": "30.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-05-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202104053"
+  },
+  {
+   "itemSeq": "202104498",
+   "name": "벨루펜정(펠루비프로펜)",
+   "company": "(주)종근당",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펠루비프로펜",
+     "amount": "30.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-06-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202104498"
+  },
+  {
+   "itemSeq": "202601658",
+   "name": "펠비펜정30밀리그램(펠루비프로펜)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펠루비프로펜(미분화)",
+     "amount": "30.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-06-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601658"
+  },
+  {
+   "itemSeq": "202601755",
+   "name": "펠루다정30밀리그램(펠루비프로펜)",
+   "company": "(주)다산제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펠루비프로펜",
+     "amount": "30.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-06-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601755"
+  },
+  {
+   "itemSeq": "202601774",
+   "name": "펠루원정(펠루비프로펜)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펠루비프로펜",
+     "amount": "30.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-06-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601774"
+  },
+  {
+   "itemSeq": "202601773",
+   "name": "펠루탑정(펠루비프로펜)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펠루비프로펜",
+     "amount": "30.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-06-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601773"
+  },
+  {
+   "itemSeq": "202601785",
+   "name": "펠트론정30밀리그램(펠루비프로펜)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펠루비프로펜",
+     "amount": "30.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-06-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601785"
+  },
+  {
+   "itemSeq": "202601824",
+   "name": "펠비온정(펠루비프로펜)(미분화)",
+   "company": "알리코제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펠루비프로펜(미분화)",
+     "amount": "30.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-06-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601824"
+  },
+  {
+   "itemSeq": "202601905",
+   "name": "테라펠루정30밀리그램(펠루비프로펜(미분화))",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펠루비프로펜(미분화)",
+     "amount": "30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-06-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601905"
+  },
+  {
+   "itemSeq": "202601906",
+   "name": "펠로펜정((펠루비프로펜(미분화))",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펠루비프로펜(미분화)",
+     "amount": "30.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-06-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601906"
+  },
+  {
+   "itemSeq": "202601862",
+   "name": "하나펜정(펠루비프로펜(미분화))",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펠루비프로펜(미분화)",
+     "amount": "30.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-06-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601862"
+  },
+  {
+   "itemSeq": "202602127",
+   "name": "펠루엘정(펠루비프로펜(미분화))",
+   "company": "에이치엘비제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "펠루비프로펜(미분화)",
+     "amount": "30.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2026-07-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602127"
+  }
+ ]
+}

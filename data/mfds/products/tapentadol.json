@@ -1,0 +1,74 @@
+{
+ "id": "tapentadol",
+ "query": [
+  "타펜타돌"
+ ],
+ "fetched": "2026-11-29",
+ "total": 4,
+ "kept": 4,
+ "mfdsName": [
+  "타펜타돌염산염"
+ ],
+ "items": [
+  {
+   "itemSeq": "201603372",
+   "name": "뉴신타서방정100밀리그램(타펜타돌염산염)",
+   "company": "주|비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "타펜타돌염산염",
+     "amount": "116.48",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603372"
+  },
+  {
+   "itemSeq": "201603373",
+   "name": "뉴신타서방정50밀리그램(타펜타돌염산염)",
+   "company": "주|비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "타펜타돌염산염",
+     "amount": "58.24",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603373"
+  },
+  {
+   "itemSeq": "201707914",
+   "name": "뉴신타아이알정50밀리그램(타펜타돌염산염)",
+   "company": "주|비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "타펜타돌염산염",
+     "amount": "58.24",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-11-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201707914"
+  },
+  {
+   "itemSeq": "201708383",
+   "name": "뉴신타서방정200밀리그램(타펜타돌염산염)",
+   "company": "주|비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "타펜타돌염산염",
+     "amount": "232.96",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-12-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201708383"
+  }
+ ]
+}

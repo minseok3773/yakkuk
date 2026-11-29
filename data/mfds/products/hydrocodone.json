@@ -1,0 +1,55 @@
+{
+ "id": "hydrocodone",
+ "query": [
+  "히드로코돈",
+  "하이드로코돈"
+ ],
+ "fetched": "2026-11-29",
+ "total": 2,
+ "kept": 2,
+ "mfdsName": [
+  "히드로코돈타르타르산염"
+ ],
+ "items": [
+  {
+   "itemSeq": "201202411",
+   "name": "하이코돈정5.0밀리그램",
+   "company": "(주)비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세트아미노펜",
+     "amount": "325.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "히드로코돈타르타르산염",
+     "amount": "5.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-03-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201202411"
+  },
+  {
+   "itemSeq": "201202412",
+   "name": "하이코돈정7.5밀리그램",
+   "company": "(주)비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아세트아미노펜",
+     "amount": "325.0",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "히드로코돈타르타르산염",
+     "amount": "7.5",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-03-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201202412"
+  }
+ ]
+}

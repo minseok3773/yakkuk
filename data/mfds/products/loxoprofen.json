@@ -1,0 +1,2385 @@
+{
+ "id": "loxoprofen",
+ "query": [
+  "록소프로펜"
+ ],
+ "fetched": "2026-11-28",
+ "total": 142,
+ "kept": 142,
+ "mfdsName": [
+  "록소프로펜나트륨수화물",
+  "록소프로펜나트륨"
+ ],
+ "items": [
+  {
+   "itemSeq": "199300848",
+   "name": "동화록소닌정(록소프로펜나트륨수화물)",
+   "company": "동화약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1993-10-14",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199300848"
+  },
+  {
+   "itemSeq": "199700557",
+   "name": "레녹스정(록소프로펜나트륨수화물)",
+   "company": "일동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-01-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199700557"
+  },
+  {
+   "itemSeq": "199702297",
+   "name": "로부펜정(록소프로펜나트륨수화물)",
+   "company": "삼아제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-02-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199702297"
+  },
+  {
+   "itemSeq": "199700059",
+   "name": "록스펜정(록소프로펜나트륨)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-05-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199700059"
+  },
+  {
+   "itemSeq": "199701414",
+   "name": "록펜정(록소프로펜나트륨수화물)",
+   "company": "(주)메디카코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1997-09-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199701414"
+  },
+  {
+   "itemSeq": "199801897",
+   "name": "록사트론정(록소프로펜나트륨수화물)",
+   "company": "대화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-01-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199801897"
+  },
+  {
+   "itemSeq": "199801240",
+   "name": "로바펜정(록소프로펜나트륨)",
+   "company": "일양약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1998-05-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199801240"
+  },
+  {
+   "itemSeq": "199900672",
+   "name": "록세핀정(록소프로펜나트륨수화물)",
+   "company": "대우제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-04-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199900672"
+  },
+  {
+   "itemSeq": "199900143",
+   "name": "동광록소프로펜정(록소프로펜나트륨수화물)",
+   "company": "동광제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "1999-12-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199900143"
+  },
+  {
+   "itemSeq": "200200375",
+   "name": "록소디펜정(록소프로펜나트륨수화물)",
+   "company": "(주)셀트리온제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-09-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200200375"
+  },
+  {
+   "itemSeq": "200300796",
+   "name": "안국록소프로펜나트륨정",
+   "company": "안국약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-06-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200300796"
+  },
+  {
+   "itemSeq": "200302173",
+   "name": "아소로펜정(록소프로펜나트륨수화물)",
+   "company": "케이엠에스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-06-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200302173"
+  },
+  {
+   "itemSeq": "200302574",
+   "name": "록스파인정(록소프로펜나트륨수화물)",
+   "company": "대한뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-07-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200302574"
+  },
+  {
+   "itemSeq": "200301612",
+   "name": "록소날정(록소프로펜나트륨수화물)",
+   "company": "경동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-09-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200301612"
+  },
+  {
+   "itemSeq": "200300064",
+   "name": "렉소팬정(록소프로펜나트륨)",
+   "company": "한국휴텍스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-12-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200300064"
+  },
+  {
+   "itemSeq": "200302214",
+   "name": "록프라정(록소프로펜나트륨수화물)",
+   "company": "알보젠코리아(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-12-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200302214"
+  },
+  {
+   "itemSeq": "200303281",
+   "name": "제뉴원록소프로펜나트륨정(록소프로펜나트륨수화물)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-12-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200303281"
+  },
+  {
+   "itemSeq": "200308838",
+   "name": "록소펜정60밀리그램(록소프로펜나트륨수화물)",
+   "company": "삼천당제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2003-12-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200308838"
+  },
+  {
+   "itemSeq": "200404050",
+   "name": "록소로펜정(록소프로펜나트륨수화물)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-02-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200404050"
+  },
+  {
+   "itemSeq": "200401718",
+   "name": "록소스타정(록소프로펜나트륨수화물)",
+   "company": "(주)바이넥스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-02-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401718"
+  },
+  {
+   "itemSeq": "200400339",
+   "name": "록스페닌정(록소프로펜나트륨수화물)",
+   "company": "한올바이오파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-02-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400339"
+  },
+  {
+   "itemSeq": "200401891",
+   "name": "펜렉스정(록소프로펜나트륨수화물)",
+   "company": "에이치엘비제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-02-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401891"
+  },
+  {
+   "itemSeq": "200402981",
+   "name": "록소푸로정(록소프로펜나트륨수화물)",
+   "company": "(주)하원제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-05-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402981"
+  },
+  {
+   "itemSeq": "200402643",
+   "name": "록소드펜정60밀리그램(록소프로펜나트륨수화물)",
+   "company": "한미약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-05-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402643"
+  },
+  {
+   "itemSeq": "200401882",
+   "name": "록소젠정(록소프로펜나트륨수화물)",
+   "company": "(주)셀릭스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-06-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401882"
+  },
+  {
+   "itemSeq": "200402487",
+   "name": "록소론정(록소프로펜나트륨수화물)",
+   "company": "(주)팜젠사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-06-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402487"
+  },
+  {
+   "itemSeq": "200402845",
+   "name": "소로펜정(록소프로펜나트륨수화물)",
+   "company": "위더스제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-08-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402845"
+  },
+  {
+   "itemSeq": "200402852",
+   "name": "록소탄정(록소프로펜나트륨)",
+   "company": "(주)씨엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-09-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402852"
+  },
+  {
+   "itemSeq": "200400841",
+   "name": "록사펜정(록소프로펜나트륨수화물)",
+   "company": "알리코제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-09-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400841"
+  },
+  {
+   "itemSeq": "200401762",
+   "name": "록프렌정(록소프로펜나트륨수화물)",
+   "company": "대원제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-09-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200401762"
+  },
+  {
+   "itemSeq": "200402510",
+   "name": "러키펜정(록소프로펜나트륨수화물)",
+   "company": "하나제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-09-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402510"
+  },
+  {
+   "itemSeq": "200402945",
+   "name": "녹사펜정\n\n(록소프로펜나트륨수화물)",
+   "company": "영풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402945"
+  },
+  {
+   "itemSeq": "200402391",
+   "name": "로닌정(록소프로펜나트륨수화물)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402391"
+  },
+  {
+   "itemSeq": "200400987",
+   "name": "록소프렌정(록소프로펜나트륨수화물)",
+   "company": "(주)에이프로젠바이오로직스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-09-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400987"
+  },
+  {
+   "itemSeq": "200403111",
+   "name": "휴로펜정(록소프로펜나트륨수화물)",
+   "company": "(주)휴온스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-10-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200403111"
+  },
+  {
+   "itemSeq": "200410901",
+   "name": "세록펜정(록소프로펜나트륨수화물)",
+   "company": "부광유니파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-10-04",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200410901"
+  },
+  {
+   "itemSeq": "200402096",
+   "name": "옥소펜정(록소프로펜나트륨수화물)",
+   "company": "오스틴제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-11-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200402096"
+  },
+  {
+   "itemSeq": "200403414",
+   "name": "로페닌정(록소프로펜나트륨)(수출명:Lopenin Tabs.)",
+   "company": "삼익제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-11-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200403414"
+  },
+  {
+   "itemSeq": "200403512",
+   "name": "록페날정(록소프로펜나트륨수화물)",
+   "company": "한림제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-11-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200403512"
+  },
+  {
+   "itemSeq": "200403089",
+   "name": "룩펠정(록소프로펜나트륨수화물)",
+   "company": "구주제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2004-11-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200403089"
+  },
+  {
+   "itemSeq": "200502264",
+   "name": "록소켐정(록소프로펜나트륨수화물)",
+   "company": "(주)바스칸바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-01-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200502264"
+  },
+  {
+   "itemSeq": "200502228",
+   "name": "록소진정(록소프로펜나트륨수화물)",
+   "company": "(주)한국파비스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-05-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200502228"
+  },
+  {
+   "itemSeq": "200600821",
+   "name": "록프로정(록소프로펜나트륨수화물)",
+   "company": "주식회사 노바엠헬스케어",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-01-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200600821"
+  },
+  {
+   "itemSeq": "200611389",
+   "name": "록소팬정(록소프로펜나트륨수화물)",
+   "company": "(주)킵스바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2006-11-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200611389"
+  },
+  {
+   "itemSeq": "200703461",
+   "name": "아나록소정(록소프로펜나트륨수화물)",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-03-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200703461"
+  },
+  {
+   "itemSeq": "201101493",
+   "name": "록스펜씨알정(록소프로펜나트륨)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "45.40",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "56.75",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2011-03-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201101493"
+  },
+  {
+   "itemSeq": "201205038",
+   "name": "리록스정(록소프로펜나트륨수화물)",
+   "company": "(주)한국파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-05-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201205038"
+  },
+  {
+   "itemSeq": "201205832",
+   "name": "록스핀정(록소프로펜나트륨수화물)",
+   "company": "한국유나이티드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-06-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201205832"
+  },
+  {
+   "itemSeq": "201206201",
+   "name": "로펜탁정60밀리그램(록소프로펜나트륨수화물)",
+   "company": "환인제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-07-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206201"
+  },
+  {
+   "itemSeq": "201206489",
+   "name": "아주록손정(록소프로펜나트륨수화물)",
+   "company": "아주약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-08-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206489"
+  },
+  {
+   "itemSeq": "201206759",
+   "name": "록소리스정(록소프로펜나트륨수화물)",
+   "company": "(주)동구바이오제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-09-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206759"
+  },
+  {
+   "itemSeq": "201206760",
+   "name": "록프로펜정(록소프로펜나트륨수화물)",
+   "company": "제이더블유신약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-09-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206760"
+  },
+  {
+   "itemSeq": "201206859",
+   "name": "피엠지록소프로펜정(록소프로펜나트륨수화물)",
+   "company": "(주)한국피엠지제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-09-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206859"
+  },
+  {
+   "itemSeq": "201208997",
+   "name": "광동록소프로펜나트륨수화물정",
+   "company": "광동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-11-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201208997"
+  },
+  {
+   "itemSeq": "201300016",
+   "name": "무쏘펜정(록소프로펜나트륨수화물)",
+   "company": "미래바이오제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-01-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201300016"
+  },
+  {
+   "itemSeq": "201302680",
+   "name": "이록펜정(록소프로펜나트륨)",
+   "company": "이연제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-01-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201302680"
+  },
+  {
+   "itemSeq": "201305793",
+   "name": "경보록소프로펜나트륨수화물정",
+   "company": "(주)경보제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-02-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201305793"
+  },
+  {
+   "itemSeq": "201306407",
+   "name": "록스로펜정(록소프로펜나트륨수화물)",
+   "company": "(주)일화",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-03-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201306407"
+  },
+  {
+   "itemSeq": "201306984",
+   "name": "삼성록소프로펜나트륨정(록소프로펜나트륨수화물)",
+   "company": "삼성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-04-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201306984"
+  },
+  {
+   "itemSeq": "201307082",
+   "name": "알로펜정(록소프로펜나트륨수화물)",
+   "company": "에스피씨(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-04-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201307082"
+  },
+  {
+   "itemSeq": "201308352",
+   "name": "케록시드정(록소프로펜나트륨수화물)",
+   "company": "(주)휴메딕스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-07-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201308352"
+  },
+  {
+   "itemSeq": "201308925",
+   "name": "록소쿨정(록소프로펜나트륨수화물)",
+   "company": "(주)화이트생명과학",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-08-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201308925"
+  },
+  {
+   "itemSeq": "201309067",
+   "name": "로소프린정(록소프로펜나트륨수화물)",
+   "company": "한화제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-08-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309067"
+  },
+  {
+   "itemSeq": "201309230",
+   "name": "알피록소펜정(록소프로펜나트륨수화물)",
+   "company": "(주)알피바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-09-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309230"
+  },
+  {
+   "itemSeq": "201309970",
+   "name": "락소펜엠정(록소프로펜나트륨수화물)",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-10-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201309970"
+  },
+  {
+   "itemSeq": "201310991",
+   "name": "류스펜정(록소프로펜나트륨수화물)",
+   "company": "(주)유영제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2013-12-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310991"
+  },
+  {
+   "itemSeq": "201401405",
+   "name": "비씨록소프로펜나트륨수화물정",
+   "company": "(주)비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-03-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201401405"
+  },
+  {
+   "itemSeq": "201402272",
+   "name": "록페린정(록소프로펜나트륨수화물)",
+   "company": "동국제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-05-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402272"
+  },
+  {
+   "itemSeq": "201402349",
+   "name": "명문록소프로펜정(록소프로펜나트륨수화물)",
+   "company": "명문제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-05-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402349"
+  },
+  {
+   "itemSeq": "201402867",
+   "name": "대웅바이오록소프로펜정(록소프로펜나트륨수화물)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-06-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402867"
+  },
+  {
+   "itemSeq": "201403088",
+   "name": "로펜정60밀리그램(록소프로펜나트륨수화물)",
+   "company": "진양제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-07-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403088"
+  },
+  {
+   "itemSeq": "201403983",
+   "name": "휴록스정(록소프로펜나트륨수화물)",
+   "company": "(주)휴비스트제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-08-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403983"
+  },
+  {
+   "itemSeq": "201404615",
+   "name": "시원나정(록소프로펜나트륨수화물)",
+   "company": "영일제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-10-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404615"
+  },
+  {
+   "itemSeq": "201405365",
+   "name": "록소아펜정(록소프로펜나트륨수화물)",
+   "company": "조아제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-11-18",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405365"
+  },
+  {
+   "itemSeq": "201502576",
+   "name": "록소프린정(록소프로펜나트륨수화물)",
+   "company": "(주)넥스팜코리아",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-04-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502576"
+  },
+  {
+   "itemSeq": "201502705",
+   "name": "록스코정(록소프로펜나트륨수화물)",
+   "company": "(주)오스코리아제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-04-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502705"
+  },
+  {
+   "itemSeq": "201502716",
+   "name": "휴니즈록소프로펜나트륨수화물정",
+   "company": "(주)휴온스메디텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-04-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502716"
+  },
+  {
+   "itemSeq": "201502721",
+   "name": "록소폰정(록소프로펜나트륨수화물)",
+   "company": "성원애드콕제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-05-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502721"
+  },
+  {
+   "itemSeq": "201502959",
+   "name": "화록소정(록소프로펜나트륨수화물)",
+   "company": "화일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-05-15",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201502959"
+  },
+  {
+   "itemSeq": "201504100",
+   "name": "록프란정(록소프로펜나트륨수화물)",
+   "company": "맥널티제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-06-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201504100"
+  },
+  {
+   "itemSeq": "201505725",
+   "name": "록소윈정(록소프로펜나트륨수화물)",
+   "company": "(주)비보존제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-08-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201505725"
+  },
+  {
+   "itemSeq": "201506895",
+   "name": "오노펜정(록소프로펜나트륨수화물)",
+   "company": "(주)옵투스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-10-01",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201506895"
+  },
+  {
+   "itemSeq": "201507397",
+   "name": "록스로스정(록소프로펜나트륨수화물)",
+   "company": "(주)티디에스팜",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-10-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201507397"
+  },
+  {
+   "itemSeq": "201508215",
+   "name": "록소디엘정60밀리그램(록소프로펜나트륨수화물)",
+   "company": "(주)다산제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-12-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201508215"
+  },
+  {
+   "itemSeq": "201600498",
+   "name": "로페날정(록소프로펜나트륨수화물)",
+   "company": "한국코러스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-01-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201600498"
+  },
+  {
+   "itemSeq": "201601348",
+   "name": "로프로펜정(록소프로펜나트륨수화물)",
+   "company": "익수제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-03-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201601348"
+  },
+  {
+   "itemSeq": "201601555",
+   "name": "록소프로진정60mg(록소프로펜나트륨수화물)",
+   "company": "아이큐어(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-03-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201601555"
+  },
+  {
+   "itemSeq": "201602370",
+   "name": "로소펜정(록소프로펜나트륨수화물)",
+   "company": "태극제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-04-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201602370"
+  },
+  {
+   "itemSeq": "201602693",
+   "name": "뉴록소로나정(록소프로펜나트륨수화물)",
+   "company": "안국뉴팜(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201602693"
+  },
+  {
+   "itemSeq": "201603025",
+   "name": "록소필정(록소프로펜나트륨수화물)",
+   "company": "(주)아이월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-05-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603025"
+  },
+  {
+   "itemSeq": "201603552",
+   "name": "록소앤정(록소프로펜나트륨수화물)",
+   "company": "동성제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603552"
+  },
+  {
+   "itemSeq": "201603923",
+   "name": "록세린정(록소프로펜나트륨수화물)",
+   "company": "(주)서흥",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603923"
+  },
+  {
+   "itemSeq": "201604091",
+   "name": "아스라스정(록소프로펜나트륨수화물)",
+   "company": "유니메드제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.10",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-06-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201604091"
+  },
+  {
+   "itemSeq": "201604576",
+   "name": "록소프정(록소프로펜나트륨수화물)",
+   "company": "정우신약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-07-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201604576"
+  },
+  {
+   "itemSeq": "201702734",
+   "name": "록소리펜정(록소프로펜나트륨수화물)",
+   "company": "오스템파마주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-05-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201702734"
+  },
+  {
+   "itemSeq": "201707937",
+   "name": "프로록소정(록소프로펜나트륨수화물)",
+   "company": "(주)킴스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-11-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201707937"
+  },
+  {
+   "itemSeq": "201800787",
+   "name": "로나펜정(록소프로펜나트륨수화물)",
+   "company": "(주)이든파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-02-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201800787"
+  },
+  {
+   "itemSeq": "201800791",
+   "name": "엘소펜정60밀리그램(록소프로펜나트륨수화물)",
+   "company": "코스맥스파마(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-02-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201800791"
+  },
+  {
+   "itemSeq": "201801102",
+   "name": "젠스펜정(록소프로펜나트륨수화물)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-03-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201801102"
+  },
+  {
+   "itemSeq": "201802417",
+   "name": "록소포펜정(록소프로펜나트륨수화물)",
+   "company": "주식회사더유제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-06-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201802417"
+  },
+  {
+   "itemSeq": "201804583",
+   "name": "로로펜정60밀리그램(록소프로펜나트륨수화물)",
+   "company": "풍림무약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-11-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201804583"
+  },
+  {
+   "itemSeq": "201900298",
+   "name": "록소쿨펜정(록소프로펜나트륨수화물)",
+   "company": "(주)시어스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-01-22",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201900298"
+  },
+  {
+   "itemSeq": "201901014",
+   "name": "프로록소펜정(록소프로펜나트륨수화물)",
+   "company": "(주)보령바이오파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-02-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901014"
+  },
+  {
+   "itemSeq": "201901146",
+   "name": "라이트록소정(록소프로펜나트륨수화물)",
+   "company": "(주)라이트팜텍",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-02-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901146"
+  },
+  {
+   "itemSeq": "201901234",
+   "name": "록소프펜정(록소프로펜나트륨수화물)",
+   "company": "(주)유앤생명과학",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-02-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901234"
+  },
+  {
+   "itemSeq": "201901961",
+   "name": "록펜스정(록소프로펜나트륨수화물)",
+   "company": "한국넬슨제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-03-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901961"
+  },
+  {
+   "itemSeq": "201902262",
+   "name": "록소정(록소프로펜나트륨수화물)",
+   "company": "(주)중헌제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902262"
+  },
+  {
+   "itemSeq": "201902374",
+   "name": "록소페닌정(록소프로펜나트륨수화물)",
+   "company": "지엘팜텍(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902374"
+  },
+  {
+   "itemSeq": "201902547",
+   "name": "에스록펜정(록소프로펜나트륨수화물)",
+   "company": "(주)서울제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-04-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902547"
+  },
+  {
+   "itemSeq": "201903254",
+   "name": "메가록소펜정(록소프로펜나트륨수화물)",
+   "company": "(주)엘앤씨바이오",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903254"
+  },
+  {
+   "itemSeq": "201903641",
+   "name": "일성록소프로펜나트륨수화물정60밀리그램",
+   "company": "일성아이에스(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-05-31",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903641"
+  },
+  {
+   "itemSeq": "201904648",
+   "name": "현대록소프로펜나트륨수화물정",
+   "company": "현대약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-07-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201904648"
+  },
+  {
+   "itemSeq": "201905300",
+   "name": "록소핀정(록소프로펜나트륨)",
+   "company": "(주)한풍제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-07-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201905300"
+  },
+  {
+   "itemSeq": "201906222",
+   "name": "록소나린정(록소프로펜나트륨)",
+   "company": "독립바이오제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-09-02",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906222"
+  },
+  {
+   "itemSeq": "201906349",
+   "name": "록소프로정(록소프로펜나트륨수화물)",
+   "company": "주식회사케이에스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-09-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906349"
+  },
+  {
+   "itemSeq": "201906576",
+   "name": "아록핀정60밀리그램(록소프로펜나트륨수화물)",
+   "company": "(주)아리제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-09-19",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906576"
+  },
+  {
+   "itemSeq": "201906583",
+   "name": "록소프론정60밀리그램(록소프로펜나트륨수화물)",
+   "company": "(주)셀비온",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-09-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906583"
+  },
+  {
+   "itemSeq": "202000394",
+   "name": "록소큐정(록소프로펜나트륨)",
+   "company": "주식회사큐엘파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-01-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202000394"
+  },
+  {
+   "itemSeq": "202002132",
+   "name": "로포닌정(록소프로펜나트륨수화물)",
+   "company": "엔비케이제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-03-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002132"
+  },
+  {
+   "itemSeq": "202002380",
+   "name": "록소원정(록소프로펜나트륨)",
+   "company": "대원바이오텍주식회사",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-04-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002380"
+  },
+  {
+   "itemSeq": "202400749",
+   "name": "록소록스정(록소프로펜나트륨수화물)(수출용)",
+   "company": "한국프라임제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "68.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-04-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202400749"
+  },
+  {
+   "itemSeq": "200709833",
+   "name": "록소나카타플라스마(록소프로펜나트륨수화물)",
+   "company": "대화제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "94.77",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "77.76",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "113.4",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-08-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200709833"
+  },
+  {
+   "itemSeq": "200709834",
+   "name": "록소케어카타플라스마(록소프로펜나트륨)",
+   "company": "일양약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "77.76",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-08-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200709834"
+  },
+  {
+   "itemSeq": "200806356",
+   "name": "록센플라스타(록소프로펜나트륨수화물)(수출명: Loxen Plaster)",
+   "company": "아이큐어(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "22.113",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "22.113",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "22.113",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "22.113",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "22.113",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "22.113",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "56.7",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "56.7",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "56.7",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "56.7",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "56.7",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "56.7",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "56.7",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "56.7",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "85.05",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "85.05",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "85.05",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "85.05",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "85.05",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "85.05",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "85.05",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "85.05",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "113.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "113.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "113.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "113.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "113.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "113.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "113.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "113.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "113.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "113.4",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-06-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200806356"
+  },
+  {
+   "itemSeq": "200809417",
+   "name": "록펜텍카타플라스마(록소프로펜나트륨수화물)",
+   "company": "(주)티디에스팜",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "113.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "77.76",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "77.76",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-09-10",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200809417"
+  },
+  {
+   "itemSeq": "200811495",
+   "name": "록소나첩부제(록소프로펜나트륨수화물)",
+   "company": "대화제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "56.7",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "113.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "56.7",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "113.4",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "56.7",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-12-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200811495"
+  },
+  {
+   "itemSeq": "201003453",
+   "name": "레녹스카타플라스마(록소프로펜나트륨수화물)",
+   "company": "일동제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "94.77",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2010-05-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201003453"
+  },
+  {
+   "itemSeq": "201505060",
+   "name": "록소톱카타플라스마(록소프로펜나트륨수화물)",
+   "company": "알리코제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "94.77",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-07-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201505060"
+  },
+  {
+   "itemSeq": "201507215",
+   "name": "노펜24센카타플라스마(록소프로펜나트륨수화물)",
+   "company": "제이더블유중외제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "94.77",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-10-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201507215"
+  },
+  {
+   "itemSeq": "201602322",
+   "name": "에프벡스카타플라스마(록소프로펜나트륨수화물)",
+   "company": "부광약품(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "77.76",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-04-26",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201602322"
+  },
+  {
+   "itemSeq": "201604821",
+   "name": "제일롱파프플라스타(록소프로펜나트륨수화물)",
+   "company": "제일헬스사이언스(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "85.05",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "85.05",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-08-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201604821"
+  },
+  {
+   "itemSeq": "201605160",
+   "name": "제놀하이드로24카타플라스마(록소프로펜나트륨수화물)",
+   "company": "(주)녹십자",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "77.76",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2016-08-29",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201605160"
+  },
+  {
+   "itemSeq": "201706432",
+   "name": "록소크린플라스타(록소프로펜나트륨수화물)",
+   "company": "신신제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "56.7",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "85.05",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "113.4",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2017-08-03",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201706432"
+  },
+  {
+   "itemSeq": "201801608",
+   "name": "휴펜텍카타플라스마(록소프로펜나트륨수화물)",
+   "company": "(주)시어스제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "94.77",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-04-13",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201801608"
+  },
+  {
+   "itemSeq": "201804285",
+   "name": "맨담록소펜카타플라스마(록소프로펜나트륨수화물)",
+   "company": "(주)보령",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "94.77",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2018-10-30",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201804285"
+  },
+  {
+   "itemSeq": "201907376",
+   "name": "록펜텍플라스타(록소프로펜나트륨수화물)",
+   "company": "(주)티디에스팜",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "56.7",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "56.7",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "56.7",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "113.4",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2019-10-21",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907376"
+  },
+  {
+   "itemSeq": "202001082",
+   "name": "록소앤겔(록소프로펜나트륨수화물)",
+   "company": "동성제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "11.30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-02-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001082"
+  },
+  {
+   "itemSeq": "202400645",
+   "name": "록소프린플라스타(록소프로펜나트륨수화물)",
+   "company": "(주)넥스팜코리아",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "56.7",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "85.05",
+     "unit": "밀리그램"
+    },
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "113.4",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-03-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202400645"
+  },
+  {
+   "itemSeq": "202401099",
+   "name": "맨담록소탑플라스타(록소프로펜나트륨수화물)",
+   "company": "(주)보령",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "56.7",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-05-07",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401099"
+  },
+  {
+   "itemSeq": "202401456",
+   "name": "록소앤로션(록소프로펜나트륨수화물)(수출용)",
+   "company": "동성제약(주)",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "11.30",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-06-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401456"
+  },
+  {
+   "itemSeq": "202402194",
+   "name": "제놀록소파워겔(록소프로펜나트륨수화물)",
+   "company": "(주)녹십자",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "11.3",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-09-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402194"
+  },
+  {
+   "itemSeq": "202402921",
+   "name": "록소팝플라스타(록소프로펜나트륨수화물)",
+   "company": "(주)씨엠지제약",
+   "type": "일반",
+   "ingredients": [
+    {
+     "name": "록소프로펜나트륨수화물",
+     "amount": "56.7",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-12-11",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202402921"
+  }
+ ]
+}

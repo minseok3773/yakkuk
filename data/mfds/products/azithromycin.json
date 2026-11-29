@@ -1,0 +1,320 @@
+{
+ "id": "azithromycin",
+ "query": [
+  "아지트로마이신"
+ ],
+ "fetched": "2026-11-28",
+ "total": 20,
+ "kept": 20,
+ "mfdsName": [
+  "아지트로마이신수화물",
+  "아지트로마이신"
+ ],
+ "items": [
+  {
+   "itemSeq": "200003314",
+   "name": "지로신캅셀(아지트로마이신)(수출용)",
+   "company": "광동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아지트로마이신",
+     "amount": "250.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2000-07-06",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200003314"
+  },
+  {
+   "itemSeq": "200108815",
+   "name": "지스로맥스주사500㎎(아지트로마이신수화물)",
+   "company": "한국화이자제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아지트로마이신수화물",
+     "amount": "524.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2001-07-12",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200108815"
+  },
+  {
+   "itemSeq": "200201923",
+   "name": "아지토멕스캅셀(수출용)(아지트로마이신)(수출명:AZITOMEXCaps)",
+   "company": "(주)테라젠이텍스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아지트로마이신",
+     "amount": "250",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2002-11-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200201923"
+  },
+  {
+   "itemSeq": "200511067",
+   "name": "지스로맥스정250밀리그람(아지트로마이신수화물)",
+   "company": "한국화이자제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아지트로마이신수화물",
+     "amount": "262.00",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2005-03-09",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200511067"
+  },
+  {
+   "itemSeq": "200511061",
+   "name": "지스로맥스건조시럽(아지트로마이신수화물)",
+   "company": "한국화이자제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아지트로마이신수화물",
+     "amount": "5.008",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2005-08-16",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200511061"
+  },
+  {
+   "itemSeq": "200708447",
+   "name": "아지로신정250밀리그램(아지트로마이신수화물)",
+   "company": "코오롱제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아지트로마이신수화물",
+     "amount": "262.03",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2007-07-23",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200708447"
+  },
+  {
+   "itemSeq": "200713804",
+   "name": "대웅아지트로마이신건조시럽(아지트로마이신수화물)",
+   "company": "(주)대웅제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아지트로마이신수화물",
+     "amount": "5.01",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2007-12-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200713804"
+  },
+  {
+   "itemSeq": "200801059",
+   "name": "아지맥스건조시럽(아지트로마이신수화물)",
+   "company": "주식회사제뉴원사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아지트로마이신수화물",
+     "amount": "5.01",
+     "unit": "그램"
+    },
+    {
+     "name": "아지트로마이신수화물",
+     "amount": "5.01",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2008-01-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200801059"
+  },
+  {
+   "itemSeq": "200801110",
+   "name": "지트로신건조시럽(아지트로마이신수화물)",
+   "company": "(주)팜젠사이언스",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아지트로마이신수화물",
+     "amount": "5.01",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2008-01-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200801110"
+  },
+  {
+   "itemSeq": "200801991",
+   "name": "아지탑스건조시럽(아지트로마이신수화물)",
+   "company": "일동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아지트로마이신수화물",
+     "amount": "5.01",
+     "unit": "그램"
+    }
+   ],
+   "permitDate": "2008-02-20",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200801991"
+  },
+  {
+   "itemSeq": "200807127",
+   "name": "아지탑스주사500밀리그램(아지트로마이신수화물)",
+   "company": "일동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아지트로마이신수화물",
+     "amount": "524.1",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-06-27",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200807127"
+  },
+  {
+   "itemSeq": "200808168",
+   "name": "아지탑스정250밀리그램(아지트로마이신수화물)",
+   "company": "일동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아지트로마이신수화물",
+     "amount": "262.03",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2008-07-25",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200808168"
+  },
+  {
+   "itemSeq": "200903777",
+   "name": "비씨아지트로마이신정(수출용)",
+   "company": "(주)비씨월드제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아지트로마이신",
+     "amount": "262.02",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2009-05-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200903777"
+  },
+  {
+   "itemSeq": "201206611",
+   "name": "아지로맥스정250밀리그램(아지트로마이신수화물)",
+   "company": "제일약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아지트로마이신수화물",
+     "amount": "262.03",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2012-08-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206611"
+  },
+  {
+   "itemSeq": "201400060",
+   "name": "국제아지트로마이신정250밀리그램(아지트로마이신수화물)(수출용)",
+   "company": "국제약품(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아지트로마이신수화물",
+     "amount": "250(역가)",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2014-01-08",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201400060"
+  },
+  {
+   "itemSeq": "201504917",
+   "name": "마더스아지트로마이신정250mg(아지트로마이신수화물)(수출용)",
+   "company": "(주)마더스제약",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아지트로마이신수화물",
+     "amount": "250",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2015-07-17",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201504917"
+  },
+  {
+   "itemSeq": "202007593",
+   "name": "큐엘파마아지트로마이신수화물정",
+   "company": "주식회사큐엘파마",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아지트로마이신수화물",
+     "amount": "262.03",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2020-11-05",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202007593"
+  },
+  {
+   "itemSeq": "202107186",
+   "name": "아마이신정250밀리그램(아지트로마이신수화물)",
+   "company": "경동제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아지트로마이신수화물",
+     "amount": "262.03",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2021-10-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202107186"
+  },
+  {
+   "itemSeq": "202401582",
+   "name": "신풍아지트로마이신정500밀리그램(아지트로마이신수화물)(수출용)",
+   "company": "신풍제약(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아지트로마이신수화물",
+     "amount": "524.0",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2024-06-28",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401582"
+  },
+  {
+   "itemSeq": "202503389",
+   "name": "지스원맥스정250밀리그램(아지트로마이신수화물)",
+   "company": "대웅바이오(주)",
+   "type": "전문",
+   "ingredients": [
+    {
+     "name": "아지트로마이신수화물",
+     "amount": "262.03",
+     "unit": "밀리그램"
+    }
+   ],
+   "permitDate": "2025-12-24",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202503389"
+  }
+ ]
+}
