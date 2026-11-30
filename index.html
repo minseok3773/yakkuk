@@ -310,7 +310,7 @@ function setStatus(msg, err){ statusEl.textContent = msg; statusEl.className = "
    ChatGPT로 보내기는 2026-11-29 사용자 요청으로 뺌 */
 const WEB = !window.claude;
 const CLAUDE_PAN = "https://claude.ai/artifact/WGQi3CQMq4St226oxSJU2o";
-if (WEB) $("webTag").hidden = false;
+if (WEB){ $("webTag").hidden = false; $("photoField").hidden = false; }   /* 웹사이트판은 브라우저 안의 글자 인식으로 그림을 읽음 */
 (async () => {
   try { sample = window.claude ? await window.claude.use("sample") : null; } catch(e){ sample = null; }
   if (sample){ runBtn.disabled = false; runBtn.textContent = "정리하기";
@@ -420,26 +420,28 @@ $("vAdd").addEventListener("click", () => {
 $("height").addEventListener("keydown", e => { if (e.key === "Enter") e.preventDefault(); });
 $("height").addEventListener("input", () => { paintVitals(); vitalsChanged(); });
 
-/* 약 봉투·처방전 사진이나 스크린샷에서 약을 읽어 지금 회원의 약 칸에 넣음(파일 고르기, Ctrl+V). 열린 회원이 없으면 새 회원으로 저장 */
+/* 약 봉투·처방전 사진이나 스크린샷에서 약을 읽어 지금 회원의 약 칸에 넣음(파일 고르기, Ctrl+V). 열린 회원이 없으면 새 회원으로 저장.
+   Claude판은 AI(sample)가 이름·용량·복용법을 읽고, 웹사이트판은 브라우저 안의 글자 인식(ocrRead)이 약 이름만 읽음 */
 async function readDrugImages(list){
   if (busy) return;
-  if (!sample || !imgLim){ setStatus(WEB ? SHOT_WEB : "이 화면에서는 그림을 읽을 수 없습니다. 약을 직접 입력해 주세요.", true); return; }
-  const files = imageFiles(list, imgLim.maxCount || 5).filter(f => !arr(imgLim.mediaTypes).length || imgLim.mediaTypes.includes(f.type));
+  const ai = !!(sample && imgLim);
+  if (!ai && !WEB){ setStatus("이 화면에서는 그림을 읽을 수 없습니다. 약을 직접 입력해 주세요.", true); return; }
+  const files = ai ? imageFiles(list, imgLim.maxCount || 5).filter(f => !arr(imgLim.mediaTypes).length || imgLim.mediaTypes.includes(f.type)) : imageFiles(list, 5);
   if (!files.length){ setStatus("읽을 수 있는 그림이 없습니다. PNG나 JPG 그림을 붙여 넣어 주세요.", true); return; }
-  if (imgLim.maxInputBytes && files.some(f => f.size > imgLim.maxInputBytes)){ setStatus("그림이 너무 큽니다. 약 목록 부분만 잘라 다시 붙여 넣어 주세요.", true); return; }
-  busy = true; runBtn.disabled = true; setStatus("그림에서 약 이름을 읽는 중입니다.");
+  if (ai && imgLim.maxInputBytes && files.some(f => f.size > imgLim.maxInputBytes)){ setStatus("그림이 너무 큽니다. 약 목록 부분만 잘라 다시 붙여 넣어 주세요.", true); return; }
+  busy = true; runBtn.disabled = true; setStatus(ai ? "그림에서 약 이름을 읽는 중입니다." : "글자 인식 프로그램을 준비하는 중입니다.");
   try {
-    const out = await sample(SHOT_PROMPT, {images:files, cache:false});
-    const r = shotLines(out.text);
-    if (!r.lines.length){ setStatus("그림에서 약 이름을 읽지 못했습니다. 약 목록이 잘 보이게 잘라서 다시 붙여 넣어 주세요.", true); return; }
+    const r = ai ? shotLines((await sample(SHOT_PROMPT, {images:files, cache:false})).text) : await ocrRead(files);
+    if (!r.lines.length){ setStatus(ai ? "그림에서 약 이름을 읽지 못했습니다. 약 목록이 잘 보이게 잘라서 다시 붙여 넣어 주세요."
+      : "그림에서 약 이름을 찾지 못했습니다. 약 이름이 잘 보이게 잘라서 다시 붙여 넣거나 직접 입력해 주세요.", true); return; }
     if (isExample){ $("drugs").value = ""; $("obs").value = ""; $("age").value = ""; $("sex").value = ""; document.querySelectorAll("#conds input").forEach(c => c.checked = false);
       isExample = false; $("exTag").style.display = "none"; }
     const mg = mergeDrugLines($("drugs").value, r.lines);
     $("drugs").value = mg.text;
     busy = false; ensureMember(); saveSoon();   /* 새 회원 만들기는 작업 중(busy)이면 막혀 있어 먼저 풂 */
-    setStatus(shotReport(mg, r.unsure, curRec() ? str(curRec().label) : "") + " 그다음 정리하기를 눌러 주세요.");
+    setStatus(shotReport(mg, r.unsure, curRec() ? str(curRec().label) : "") + (ai ? "" : " 용량·복용법은 약 봉투를 보고 덧붙여 주세요.") + " 그다음 정리하기를 눌러 주세요.");
   } catch (err) {
-    setStatus(shotErr(err), true);
+    setStatus(ai ? shotErr(err) : ocrErr(err), true);
   } finally { busy = false; runBtn.disabled = false; }
 }
 $("photo").addEventListener("change", e => { const f = Array.from(e.target.files || []); e.target.value = ""; readDrugImages(f); });
@@ -1544,7 +1546,7 @@ function drugName(line){
   return words.join(" ");
 }
 function nameKey(line){
-  const n = squash(drugName(line));
+  const n = squash(drugName(line)).replace(/[-‐‑–—·ㆍ.]/g, "");
   return n ? "n:" + (n.replace(FORM_END, "") || n) : "";
 }
 const ingKey = ks => ks.length ? "i:" + Array.from(new Set(ks)).sort().join("+") : "";
@@ -1560,8 +1562,10 @@ function mode(list){
 }
 /* ---------- 사진·스크린샷에서 약 읽기(2026-11-26 사용자 요청 "회원별로 스크린샷을 붙여넣기하면 읽어서 약물을 자동으로 입력"):
    AI(sample images)에게 줄 요청문과 답 정리. 답은 "약 이름 용량 복용법 (진료과)" 한 줄씩, 확실하지 않은 줄은 앞에 "?" ---------- */
-const SHOT_PROMPT = "이 그림은 처방전, 약 봉투, 약국·병원 프로그램 화면, 건강보험 '내가 먹는 약' 화면 같은 약 목록의 사진이나 스크린샷이다. "
+const SHOT_PROMPT = "이 그림은 처방전, 약 봉투, 약국·병원 프로그램의 처방내역 표, 건강보험 '내가 먹는 약' 화면 같은 약 목록의 사진이나 스크린샷이다. "
   + "지금 먹는 약만 한 줄에 하나씩 '약 이름 용량 복용법 (진료과)' 꼴로 적어라. 예: 리스페리돈정 2mg 하루 2회 (정신건강의학과). "
+  + "처방내역 같은 표라면 약품명 칸의 이름을 글자 그대로 옮기고, 1회 투약량과 하루 투약 횟수 칸이 있으면 '1회 1정 하루 2회'처럼 붙인다"
+  + "(캡슐이면 1캡슐, 단위를 모르면 1개. 1.000은 1, 0.500은 0.5로 적는다). 투약 일수, 날짜, 표의 제목 줄, 단추 글자는 적지 않는다. "
   + "그림에 없는 용량·복용법·진료과는 빼고 적는다. 같은 약이 여러 번 나오면 한 번만 적는다. 약이 아닌 글(금액, 날짜, 안내문, 주의사항)은 적지 않는다. "
   + "사람 이름, 주민등록번호, 생년월일, 연락처, 주소, 병원·약국 이름은 절대 적지 않는다. 글자가 흐리거나 잘려서 확실하지 않은 약은 줄 맨 앞에 '? '를 붙인다. "
   + "약을 하나도 읽을 수 없으면 '읽지 못함'이라고만 적는다. 번호, 표시, 다른 말은 쓰지 않는다.";
@@ -1588,14 +1592,163 @@ function mergeDrugLines(cur, lines){
 const imageFiles = (list, n) => Array.from(list || []).filter(f => f && /^image\//.test(str(f.type))).slice(0, n || 5);
 /* 그림 읽기 결과 알림 */
 function shotReport(mg, unsure, who){
+  if (!mg.add.length && mg.skip.length) return "그림의 약(" + mg.skip.join(", ") + ")은 모두 이미 " + (who ? who + "의 " : "") + "약 칸에 있어 넣지 않았습니다.";
   return "그림에서 약 " + mg.add.length + "개를 읽어 " + (who ? who + "의 " : "") + "약 칸에 넣었습니다."
     + (mg.skip.length ? " 이미 있는 약(" + mg.skip.join(", ") + ")은 넣지 않았습니다." : "")
     + (unsure.length ? " 흐려서 확인이 필요한 약: " + unsure.join(", ") + "." : "") + " 약 봉투와 대조해 주세요.";
 }
-const SHOT_WEB = "웹사이트판에서는 그림을 읽지 않습니다. 약 이름을 직접 입력해 주세요.";
+/* ---------- 웹사이트판 그림 읽기(2026-11-30 사용자 요청 "클로드판, 웹사이트판 둘다 캡쳐하면 자동으로 약이름이 입력되도록"):
+   AI가 아니라 브라우저 안의 글자 인식(Tesseract.js 7.0.0, 한국어 자료)으로 약 이름만 읽는다. 그림은 밖으로 보내지 않고,
+   인식 프로그램과 한국어 글자 자료(약 3~5MB)만 처음 한 번 jsDelivr에서 받는다(그 뒤는 브라우저에 남음).
+   숫자 칸(1회 투약량·횟수)은 잘못 읽기 쉬워 넣지 않고 약 이름만 넣는다. 이름에 붙은 함량은 단위까지 읽혔을 때만 남긴다 ---------- */
+const OCR_CDN = "https://cdn.jsdelivr.net/npm/";
+const OCR_OPT = {workerPath:OCR_CDN + "tesseract.js@7.0.0/dist/worker.min.js", corePath:OCR_CDN + "tesseract.js-core@7.0.0",
+  langPath:OCR_CDN + "@tesseract.js-data/kor@1.0.0/4.0.0_best_int"};
+let ocrLib = null, ocrWorker = null, ocrIdle = 0, ocrProg = null;
+function ocrLoadLib(){
+  if (window.Tesseract) return Promise.resolve(window.Tesseract);
+  return ocrLib || (ocrLib = new Promise((ok, no) => {
+    const sc = document.createElement("script");
+    sc.src = OCR_CDN + "tesseract.js@7.0.0/dist/tesseract.min.js";
+    sc.integrity = "sha384-2BQ3U3OdKOb0Uczxqr41I9UvZkzr4V9Hv8uSzMMZAlmhsFClvdZX5wi5fDCzG+tM"; sc.crossOrigin = "anonymous";
+    sc.onload = () => window.Tesseract ? ok(window.Tesseract) : no({code:"ocr_load"});
+    sc.onerror = () => { sc.remove(); no({code:"ocr_load"}); };
+    document.head.append(sc);
+  }).catch(e => { ocrLib = null; throw e; }));
+}
+/* 인식기는 한 번 만들어 두고, 3분 동안 쓰지 않으면 닫음(메모리) */
+function ocrGetWorker(){
+  clearTimeout(ocrIdle);
+  if (!ocrWorker){
+    const made = ocrLoadLib().then(T => T.createWorker("kor", 1, Object.assign({logger:m => { if (ocrProg) ocrProg(m); }, errorHandler:() => {}}, OCR_OPT)));
+    const slow = new Promise((ok, no) => setTimeout(() => no({code:"ocr_load"}), 150000));
+    ocrWorker = Promise.race([made, slow]).catch(e => { ocrWorker = null; made.then(w => w.terminate()).catch(() => {}); throw (e && e.code) ? e : {code:"ocr_load"}; });
+  }
+  return ocrWorker;
+}
+function ocrRelease(){
+  clearTimeout(ocrIdle);
+  ocrIdle = setTimeout(() => { const w = ocrWorker; ocrWorker = null; if (w) w.then(x => x.terminate()).catch(() => {}); }, 180000);
+}
+/* 그림을 흰 바탕 캔버스에 옮김. 화면 글자는 작아 2배로 키움(긴 쪽 3600점까지) */
+function ocrCanvas(file){
+  return new Promise((ok, no) => {
+    const url = URL.createObjectURL(file), img = new Image();
+    img.onload = () => {
+      URL.revokeObjectURL(url);
+      const w = img.naturalWidth, h = img.naturalHeight;
+      if (!w || !h) return no({code:"bad_image"});
+      const k = Math.min(2, 3600 / Math.max(w, h)), c = document.createElement("canvas");
+      c.width = Math.max(1, Math.round(w * k)); c.height = Math.max(1, Math.round(h * k));
+      const g = c.getContext("2d");
+      g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high";
+      g.drawImage(img, 0, 0, c.width, c.height);
+      ok(c);
+    };
+    img.onerror = () => { URL.revokeObjectURL(url); no({code:"bad_image"}); };
+    img.src = url;
+  });
+}
+/* 글자 인식이 자주 틀리는 글자 */
+const OCR_FIX = [[/캡[슬술숄]|[갭켑캠]슐/g, "캡슐"], [/캅[설샐]/g, "캅셀"], [/졍/g, "정"], [/시[랩럼]/g, "시럽"]];
+/* 약 이름 끝(제형). 주·주사는 앞 글자가 셋 이상일 때만 */
+const OCR_FORM = /(필름코팅정|구강붕해정|서방캡슐|장용캡슐|연질캡슐|경질캡슐|서방정|장용정|츄어블정|발포정|분산정|캡슐|캅셀|현탁액|내용액|점안액|시럽|과립|산제|패치|패취|연고|크림|좌제|좌약|흡입제|트로키|주사|정|주)$/;
+/* "정"으로 끝나지만 약이 아닌 낱말(수정, 일정, 신경안정 …) */
+const OCR_STOP = /(일정|예정|과정|설정|측정|조정|결정|수정|확정|규정|안정|진정|특정|추정|판정)$/;
+/* 성 + 두 글자 + 정(김민정, 이수정)은 사람 이름일 수 있어 넣지 않음 */
+const OCR_SURNAME = "김이박최정강조윤장임한오서신권황안송전홍유고문양손배백허남심노하곽성차주우구민진류";
+/* 함량은 단위까지 읽혔을 때만 붙임(한국어 글자 인식은 2mg을 208로 읽기도 해, 단위 없는 숫자는 버림) */
+const OCR_UNITS = "(?:mg|㎎|밀리그램|밀리그람|마이크로그램|mcg|μg|㎍|ml|㎖|밀리리터|그램|iu|단위)";
+const OCR_UNIT = new RegExp("^\\d[\\d.,]*" + OCR_UNITS + "$", "i");
+const OCR_WORD = new RegExp("^([A-Za-z가-힣][A-Za-z가-힣0-9\\-·]*?)(\\d[\\d.,]*" + OCR_UNITS + ")?$", "i");
+const OCR_CUT = new RegExp("^(.*?" + OCR_FORM.source.replace(/\$$/, "") + ")\\d");   /* 제형 뒤에 단위 없는 숫자가 붙은 낱말 */
+const hangulN = t => (str(t).match(/[가-힣]/g) || []).length;
+/* 낱말 하나가 약 이름인지 봄. 맞으면 {name, stem} */
+function ocrTok(t){
+  t = str(t).replace(/-+$/, "");
+  const m = t.match(OCR_WORD);
+  let base = m ? m[1] : "", tail = m && m[2] || "";
+  if (!OCR_FORM.test(base)){ const k = t.match(OCR_CUT); if (!k) return null; base = k[1]; tail = ""; }
+  const f = base.match(OCR_FORM);
+  if (!/^[A-Za-z가-힣]/.test(base)) return null;
+  const stem = base.slice(0, base.length - f[1].length);
+  if (!/^[A-Za-z가-힣]/.test(stem) || /[가-힣]\d+$/.test(stem) || /-$/.test(stem)) return null;   /* 하루2정, 1회1정 */
+  const hn = hangulN(stem), ln = (stem.match(/[A-Za-z]/g) || []).length;
+  if (hn < 2 && ln < 3) return null;
+  if ((f[1] === "주" || f[1] === "주사") && hn < 3) return null;   /* 이번주, 다음주 */
+  if (OCR_STOP.test(base)) return null;
+  if (f[1] === "정" && !tail && base.length === 3 && hn === 2 && OCR_SURNAME.includes(base[0])) return null;
+  return {name:base + tail, stem};
+}
+/* 글자 인식 결과(줄마다 글자와 확신도)에서 약 이름을 뽑음. 확신도가 낮은 이름은 확인이 필요한 약으로 모음 */
+function ocrNames(data){
+  const lines = [], unsure = [], seen = new Set();
+  const rows = [];
+  arr(data && data.blocks).forEach(b => arr(b.paragraphs).forEach(p => arr(p.lines).forEach(l => rows.push(l))));
+  if (!rows.length) str(data && data.text).split("\n").forEach(t => rows.push({text:t, words:[]}));
+  rows.forEach(l => {
+    const chars = [];
+    arr(l.words).forEach(w => Array.from(str(w.text)).forEach(c => chars.push([c, Number(w.confidence) || 0])));
+    const flat = chars.map(x => x[0]).join("");
+    let t = str(l.text).replace(/[＊]/g, "*").replace(/[（]/g, "(").replace(/[）]/g, ")").replace(/[［]/g, "[").replace(/[］]/g, "]").replace(/[－]/g, "-");
+    for (let i = 0; i < 3; i++) t = t.replace(/\([^()]*\)/g, " ").replace(/\[[^\[\]]*\]/g, " ");
+    t = t.replace(/[(\[][^)\]]*$/, " ").replace(/[)\]]/g, " ");
+    OCR_FIX.forEach(([a, b]) => { t = t.replace(a, b); });
+    const toks = t.split(/\s+/).map(x => x.replace(/^[^A-Za-z가-힣0-9\-]+/, "").replace(/^\d+[.)]?(?=[가-힣])/, "").replace(/[^A-Za-z가-힣0-9\-]+$/, "")).filter(Boolean);
+    for (let i = 0; i < toks.length; i++){
+      let r = ocrTok(toks[i]);
+      if (!r && i){   /* "훼로바 -유서방정", "훼로바- 유서방정"처럼 하이픈에서 나뉜 이름만 앞 낱말과 이음 */
+        const lone = toks[i - 1] === "-" && i > 1, prev = lone ? toks[i - 2] + "-" : toks[i - 1];
+        if ((lone || /^-/.test(toks[i]) || /-$/.test(prev)) && /^[A-Za-z가-힣][A-Za-z가-힣\-]*$/.test(prev)) r = ocrTok(prev + toks[i]);
+      }
+      if (!r) continue;
+      let name = r.name;
+      if (toks[i + 1] && OCR_UNIT.test(toks[i + 1]) && !/\d/.test(name.slice(r.stem.length))){ name += " " + toks[i + 1]; i++; }
+      const key = nameKey(name);
+      if (!key || seen.has(key)) continue;
+      seen.add(key); lines.push(name);
+      const at = flat.indexOf(r.stem.replace(/\s/g, ""));
+      if (at >= 0 && chars.slice(at, at + r.stem.length).some(x => x[1] < 60)) unsure.push(name);
+    }
+  });
+  return {lines, unsure};
+}
+/* 그림 여러 장을 차례로 읽음 */
+async function ocrRead(files){
+  const lines = [], unsure = [];
+  let at = 0;
+  ocrProg = m => {
+    if (!m || !busy) return;
+    const pc = typeof m.progress === "number" ? " " + Math.round(m.progress * 100) + "%" : "";
+    if (m.status === "recognizing text") setStatus("그림에서 약 이름을 읽는 중입니다" + (files.length > 1 ? " (" + (at + 1) + "/" + files.length + ")" : "") + pc);
+    else if (/load/.test(str(m.status))) setStatus("글자 인식 프로그램을 준비하는 중입니다(처음 한 번은 조금 걸립니다)" + pc);
+  };
+  try {
+    let c = await ocrCanvas(files[0]);   /* 첫 그림이 열리지 않으면 프로그램을 받기 전에 알림 */
+    const w = await ocrGetWorker();
+    for (at = 0; at < files.length; at++){
+      if (at){ try { c = await ocrCanvas(files[at]); } catch (e) { continue; } }   /* 열리지 않는 그림은 건너뜀 */
+      const out = await w.recognize(c, {}, {text:true, blocks:true});
+      c.width = c.height = 0;   /* 큰 그림의 메모리를 바로 돌려줌 */
+      const r = ocrNames(out && out.data);
+      r.lines.forEach(x => { if (!lines.some(y => nameKey(y) === nameKey(x))) lines.push(x); });
+      r.unsure.forEach(x => { if (!unsure.includes(x)) unsure.push(x); });
+    }
+  } finally { ocrProg = null; ocrRelease(); }
+  return {lines, unsure:unsure.map(x => drugName(x) || x)};
+}
+function ocrErr(e){
+  const c = e && e.code;
+  return c === "ocr_load" ? "글자 인식 프로그램을 불러오지 못했습니다. 인터넷 연결을 확인한 뒤 다시 붙여 넣어 주세요."
+    : c === "bad_image" ? "그림을 열지 못했습니다. PNG나 JPG 그림으로 다시 붙여 넣어 주세요."
+    : "그림을 읽지 못했습니다. 다시 붙여 넣거나 약 이름을 직접 입력해 주세요.";
+}
 function shotErr(e){
   const c = e && e.code;
-  return c === "not_granted" ? "AI 사용을 허용해야 그림을 읽을 수 있습니다." : c === "rate_limited" ? "요청이 많아 잠시 막혔습니다. 1~2분 뒤 다시 붙여 넣어 주세요."
+  return c === "not_granted" ? "AI 사용을 허용해야 그림을 읽을 수 있습니다."
+    : c === "rate_limited" && e.reason === "usage_limit" ? "로그인한 Claude 계정의 사용량이 다 찼습니다. 사용량이 다시 찬 뒤 붙여 넣거나 약 이름을 직접 입력해 주세요."
+    : c === "rate_limited" ? "요청이 많아 잠시 막혔습니다. 1~2분 뒤 다시 붙여 넣어 주세요."
+    : c === "session_expired" ? "Claude 로그인이 풀렸습니다. 다시 로그인한 뒤 붙여 넣어 주세요."
     : c === "images_unavailable" ? "이 화면에서는 그림을 보낼 수 없습니다. 약을 직접 입력해 주세요." : "그림을 읽지 못했습니다. 다시 붙여 넣거나 직접 입력해 주세요.";
 }
 function occOf(id, label, line, x){
