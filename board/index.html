@@ -1021,7 +1021,7 @@ function shotReport(mg, unsure, who){
     + (mg.skip.length ? " 이미 있는 약(" + mg.skip.join(", ") + ")은 넣지 않았습니다." : "")
     + (unsure.length ? " 흐려서 확인이 필요한 약: " + unsure.join(", ") + "." : "") + " 약 봉투와 대조해 주세요.";
 }
-const SHOT_WEB = "웹사이트판에서는 그림을 읽지 못합니다. 사진·스크린샷 읽기는 Claude판에서 됩니다.";
+const SHOT_WEB = "웹사이트판에서는 그림을 읽지 않습니다. 약 이름을 직접 입력해 주세요.";
 function shotErr(e){
   const c = e && e.code;
   return c === "not_granted" ? "AI 사용을 허용해야 그림을 읽을 수 있습니다." : c === "rate_limited" ? "요청이 많아 잠시 막혔습니다. 1~2분 뒤 다시 붙여 넣어 주세요."
@@ -1343,13 +1343,10 @@ function twoStep(btn, askText, fn){
 }
 
 /* ---------- Claude판(2026-11-23): 같은 파일이 Claude 안에서 열리면 AI에게 바로 묻고(sample, 보는 사람이 로그인한 계정의 Claude 사용량),
-   백업·인쇄 파일은 downloads로 내려받음. Claude 밖(웹사이트판)은 AI를 부를 수 없어 AI 단추가 Claude판을 새 창으로 열고,
+   백업·인쇄 파일은 downloads로 내려받음. Claude 밖(웹사이트판)에는 AI 기능이 없고 내장 자료로만 정리하며(2026-11-30 사용자 요청),
    브라우저 내려받기·인쇄를 씀. 기록은 두 곳이 따로 가짐(백업 파일로 옮김). ChatGPT로 묻기는 2026-11-30 사용자 요청으로 뺌 ---------- */
 const IN_CLAUDE = !!window.claude;
 const BOARD_CLAUDE = "https://claude.ai/artifact/KvuyyDz1kH9qECzP5pjnSu";
-/* 웹사이트판에서 AI 기능을 누르면 Claude판을 엶 */
-function openClaude(){ try { window.open(BOARD_CLAUDE, "_blank", "noopener"); } catch (e) {} }
-const toClaude = text => el("a", {href:BOARD_CLAUDE, target:"_blank", rel:"noopener", text:text || "Claude판에서 열기"});
 let aiSample = null, dlCap = null, aiImg = null;
 if (IN_CLAUDE){
   window.claude.use("sample").then(x => {
@@ -1385,13 +1382,12 @@ function aiErr(e){
   if (c === "refused") return "AI가 이 요청에 답하지 않았습니다.";
   return "답을 받지 못했습니다. '다시 묻기'를 눌러 주세요.";
 }
-/* AI에게 묻기: Claude판은 누르자마자 Claude가 답함(실패하면 "다시 묻기"). 웹사이트판은 AI를 부를 수 없어 Claude판을 새 창으로 엶.
+/* AI에게 묻기(Claude판만): 누르자마자 Claude가 답함(실패하면 "다시 묻기"). 웹사이트판에는 AI 단추가 없음.
    onAnswer(답)은 잘못이면 알림 글을, 괜찮으면 ""를 돌려줌. 늘 단추를 누를 때 부름(처음 한 번 허용을 물음) */
 function askAI(prompt, onAnswer){
   if (!aiSample){
     const note = el("div", {class:"ask-paste"});
-    if (IN_CLAUDE) note.append(el("span", {class:"status", role:"status", text:"AI 연결을 확인하는 중이거나 이 화면에서 AI를 쓸 수 없습니다. 잠시 뒤 다시 눌러 주세요."}));
-    else { openClaude(); note.append(el("span", {class:"status", role:"status", text:"AI는 Claude판에서 됩니다. 새 창으로 연 Claude판에서 이 회원을 열고 다시 눌러 주세요. 이 화면의 기록은 백업 파일로 옮길 수 있습니다."}), el("div", {class:"tags"}, toClaude())); }
+    note.append(el("span", {class:"status", role:"status", text:IN_CLAUDE ? "AI 연결을 확인하는 중이거나 이 화면에서 AI를 쓸 수 없습니다. 잠시 뒤 다시 눌러 주세요." : "이 화면에서는 AI를 쓸 수 없습니다."}));
     return note;
   }
   const box = el("div", {class:"ask-paste"});
@@ -1447,15 +1443,16 @@ function overallBad(t){
 }
 function overallCard(m){
   const ov = m.ai && m.ai.overall, stale = ov && ov.drugs !== m.drugs, vn = vitalsSum(vitalsOf(m), m.height).list.length + bgOf(m).length, newV = ov && !stale && vn > (ov.vit || 0);
+  if (!IN_CLAUDE && !ov) return null;   /* 웹사이트판에는 AI가 없어, 예전에 저장한 정리가 있을 때만 보여 줌 */
   const btn = el("button", {type:"button", class:ov ? "mini" : "", text:ov ? "다시 정리" : "AI 종합 정리 만들기 (건강 상태 추정·문의사항·재활계획)"});
   btn.addEventListener("click", () => btn.replaceWith(askAI(overallPrompt(m), t => { const bad = overallBad(t); if (bad) return bad; setAI(m, {overall:{text:t, at:new Date().toISOString(), drugs:m.drugs, vit:vn}}); paintOverall(m); return ""; })));
   return el("section", {class:"card"},
     el("div", {class:"card-head"}, el("h2", {text:"AI 종합 정리"}), el("div", {class:"tags"},
       ov ? el("span", {class:"tag low", text:"참고 · " + aiDate(ov.at)}) : null, stale ? el("span", {class:"tag mid", text:"약이 바뀜 · 다시 정리 필요"}) : null,
       newV ? el("span", {class:"tag mid", text:"새 측정 기록 있음"}) : null)),
-    ov ? el("p", {class:"ai-text", text:ov.text}) : null, el("div", null, btn));
+    ov ? el("p", {class:"ai-text", text:ov.text}) : null, IN_CLAUDE ? el("div", null, btn) : null);
 }
-function paintOverall(m){ const box = $("aiBox"); if (!box) return; box.textContent = ""; if (linesOf(m).length) box.append(overallCard(m)); }
+function paintOverall(m){ const box = $("aiBox"); if (!box) return; box.textContent = ""; const c = linesOf(m).length ? overallCard(m) : null; if (c) box.append(c); }
 /* 쉬운 안내문 다듬기 */
 let guideNote = "";
 function guideItems(m){ return linesOf(m).map(line => { const g = guideOf(m, line); return {key:g.key, name:drugName(line) || line, when:g.when, use:g.use, tell:g.tell}; }); }
@@ -1518,7 +1515,7 @@ function paintDrugs(m){
   if (focusDrugs){ focusDrugs = false; ta.focus(); }
 }
 /* 사진·스크린샷에서 약 읽기(2026-11-26): 회원 화면에서 Ctrl+V로 붙여 넣거나 "사진·스크린샷에서 읽기"로 고르면, Claude판은 AI가 읽어 이 회원의 약 칸에 넣음.
-   웹사이트판은 AI를 부를 수 없어 Claude판에서 된다고 알림 */
+   웹사이트판은 AI가 없어 그림을 읽지 않는다고 알림 */
 let shotBusy = false, shotNote = {text:"", err:false};
 function shotSay(text, err){ const p = $("shotMsg"); if (!p) return; p.hidden = !text; p.textContent = text; p.className = "status" + (err ? " err" : ""); }
 async function readDrugShots(m, list){
@@ -1607,7 +1604,7 @@ function drugCard(m, x, ids, flagged){
       ab.addEventListener("click", () => { slot.textContent = ""; slot.append(askAI(ask, t => {
         m = live(m); setAI(m, {explain:Object.assign({}, (m.ai || {}).explain, {[key]:{text:t, at:new Date().toISOString()}})}); drugResult(m); return ""; })); });
       row("찾아보기", el("div", null, nedrug), el("div", {class:"chips"}, ab), slot);
-    } else row("찾아보기", el("div", null, nedrug), IN_CLAUDE ? null : el("div", {class:"chips"}, toClaude("Claude판에서 AI에게 묻기")));
+    } else row("찾아보기", el("div", null, nedrug));
     if (exp && str(exp.text).trim()) row("AI 설명", el("div", null, el("span", {class:"tag low", text:"AI 설명 · " + aiDate(exp.at)})), el("p", {class:"ai-text", text:str(exp.text)}));
   }
   return el("article", {class:"drug" + (others.length ? " common" : "")},
@@ -1762,7 +1759,7 @@ function paintGuide(m){
   const note = guideNote; guideNote = "";
   body.append(el("section", {class:"card"},
     el("div", {class:"card-head"}, el("h2", {text:"쉬운 안내문"}),
-      el("div", {class:"tags"}, el("label", {class:"muted", for:"gWeek"}, week, " 일주일 복약 체크표 함께 인쇄"), aiBtn, el("button", {type:"button", class:"primary", text:"안내문 " + PRINT_LABEL, on:{click:e => printGuide(m, e.currentTarget)}}))),
+      el("div", {class:"tags"}, el("label", {class:"muted", for:"gWeek"}, week, " 일주일 복약 체크표 함께 인쇄"), IN_CLAUDE ? aiBtn : null, el("button", {type:"button", class:"primary", text:"안내문 " + PRINT_LABEL, on:{click:e => printGuide(m, e.currentTarget)}}))),
     note ? el("p", {class:"status", role:"status", text:note}) : null, aiSlot,
     ...items));
 }
