@@ -1,4 +1,4 @@
-"""식약처 자료(제품 목록·허가사항·DUR)를 클로드 약국이(index.html)에 넣을 자료로 바꿉니다.
+"""식약처 자료(제품 목록·허가사항·DUR)를 두 약국이(클로드 약국이 index.html, 새 약국이 board/index.html)에 넣을 자료로 바꿉니다.
 
 식약처 자료는 사용자 컴퓨터(한국)에서 tools/mfds_local_request.md대로 받아 GitHub `mfds-data` 가지의
 data/mfds/에 올린 것입니다(이 작업 환경은 해외라 의약품안전나라가 접속을 끊음).
@@ -8,8 +8,10 @@ data/mfds/에 올린 것입니다(이 작업 환경은 해외라 의약품안전
   mkdir -p /tmp/mfds && git archive origin/mfds-data data/mfds | tar -x -C /tmp/mfds
   python3 tools/mfds_build.py /tmp/mfds/data/mfds
 
-index.html의 `/* @@mfds-begin` 줄부터 `/* @@mfds-end */` 줄까지를 새로 만든 자료로 바꿉니다.
-그 구간은 직접 고치지 말고 이 도구로 다시 만듭니다. 새 약국이(board/index.html)는 바꾸지 않습니다.
+두 파일의 `/* @@mfds-begin` 줄부터 `/* @@mfds-end */` 줄까지를 새로 만든 같은 자료로 바꿉니다.
+그 구간은 직접 고치지 말고 이 도구로 다시 만듭니다. 처음(2026-11-29)에는 클로드 약국이에만 넣었고,
+2026-12-01 사용자 요청("넣어줘")으로 새 약국이에도 넣었습니다. 두 약국이는 코드를 함께 쓰지 않으므로
+자료를 읽어 쓰는 코드는 각 파일에 따로 있습니다.
 
 만드는 것:
   MFDS_LABEL  성분 id → [품목기준코드, 제품명, 업체명, 허가사항 변경일, 효능효과 원문, 비고]  (대표 품목)
@@ -29,7 +31,7 @@ import sys
 from collections import Counter, defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PAGE = os.path.join(ROOT, "index.html")
+PAGES = [os.path.join(ROOT, "index.html"), os.path.join(ROOT, "board", "index.html")]
 TARGETS = os.path.join(ROOT, "tools", "mfds_targets.json")
 BEGIN, END = "/* @@mfds-begin", "/* @@mfds-end */"
 
@@ -198,12 +200,15 @@ def main(data):
     js.append(END)
     block = "\n".join(js)
 
-    page = open(PAGE, encoding="utf-8").read()
-    a, b = page.find(BEGIN), page.find(END)
-    if a < 0 or b < 0 or b < a:
-        sys.exit("index.html에 " + BEGIN + " ~ " + END + " 구간이 없습니다.")
-    page = page[:a] + block + page[b + len(END):]
-    open(PAGE, "w", encoding="utf-8").write(page)
+    pages = []
+    for path in PAGES:
+        page = open(path, encoding="utf-8").read()
+        a, b = page.find(BEGIN), page.find(END)
+        if a < 0 or b < 0 or b < a:
+            sys.exit(os.path.relpath(path, ROOT) + "에 " + BEGIN + " ~ " + END + " 구간이 없습니다.")
+        pages.append((path, page[:a] + block + page[b + len(END):]))
+    for path, page in pages:   # 두 파일 모두 구간을 찾은 뒤에 씀
+        open(path, "w", encoding="utf-8").write(page)
     n = sum(len(v) for v in names.values())
     print("허가사항 %d개, DUR %d개 성분, 병용금기 짝 %d개, 제품명 %d개(%d개 조합), 자료 %d KB" % (len(lab), len(dur), len(pair), n, len(names), len(block.encode()) // 1024))
 
