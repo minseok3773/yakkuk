@@ -128,6 +128,11 @@ details.paste summary{font-size:13px;font-weight:500;color:var(--accent)}
 .photo{border:1px dashed var(--line);border-radius:6px;padding:10px;display:flex;flex-direction:column;gap:6px;align-items:flex-start;font-size:13px;min-width:0}
 .photo img{max-width:100%;border-radius:4px;display:block}
 .photo a{font-size:12.5px}
+.pill-previews{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.pill-figure{margin:0;min-width:0;width:100%;max-width:100%;font-size:12.5px;overflow-wrap:anywhere}
+.pill-previews .pill-figure{width:132px}
+.pill-figure img{display:block;width:100%;aspect-ratio:2 / 1;object-fit:contain;border-radius:4px}
+.pill-figure figcaption{margin-top:4px}
 .ok-line{font-weight:600;color:var(--accent)}
 a{color:var(--accent)}
 ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
@@ -196,6 +201,7 @@ ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
 메트포르민 500mg 하루 2회 (내과)
 암로디핀 5mg 하루 1회 (내과)
 탐스로신 0.2mg 하루 1회 (비뇨기과)</textarea>
+        <div class="pill-previews" id="drugPhotos" role="group" aria-label="입력한 약의 식약처 등록 사진" hidden></div>
       </div>
       <div class="field" id="photoField" hidden>
         <label for="photo">약 봉투·처방전 사진이나 스크린샷에서 읽어 오기 (Ctrl+V로 붙여 넣어도 됨, 이름은 가리고)</label>
@@ -335,6 +341,7 @@ function clearInputs(){
   $("drugs").value = ""; $("obs").value = ""; $("age").value = ""; $("sex").value = ""; $("height").value = ""; vitals = []; paintVitals(); setBgWhen();
   document.querySelectorAll("#conds input").forEach(c => c.checked = false);
   isExample = false; $("exTag").style.display = "none"; $("drugs").focus();
+  updateInputPhotos();
   saveSoon();
 }
 let isExample = true;
@@ -444,6 +451,7 @@ async function readDrugImages(list){
       isExample = false; $("exTag").style.display = "none"; }
     const mg = mergeDrugLines($("drugs").value, r.lines);
     $("drugs").value = mg.text;
+    updateInputPhotos();
     busy = false; ensureMember(); saveSoon();   /* 새 회원 만들기는 작업 중(busy)이면 막혀 있어 먼저 풂 */
     setStatus((why ? "AI로 읽지 못해(" + why + ") 글자 인식으로 약 이름만 읽었습니다. " : "") + shotReport(mg, r.unsure, curRec() ? str(curRec().label) : "")
       + (ai ? "" : " 용량·복용법은 약 봉투를 보고 덧붙여 주세요.") + " 그다음 정리하기를 눌러 주세요.");
@@ -454,6 +462,7 @@ async function readDrugImages(list){
 $("photo").addEventListener("change", e => { const f = Array.from(e.target.files || []); e.target.value = ""; readDrugImages(f); });
 /* 어디서든 Ctrl+V로 그림을 붙여 넣으면 읽음 (글은 그대로 붙여 넣어짐) */
 document.addEventListener("paste", e => {
+  if (e.defaultPrevented) return;
   const files = imageFiles(e.clipboardData && e.clipboardData.files, 10);
   if (!files.length) return;
   e.preventDefault();
@@ -1143,9 +1152,7 @@ function healthText(d, drugs){
   return L;
 }
 
-/* ---------- 약 사진: 실무자가 직접 붙여 둔 사진만 보여 줌 ----------
-   이 화면은 다른 사이트의 그림을 불러올 수 없고, 약 모양은 회사·용량마다 달라 미리 넣어 둘 수도 없다.
-   그래서 공식 사이트에서 복사한 사진이나 직접 찍은 사진을 한 번 붙이면, 약 이름과 용량에 묶어 이 브라우저(IndexedDB)에만 보관한다. */
+/* 직접 붙인 사진은 이 브라우저에 보관한다. 웹사이트판은 식약처의 품목별 등록 사진도 표시한다. */
 const photos = (() => {
   let dbp = null;
   const open = () => dbp || (dbp = new Promise((res, rej) => {
@@ -1169,9 +1176,11 @@ const photos = (() => {
 })();
 /* 같은 약·같은 용량이면 회원이 달라도 같은 사진을 쓰도록, 이름과 첫 용량까지만 열쇠로 삼음 */
 function photoKey(x){
-  const base = str(x.input).replace(/\([^)]*\)/g, " ").trim();
+  const base = str(x.input).replace(SHOT_PAREN_STRENGTH, " $1 ").replace(/\([^)]*\)/g, " ").trim();
   const m = /^(.*?\d+(?:[.,]\d+)?(?:\s*\/\s*\d+(?:[.,]\d+)?)*\s*(?:mg|㎎|밀리그램|mcg|μg|ug|g|그램|ml|㎖|iu|단위|%)?)/i.exec(base);
-  const name = m && /[가-힣a-z]/i.test(m[1].replace(/\d.*$/, "")) ? m[1] : base;
+  const strength = base.match(PILL_STRENGTH);
+  const name = strength && strength.index > 0 ? base.slice(0, strength.index + strength[0].length)
+    : m && /[가-힣a-z]/i.test(m[1].replace(/\d.*$/, "")) ? m[1] : base;
   return name.toLowerCase().replace(/\s+/g, "");
 }
 function shrinkImage(blob){
@@ -1197,35 +1206,54 @@ function photoBox(x){
   file.hidden = true;
   const msg = el("span", {class:"src", role:"status"});
   const find = el("a", {href:"https://nedrug.mfds.go.kr/searchDrug?itemName=" + encodeURIComponent(str(x.search_name || x.input)), target:"_blank", rel:"noopener", text:"식약처에서 약 사진 찾기"});
-  const paint = url => {
+  let revision = 0;
+  const paint = (url, product) => {
     box.textContent = "";
     if (url){
       const chg = el("button", {type:"button", class:"mini", text:"바꾸기"}), del = el("button", {type:"button", class:"mini", text:"지우기"});
       chg.addEventListener("click", () => file.click());
       del.dataset.guard = "1";
-      twoStep(del, "한 번 더 누르면 지움", async () => { try { await photos.del(key); } catch (e) {} paint(null); msg.textContent = "사진을 지웠습니다."; });
+      twoStep(del, "한 번 더 누르면 지움", async () => {
+        try { await photos.del(key); refresh(); msg.textContent = "직접 넣은 사진을 지웠습니다."; }
+        catch (e) { msg.textContent = "사진을 지우지 못했습니다."; }
+      });
       box.append(el("img", {src:url, alt:name + " 사진 (직접 넣은 것)"}),
         el("span", {class:"src", text:"직접 넣은 사진"}),
         el("div", {class:"btns"}, chg, del), find, msg, file);
     } else {
       const add = el("button", {type:"button", class:"mini", text:"사진 넣기"});
       add.addEventListener("click", () => file.click());
-      box.append(el("span", {class:"what", text:"약 사진 없음"}), add, find, msg, file);
+      if (product) box.append(pillFigure(product), add, msg, file);
+      else box.append(el("span", {class:"what", text:"약 사진 없음"}), add, find, msg, file);
     }
+  };
+  const refresh = async () => {
+    const current = ++revision;
+    const saved = await photos.get(key);
+    const index = !saved && WEB ? await pillPhotoIndex() : null;
+    if (current === revision && box.isConnected) paint(saved, index?.get(pillInputKey(name)));
   };
   const put = async blob => {
     if (!blob || !/^image\//.test(blob.type || "")){ msg.textContent = "그림 파일이 아닙니다."; return; }
-    try { const url = await shrinkImage(blob); await photos.set(key, url); paint(url); msg.textContent = "사진을 넣었습니다."; }
-    catch (e) { msg.textContent = "사진을 넣지 못했습니다. 이 화면에서 저장이 막혀 있을 수 있습니다."; }
+    const current = ++revision;
+    try {
+      const url = await shrinkImage(blob);
+      if (current !== revision) return;
+      await photos.set(key, url);
+      if (current === revision){ paint(url); msg.textContent = "사진을 넣었습니다."; }
+    }
+    catch (e) {
+      if (current === revision){ refresh(); msg.textContent = "사진을 넣지 못했습니다. 이 화면에서 저장이 막혀 있을 수 있습니다."; }
+    }
   };
   file.addEventListener("change", () => { const f = file.files && file.files[0]; file.value = ""; if (f) put(f); });
   box.addEventListener("paste", e => {
     const it = Array.from((e.clipboardData && e.clipboardData.items) || []).find(i => i.kind === "file" && /^image\//.test(i.type));
     if (!it) return;
-    e.preventDefault(); put(it.getAsFile());
+    e.preventDefault(); e.stopPropagation(); put(it.getAsFile());
   });
   paint(null);
-  photos.get(key).then(url => { if (url) paint(url); });
+  refresh();
   return box;
 }
 
@@ -1613,6 +1641,100 @@ function shotDrugKey(line){
     .replace(/\d+(?:[.,]\d+)*/g, n => n.includes(",") ? n : String(Number(n)));
   return key + "|" + strength;
 }
+
+/* 식약처 낱알식별정보. 제품명과 함량을 이 브라우저에서 대조하고 등록 사진만 요청한다. */
+const PILL_IMAGE = "https://nedrug.mfds.go.kr/pbp/cmn/itemImageDownload/";
+const PILL_QUALIFIERS = /(?:\s*(?:\((?:[^()]|\([^()]*\))*\)|\[[^\]]*\]))+\s*$/;
+const PILL_STRENGTH = new RegExp(SHOT_STRENGTH + "(?![a-z])", "i");
+const PILL_STRENGTH_END = new RegExp(SHOT_STRENGTH + "$", "i");
+function pillNameKey(name){
+  return shotText(name).toLowerCase().replace(/\s+/g, "")
+    .replace(/(\d)(마이크로그[램람]|[μu]g)/g, "$1mcg").replace(/(\d)밀리그[램람]/g, "$1mg")
+    .replace(/(\d)밀리리터/g, "$1ml").replace(/(\d)그[램람]/g, "$1g").replace(/(\d)단위/g, "$1iu")
+    .replace(/\d+\.\d+(?=mcg|mg|ml|g|iu|%|\/)/g, n => String(Number(n)))
+    .replace(/(\d)(mcg|mg|ml|g|iu|%)(?=\/\d+(?:\.\d+)?\2(?:$|\/|\())/g, "$1");
+}
+function pillInputKey(line){
+  const name = str(line).trim().replace(/^(?:\d+[.)]\s+|[-•·*]\s*)/, "")
+    .split(/\s+(?=하루|매일|아침|점심|저녁|취침|자기\s*전|식[전후]|필요\s*시|(?:\d+\s*[회일]|(?:\d+(?:[./]\d+)?|반|한|두|세)\s*(?:정|알|캡슐))(?=\s|$))/, 1)[0]
+    .replace(/\s*\((?:정신건강의학과|정신과|내과|가정의학과|신경과|비뇨기과)\)\s*$/, "");
+  return pillNameKey(name);
+}
+function buildPillPhotoIndex(rows){
+  const index = new Map();
+  const add = (key, product) => {
+    if (key) index.set(key, index.has(key) && index.get(key) !== product ? null : product);
+  };
+  for (const row of rows){
+    const [name, code, image] = row;
+    if (!/^\d{9}$/.test(code) || typeof name !== "string") continue;
+    const product = image && /^[A-Za-z0-9_-]+$/.test(image) ? row : null;
+    const full = pillNameKey(name), base = full.replace(PILL_QUALIFIERS, "");
+    add(full, product);
+    // 괄호에 별도 제형·함량·수출 구분이 적힌 품목은 줄인 이름으로 보여 주지 않는다.
+    const short = /수출용|서방|장용|구강붕해|코팅|연질|경질|\d+(?:mcg|mg|ml|g|%)/.test(full.slice(base.length)) ? null : product;
+    if (base !== full) add(base, short);
+    const strength = base.match(PILL_STRENGTH_END);
+    if (!strength) continue;
+    const stem = base.slice(0, strength.index);
+    add(stem, null);
+    const form = stem.match(FORM_END);
+    if (form){
+      const brand = stem.slice(0, form.index);
+      // 제형을 생략하면 같은 함량의 다른 제형도 후보에 넣어 모호한 이름을 막는다.
+      if (brand) add(brand + strength[0], ["정","캡슐","캅셀"].includes(form[0]) ? short : null);
+    }
+  }
+  return index;
+}
+let pillPhotoRequest;
+function pillPhotoIndex(){
+  if (!WEB || !/^https?:$/.test(location.protocol)) return null;
+  if (!pillPhotoRequest){
+    pillPhotoRequest = fetch("docs/mfds-pill-photos.json", {referrerPolicy:"no-referrer"})
+      .then(r => { if (!r.ok) throw new Error("photo index"); return r.json(); })
+      .then(data => buildPillPhotoIndex(data.items))
+      .catch(() => { pillPhotoRequest = null; return null; });
+  }
+  return pillPhotoRequest;
+}
+function pillFigure([name, code, image]){
+  const img = el("img", {alt:name + " 식약처 등록 사진", loading:"lazy", decoding:"async", referrerpolicy:"no-referrer"});
+  const link = el("a", {href:NEDRUG_ITEM + code, target:"_blank", rel:"noopener noreferrer", title:name,
+    text:"식약처 · " + name});
+  img.addEventListener("error", () => img.replaceWith(el("span", {class:"src", text:"식약처 사진을 불러오지 못했습니다."})), {once:true});
+  img.src = PILL_IMAGE + image;
+  return el("figure", {class:"pill-figure"}, img, el("figcaption", null, link));
+}
+let inputPhotoTimer;
+function updateInputPhotos(){
+  if (!WEB) return;
+  clearTimeout(inputPhotoTimer);
+  const field = $("drugs"), view = $("drugPhotos"), value = field.value;
+  const keys = new Set(value.split("\n").map(pillInputKey).filter(Boolean));
+  const visible = new Map();
+  for (const figure of Array.from(view.children)){
+    if (keys.has(figure.dataset.key)) visible.set(figure.dataset.key, figure);
+    else figure.remove();
+  }
+  view.hidden = !view.childElementCount;
+  if (!keys.size) return;
+  inputPhotoTimer = setTimeout(async () => {
+    const index = await pillPhotoIndex();
+    if (!index || value !== field.value) return;
+    const figures = [], seen = new Set();
+    for (const key of keys){
+      const row = index.get(key);
+      if (!row || seen.has(row[1])) continue;
+      seen.add(row[1]);
+      const figure = visible.get(key) || pillFigure(row);
+      figure.dataset.key = key;
+      figures.push(figure);
+    }
+    view.replaceChildren(...figures);
+    view.hidden = !figures.length;
+  }, 220);
+}
 function mergeDrugLines(cur, lines){
   const have = str(cur).split("\n").map(x => x.trim()).filter(Boolean);
   const keys = new Set(have.map(shotDrugKey)), add = [], skip = [];
@@ -1997,6 +2119,7 @@ function saveSoon(){ if (!cur) return; clearTimeout(saveTimer); saveTimer = setT
 function flush(){ clearTimeout(saveTimer); saveNow(); }
 function blankScreen(){
   $("drugs").value = ""; $("obs").value = ""; $("age").value = ""; $("sex").value = ""; $("height").value = ""; vitals = []; paintVitals(); setBgWhen();
+  updateInputPhotos();
   document.querySelectorAll("#conds input").forEach(c => c.checked = false);
   lastData = null; lastInput = null; notes = [];
   $("result").innerHTML = BLANK;
@@ -2053,6 +2176,7 @@ function openMember(id){
   if (!rec){ cur = null; paintMembers(); return; }
   const i = rec.input || {};
   $("age").value = str(i.age); $("sex").value = str(i.sex); $("drugs").value = str(i.drugs); $("obs").value = str(i.obs);
+  updateInputPhotos();
   $("height").value = str(i.height); vitals = cleanVitals(i.vitals); vMsg(""); paintVitals(); setBgWhen();
   document.querySelectorAll("#conds input").forEach(c => c.checked = arr(i.conds).includes(c.value));
   isExample = false; $("exTag").style.display = "none";
@@ -2104,6 +2228,7 @@ $("memberName").addEventListener("change", () => {
   setStatus("표시 이름을 " + v + "(으)로 바꿨습니다.");
 });
 ["drugs","obs"].forEach(id => $(id).addEventListener("input", saveSoon));
+if (WEB) $("drugs").addEventListener("input", updateInputPhotos);
 ["age","sex"].forEach(id => $(id).addEventListener("change", saveSoon));
 $("conds").addEventListener("change", saveSoon);
 $("result").addEventListener("change", e => { if (e.target.matches && e.target.matches("input[data-sign],input[data-act]")) saveSoon(); });
