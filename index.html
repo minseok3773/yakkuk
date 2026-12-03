@@ -310,7 +310,8 @@ function setStatus(msg, err){ statusEl.textContent = msg; statusEl.className = "
    ChatGPT로 보내기는 2026-11-29 사용자 요청으로 뺌 */
 const WEB = !window.claude;
 const CLAUDE_PAN = "https://claude.ai/artifact/WGQi3CQMq4St226oxSJU2o";
-if (WEB){ $("webTag").hidden = false; $("photoField").hidden = false; }   /* 웹사이트판은 브라우저 안의 글자 인식으로 그림을 읽음 */
+if (WEB) $("webTag").hidden = false;
+$("photoField").hidden = false;   /* 캡처 읽기: Claude판은 AI로, AI로 못 읽으면(웹사이트판은 늘) 브라우저 안의 글자 인식으로 */
 (async () => {
   try { sample = window.claude ? await window.claude.use("sample") : null; } catch(e){ sample = null; }
   if (sample){ runBtn.disabled = false; runBtn.textContent = "정리하기";
@@ -421,17 +422,22 @@ $("height").addEventListener("keydown", e => { if (e.key === "Enter") e.preventD
 $("height").addEventListener("input", () => { paintVitals(); vitalsChanged(); });
 
 /* 약 봉투·처방전 사진이나 스크린샷에서 약을 읽어 지금 회원의 약 칸에 넣음(파일 고르기, Ctrl+V). 열린 회원이 없으면 새 회원으로 저장.
-   Claude판은 AI(sample)가 이름·용량·복용법을 읽고, 웹사이트판은 브라우저 안의 글자 인식(ocrRead)이 약 이름만 읽음 */
+   Claude판은 AI(sample)가 이름·용량·복용법을 읽고, AI로 읽을 수 없으면(그림을 못 보내는 화면, 사용량 다 참, 로그인 풀림, 허용 안 함, 그림이 너무 큼 등)
+   웹사이트판과 같은 브라우저 안의 글자 인식(ocrRead)이 약 이름만 읽음(2026-12-03). 웹사이트판은 늘 글자 인식 */
 async function readDrugImages(list){
   if (busy) return;
-  const ai = !!(sample && imgLim);
-  if (!ai && !WEB){ setStatus("이 화면에서는 그림을 읽을 수 없습니다. 약을 직접 입력해 주세요.", true); return; }
-  const files = ai ? imageFiles(list, imgLim.maxCount || 5).filter(f => !arr(imgLim.mediaTypes).length || imgLim.mediaTypes.includes(f.type)) : imageFiles(list, 5);
+  const files = imageFiles(list, 5);
   if (!files.length){ setStatus("읽을 수 있는 그림이 없습니다. PNG나 JPG 그림을 붙여 넣어 주세요.", true); return; }
-  if (ai && imgLim.maxInputBytes && files.some(f => f.size > imgLim.maxInputBytes)){ setStatus("그림이 너무 큽니다. 약 목록 부분만 잘라 다시 붙여 넣어 주세요.", true); return; }
+  const aiFiles = sample && imgLim ? imageFiles(list, imgLim.maxCount || 5).filter(f => !arr(imgLim.mediaTypes).length || imgLim.mediaTypes.includes(f.type)) : [];
+  let ai = aiFiles.length > 0 && !(imgLim.maxInputBytes && aiFiles.some(f => f.size > imgLim.maxInputBytes)), why = "";
   busy = true; runBtn.disabled = true; setStatus(ai ? "그림에서 약 이름을 읽는 중입니다." : "글자 인식 프로그램을 준비하는 중입니다.");
   try {
-    const r = ai ? shotLines((await sample(SHOT_PROMPT, {images:files, cache:false})).text) : await ocrRead(files);
+    let r = null;
+    if (ai){
+      try { r = shotLines((await sample(SHOT_PROMPT, {images:aiFiles, cache:false})).text); }
+      catch (err){ why = shotWhy(err); ai = false; setStatus("AI로 읽지 못해(" + why + ") 글자 인식으로 읽는 중입니다."); }
+    }
+    if (!ai) r = await ocrRead(files);
     if (!r.lines.length){ setStatus(ai ? "그림에서 약 이름을 읽지 못했습니다. 약 목록이 잘 보이게 잘라서 다시 붙여 넣어 주세요."
       : "그림에서 약 이름을 찾지 못했습니다. 약 이름이 잘 보이게 잘라서 다시 붙여 넣거나 직접 입력해 주세요.", true); return; }
     if (isExample){ $("drugs").value = ""; $("obs").value = ""; $("age").value = ""; $("sex").value = ""; document.querySelectorAll("#conds input").forEach(c => c.checked = false);
@@ -439,9 +445,10 @@ async function readDrugImages(list){
     const mg = mergeDrugLines($("drugs").value, r.lines);
     $("drugs").value = mg.text;
     busy = false; ensureMember(); saveSoon();   /* 새 회원 만들기는 작업 중(busy)이면 막혀 있어 먼저 풂 */
-    setStatus(shotReport(mg, r.unsure, curRec() ? str(curRec().label) : "") + (ai ? "" : " 용량·복용법은 약 봉투를 보고 덧붙여 주세요.") + " 그다음 정리하기를 눌러 주세요.");
+    setStatus((why ? "AI로 읽지 못해(" + why + ") 글자 인식으로 약 이름만 읽었습니다. " : "") + shotReport(mg, r.unsure, curRec() ? str(curRec().label) : "")
+      + (ai ? "" : " 용량·복용법은 약 봉투를 보고 덧붙여 주세요.") + " 그다음 정리하기를 눌러 주세요.");
   } catch (err) {
-    setStatus(ai ? shotErr(err) : ocrErr(err), true);
+    setStatus((why ? "AI로 읽지 못했고(" + why + ") " : "") + ocrErr(err), true);
   } finally { busy = false; runBtn.disabled = false; }
 }
 $("photo").addEventListener("change", e => { const f = Array.from(e.target.files || []); e.target.value = ""; readDrugImages(f); });
@@ -1604,6 +1611,21 @@ function shotReport(mg, unsure, who){
 const OCR_CDN = "https://cdn.jsdelivr.net/npm/";
 const OCR_OPT = {workerPath:OCR_CDN + "tesseract.js@7.0.0/dist/worker.min.js", corePath:OCR_CDN + "tesseract.js-core@7.0.0",
   langPath:OCR_CDN + "@tesseract.js-data/kor@1.0.0/4.0.0_best_int"};
+/* Claude판(2026-12-03): 아티팩트 보안 규칙이 바깥 주소에서 자료 받기(fetch)를 막아, 한국어 글자 자료는 아티팩트에 함께 올린
+   글 파일(jsDelivr의 같은 kor.traineddata.gz를 base64로 바꾼 것, tools/ocr_lang_b64.py로 만듦)에서 읽음. 인식 프로그램·코어는 스크립트라 jsDelivr에서 그대로 받음 */
+const OCR_LANG_FILE = "ocr/kor.traineddata.gz.b64.txt";
+async function ocrLangs(){
+  if (WEB) return "kor";
+  const r = await fetch(OCR_LANG_FILE).catch(() => null);
+  if (!r || !r.ok) throw {code:"ocr_data"};
+  const b = atob((await r.text()).replace(/\s+/g, "")), u = new Uint8Array(b.length);
+  for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i);
+  return [{code:"kor", data:u}];
+}
+/* tesseract.js 7.0.0은 글자 자료를 직접 넘기면 initialize에서 언어 이름 대신 자료를 쓰는 잘못이 있어, Claude판 일꾼 안에서 이름("kor")으로 바꿔 줌 */
+const ocrClaudeWorker = () => URL.createObjectURL(new Blob(['addEventListener("message", e => { const d = e.data; '
+  + 'if (d && d.action === "initialize" && d.payload && Array.isArray(d.payload.langs)) d.payload.langs = d.payload.langs.map(l => typeof l === "string" ? l : l.code).join("+"); });\n'
+  + "importScripts(" + JSON.stringify(OCR_OPT.workerPath) + ");\n"], {type:"application/javascript"}));
 let ocrLib = null, ocrWorker = null, ocrIdle = 0, ocrProg = null;
 function ocrLoadLib(){
   if (window.Tesseract) return Promise.resolve(window.Tesseract);
@@ -1620,7 +1642,8 @@ function ocrLoadLib(){
 function ocrGetWorker(){
   clearTimeout(ocrIdle);
   if (!ocrWorker){
-    const made = ocrLoadLib().then(T => T.createWorker("kor", 1, Object.assign({logger:m => { if (ocrProg) ocrProg(m); }, errorHandler:() => {}}, OCR_OPT)));
+    const made = ocrLoadLib().then(async T => T.createWorker(await ocrLangs(), 1, Object.assign({logger:m => { if (ocrProg) ocrProg(m); }, errorHandler:() => {}}, OCR_OPT,
+      WEB ? {} : {workerPath:ocrClaudeWorker(), workerBlobURL:false, cacheMethod:"none"})));
     const slow = new Promise((ok, no) => setTimeout(() => no({code:"ocr_load"}), 150000));
     ocrWorker = Promise.race([made, slow]).catch(e => { ocrWorker = null; made.then(w => w.terminate()).catch(() => {}); throw (e && e.code) ? e : {code:"ocr_load"}; });
   }
@@ -1740,16 +1763,16 @@ async function ocrRead(files){
 function ocrErr(e){
   const c = e && e.code;
   return c === "ocr_load" ? "글자 인식 프로그램을 불러오지 못했습니다. 인터넷 연결을 확인한 뒤 다시 붙여 넣어 주세요."
+    : c === "ocr_data" ? "글자 인식 자료를 불러오지 못했습니다. 약 이름을 직접 입력해 주세요."
     : c === "bad_image" ? "그림을 열지 못했습니다. PNG나 JPG 그림으로 다시 붙여 넣어 주세요."
     : "그림을 읽지 못했습니다. 다시 붙여 넣거나 약 이름을 직접 입력해 주세요.";
 }
-function shotErr(e){
+/* AI로 그림을 읽지 못한 까닭(짧게): 글자 인식으로 대신 읽을 때 알림에 붙임 */
+function shotWhy(e){
   const c = e && e.code;
-  return c === "not_granted" ? "AI 사용을 허용해야 그림을 읽을 수 있습니다."
-    : c === "rate_limited" && e.reason === "usage_limit" ? "로그인한 Claude 계정의 사용량이 다 찼습니다. 사용량이 다시 찬 뒤 붙여 넣거나 약 이름을 직접 입력해 주세요."
-    : c === "rate_limited" ? "요청이 많아 잠시 막혔습니다. 1~2분 뒤 다시 붙여 넣어 주세요."
-    : c === "session_expired" ? "Claude 로그인이 풀렸습니다. 다시 로그인한 뒤 붙여 넣어 주세요."
-    : c === "images_unavailable" ? "이 화면에서는 그림을 보낼 수 없습니다. 약을 직접 입력해 주세요." : "그림을 읽지 못했습니다. 다시 붙여 넣거나 직접 입력해 주세요.";
+  return c === "rate_limited" && e.reason === "usage_limit" ? "Claude 사용량이 다 참" : c === "rate_limited" ? "요청이 많음"
+    : c === "session_expired" ? "Claude 로그인이 풀림" : c === "not_granted" ? "AI 사용을 허용하지 않음"
+    : c === "images_unavailable" ? "그림을 AI로 보낼 수 없음" : c === "refused" ? "AI가 답하지 않음" : "AI 답을 받지 못함";
 }
 function occOf(id, label, line, x){
   const lm = localMatch(line);
