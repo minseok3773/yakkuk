@@ -1538,8 +1538,11 @@ const DOSE_WORD = /^(반알|한알|두알|세알|반정|아침|점심|저녁|취
 const DOSE_UNIT = /^\s*(mg|ml|mcg|μg|µg|g(?![a-z])|iu|밀리|미리|마이크로|그램)/i;
 const squash = s => str(s).replace(/\s+/g, "").toLowerCase();
 /* 줄에서 약 이름만 뗌: 앞의 번호, 괄호, 용량(숫자)부터 뒤, 복용 시간 낱말. B12, D3처럼 영문자에 바로 붙은 짧은 숫자는 이름으로 봄 */
+function cleanDrugLine(line){
+  return str(line).replace(/^\s*(?:\d+\s*[.)]|[-•·*])\s*/, "").replace(/\([^)]*\)|\[[^\]]*\]/g, " ").replace(/[(\[].*$/, " ").replace(/\s+/g, " ").trim();
+}
 function drugName(line){
-  const s = str(line).replace(/^\s*(?:\d+\s*[.)]|[-•·*])\s*/, "").replace(/\([^)]*\)|\[[^\]]*\]/g, " ").replace(/[(\[].*$/, " ").replace(/\s+/g, " ").trim();
+  const s = cleanDrugLine(line);
   let end = s.length;
   const re = /\d+(?:[.,]\d+)?/g;
   let m;
@@ -1573,7 +1576,7 @@ const SHOT_PROMPT = "이 그림은 처방전, 약 봉투, 약국·병원 프로�
   + "지금 먹는 약만 한 줄에 하나씩 '약 이름 용량 복용법 (진료과)' 꼴로 적어라. 예: 리스페리돈정 2mg 하루 2회 (정신건강의학과). "
   + "처방내역 같은 표라면 약품명 칸의 이름을 글자 그대로 옮기고, 1회 투약량과 하루 투약 횟수 칸이 있으면 '1회 1정 하루 2회'처럼 붙인다"
   + "(캡슐이면 1캡슐, 단위를 모르면 1개. 1.000은 1, 0.500은 0.5로 적는다). 투약 일수, 날짜, 표의 제목 줄, 단추 글자는 적지 않는다. "
-  + "그림에 없는 용량·복용법·진료과는 빼고 적는다. 같은 약이 여러 번 나오면 한 번만 적는다. 약이 아닌 글(금액, 날짜, 안내문, 주의사항)은 적지 않는다. "
+  + "그림에 없는 용량·복용법·진료과는 빼고 적는다. 약품명의 함량과 단위를 그대로 옮긴다. 같은 이름도 함량이 다르면 각각 한 줄에 적는다(예: 클자핀정25밀리그램, 클자핀정100밀리그램). 이름과 함량이 모두 같은 줄만 한 번 적는다. 약이 아닌 글(금액, 날짜, 안내문, 주의사항)은 적지 않는다. "
   + "사람 이름, 주민등록번호, 생년월일, 연락처, 주소, 병원·약국 이름은 절대 적지 않는다. 글자가 흐리거나 잘려서 확실하지 않은 약은 줄 맨 앞에 '? '를 붙인다. "
   + "약을 하나도 읽을 수 없으면 '읽지 못함'이라고만 적는다. 번호, 표시, 다른 말은 쓰지 않는다.";
 /* AI 답을 약 줄로: 번호·표시를 떼고, "?"로 시작한 줄은 확인이 필요한 약으로 모음 */
@@ -1585,14 +1588,39 @@ function shotLines(text){
     t = t.replace(/^\?\s*/, "").trim();
     if (!t || t.includes("읽지 못함") || t.length > 120 || lines.includes(t)) return;
     lines.push(t);
-    if (q) unsure.push(drugName(t) || t);
+    if (q) unsure.push(t);
   });
   return {lines, unsure};
 }
-/* 읽은 줄을 지금 약 목록 뒤에 붙임. 용량을 뺀 이름이 같은 약이 이미 있으면 넣지 않고 알림(용량이 바뀌었을 수 있어 사람이 고침) */
+/* 사진을 가져올 때는 제품 함량까지 비교한다. 1회 투약량·횟수는 비교에서 뺀다. */
+const SHOT_UNITS = "(?:mg|밀리그[램람]|mcg|[μu]g|마이크로그[램람]|ml|밀리리터|g|그[램람]|iu|단위|%)";
+const SHOT_NUMBER = "\\d+(?:[.,]\\d+)*";
+const SHOT_AMOUNT = SHOT_NUMBER + "(?:\\s*/\\s*" + SHOT_NUMBER + ")*\\s*" + SHOT_UNITS;
+const SHOT_STRENGTH = SHOT_AMOUNT + "(?:\\s*/\\s*(?:" + SHOT_AMOUNT + "|" + SHOT_UNITS + "))*";
+const SHOT_LEADING_STRENGTH = new RegExp("^\\s*(" + SHOT_STRENGTH + ")(?![a-z])", "i");
+const SHOT_PAREN_STRENGTH = new RegExp("\\(\\s*(" + SHOT_STRENGTH + ")\\s*\\)", "gi");
+const SHOT_SHORT_DECIMAL = new RegExp("(^|[^\\d.,])\\.(?=\\d+\\s*" + SHOT_UNITS + ")", "gi");
+function shotText(line){
+  return str(line).normalize("NFKC").replace(SHOT_SHORT_DECIMAL, (_, prefix) => prefix + "0.").replace(SHOT_PAREN_STRENGTH, " $1 ");
+}
+function shotDrugKey(line){
+  const label = cleanDrugLine(shotText(line));
+  const name = drugName(label), key = nameKey(name);
+  const match = label.slice(name.length).match(SHOT_LEADING_STRENGTH);
+  if (!key || !match) return key;
+  const strength = squash(match[1]).replace(/마이크로그[램람]|[μu]g/g, "mcg").replace(/밀리그[램람]/g, "mg")
+    .replace(/밀리리터/g, "ml").replace(/그[램람]/g, "g").replace(/단위/g, "iu")
+    .replace(/\d+(?:[.,]\d+)*/g, n => n.includes(",") ? n : String(Number(n)));
+  return key + "|" + strength;
+}
 function mergeDrugLines(cur, lines){
-  const have = str(cur).split("\n").map(x => x.trim()).filter(Boolean), keys = new Set(have.map(nameKey).filter(Boolean)), add = [], skip = [];
-  lines.forEach(l => { const k = nameKey(l); if (k && keys.has(k)) skip.push(drugName(l) || l); else { add.push(l); if (k) keys.add(k); } });
+  const have = str(cur).split("\n").map(x => x.trim()).filter(Boolean);
+  const keys = new Set(have.map(shotDrugKey)), add = [], skip = [];
+  for (const line of lines){
+    const key = shotDrugKey(line);
+    if (key && keys.has(key)) skip.push(line);
+    else { add.push(line); keys.add(key); }
+  }
   return {text:have.concat(add).join("\n"), add, skip};
 }
 /* 붙여 넣거나 고른 파일 가운데 그림만, 최대 n장 */
@@ -1606,23 +1634,22 @@ function shotReport(mg, unsure, who){
 }
 /* ---------- 웹사이트판 그림 읽기(2026-11-30 사용자 요청 "클로드판, 웹사이트판 둘다 캡쳐하면 자동으로 약이름이 입력되도록"):
    AI가 아니라 브라우저 안의 글자 인식(Tesseract.js 7.0.0, 한국어 자료)으로 약 이름만 읽는다. 그림은 밖으로 보내지 않고,
-   인식 프로그램과 한국어 글자 자료(약 3~5MB)만 처음 한 번 jsDelivr에서 받는다(그 뒤는 브라우저에 남음).
+   인식 프로그램과 글자 자료는 jsDelivr에서 받는다. 약 이름은 한국어로 읽고, 영문 함량이 깨진 부분만 영어로 다시 읽는다.
    숫자 칸(1회 투약량·횟수)은 잘못 읽기 쉬워 넣지 않고 약 이름만 넣는다. 이름에 붙은 함량은 단위까지 읽혔을 때만 남긴다 ---------- */
 const OCR_CDN = "https://cdn.jsdelivr.net/npm/";
-const OCR_OPT = {workerPath:OCR_CDN + "tesseract.js@7.0.0/dist/worker.min.js", corePath:OCR_CDN + "tesseract.js-core@7.0.0",
-  langPath:OCR_CDN + "@tesseract.js-data/kor@1.0.0/4.0.0_best_int"};
-/* Claude판(2026-12-03): 아티팩트 보안 규칙이 바깥 주소에서 자료 받기(fetch)를 막아, 한국어 글자 자료는 아티팩트에 함께 올린
-   글 파일(jsDelivr의 같은 kor.traineddata.gz를 base64로 바꾼 것, tools/ocr_lang_b64.py로 만듦)에서 읽음. 인식 프로그램·코어는 스크립트라 jsDelivr에서 그대로 받음 */
-const OCR_LANG_FILE = "ocr/kor.traineddata.gz.b64.txt";
-async function ocrLangs(){
-  if (WEB) return "kor";
-  const r = await fetch(OCR_LANG_FILE).catch(() => null);
+const OCR_OPT = {workerPath:OCR_CDN + "tesseract.js@7.0.0/dist/worker.min.js", corePath:OCR_CDN + "tesseract.js-core@7.0.0"};
+/* Claude판(2026-12-03): 아티팩트 보안 규칙이 바깥 주소에서 자료 받기(fetch)를 막아, 한국어(kor)·영어(eng) 글자 자료는 아티팩트에 함께 올린
+   글 파일(ocr/<언어>.traineddata.gz.b64.txt: jsDelivr의 같은 파일을 base64로 바꾼 것, tools/ocr_lang_b64.py로 만듦)에서 읽음.
+   인식 프로그램·일꾼·코어는 스크립트라 jsDelivr에서 그대로 받음(허용됨) */
+const ocrLangFile = lang => "ocr/" + lang + ".traineddata.gz.b64.txt";
+async function ocrLangData(lang){
+  const r = await fetch(ocrLangFile(lang)).catch(() => null);
   if (!r || !r.ok) throw {code:"ocr_data"};
   const b = atob((await r.text()).replace(/\s+/g, "")), u = new Uint8Array(b.length);
   for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i);
-  return [{code:"kor", data:u}];
+  return [{code:lang, data:u}];
 }
-/* tesseract.js 7.0.0은 글자 자료를 직접 넘기면 initialize에서 언어 이름 대신 자료를 쓰는 잘못이 있어, Claude판 일꾼 안에서 이름("kor")으로 바꿔 줌 */
+/* tesseract.js 7.0.0은 글자 자료를 직접 넘기면 initialize에서 언어 이름 대신 자료를 쓰는 잘못이 있어, Claude판 일꾼 안에서 이름으로 바꿔 줌 */
 const ocrClaudeWorker = () => URL.createObjectURL(new Blob(['addEventListener("message", e => { const d = e.data; '
   + 'if (d && d.action === "initialize" && d.payload && Array.isArray(d.payload.langs)) d.payload.langs = d.payload.langs.map(l => typeof l === "string" ? l : l.code).join("+"); });\n'
   + "importScripts(" + JSON.stringify(OCR_OPT.workerPath) + ");\n"], {type:"application/javascript"}));
@@ -1638,15 +1665,22 @@ function ocrLoadLib(){
     document.head.append(sc);
   }).catch(e => { ocrLib = null; throw e; }));
 }
-/* 인식기는 한 번 만들어 두고, 3분 동안 쓰지 않으면 닫음(메모리) */
+function ocrMakeWorker(lang){
+  const options = {...OCR_OPT, langPath:OCR_CDN + "@tesseract.js-data/" + lang + "@1.0.0/4.0.0_best_int",
+    logger:m => { if (ocrProg) ocrProg(m); }, errorHandler:() => {}};
+  const made = ocrLoadLib().then(async T => WEB ? T.createWorker(lang, 1, options)   /* Claude판은 아티팩트의 글자 자료 파일과 직접 만든 일꾼으로 */
+    : T.createWorker(await ocrLangData(lang), 1, {...options, workerPath:ocrClaudeWorker(), workerBlobURL:false, cacheMethod:"none"}));
+  let timer;
+  const slow = new Promise((ok, no) => { timer = setTimeout(() => no({code:"ocr_load"}), 150000); });
+  return Promise.race([made, slow]).catch(e => {
+    made.then(w => w.terminate()).catch(() => {});
+    throw (e && e.code) ? e : {code:"ocr_load"};
+  }).finally(() => clearTimeout(timer));
+}
+/* 한국어 인식기는 3분 동안 쓰지 않으면 닫음 */
 function ocrGetWorker(){
   clearTimeout(ocrIdle);
-  if (!ocrWorker){
-    const made = ocrLoadLib().then(async T => T.createWorker(await ocrLangs(), 1, Object.assign({logger:m => { if (ocrProg) ocrProg(m); }, errorHandler:() => {}}, OCR_OPT,
-      WEB ? {} : {workerPath:ocrClaudeWorker(), workerBlobURL:false, cacheMethod:"none"})));
-    const slow = new Promise((ok, no) => setTimeout(() => no({code:"ocr_load"}), 150000));
-    ocrWorker = Promise.race([made, slow]).catch(e => { ocrWorker = null; made.then(w => w.terminate()).catch(() => {}); throw (e && e.code) ? e : {code:"ocr_load"}; });
-  }
+  if (!ocrWorker) ocrWorker = ocrMakeWorker("kor").catch(e => { ocrWorker = null; throw e; });
   return ocrWorker;
 }
 function ocrRelease(){
@@ -1681,12 +1715,12 @@ const OCR_STOP = /(일정|예정|과정|설정|측정|조정|결정|수정|확�
 /* 성 + 두 글자 + 정(김민정, 이수정)은 사람 이름일 수 있어 넣지 않음 */
 const OCR_SURNAME = "김이박최정강조윤장임한오서신권황안송전홍유고문양손배백허남심노하곽성차주우구민진류";
 /* 함량은 단위까지 읽혔을 때만 붙임(한국어 글자 인식은 2mg을 208로 읽기도 해, 단위 없는 숫자는 버림) */
-const OCR_UNITS = "(?:mg|㎎|밀리그램|밀리그람|마이크로그램|mcg|μg|㎍|ml|㎖|밀리리터|그램|iu|단위)";
-const OCR_UNIT = new RegExp("^\\d[\\d.,]*" + OCR_UNITS + "$", "i");
-const OCR_WORD = new RegExp("^([A-Za-z가-힣][A-Za-z가-힣0-9\\-·]*?)(\\d[\\d.,]*" + OCR_UNITS + ")?$", "i");
+const OCR_UNIT = new RegExp("^" + SHOT_STRENGTH + "$", "i");
+const OCR_UNIT_SPACE = new RegExp("(\\d)\\s+(?=" + SHOT_UNITS + "(?![가-힣a-z]))", "gi");
+const OCR_WORD = new RegExp("^([A-Za-z가-힣][A-Za-z가-힣0-9\\-·]*?)(" + SHOT_STRENGTH + ")?$", "i");
 const OCR_CUT = new RegExp("^(.*?" + OCR_FORM.source.replace(/\$$/, "") + ")\\d");   /* 제형 뒤에 단위 없는 숫자가 붙은 낱말 */
 const hangulN = t => (str(t).match(/[가-힣]/g) || []).length;
-/* 낱말 하나가 약 이름인지 봄. 맞으면 {name, stem} */
+/* 제형으로 끝나는 약 이름과 뒤에 붙은 함량을 분리한다. */
 function ocrTok(t){
   t = str(t).replace(/-+$/, "");
   const m = t.match(OCR_WORD);
@@ -1701,23 +1735,51 @@ function ocrTok(t){
   if ((f[1] === "주" || f[1] === "주사") && hn < 3) return null;   /* 이번주, 다음주 */
   if (OCR_STOP.test(base)) return null;
   if (f[1] === "정" && !tail && base.length === 3 && hn === 2 && OCR_SURNAME.includes(base[0])) return null;
-  return {name:base + tail, stem};
+  return {name:base + tail, stem, strength:tail, unread:tail ? "" : t.slice(base.length)};
 }
-/* 글자 인식 결과(줄마다 글자와 확신도)에서 약 이름을 뽑음. 확신도가 낮은 이름은 확인이 필요한 약으로 모음 */
-function ocrNames(data){
-  const lines = [], unsure = [], seen = new Set();
+/* 한국어 인식기가 10mg을 10078처럼 읽은 경우, 같은 줄에서 약 이름에 붙은 부분만 다시 확인한다. */
+async function ocrLatinStrength(canvas, row, name, suspect, getEnglish){
+  const boxes = [];
+  let text = "";
+  for (const word of arr(row.words)){
+    for (const symbol of arr(word.symbols)){
+      const chars = str(symbol.text).normalize("NFKC").trim();
+      text += chars;
+      for (let i = 0; i < chars.length; i++) boxes.push(symbol.bbox);
+    }
+  }
+  const at = text.indexOf(name + suspect);
+  if (at < 0 || !row.bbox) return null;
+  const boundary = at + name.length, start = boxes[at], endName = boxes[boundary - 1];
+  const first = boxes[boundary], last = boxes[boundary + suspect.length - 1];
+  if (!start || !endName || !first || !last) return null;
+  const height = row.bbox.y1 - row.bbox.y0;
+  if (first.x0 - endName.x1 > height / 2) return null;   /* 옆의 투약량·날짜 칸 */
+  const left = Math.max(0, start.x0 - 2), top = Math.max(0, row.bbox.y0 - 2);
+  const rectangle = {left, top, width:Math.min(canvas.width, last.x1 + 3) - left, height:Math.min(canvas.height, row.bbox.y1 + 2) - top};
+  try {
+    const worker = await getEnglish();
+    const out = await worker.recognize(canvas, {rectangle, tessedit_pageseg_mode:"7"});
+    const m = str(out.data.text).normalize("NFKC").trim().match(/(\d+(?:[.,]\d+)?)\s*(mg|mcg|[μu]g|ml|iu|g)[\s|()[\].,]*$/i);
+    return m && suspect.startsWith(m[1]) ? m[1] + m[2] : "";
+  } catch (e) { return ""; }
+}
+/* 글자 인식 결과에서 약 이름과 확인된 함량을 뽑는다. */
+async function ocrNames(data, readStrength, seen = new Set()){
+  const lines = [], unsure = [];
   const rows = [];
   arr(data && data.blocks).forEach(b => arr(b.paragraphs).forEach(p => arr(p.lines).forEach(l => rows.push(l))));
   if (!rows.length) str(data && data.text).split("\n").forEach(t => rows.push({text:t, words:[]}));
-  rows.forEach(l => {
+  for (const l of rows){
     const chars = [];
     arr(l.words).forEach(w => Array.from(str(w.text)).forEach(c => chars.push([c, Number(w.confidence) || 0])));
     const flat = chars.map(x => x[0]).join("");
-    let t = str(l.text).replace(/[＊]/g, "*").replace(/[（]/g, "(").replace(/[）]/g, ")").replace(/[［]/g, "[").replace(/[］]/g, "]").replace(/[－]/g, "-");
+    let t = shotText(l.text).replace(OCR_UNIT_SPACE, "$1");
     for (let i = 0; i < 3; i++) t = t.replace(/\([^()]*\)/g, " ").replace(/\[[^\[\]]*\]/g, " ");
     t = t.replace(/[(\[][^)\]]*$/, " ").replace(/[)\]]/g, " ");
     OCR_FIX.forEach(([a, b]) => { t = t.replace(a, b); });
-    const toks = t.split(/\s+/).map(x => x.replace(/^[^A-Za-z가-힣0-9\-]+/, "").replace(/^\d+[.)]?(?=[가-힣])/, "").replace(/[^A-Za-z가-힣0-9\-]+$/, "")).filter(Boolean);
+    const toks = t.split(/\s+/).map(x => x.replace(/^[^A-Za-z가-힣0-9\-]+/, "").replace(/[^A-Za-z가-힣0-9%\-]+$/, ""))
+      .map(x => OCR_UNIT.test(x) ? x : x.replace(/^\d+[.)]?(?=[가-힣])/, "")).filter(Boolean);
     for (let i = 0; i < toks.length; i++){
       let r = ocrTok(toks[i]);
       if (!r && i){   /* "훼로바 -유서방정", "훼로바- 유서방정"처럼 하이픈에서 나뉜 이름만 앞 낱말과 이음 */
@@ -1725,21 +1787,31 @@ function ocrNames(data){
         if ((lone || /^-/.test(toks[i]) || /-$/.test(prev)) && /^[A-Za-z가-힣][A-Za-z가-힣\-]*$/.test(prev)) r = ocrTok(prev + toks[i]);
       }
       if (!r) continue;
-      let name = r.name;
-      if (toks[i + 1] && OCR_UNIT.test(toks[i + 1]) && !/\d/.test(name.slice(r.stem.length))){ name += " " + toks[i + 1]; i++; }
-      const key = nameKey(name);
+      let name = r.name, checkStrength = false;
+      const next = toks[i + 1] || "";
+      if (!r.strength && !r.unread && OCR_UNIT.test(next)){ name += " " + next; i++; }
+      else if (!r.strength){
+        const suspect = r.unread || next;
+        checkStrength = !!r.unread;
+        if (readStrength && /^\d[\da-z.,]*$/i.test(suspect)){
+          const recovered = await readStrength(l, name, suspect);
+          if (recovered != null){ name += recovered; checkStrength = true; }
+        }
+      }
+      const key = shotDrugKey(name);
       if (!key || seen.has(key)) continue;
       seen.add(key); lines.push(name);
       const at = flat.indexOf(r.stem.replace(/\s/g, ""));
-      if (at >= 0 && chars.slice(at, at + r.stem.length).some(x => x[1] < 60)) unsure.push(name);
+      if (checkStrength || (at >= 0 && chars.slice(at, at + r.stem.length).some(x => x[1] < 60))) unsure.push(name);
     }
-  });
+  }
   return {lines, unsure};
 }
 /* 그림 여러 장을 차례로 읽음 */
 async function ocrRead(files){
-  const lines = [], unsure = [];
-  let at = 0;
+  const lines = [], unsure = [], seen = new Set();
+  let at = 0, english;
+  const getEnglish = () => english || (english = ocrMakeWorker("eng"));
   ocrProg = m => {
     if (!m || !busy) return;
     const pc = typeof m.progress === "number" ? " " + Math.round(m.progress * 100) + "%" : "";
@@ -1752,13 +1824,16 @@ async function ocrRead(files){
     for (at = 0; at < files.length; at++){
       if (at){ try { c = await ocrCanvas(files[at]); } catch (e) { continue; } }   /* 열리지 않는 그림은 건너뜀 */
       const out = await w.recognize(c, {}, {text:true, blocks:true});
-      c.width = c.height = 0;   /* 큰 그림의 메모리를 바로 돌려줌 */
-      const r = ocrNames(out && out.data);
-      r.lines.forEach(x => { if (!lines.some(y => nameKey(y) === nameKey(x))) lines.push(x); });
-      r.unsure.forEach(x => { if (!unsure.includes(x)) unsure.push(x); });
+      const readStrength = (row, name, suspect) => ocrLatinStrength(c, row, name, suspect, getEnglish);
+      const r = await ocrNames(out && out.data, readStrength, seen);
+      c.width = c.height = 0;
+      lines.push(...r.lines); unsure.push(...r.unsure);
     }
-  } finally { ocrProg = null; ocrRelease(); }
-  return {lines, unsure:unsure.map(x => drugName(x) || x)};
+  } finally {
+    if (english) english.then(w => w.terminate()).catch(() => {});
+    ocrProg = null; ocrRelease();
+  }
+  return {lines, unsure};
 }
 function ocrErr(e){
   const c = e && e.code;
