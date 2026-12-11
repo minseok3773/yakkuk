@@ -112,8 +112,6 @@ button:disabled{opacity:.55;cursor:not-allowed}
 .plain-k{font-size:12px;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:0 6px}
 .plain-more{color:var(--muted);font-size:14px}
 .plain.none b{font-weight:400;color:var(--muted);font-size:14px}
-.plain.why{align-items:center}
-.plain.why input{flex:1 1 200px;min-width:0;font-size:16px;padding:4px 8px}
 .kv{grid-template-columns:6.2em minmax(0,1fr);gap:5px 12px}
 .kv dt{font-size:13px;color:var(--muted);padding-top:1px}
 .kv dd{color:var(--ink);font-size:14.5px;display:flex;flex-direction:column;gap:3px;overflow-wrap:anywhere}
@@ -312,7 +310,7 @@ function el(tag, attrs, ...kids){
 const arr = v => Array.isArray(v) ? v : [];
 const str = v => (v==null ? "" : String(v));
 
-let imgLim = null, sample = null, busy = false, lastData = null, downloads = null, notes = [], lastInput = null, vitals = [], reasons = {};
+let imgLim = null, sample = null, busy = false, lastData = null, downloads = null, notes = [], lastInput = null, vitals = [];
 (async () => { try { downloads = window.claude ? await window.claude.use("downloads") : null; } catch (e) { downloads = null; } })();
 const runBtn = $("run"), statusEl = $("status");
 function setStatus(msg, err){ statusEl.textContent = msg; statusEl.className = "status" + (err ? " err" : ""); }
@@ -2201,7 +2199,6 @@ function collect(rec){
   const memo = $("memo");
   if (memo) rec.memo = memo.value;
   rec.notes = notes.slice(-30);
-  rec.reasons = cleanReasons(reasons);
   rec.updated = new Date().toISOString();
 }
 function saveNow(){
@@ -2219,7 +2216,7 @@ function blankScreen(){
   $("drugs").value = ""; $("obs").value = ""; $("age").value = ""; $("sex").value = ""; $("height").value = ""; vitals = []; paintVitals(); setBgWhen();
   updateInputPhotos();
   document.querySelectorAll("#conds input").forEach(c => c.checked = false);
-  lastData = null; lastInput = null; notes = []; reasons = {};
+  lastData = null; lastInput = null; notes = [];
   $("result").innerHTML = BLANK;
   isExample = false; $("exTag").style.display = "none";
 }
@@ -2257,7 +2254,7 @@ function newMember(adopt){
   const n = members.reduce((mx, m) => { const k = /^회원 (\d+)$/.exec(str(m.label)); return k ? Math.max(mx, +k[1]) : mx; }, 0) + 1;
   const now = new Date().toISOString();
   const rec = {id:"m" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), label:"회원 " + n, created:now, updated:now,
-    input:{age:"", sex:"", drugs:"", obs:"", conds:[], height:"", vitals:[]}, data:null, signs:[], acts:[], memo:"", notes:[], reasons:{}};
+    input:{age:"", sex:"", drugs:"", obs:"", conds:[], height:"", vitals:[]}, data:null, signs:[], acts:[], memo:"", notes:[]};
   members.push(rec); cur = rec.id;
   if (adopt) collect(rec); else blankScreen();
   isExample = false; $("exTag").style.display = "none";
@@ -2279,7 +2276,6 @@ function openMember(id){
   document.querySelectorAll("#conds input").forEach(c => c.checked = arr(i.conds).includes(c.value));
   isExample = false; $("exTag").style.display = "none";
   snapshot();
-  reasons = cleanReasons(rec.reasons);
   lastData = rec.data && Array.isArray(rec.data.drugs) ? rec.data : null;
   if (lastData){
     render(lastData);
@@ -2633,7 +2629,7 @@ function drugCard(x, d, flagged, others){
       x.unsure && !d.local ? el("span", {class:"tag mid", text:"약 이름 확인 필요"}) : null,
       mismatch ? el("span", {class:"tag hi", text:"성분 확인 필요"}) : null,
       flagged.has(str(x.input)) ? el("span", {class:"tag mid", text:"확인할 점 있음"}) : null),
-    plainLine(x), reasonLine(x),
+    plainLine(x),
     mismatch ? el("p", {class:"alert", text:"입력한 이름은 내장 사전에서 " + lm.map(o => o.ko[0]).join(", ") + "(으)로 읽히는데, AI는 " + (str(x.ingredient) || "다른 성분") + "(으)로 읽었습니다. 약 봉투의 성분명을 확인하세요."}) : null,
     el("div", {class:"drug-body"}, kv, photoBox(x)), paste);
 }
@@ -2646,27 +2642,6 @@ function plainLine(x){
         el("span", {class:"plain-k", text:"쉬운 설명"}), el("b", {text:p.main.join(" + ")}),
         p.more.length ? el("span", {class:"plain-more", text:"그 밖에: " + p.more.join(", ")}) : null)
     : el("p", {class:"plain none"}, el("span", {class:"plain-k", text:"쉬운 설명"}), el("b", {text:"자료 없음"}));
-}
-
-/* 실제 처방 이유(2026-12-11 사용자 요청: "쉬운말과 실제 처방받은 이유 둘다나오게"). 공개 자료로는 알 수 없으므로
-   실무자가 주치의·처방전에서 확인한 이유를 약마다 직접 적음. 회원 기록 rec.reasons(약 이름 키 nameKey → 글)에 저장하고
-   저장 글(toText)에 함께 넣음. 비어 있으면 아무것도 지어내지 않음 */
-const reasonKey = x => nameKey(str(x.input)) || "t:" + str(x.input).trim();
-function cleanReasons(o){
-  const r = {};
-  if (o && typeof o === "object") Object.keys(o).forEach(k => { const v = str(o[k]).trim().slice(0, 80); if (k && v) r[k] = v; });
-  return r;
-}
-function reasonLine(x){
-  const k = reasonKey(x);
-  const inp = el("input", {type:"text", maxlength:"80", placeholder:"주치의께 여쭤보고 적기 (예: 잠 때문에 처방)", "aria-label": str(x.input) + " 실제 처방 이유"});
-  inp.value = str(reasons[k]);
-  inp.addEventListener("input", () => {
-    const v = inp.value.trim();
-    if (v) reasons[k] = v.slice(0, 80); else delete reasons[k];
-    saveSoon();
-  });
-  return el("p", {class:"plain why"}, el("span", {class:"plain-k", text:"실제 처방 이유"}), inp);
 }
 
 /* 내장 자료가 없는 약은 실무자가 공식 사이트에서 복사한 글을 붙여 넣으면 그 글에 있는 내용만으로 간추림 */
@@ -2870,7 +2845,6 @@ function toText(d){
     K.lab.forEach(([id, l]) => L.push("    국내 허가(식약처, " + (multiK ? idName(id) + ", " : "") + l[1] + "): " + l[4].replace(/\s*\n\s*/g, " / ")));
     K.dur.forEach(([id, u]) => L.push("    DUR(식약처" + (multiK ? ", " + idName(id) : "") + "): " + durBits(u).join(" · ")));
     if (pl) L.push("    쉬운 설명(" + pl.src + " 기준): " + plainText(pl));
-    if (str(reasons[reasonKey(x)])) L.push("    실제 처방 이유(실무자 기록): " + str(reasons[reasonKey(x)]));
   });
   L.push(...healthText(d, drugs));
   L.push("", "■ 함께 복용할 때 확인할 조합");
