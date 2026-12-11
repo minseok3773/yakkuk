@@ -108,6 +108,10 @@ button:disabled{opacity:.55;cursor:not-allowed}
 .drug + .drug{border-top:1px solid var(--line);padding-top:14px}
 .drug.common{border-left:3px solid var(--common);padding-left:12px}
 .drug-head{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.plain{margin:0;font-size:16px;line-height:1.5;display:flex;gap:6px;flex-wrap:wrap;align-items:baseline}
+.plain-k{font-size:12px;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:0 6px}
+.plain-more{color:var(--muted);font-size:14px}
+.plain.none b{font-weight:400;color:var(--muted);font-size:14px}
 .kv{grid-template-columns:6.2em minmax(0,1fr);gap:5px 12px}
 .kv dt{font-size:13px;color:var(--muted);padding-top:1px}
 .kv dd{color:var(--ink);font-size:14.5px;display:flex;flex-direction:column;gap:3px;overflow-wrap:anywhere}
@@ -988,6 +992,97 @@ const AREAS = [
 ];
 function areaOf(cls){ const a = AREAS.find(p => p[0].test(cls)); return a ? a[1] : "기타"; }
 
+/* ---------- 쉬운 한 줄 설명(2026-12-11 사용자 요청: 약을 모르는 어르신도 왜 먹는 약인지 바로 알게) ----------
+   AI 판단 아님. 약 이름 옆 한 줄은 내장 허가사항 요약의 '쓰임'(허가된 효능·효과)과 분류에서 아래 표의 낱말을 찾아
+   생활 말로 바꾼 것이다. 첫 번째로 적힌 쓰임이 큰 줄이 되고, 나머지 쓰임은 "그 밖에"로 두 개까지 붙인다.
+   내장 요약이 없으면 식약처 국내 허가(효능·효과 원문)로 찾고, 그것도 없으면 쉬운 설명을 만들지 않는다(AI 설명은 쓰지 않음).
+   허가된 쓰임 기준이라 회원이 처방받은 까닭과 다를 수 있다. 약사·의사의 검토를 받지 않은 표.
+   [열쇠, 찾을 낱말, 큰 줄, "그 밖에"에 쓸 짧은 말] — 한 자리에 두 낱말이 걸리면 더 긴 쪽을 씀 */
+const PLAIN = [
+  ["clot", /(?:심방세동의 )?뇌졸중 예방|(?:심방세동·인공 판막에 따른 )?혈전 ?색전증|심부정맥 혈전|혈전|색전|항혈소판|항응고/, "피가 굳어 혈관이 막히는 것을 막는 약", "혈관 막힘 예방"],
+  ["dementia", /파킨슨병 치매|치매(?!에 따른)|알츠하이머병/, "치매 증상을 돕는 약", "치매 증상"],
+  ["schizo", /조현|정신분열|정신병|항정신병|망상|환청/, "생각과 마음을 안정시키는 약", "생각·마음 안정"],
+  ["bipolar", /양극성|(?<!실)조증|조울|조병|기분조절/, "기분이 너무 들뜨거나 가라앉지 않게 잡아 주는 약", "기분 오르내림"],
+  ["dep", /우울/, "우울한 기분을 덜어 주는 약", "우울한 기분"],
+  ["panic", /공황/, "갑자기 몰려오는 심한 불안(공황)을 줄이는 약", "공황"],
+  ["ocd", /강박/, "같은 생각·행동이 자꾸 되풀이되는 것(강박)을 줄이는 약", "강박"],
+  ["ptsd", /외상후 스트레스/, "큰 일을 겪은 뒤 남은 괴로움을 줄이는 약", "큰 일 뒤 괴로움"],
+  ["anx", /불안(?!증후군)|긴장(?!성 두통)|공포|신경증/, "불안과 긴장을 덜어 주는 약", "불안·긴장"],
+  ["sleep", /불면|수면장애|수면의 질|수면제/, "잠을 돕는 약", "잠"],
+  ["agit", /초조|흥분|공격성|과민성(?! 방광| 장)/, "초조하고 들뜬 마음을 가라앉히는 약", "초조함"],
+  ["muscle", /통증성 근육 연축|근육 연축|근육 경련|근긴장|경직성 마비|어깨 결림|근이완/, "뭉치고 굳은 근육을 풀어 주는 약", "근육 뭉침"],
+  ["seiz", /뇌전증|간질|발작|경련 질환|항경련/, "경련(발작)을 막는 약", "경련(발작) 예방"],
+  ["migraine", /편두통/, "편두통이 생기지 않게 막는 약", "편두통 예방"],
+  ["nerve", /신경병증(?:성)? ?통증|신경병증|신경통|섬유근육통/, "신경 통증을 줄이는 약", "신경 통증"],
+  ["eps", /(?:항정신병약(?: 투여)?(?:에 의한|으로 인한|에 따른) |약물에 의한 )?추체외로|파킨슨/, "몸이 굳거나 떨리는 것을 줄이는 약", "몸 굳음·떨림"],
+  ["tremor", /떨림/, "손 떨림을 줄이는 약", "손 떨림"],
+  ["rls", /하지불안/, "잘 때 다리가 불편한 것(하지불안)을 줄이는 약", "하지불안"],
+  ["adhd", /주의력|ADHD/, "주의력과 집중을 돕는 약", "집중"],
+  ["alcwd", /알코올 금단/, "술을 끊을 때 오는 금단 증상을 줄이는 약", "술 금단 증상"],
+  ["alc", /알코올 의존|금주/, "술을 끊고 지켜 가도록 돕는 약", "금주"],
+  ["smoke", /금연/, "담배를 끊도록 돕는 약", "금연"],
+  ["dm", /당뇨병(?!성|의 신장병증)/, "혈당을 낮추는 약", "혈당"],
+  ["htn", /고혈압/, "혈압을 낮추는 약", "혈압"],
+  ["lipid", /고지혈|콜레스테롤/, "피 속 기름(콜레스테롤)을 낮추는 약", "콜레스테롤"],
+  ["angina", /협심증|관상동맥/, "심장 혈관이 좁아져 생기는 가슴 통증(협심증)을 돕는 약", "협심증·심장 혈관"],
+  ["hf", /심부전|좌심실/, "약해진 심장이 일하도록 돕는 약", "심장 기능"],
+  ["rhythm", /부정맥|빈맥|심방세동|기외수축/, "심장 박동을 고르게 하는 약", "심장 박동"],
+  ["cvrisk", /심근경색|뇌졸중|심혈관/, "심장병·뇌졸중을 미리 막는 약", "심장병·뇌졸중 예방"],
+  ["kidney", /신장병|신장 질환|신장질환|단백뇨/, "콩팥을 보호하는 약", "콩팥 보호"],
+  ["edema", /부종/, "몸의 붓기(물)를 빼는 약", "붓기"],
+  ["thyroid", /갑상선 기능 저하|갑상선 호르몬/, "부족한 갑상선 호르몬을 채워 주는 약", "갑상선"],
+  ["bph", /전립선/, "전립선 때문에 소변보기 힘든 것을 돕는 약", "전립선"],
+  ["oab", /과민성 방광|빈뇨|요실금/, "소변이 너무 자주 마려운 것을 줄이는 약", "잦은 소변"],
+  ["enuresis", /야뇨|유뇨/, "밤에 소변 실수를 줄이는 약", "밤 소변 실수"],
+  ["ulcer", /소염진통제(?:에 의한| 관련) ?(?:위)?궤양|궤양|역류|위산|속쓰림|식도염|헬리코박터/, "속쓰림을 줄이고 위를 보호하는 약", "속쓰림·위 보호"],
+  ["dyspep", /소화불량|소화기 증상|(?<!주)위염|복부 팽만|위마비|위 배출/, "속이 더부룩하고 소화가 안 되는 것을 돕는 약", "소화"],
+  ["nausea", /구역|구토|멀미/, "메스꺼움과 구토를 줄이는 약", "메스꺼움"],
+  ["bowel", /과민성 장|장 질환|배변 이상/, "배 아픔과 장 불편을 줄이는 약", "장 불편"],
+  ["consti", /변비/, "변을 잘 보게 돕는 약", "변비"],
+  ["arth", /관절염|염증/, "관절 통증과 염증을 줄이는 약", "관절염·염증"],
+  ["fever", /발열|해열|열·통증/, "열을 내리는 약", "열"],
+  ["pain", /통증|요통|치통|두통|생리통|진통/, "통증을 줄이는 약", "통증"],
+  ["allergy", /알레르기|비염|두드러기|가려움|재채기|콧물|습진|피부염/, "알레르기(가려움·콧물)를 줄이는 약", "알레르기·가려움"],
+  ["phlegm", /가래/, "가래를 묽게 해 잘 나오게 하는 약", "가래"],
+  ["flu", /인플루엔자/, "독감(A형) 바이러스를 막는 약", "독감"],
+  ["vitd", /비타민 ?D/, "부족한 비타민 D를 채워 주는 약", "비타민 D"],
+  ["auto", /자율신경실조증|자율신경|갱년기|두근거림·땀·두통/, "자율신경이 흔들려 생기는 두근거림·땀·두통을 돕는 약", "자율신경 증상"],
+  ["pms", /월경 ?전/, "월경 전에 심해지는 기분·몸 불편을 줄이는 약", "월경 전 불편"],
+  ["binge", /폭식/, "폭식을 줄이는 약", "폭식"]
+];
+const PLAIN_BY = Object.fromEntries(PLAIN.map(p => [p[0], p]));
+/* 글 하나에서 찾은 쓰임 열쇠들(적힌 순서). 괄호 속 말(예: 심신증(고혈압…), (일본 허가 기준))은 빼고 찾음 */
+function plainKeys(text){
+  const t = str(text).replace(/\([^()]*\)/g, " ").replace(/\s+/g, " "), hits = [];
+  PLAIN.forEach(([k, re]) => { for (const m of t.matchAll(new RegExp(re.source, "g"))) hits.push({k, i:m.index, n:m[0].length}); });
+  hits.sort((a, b) => a.i - b.i || b.n - a.n);
+  const keys = [];
+  let end = -1;
+  hits.forEach(h => { if (h.i < end) return; end = h.i + h.n; if (!keys.includes(h.k)) keys.push(h.k); });
+  return keys;
+}
+/* 약 하나의 쉬운 설명: {main:[큰 줄], more:[짧은 말], src:"허가 쓰임"|"식약처 효능"} 또는 null(자료 없음) */
+function plainOf(x){
+  const off = offOf(x), mains = [], rest = [];
+  let src = "";
+  const take = keys => { if (!keys.length) return; if (!mains.includes(keys[0])) mains.push(keys[0]); keys.slice(1).forEach(k => rest.push(k)); };
+  if (off.length){
+    src = "허가 쓰임";
+    off.forEach(o => {
+      const u = plainKeys(o.use), c = plainKeys(o.cls);
+      const keys = /^(항혈소판|항응고)/.test(o.cls) ? ["clot"].concat(u) : u.concat(c);
+      take(keys.filter((k, i) => keys.indexOf(k) === i));
+    });
+  } else {
+    const lab = krInfo(x).lab.filter(([id]) => !OFFICIAL.some(o => o.k.some(k => k.replace(/ /g, "_") === id)));
+    if (lab.length){ src = "식약처 효능"; lab.forEach(([, l]) => take(plainKeys(l[4]))); }
+  }
+  if (!mains.length) return null;
+  const more = rest.filter((k, i) => !mains.includes(k) && rest.indexOf(k) === i).slice(0, 2);
+  return {main:mains.map(k => PLAIN_BY[k][2]), more:more.map(k => PLAIN_BY[k][3]), src};
+}
+const plainText = p => p ? p.main.join(" + ") + (p.more.length ? " · 그 밖에: " + p.more.join(", ") : "") : "";
+
 /* ---------- 혈압·체중: 잰 값이 어느 범위인지만 나눔(진단 아님). 약사·의사 검토를 받지 않은 기준 묶음 ----------
    혈압: 대한고혈압학회 고혈압 진료지침(2022)의 진료실 혈압 분류를 쉬운 말로 묶음.
      정상 120/80 미만, 조금 높음 120~139 또는 80~89(주의혈압·고혈압 전단계), 높음 140/90 이상, 매우 높음 180/110 이상, 낮음 90/60 미만.
@@ -1230,7 +1325,7 @@ function photoBox(x){
   const refresh = async () => {
     const current = ++revision;
     const saved = await photos.get(key);
-    const index = !saved && WEB ? await pillPhotoIndex() : null;
+    const index = !saved ? await pillPhotoIndex() : null;
     if (current === revision && box.isConnected) paint(saved, index?.get(pillInputKey(name)));
   };
   const put = async blob => {
@@ -1688,8 +1783,10 @@ function buildPillPhotoIndex(rows){
   return index;
 }
 let pillPhotoRequest;
+/* Claude판(2026-12-11 사용자 요청 "알약사진까지 나오게"): Claude 화면은 바깥 사진을 막으므로 같은 목록 파일을
+   아티팩트에 함께 올려 읽고, 사진 대신 식약처 제품 화면(등록 사진이 있는 곳)으로 가는 고리만 보여 줌 */
 function pillPhotoIndex(){
-  if (!WEB || !/^https?:$/.test(location.protocol)) return null;
+  if (WEB && !/^https?:$/.test(location.protocol)) return null;
   if (!pillPhotoRequest){
     pillPhotoRequest = fetch("docs/mfds-pill-photos.json", {referrerPolicy:"no-referrer"})
       .then(r => { if (!r.ok) throw new Error("photo index"); return r.json(); })
@@ -1699,6 +1796,9 @@ function pillPhotoIndex(){
   return pillPhotoRequest;
 }
 function pillFigure([name, code, image]){
+  if (!WEB) return el("div", {class:"pill-figure"},
+    el("a", {href:NEDRUG_ITEM + code, target:"_blank", rel:"noopener noreferrer", text:"식약처 등록 사진 보기"}),
+    el("div", {class:"src", text:name}));
   const img = el("img", {alt:name + " 식약처 등록 사진", loading:"lazy", decoding:"async", referrerpolicy:"no-referrer"});
   const link = el("a", {href:NEDRUG_ITEM + code, target:"_blank", rel:"noopener noreferrer", title:name,
     text:"식약처 · " + name});
@@ -2534,8 +2634,19 @@ function drugCard(x, d, flagged, others){
       x.unsure && !d.local ? el("span", {class:"tag mid", text:"약 이름 확인 필요"}) : null,
       mismatch ? el("span", {class:"tag hi", text:"성분 확인 필요"}) : null,
       flagged.has(str(x.input)) ? el("span", {class:"tag mid", text:"확인할 점 있음"}) : null),
+    plainLine(x),
     mismatch ? el("p", {class:"alert", text:"입력한 이름은 내장 사전에서 " + lm.map(o => o.ko[0]).join(", ") + "(으)로 읽히는데, AI는 " + (str(x.ingredient) || "다른 성분") + "(으)로 읽었습니다. 약 봉투의 성분명을 확인하세요."}) : null,
     el("div", {class:"drug-body"}, kv, photoBox(x)), paste);
+}
+
+/* 약 이름 바로 밑의 쉬운 한 줄 설명(plainOf). 자료가 없으면 없다고만 적음 */
+function plainLine(x){
+  const p = plainOf(x);
+  return p
+    ? el("p", {class:"plain", title:(p.src === "허가 쓰임" ? "허가사항 요약의 쓰임" : "식약처 허가 효능·효과") + "으로 만든 쉬운 설명"},
+        el("span", {class:"plain-k", text:"쉬운 설명"}), el("b", {text:p.main.join(" + ")}),
+        p.more.length ? el("span", {class:"plain-more", text:"그 밖에: " + p.more.join(", ")}) : null)
+    : el("p", {class:"plain none"}, el("span", {class:"plain-k", text:"쉬운 설명"}), el("b", {text:"자료 없음"}));
 }
 
 /* 내장 자료가 없는 약은 실무자가 공식 사이트에서 복사한 글을 붙여 넣으면 그 글에 있는 내용만으로 간추림 */
@@ -2731,13 +2842,14 @@ function toText(d){
   if (arr(d.urgent).length){ L.push("", "■ 바로 의료기관에 연락할 신호"); arr(d.urgent).forEach(u => L.push("- " + str(u.sign) + " → " + str(u.action))); }
   L.push("", "■ 약별 정리 ([FDA 요약]·[일본 요약]·[식약처 요약] 등 = 그 나라 허가사항을 간추린 내장 자료, [AI] = AI가 쓴 설명, 국내 허가·DUR = 식약처 자료 " + MFDS_ASOF + ")");
   drugs.forEach(x => {
-    const off = offOf(x);
+    const off = offOf(x), pl = plainOf(x);
     if (off.length) off.forEach(o => L.push("- " + str(x.input) + " | [" + srcOf(o)[0] + " 요약] " + o.ko[0] + " (" + o.cls + ")", "    쓰임: " + o.use, "    흔한 부작용: " + o.se.join(", "), "    경고·주의: " + o.warn, "    관찰·생활: " + o.care));
     else if (d.local) L.push("- " + str(x.input) + " | 내장 자료에서 찾지 못함");
     else L.push("- " + str(x.input) + " | [AI] " + str(x.ingredient) + " (" + str(x.class) + ")", "    쓰임: " + str(x.purpose), "    흔한 부작용: " + arr(x.side_effects).join(", "), "    관찰: " + str(x.watch));
     const K = krInfo(x), multiK = K.ids.length > 1;
     K.lab.forEach(([id, l]) => L.push("    국내 허가(식약처, " + (multiK ? idName(id) + ", " : "") + l[1] + "): " + l[4].replace(/\s*\n\s*/g, " / ")));
     K.dur.forEach(([id, u]) => L.push("    DUR(식약처" + (multiK ? ", " + idName(id) : "") + "): " + durBits(u).join(" · ")));
+    if (pl) L.push("    쉬운 설명(" + pl.src + " 기준): " + plainText(pl));
   });
   L.push(...healthText(d, drugs));
   L.push("", "■ 함께 복용할 때 확인할 조합");
