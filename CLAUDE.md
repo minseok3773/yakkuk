@@ -55,3 +55,7 @@
 
 - 2026-11-26 사용자 요청("약국이에 들어가있는 키오스크는 삭제해줘")으로 "쉼표카페 키오스크"(`kiosk/`: 화면, QR 그림, 음성 파일)를 작업 가지·main·gh-pages에서 지웠습니다. 예전 주소 https://minseok3773.github.io/yakkuk/kiosk/ 는 열리지 않습니다. 다시 넣지 않습니다(되살리려면 사용자가 요청해야 하며, git 기록에 남아 있습니다).
 - Claude에 따로 게시된 "둥지카페 키오스크" 아티팩트(https://claude.ai/artifact/1YaxnTvttQTomjMbq1dMYN)는 이 저장소와 별개라 그대로 두었습니다.
+
+## 파스텔 화면 색 (2026-12-15 사용자 요청 "seok'office처럼 파스텔톤으로")
+
+- 클로드 약국이(`index.html`)의 `</head>` 앞 `<style id="pastel-theme">`가 밝은 화면의 바탕·면·선·글자·강조 색 변수만 seok'office 파스텔(분홍·라벤더)로 바꿉니다. 어두운 화면은 강조 색만 보라. 주의·위험·식약처 딱지 색(`--warn*`·`--crit*`·`--common*`·`--kr*`)은 그대로입니다. 되돌리려면 이 블록만 지웁니다. 새 약국이(`board/index.html`)는 바꾸지 않았습니다.
