@@ -163,6 +163,12 @@ ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
 .vitem{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
 .vitem button{margin-left:auto}
 </style>
+<style id="pastel-theme">/* seok'office 파스텔톤 (화면 색만, 2026-12-15) */
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){--bg:#fdf3f8;--surface:#ffffff;--ink:#3b3355;--muted:#7a7096;--line:#eadff3;--accent:#8b6fd6;--accent-ink:#ffffff;--note-bg:#f3ecff}}
+:root[data-theme="light"]{--bg:#fdf3f8;--surface:#ffffff;--ink:#3b3355;--muted:#7a7096;--line:#eadff3;--accent:#8b6fd6;--accent-ink:#ffffff;--note-bg:#f3ecff}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--accent:#c3b2ff;--accent-ink:#1e1a33}}
+:root[data-theme="dark"]{--accent:#c3b2ff;--accent-ink:#1e1a33}
+</style>
 </head>
 <body>
 <div class="wrap">
