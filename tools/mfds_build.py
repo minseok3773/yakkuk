@@ -33,6 +33,14 @@ from collections import Counter, defaultdict
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES = [os.path.join(ROOT, "index.html"), os.path.join(ROOT, "board", "index.html")]
 TARGETS = os.path.join(ROOT, "tools", "mfds_targets.json")
+# 식약처 낱알식별 목록(tools/mfds_photos.py가 만든 것): [품목명, 품목기준코드, 사진]. 품목명 괄호의 성분으로 국내 제품명을 보탬(2026-12-17)
+PHOTOS = os.path.join(ROOT, "docs", "mfds-pill-photos.json")
+# 품목명 괄호 가운데 성분이 아닌 것
+NOT_ING = re.compile(r"^(수출명|수출용|군납명|내수용|수입|구\s*:|舊)")
+# 성분명 뒤에 붙는 염·수화물 표기(이것만 남으면 그 성분으로 봄)
+SALT = re.compile(r"(?:(?:염산|황산|인산|질산|아세트산|초산|말레산|푸마르산|베실산|메실산|타르타르산|주석산|시트르산|숙신산|브롬화수소산|"
+                  r"살리실산|옥살산|락트산|글루콘산|토실산|에실산|파모산|스테아르산)염|나트륨|칼륨|칼슘|마그네슘|아연|무수물|[\d.]*수화물|"
+                  r"브롬화물|염화물|요오드화물|메독소밀|실렉세틸|트로메타민|농축물|분말형|분말|에스테르|[\d.,]+)*")
 BEGIN, END = "/* @@mfds-begin", "/* @@mfds-end */"
 
 # 제품명 끝의 제형(긴 것부터)
@@ -159,22 +167,75 @@ def main(data):
     pair = [[a, b, " / ".join(rs)[:300]] for (a, b), rs in sorted(pairs.items())]
 
     # 3) 국내 제품명
+    def stem_of(name):
+        """품목명에서 제형·함량을 뗀 줄기. 제형은 한 번만 떼고(두 번 떼면 발산정 → 발처럼 잘림, 2026-12-17) 주사액·확산정의 앞 조각만 더 뗌.
+        하이픈은 이름 안에서만 둠(그리펜-에스)"""
+        s = re.split(r"[(\[（]", name)[0]
+        s = re.sub(r"\s+", "", s)
+        s = UNIT.sub("", s)
+        s = re.sub(r"[\d.,/~\-]+$", "", s)
+        s = re.sub(r"(주사|확산)$", "", FORM.sub("", s)).lower()   # 두 조각 제형만 한 번 더(가스터주사액 → 가스터, 푸록틴확산정 → 푸록틴)
+        if len(s) < 2 or s in STOP or not re.fullmatch(r"[가-힣a-z0-9]+(?:-[가-힣a-z0-9]+)*", s) or re.fullmatch(r"[a-z0-9]{1,2}", s):
+            return None
+        return s
+
     stems = defaultdict(Counter)
     for i in ids:
         for it in (products.get(i) or {}).get("items", []):
             got = [ko_id(x.get("name", "")) for x in it.get("ingredients", [])]
             if not got or None in got:
                 continue  # 약국이가 모르는 주성분이 든 품목(종합비타민, 감기약 등)은 이름을 넣지 않음
-            s = re.split(r"[(\[（]", it.get("name", ""))[0]
-            s = re.sub(r"\s+", "", s)
-            s = UNIT.sub("", s)
-            s = re.sub(r"[\d.,/~\-]+$", "", s)
-            for _ in range(2):
-                s = FORM.sub("", s)
-            s = s.lower()
-            if len(s) < 2 or s in STOP or not re.fullmatch(r"[가-힣a-z0-9]+", s) or re.fullmatch(r"[a-z0-9]{1,2}", s):
+            s = stem_of(it.get("name", ""))
+            if s:
+                stems[s][frozenset(got)] += 1
+
+    # 3-2) 식약처 낱알식별 목록의 품목명: 괄호에 적힌 성분이 모두 약국이가 아는 성분(염·수화물 표기만 다름)인 품목.
+    #      위 제품 목록은 성분마다 500개까지만 받아(메트포르민·암로디핀 등 11개 성분이 잘림) 빠진 품목을 채움. 위 목록에 있는 품목은 그 자료를 씀
+    def ko_exact(part):
+        p = re.sub(r"^(희석한|희석된|희석|묽은)", "", re.sub(r"\s+|\([^()]*\)", "", part))
+        for n, i in ko_list:
+            if p.startswith(n) and SALT.fullmatch(p[len(n):]):
+                return i
+        return None
+
+    def outer_parens(name):
+        out, depth, buf = [], 0, ""
+        for ch in name:
+            if ch == "(":
+                depth += 1
+                if depth > 1:
+                    buf += ch
                 continue
+            if ch == ")" and depth:
+                depth -= 1
+                if depth:
+                    buf += ch
+                else:
+                    out.append(buf.strip())
+                    buf = ""
+                continue
+            if depth:
+                buf += ch
+        return out
+
+    known_seq = {it.get("itemSeq") for i in ids for it in (products.get(i) or {}).get("items", [])}
+    photo = json.load(open(PHOTOS, encoding="utf-8")) if os.path.exists(PHOTOS) else {"items": [], "asOf": ""}
+    added = 0
+    for row in photo["items"]:
+        name, code = row[0], row[1]
+        if code in known_seq:
+            continue
+        groups = [g for g in outer_parens(name) if g and not NOT_ING.match(g) and re.search(r"[가-힣]{2,}", g)]
+        if not groups:
+            continue
+        parts = [x for x in re.split(r"[,+/·]", groups[0]) if x.strip()]
+        got = [ko_exact(x) for x in parts]
+        if not got or None in got:
+            continue
+        s = stem_of(name)
+        if s:
             stems[s][frozenset(got)] += 1
+            added += 1
     names = defaultdict(list)
     for s, c in stems.items():
         sets = list(c)
@@ -195,7 +256,8 @@ def main(data):
     put("MFDS_DUR", dur)
     js.append("/* DUR 병용금기: [성분 id, 성분 id, 사유] */")
     put("MFDS_PAIR", pair)
-    js.append("/* 국내 제품명(식약처 품목명에서 제형·함량을 뗀 이름) → 성분 id. 주성분이 모두 약국이가 아는 성분인 품목만 */")
+    js.append("/* 국내 제품명(식약처 품목명에서 제형·함량을 뗀 이름) → 성분 id. 주성분이 모두 약국이가 아는 성분인 품목만."
+              " 식약처 낱알식별 목록(" + str(photo.get("asOf", "")) + ")의 품목명 괄호 성분으로 보탬 */")
     put("MFDS_NAMES", {k: " ".join(sorted(v)) for k, v in sorted(names.items())})
     js.append(END)
     block = "\n".join(js)
@@ -210,7 +272,7 @@ def main(data):
     for path, page in pages:   # 두 파일 모두 구간을 찾은 뒤에 씀
         open(path, "w", encoding="utf-8").write(page)
     n = sum(len(v) for v in names.values())
-    print("허가사항 %d개, DUR %d개 성분, 병용금기 짝 %d개, 제품명 %d개(%d개 조합), 자료 %d KB" % (len(lab), len(dur), len(pair), n, len(names), len(block.encode()) // 1024))
+    print("허가사항 %d개, DUR %d개 성분, 병용금기 짝 %d개, 제품명 %d개(%d개 조합, 낱알식별 품목 %d개 보탬), 자료 %d KB" % (len(lab), len(dur), len(pair), n, len(names), added, len(block.encode()) // 1024))
 
 
 if __name__ == "__main__":
