@@ -705,6 +705,13 @@ function idsOf(d){ return ID_ALIAS.filter(([, al]) => hit(d, al)).map(p => p[0])
     if (to.some(x => !x)) continue;
     MFDS_NAMES[key].split(" ").forEach(n => { if (n && !seen.has(n)){ seen.add(n); NAMES.push([n, to.length === 1 ? to[0] : to, "kr"]); } });
   }
+  /* 약국이가 모르는 주성분이 든 국내 제품명(2026-12-17, 코푸정 등): 아는 성분은 그 성분으로, 모르는 성분은 식약처 표기 {u}로 알아봄.
+     {u:"*"}는 같은 이름의 제품(제형)마다 다른 성분이 더 있다는 뜻 */
+  const U = MFDS_ING.map(n => ({u:n})), STAR = {u:"*"};
+  for (const key in MFDS_MIX){
+    const to = key.split("+").map(t => t === "*" ? STAR : /^\d+$/.test(t) ? U[+t] : KR_ID[t] || {u:t});
+    MFDS_MIX[key].split(" ").forEach(n => { if (n && !seen.has(n)){ seen.add(n); NAMES.push([n, to, "kr"]); } });
+  }
 }
 NAMES.sort((a, b) => b[0].length - a[0].length);
 /* 식약처 제품명은 뒤에 제형(정·캡슐·서방…)이나 함량이 오거나 이름이 끝나야 인정. 두 글자 이름은 바로 뒤에 제형·숫자·영문이 올 때만 */
@@ -714,15 +721,20 @@ const krTail = (rest, len) => KR_FORM.test(rest) || (len <= 2 ? /^(\s*\d|[a-z])/
 function scanNames(line){
   /* 다른 프로그램에서 복사한 글은 한글이 자모로 풀려 있거나(NFD) 보이지 않는 글자가 섞일 수 있어, 맞춰 보기 전에 한 꼴로 고침(2026-12-17) */
   let s = " " + str(line).normalize("NFKC").replace(/[\u200b-\u200d\u2060\ufeff\u00ad]/g, "").toLowerCase() + " ";
-  const off = [], rule = [];
+  const off = [], rule = [], unk = [];
   for (const [n, o, headOnly] of NAMES){
     let i = s.indexOf(n);
     while (i >= 0 && (headOnly && /[a-z가-힣]/.test(s[i - 1]) || headOnly === "kr" && !krTail(s.slice(i + n.length), n.length))) i = s.indexOf(n, i + 1);
     if (i < 0) continue;
     s = s.slice(0, i) + " ".repeat(n.length) + s.slice(i + n.length);
-    (Array.isArray(o) ? o : [o]).forEach(x => { const to = typeof x === "string" ? rule : off; if (!to.includes(x)) to.push(x); });
+    (Array.isArray(o) ? o : [o]).forEach(x => { const to = typeof x === "string" ? rule : x.u ? unk : off; if (!to.includes(x)) to.push(x); });
   }
-  return {off, rule};
+  return {off, rule, unk:unk.map(x => x.u)};
+}
+/* 식약처 등록 주성분 가운데 약국이가 모르는 것(scanNames의 unk)을 글로. *는 제품(제형)마다 다른 성분이 더 있음 */
+function unkText(u, max){
+  const n = u.filter(x => x !== "*"), cut = max && n.length > max + 1;
+  return (cut ? n.slice(0, max).join(", ") + " 외 " + (n.length - max) + "가지" : n.join(", ")) + (u.includes("*") ? (n.length ? " 등" : "제품·제형마다 다른 성분") : "");
 }
 /* 입력한 줄에 적힌 우리말 성분명·제품명·영문 성분명으로 내장 약 정보 찾기. 긴 이름부터 맞춰 '에스시탈로프람'이 '시탈로프람'으로 읽히지 않게 함.
    제품명은 낱말의 첫머리에 있을 때만 인정해 다른 이름 속에 우연히 들어 있는 경우를 걸러 냄. */
@@ -747,10 +759,13 @@ function writtenIng(line){
 function localData(lines){
   return {local:true, urgent:[], combos:[], checklist:[], observations:[], questions:[], plan:[], member_talk:[], care_focus:[],
     drugs: lines.map(line => {
-      const {off:m, rule:r} = scanNames(line), name = (line.match(/^[^\d(]+/) || [line])[0].trim();
-      return m.length || r.length
-        ? {input:line, search_name:name, ingredient:(!m.length && writtenIng(line) ? [writtenIng(line)] : m.map(o => o.ko[0]).concat(r.map(k => RULE_KO[k]))).join(" + "), ingredient_en:m.map(o => o.k[0]).concat(r),
-          class:m.map(o => o.cls).concat(r.length ? ["규칙 점검만"] : []).join(" / "), unsure:false}
+      const {off:m, rule:r, unk:u} = scanNames(line), name = (line.match(/^[^\d(]+/) || [line])[0].trim();
+      const uk = u.filter(n => n !== "*"), all = m.map(o => o.ko[0]).concat(r.map(k => RULE_KO[k]), uk);
+      return m.length || r.length || uk.length
+        ? {input:line, search_name:name, ingredient:(!m.length && !uk.length && writtenIng(line) ? writtenIng(line)
+            : all.length > 8 ? all.slice(0, 7).join(" + ") + " 외 " + (all.length - 7) + "가지" : all.join(" + ")) + (u.includes("*") ? " 등" : ""),
+          ingredient_en:m.map(o => o.k[0]).concat(r),
+          class:m.map(o => o.cls).concat(r.length ? ["규칙 점검만"] : [], uk.length && !m.length ? ["식약처 등록 주성분"] : []).join(" / "), unsure:false}
         : writtenIng(line)
           ? {input:line, search_name:name, ingredient:writtenIng(line), ingredient_en:[], class:"약 이름에 적힌 성분", unsure:true}
           : {input:line, search_name:name, ingredient:"확인 필요", ingredient_en:[], class:"", unsure:true};
@@ -852,23 +867,23 @@ function plainKeys(text){
 }
 /* 약 하나의 쉬운 설명: {main:[큰 줄], more:[짧은 말], src:"허가 쓰임"|"식약처 효능"} 또는 null(자료 없음) */
 function plainOf(x){
-  const off = offOf(x), mains = [], rest = [];
+  const off = offOf(x), mains = [], rest = [], who = [];
   let src = "";
-  const take = keys => { if (!keys.length) return; if (!mains.includes(keys[0])) mains.push(keys[0]); keys.slice(1).forEach(k => rest.push(k)); };
+  const take = (keys, name) => { if (!keys.length) return; if (!mains.includes(keys[0])) mains.push(keys[0]); if (!who.includes(name)) who.push(name); keys.slice(1).forEach(k => rest.push(k)); };
   if (off.length){
     src = "허가 쓰임";
     off.forEach(o => {
       const u = plainKeys(o.use), c = plainKeys(o.cls);
       const keys = /^(항혈소판|항응고)/.test(o.cls) ? ["clot"].concat(u) : u.concat(c);
-      take(keys.filter((k, i) => keys.indexOf(k) === i));
+      take(keys.filter((k, i) => keys.indexOf(k) === i), o.ko[0]);
     });
   } else {
     const lab = krInfo(x).lab.filter(([id]) => !OFFICIAL.some(o => o.k.some(k => k.replace(/ /g, "_") === id)));
-    if (lab.length){ src = "식약처 효능"; lab.forEach(([, l]) => take(plainKeys(l[4]))); }
+    if (lab.length){ src = "식약처 효능"; lab.forEach(([id, l]) => take(plainKeys(l[4]), idName(id))); }
   }
   if (!mains.length) return null;
   const more = rest.filter((k, i) => !mains.includes(k) && rest.indexOf(k) === i).slice(0, 2);
-  return {main:mains.map(k => PLAIN_BY[k][2]), more:more.map(k => PLAIN_BY[k][3]), src};
+  return {main:mains.map(k => PLAIN_BY[k][2]), more:more.map(k => PLAIN_BY[k][3]), src, who};
 }
 const plainText = p => p ? p.main.join(" + ") + (p.more.length ? " · 그 밖에: " + p.more.join(", ") : "") : "";
 
@@ -1549,7 +1564,8 @@ function analyze(m){
 function boardCommon(){
   const occ = [];
   db.members.forEach(m => linesOf(m).forEach(line => {
-    const lm = localMatch(line), o = {id:m.id, line, name:drugName(line), nk:nameKey(line), dict:ingKey(lm.map(v => v.k[0]))};
+    /* 식약처 등록 주성분에 약국이가 모르는 성분이 더 있으면(코푸정 등) 그 성분까지 같아야 같은 약 */
+    const S = scanNames(line), lm = S.off, o = {id:m.id, line, name:drugName(line), nk:nameKey(line), dict:lm.length ? ingKey(lm.map(v => v.k[0]).concat(S.unk)) : ""};
     if (o.nk || o.dict) occ.push(o);
   }));
   const byName = new Map();
@@ -1843,6 +1859,12 @@ const whoText = m => "회원: " + str(m.label) + ([m.age, m.sex].filter(Boolean)
   + (arr(m.conds).length ? "\n회원 상태: " + arr(m.conds).map(id => (CONDS.find(c => c.id === id) || {label:id}).label).join(", ") : "");
 function setAI(m, patch){ m.ai = Object.assign({}, m.ai, patch); touch(m); saveNow(); }
 /* 회원 종합 정리 */
+/* 식약처 품목 자료에서 찾은 주성분(약국이가 모르는 성분이 든 약, 2026-12-17). AI가 성분을 엉뚱하게 쓰지 않게 요청문에 실음 */
+function krIngText(lines){
+  const hit = lines.map(l => [l, scanNames(l)]).filter(p => p[1].unk.length);
+  return hit.length ? "\n식약처 등록 주성분 (프로그램이 식약처 품목 자료에서 찾음. 이 성분과 어긋나게 쓰지 않는다):\n"
+    + hit.map(([l, S]) => "- " + l + " → " + S.off.map(o => o.ko[0]).concat(S.rule.map(k => RULE_KO[k]), [unkText(S.unk)]).join(", ")).join("\n") : "";
+}
 function overallPrompt(m){
   const a = analyze(m);
   const checks = [...a.lc.pairs.map(x => "- [" + x.lv + "] " + x.names.join(" + ") + ": " + x.msg), ...a.lc.burdens.map(x => "- [누적 부담] " + x.title + " (" + x.names.join(", ") + ")"),
@@ -1855,7 +1877,7 @@ function overallPrompt(m){
       : "[약으로 미루어 본 건강 상태 (추정)] 진료 영역별로, 근거가 되는 약과 함께 '~로 추정됨'으로 쓴다\n")
     + "[살펴볼 점] 이 약들로 실무자가 관찰할 것\n"
     + "[주치의·약사 문의사항] 3~5개\n[재활계획 반영 초안] 2~4개. 건강관리와 생활 지원 중심으로 쓴다\n\n"
-    + whoText(m) + "\n먹는 약:\n" + linesOf(m).map(l => "- " + l).join("\n")
+    + whoText(m) + "\n먹는 약:\n" + linesOf(m).map(l => "- " + l).join("\n") + krIngText(linesOf(m))
     + "\n내장 규칙 점검 결과:\n" + (checks.join("\n") || "- 걸린 규칙 없음")
     + (vt ? "\n\n" + vt : "") + (gt ? "\n\n" + gt : "") + factsFor(a.drugs);
 }
@@ -2007,7 +2029,7 @@ function drugResult(m){
   const a = analyze(m), drugs = a.drugs;
   if (!drugs.length) return;
   const cm = boardCommon();
-  const krN = drugs.filter(x => { const k = krInfo(x); return k.lab.length || k.dur.length || offOf(x).some(o => o.src === "kr"); }).length;
+  const krN = drugs.filter(x => { const k = krInfo(x); return k.lab.length || k.dur.length || offOf(x).some(o => o.src === "kr") || scanNames(str(x.input)).unk.length; }).length;
   const flagged = new Set();
   a.lc.pairs.forEach(p => p.names.forEach(n => flagged.add(n))); a.lc.burdens.forEach(b => b.names.forEach(n => flagged.add(n))); a.cc.forEach(c => c.names.forEach(n => flagged.add(n)));
   out.append(el("section", {class:"card"},
@@ -2032,16 +2054,27 @@ function drugResult(m){
         c.link ? el("p", null, el("b", {text:"연계: "}), c.link) : null, c.alert ? el("p", null, el("b", {text:"바로 알릴 신호: "}), c.alert) : null)))));
 }
 /* 약 이름 바로 밑의 쉬운 한 줄 설명(plainOf). 자료가 없으면 없다고만 적음 */
+/* 식약처 등록 주성분 가운데 설명이 없는 성분이 더 있으면(코푸정 등) 쉬운 설명이 그 약의 전부가 아님을 적고,
+   어느 성분의 설명인지 앞에 붙임(종합비타민에 든 산화마그네슘의 설명이 그 약 전체의 설명으로 읽히지 않게) */
+function plainRest(x, p){
+  const S = scanNames(str(x.input)), u = S.unk;
+  if (!u.length) return "";
+  /* 모르는 성분 + 쉬운 설명을 만들지 못한 아는 성분(종합비타민의 비타민 D 등) */
+  const left = u.filter(v => v !== "*").length + S.off.map(o => o.ko[0]).concat(S.rule.map(k => RULE_KO[k])).filter(n => !(p && p.who.includes(n))).length;
+  return left ? "설명 없는 성분 " + left + "개 더" : "제품마다 다른 성분도 있음";
+}
+const plainWho = (p, rest) => p && rest && p.who.length ? p.who.join("·") + " 성분" : "";
 function plainLine(x){
-  const p = plainOf(x);
+  const p = plainOf(x), rest = plainRest(x, p), who = plainWho(p, rest);
   return p
     ? el("p", {class:"plain", title:(p.src === "허가 쓰임" ? "허가사항 요약의 쓰임" : "식약처 허가 효능·효과") + "으로 만든 쉬운 설명"},
-        el("span", {class:"plain-k", text:"쉬운 설명"}), el("b", {text:p.main.join(" + ")}),
-        p.more.length ? el("span", {class:"plain-more", text:"그 밖에: " + p.more.join(", ")}) : null)
+        el("span", {class:"plain-k", text:"쉬운 설명"}), who ? el("span", {class:"plain-more", text:who + ":"}) : null, el("b", {text:p.main.join(" + ")}),
+        p.more.length ? el("span", {class:"plain-more", text:"그 밖에: " + p.more.join(", ")}) : null,
+        rest ? el("span", {class:"plain-more", text:rest}) : null)
     : el("p", {class:"plain none"}, el("span", {class:"plain-k", text:"쉬운 설명"}), el("b", {text:"자료 없음"}));
 }
 function drugCard(m, x, ids, flagged){
-  const off = offOf(x), multi = off.length > 1, kv = el("dl", {class:"kv"});
+  const off = offOf(x), multi = off.length > 1, kv = el("dl", {class:"kv"}), S = scanNames(str(x.input)), unk = S.unk;
   const row = (k, ...v) => kv.append(el("dt", {text:k}), el("dd", null, ...v));
   const each = f => off.map(o => el("div", null, multi ? el("b", {text:o.ko[0] + ": "}) : null, f(o)));
   const others = ids.filter(id => id !== m.id);
@@ -2065,13 +2098,15 @@ function drugCard(m, x, ids, flagged){
     row("흔한 부작용", ...each(o => o.se.join(", ")));
     row("경고·주의", ...each(o => o.warn));
     row("관찰·생활", ...each(o => o.care));
+    if (unk.length) row("그 밖의 성분", el("div", {text:unkText(S.rule.map(k => RULE_KO[k]).concat(unk), 6) + " (식약처 등록 주성분): 내장 자료에 없는 성분."}));
     krRows();
     row("출처", ...off.map(o => el("div", null, multi ? o.ko[0] + ": " : "", el("a", {href:srcHref(o), target:"_blank", rel:"noopener", text:srcOf(o)[1]}),
       el("span", {class:"muted", text:" 개정 " + ymd(o.dt)}))), ...krLinks(), el("div", null, nedrug));
   } else {
     const ask = AI_RULES + "\n\n이번 일: 실무자에게 약을 설명한다. 아래 약의 성분, 쓰임, 흔한 부작용, 실무자가 관찰할 점을 쉬운 말로 짧게 정리하라. "
-      + "확실하지 않으면 모른다고 답하라. 진단하지 말고, 약을 끊거나 바꾸라고 권하지 마라.\n\n약: " + str(x.input);
-    row("성분·분류", el("div", {text:arr(x.ingredient_en).length ? str(x.ingredient) + " (" + arr(x.ingredient_en).join(", ") + ") · 규칙 점검만"
+      + "확실하지 않으면 모른다고 답하라. 진단하지 말고, 약을 끊거나 바꾸라고 권하지 마라.\n\n약: " + str(x.input)
+      + (unk.length ? "\n식약처 등록 주성분(프로그램이 식약처 품목 자료에서 찾음. 성분은 이와 어긋나게 쓰지 마라): " + S.rule.map(k => RULE_KO[k]).concat([unkText(unk)]).join(", ") : "");
+    row("성분·분류", el("div", {text:arr(x.ingredient_en).length ? str(x.ingredient) + " (" + arr(x.ingredient_en).join(", ") + ") · " + (str(x.class) || "규칙 점검만")
       : str(x.ingredient) && str(x.ingredient) !== "확인 필요" ? str(x.ingredient) + " · " + str(x.class) : "내장 자료에서 찾지 못함"}));
     krRows();
     const key = nameKey(x.input) || str(x.input), exp = ((m.ai || {}).explain || {})[key];
@@ -2088,7 +2123,7 @@ function drugCard(m, x, ids, flagged){
     el("div", {class:"drug-head"}, el("b", {text:str(x.input)}),
       others.length ? el("span", {class:"tag common", text:"공통 약 · 회원 " + ids.length + "명"}) : null,
       off.length ? el("span", {class:"tag off", text:srcTag(off)}) : el("span", {class:"tag low", text:"내장 자료 없음"}),
-      (K.lab.length || K.dur.length) && !(off.length && off.every(o => o.src === "kr")) ? el("span", {class:"tag kr", text:"식약처"}) : null,
+      (K.lab.length || K.dur.length || unk.length) && !(off.length && off.every(o => o.src === "kr")) ? el("span", {class:"tag kr", text:"식약처"}) : null,
       flagged.has(str(x.input)) ? el("span", {class:"tag mid", text:"확인할 점 있음"}) : null),
     plainLine(x),
     kv);
@@ -2208,11 +2243,12 @@ function whenOf(line){
   return rest.replace(/(\d+)\s*회/g, "$1번").replace(/취침\s*전/g, "자기 전").replace(/식후/g, "밥 먹고").replace(/식전/g, "밥 먹기 전").trim();
 }
 function guideDefault(line){
-  const lm = localMatch(line), ing = lm.map(o => o.k[0]).find(k => EASY_ING[k]);
-  if (ing) return {when:whenOf(line), use:EASY_ING[ing][0], tell:EASY_ING[ing][1]};
+  /* 약국이가 모르는 성분이 더 든 약(코푸정·종합비타민 등)은 아는 성분 하나의 쓰임이 그 약의 쓰임이 아닐 수 있어 '무엇을 돕나요'는 비워 둠(이럴 땐 말해 주세요는 씀) */
+  const S = scanNames(line), lm = S.off, part = S.unk.length > 0, ing = lm.map(o => o.k[0]).find(k => EASY_ING[k]);
+  if (ing) return {when:whenOf(line), use:part ? "" : EASY_ING[ing][0], tell:EASY_ING[ing][1]};
   const uses = [], tells = [];
   lm.forEach(o => { const e = EASY.find(p => p[0].test(o.cls)); if (e){ if (!uses.includes(e[1])) uses.push(e[1]); e[2].split(" / ").forEach(x => { if (!tells.includes(x)) tells.push(x); }); } });
-  return {when:whenOf(line), use:uses.join(" "), tell:(tells.length ? tells : [TELL_DEFAULT]).join(" / ")};
+  return {when:whenOf(line), use:part ? "" : uses.join(" "), tell:(tells.length ? tells : [TELL_DEFAULT]).join(" / ")};
 }
 function guideOf(m, line){
   const k = nameKey(line) || line, saved = (m.guide || {})[k] || {}, d = guideDefault(line);

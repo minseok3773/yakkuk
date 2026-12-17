@@ -1090,23 +1090,23 @@ function plainKeys(text){
 }
 /* 약 하나의 쉬운 설명: {main:[큰 줄], more:[짧은 말], src:"허가 쓰임"|"식약처 효능"} 또는 null(자료 없음) */
 function plainOf(x){
-  const off = offOf(x), mains = [], rest = [];
+  const off = offOf(x), mains = [], rest = [], who = [];
   let src = "";
-  const take = keys => { if (!keys.length) return; if (!mains.includes(keys[0])) mains.push(keys[0]); keys.slice(1).forEach(k => rest.push(k)); };
+  const take = (keys, name) => { if (!keys.length) return; if (!mains.includes(keys[0])) mains.push(keys[0]); if (!who.includes(name)) who.push(name); keys.slice(1).forEach(k => rest.push(k)); };
   if (off.length){
     src = "허가 쓰임";
     off.forEach(o => {
       const u = plainKeys(o.use), c = plainKeys(o.cls);
       const keys = /^(항혈소판|항응고)/.test(o.cls) ? ["clot"].concat(u) : u.concat(c);
-      take(keys.filter((k, i) => keys.indexOf(k) === i));
+      take(keys.filter((k, i) => keys.indexOf(k) === i), o.ko[0]);
     });
   } else {
     const lab = krInfo(x).lab.filter(([id]) => !OFFICIAL.some(o => o.k.some(k => k.replace(/ /g, "_") === id)));
-    if (lab.length){ src = "식약처 효능"; lab.forEach(([, l]) => take(plainKeys(l[4]))); }
+    if (lab.length){ src = "식약처 효능"; lab.forEach(([id, l]) => take(plainKeys(l[4]), idName(id))); }
   }
   if (!mains.length) return null;
   const more = rest.filter((k, i) => !mains.includes(k) && rest.indexOf(k) === i).slice(0, 2);
-  return {main:mains.map(k => PLAIN_BY[k][2]), more:more.map(k => PLAIN_BY[k][3]), src};
+  return {main:mains.map(k => PLAIN_BY[k][2]), more:more.map(k => PLAIN_BY[k][3]), src, who};
 }
 const plainText = p => p ? p.main.join(" + ") + (p.more.length ? " · 그 밖에: " + p.more.join(", ") : "") : "";
 
@@ -2642,7 +2642,7 @@ function drugCard(x, d, flagged, others){
     row("흔한 부작용", ...each(o => o.se.join(", ")));
     row("경고·주의", ...each(o => o.warn));
     row("관찰·생활", ...each(o => o.care));
-    if (unk.length || extra.length) row("그 밖의 성분", el("div", {text:(unk.length ? unkText(unk, 6) + " (식약처 등록 주성분)" : extra.join(", ")) + ": 내장 자료에 없는 성분." + (str(x.purpose) ? " AI 설명: " + str(x.purpose) : "")}));
+    if (unk.length || extra.length) row("그 밖의 성분", el("div", {text:(unk.length ? unkText(S.rule.map(k => RULE_KO[k]).concat(unk), 6) + " (식약처 등록 주성분)" : extra.join(", ")) + ": 내장 자료에 없는 성분." + (str(x.purpose) ? " AI 설명: " + str(x.purpose) : "")}));
     krRows();
     row("출처", ...off.map(o => el("div", null, multi ? o.ko[0] + ": " : "",
       el("a", {href:srcHref(o), target:"_blank", rel:"noopener", text:srcOf(o)[1]}),
@@ -2673,16 +2673,21 @@ function drugCard(x, d, flagged, others){
 }
 
 /* 약 이름 바로 밑의 쉬운 한 줄 설명(plainOf). 자료가 없으면 없다고만 적음 */
-/* 식약처 등록 주성분 가운데 설명이 없는 성분이 더 있으면 쉬운 설명이 그 약의 전부가 아님을 적음(코푸정 등) */
-function plainRest(x){
-  const u = scanNames(str(x.input)).unk, n = u.filter(v => v !== "*").length;
-  return n ? "설명 없는 성분 " + n + "개 더" : u.length ? "제품마다 다른 성분도 있음" : "";
+/* 식약처 등록 주성분 가운데 설명이 없는 성분이 더 있으면(코푸정 등) 쉬운 설명이 그 약의 전부가 아님을 적고,
+   어느 성분의 설명인지 앞에 붙임(종합비타민에 든 산화마그네슘의 설명이 그 약 전체의 설명으로 읽히지 않게) */
+function plainRest(x, p){
+  const S = scanNames(str(x.input)), u = S.unk;
+  if (!u.length) return "";
+  /* 모르는 성분 + 쉬운 설명을 만들지 못한 아는 성분(종합비타민의 비타민 D 등) */
+  const left = u.filter(v => v !== "*").length + S.off.map(o => o.ko[0]).concat(S.rule.map(k => RULE_KO[k])).filter(n => !(p && p.who.includes(n))).length;
+  return left ? "설명 없는 성분 " + left + "개 더" : "제품마다 다른 성분도 있음";
 }
+const plainWho = (p, rest) => p && rest && p.who.length ? p.who.join("·") + " 성분" : "";
 function plainLine(x){
-  const p = plainOf(x), rest = plainRest(x);
+  const p = plainOf(x), rest = plainRest(x, p), who = plainWho(p, rest);
   return p
     ? el("p", {class:"plain", title:(p.src === "허가 쓰임" ? "허가사항 요약의 쓰임" : "식약처 허가 효능·효과") + "으로 만든 쉬운 설명"},
-        el("span", {class:"plain-k", text:"쉬운 설명"}), el("b", {text:p.main.join(" + ")}),
+        el("span", {class:"plain-k", text:"쉬운 설명"}), who ? el("span", {class:"plain-more", text:who + ":"}) : null, el("b", {text:p.main.join(" + ")}),
         p.more.length ? el("span", {class:"plain-more", text:"그 밖에: " + p.more.join(", ")}) : null,
         rest ? el("span", {class:"plain-more", text:rest}) : null)
     : el("p", {class:"plain none"}, el("span", {class:"plain-k", text:"쉬운 설명"}), el("b", {text:"자료 없음"}));
@@ -2739,7 +2744,7 @@ function render(d){
 
   const hi = lc.pairs.filter(x => x.lv === "높음").length + cc.filter(x => x.lv === "높음").length;
   const mid = lc.pairs.filter(x => x.lv === "보통").length + cc.filter(x => x.lv === "보통").length;
-  const offN = drugs.filter(x => offOf(x).length).length, krN = drugs.filter(x => { const k = krInfo(x); return k.lab.length || k.dur.length || offOf(x).some(o => o.src === "kr"); }).length;
+  const offN = drugs.filter(x => offOf(x).length).length, krN = drugs.filter(x => { const k = krInfo(x); return k.lab.length || k.dur.length || offOf(x).some(o => o.src === "kr") || scanNames(str(x.input)).unk.length; }).length;
   box.append(el("div", {class:"sec"},
     el("h2", {text:"점검 요약"}),
     el("div", {class:"sum"},
@@ -2881,16 +2886,17 @@ function toText(d){
   if (arr(d.urgent).length){ L.push("", "■ 바로 의료기관에 연락할 신호"); arr(d.urgent).forEach(u => L.push("- " + str(u.sign) + " → " + str(u.action))); }
   L.push("", "■ 약별 정리 ([FDA 요약]·[일본 요약]·[식약처 요약] 등 = 그 나라 허가사항을 간추린 내장 자료, [AI] = AI가 쓴 설명, 국내 허가·DUR = 식약처 자료 " + MFDS_ASOF + ")");
   drugs.forEach(x => {
-    const off = offOf(x), pl = plainOf(x), unk = scanNames(str(x.input)).unk;
+    const off = offOf(x), pl = plainOf(x), S = scanNames(str(x.input)), unk = S.unk;
     if (off.length) off.forEach(o => L.push("- " + str(x.input) + " | [" + srcOf(o)[0] + " 요약] " + o.ko[0] + " (" + o.cls + ")", "    쓰임: " + o.use, "    흔한 부작용: " + o.se.join(", "), "    경고·주의: " + o.warn, "    관찰·생활: " + o.care));
     else if (d.local) L.push("- " + str(x.input) + " | " + (unk.length ? "식약처 등록 주성분: " + str(x.ingredient) + " (내장 자료 없음)" : "내장 자료에서 찾지 못함"));
     else L.push("- " + str(x.input) + " | [AI] " + str(x.ingredient) + " (" + str(x.class) + ")", "    쓰임: " + str(x.purpose), "    흔한 부작용: " + arr(x.side_effects).join(", "), "    관찰: " + str(x.watch));
     const K = krInfo(x), multiK = K.ids.length > 1;
     K.lab.forEach(([id, l]) => L.push("    국내 허가(식약처, " + (multiK ? idName(id) + ", " : "") + l[1] + "): " + l[4].replace(/\s*\n\s*/g, " / ")));
     K.dur.forEach(([id, u]) => L.push("    DUR(식약처" + (multiK ? ", " + idName(id) : "") + "): " + durBits(u).join(" · ")));
-    if (off.length && unk.length) L.push("    그 밖의 성분(식약처 등록 주성분, 내장 자료 없음): " + unkText(unk));
+    if (off.length && unk.length) L.push("    그 밖의 성분(식약처 등록 주성분, 내장 자료 없음): " + unkText(S.rule.map(k => RULE_KO[k]).concat(unk)));
     else if (!off.length && !d.local && unk.length) L.push("    식약처 등록 주성분: " + unkText(unk));
-    if (pl) L.push("    쉬운 설명(" + pl.src + " 기준): " + plainText(pl) + (plainRest(x) ? " · " + plainRest(x) : ""));
+    const rest = plainRest(x, pl), who = plainWho(pl, rest);
+    if (pl) L.push("    쉬운 설명(" + pl.src + " 기준): " + (who ? who + ": " : "") + plainText(pl) + (rest ? " · " + rest : ""));
   });
   L.push(...healthText(d, drugs));
   L.push("", "■ 함께 복용할 때 확인할 조합");
