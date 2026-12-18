@@ -722,6 +722,19 @@ NAMES.forEach(([n], k) => {
   if (n.length < 2 || n.includes(" ")) NAME_ALL.push(k);
   else { const b = NAME_AT.get(n.slice(0, 2)); if (b) b.push(k); else NAME_AT.set(n.slice(0, 2), [k]); }
 });
+/* 두 한글 글자가 첫소리·받침이 같고 모음만 비슷한 꼴(ㅏㅑㅓㅕㅐㅒㅔㅖㅣ끼리, ㅗㅛㅜㅠㅡ끼리, ㅘㅙㅚㅝㅞㅟㅢ끼리)로 다른가: 글자 인식이 잘 헷갈리는 꼴 */
+const VOWEL_GROUP = [0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 2, 2, 1, 1, 2, 2, 2, 1, 1, 2, 0];
+function vowelSlip(a, b){
+  const x = a.charCodeAt(0) - 0xAC00, y = b.charCodeAt(0) - 0xAC00;
+  if (x < 0 || y < 0 || x > 11171 || y > 11171) return false;
+  const [cx, vx, jx] = [Math.floor(x / 588), Math.floor(x % 588 / 28), x % 28], [cy, vy, jy] = [Math.floor(y / 588), Math.floor(y % 588 / 28), y % 28];
+  return cx === cy && jx === jy && vx !== vy && VOWEL_GROUP[vx] === VOWEL_GROUP[vy];
+}
+/* 이름표 대상(성분)을 비교용 글로: 내장 약 정보는 영문 성분명, 규칙 성분은 id, 모르는 성분은 식약처 표기 */
+const tgtKey = o => (Array.isArray(o) ? o : [o]).map(x => typeof x === "string" ? "r:" + x : x.u ? "u:" + x.u : "o:" + x.k[0]).sort().join("+");
+/* 한 글자 틀린 이름으로 알아본 약의 짧은 표시(약 카드 딱지, 저장 글, AI 요청문): ‘자누메트엑스알’로 읽음 */
+const roJosa = w => { const c = str(w).charCodeAt(str(w).length - 1) - 0xAC00; return c < 0 || c > 11171 || c % 28 === 0 || c % 28 === 8 ? "로" : "으로"; };
+const nearText = S => S && S.near && S.near.length ? S.near.map(n => "‘" + n + "’").join("·") + roJosa(S.near[S.near.length - 1]) + " 읽음" : "";
 /* 식약처 제품명은 뒤에 제형(정·캡슐·서방…)이나 함량이 오거나 이름이 끝나야 인정. 두 글자 이름은 바로 뒤에 제형·숫자·영문이 올 때만.
    2026-12-18: 전체 품목 목록의 제형(플라스타·스프레이·내복액·좌약·엑스과립 등)도 인정 */
 const KR_FORM = /^(정|서방|장용|캡슐|캅셀|시럽|건조|현탁|액|주|산|과립|세립|패취|패치|연질|경질|필름|구강|츄|크림|연고|겔|좌|분말|점안|발포|분산|확산|트로키|카타|플라스타|프라스타|나잘|스프레이|에어로|로션|페이스트|네일|프리필드|연조|엑스|외용|내복|가글|점비|점이|당의|질|첩부|흡입)/;
@@ -736,7 +749,7 @@ function scanNames(line){
     if (SCAN_MEMO.size > 3000) SCAN_MEMO.clear();
     SCAN_MEMO.set(key, r = scanFresh(key));
   }
-  return {off:r.off.slice(), rule:r.rule.slice(), unk:r.unk.slice(), cls:r.cls.slice()};
+  return {off:r.off.slice(), rule:r.rule.slice(), unk:r.unk.slice(), cls:r.cls.slice(), near:r.near.slice()};
 }
 function scanFresh(line){
   /* 다른 프로그램에서 복사한 글은 한글이 자모로 풀려 있거나(NFD) 보이지 않는 글자가 섞일 수 있어, 맞춰 보기 전에 한 꼴로 고침(2026-12-17) */
@@ -757,7 +770,28 @@ function scanFresh(line){
     (Array.isArray(o) ? o : [o]).forEach(x => { const to = typeof x === "string" ? rule : x.u ? unk : off; if (!to.includes(x)) to.push(x); });
     if (c && !cls.includes(c)) cls.push(c);
   }
-  return {off, rule, unk:unk.map(x => x.u), cls};
+  /* 한 글자 틀린 국내 제품명(글자 인식이 '자누메트엑스알'을 '자누메트역스알'로 읽는 등, 2026-12-18): 한글 여섯 글자 이상인 제품명과 앞 두 글자가 같고
+     한 글자만 모음이 비슷한 꼴로 다르며(자음은 같음, vowelSlip) 바로 뒤에 제형·함량이 올 때, 그렇게 읽힐 수 있는 제품명들의 성분이 모두 같으면 알아봄.
+     near에 그 제품명을 적어 카드에 딱지로 보임. 자음이 다른 글자(잘탄·칸탄처럼 성분이 갈리는 이름)나, 성분이 제품마다 다른 이름(*), 후보끼리 성분이 다르면 알아보지 않음 */
+  const near = [];
+  if (/[가-힣]{6}/.test(s)) for (const m of s.matchAll(/(^|[^a-z가-힣])([가-힣]{6,})/g)){
+    const at = m.index + m[1].length, run = m[2], hits = [];
+    for (const k of NAME_AT.get(run.slice(0, 2)) || []){
+      const n = NAMES[k][0];
+      if (NAMES[k][2] !== "kr" || n.length < 6 || n.length > run.length || !/^[가-힣]+$/.test(n)) continue;
+      let d = 0;
+      for (let j = 2; j < n.length && d < 2; j++) if (n[j] !== run[j]) d += vowelSlip(n[j], run[j]) ? 1 : 2;
+      if (d === 1 && krTail(s.slice(at + n.length), n.length)) hits.push(k);
+    }
+    if (!hits.length) continue;
+    const key = tgtKey(NAMES[hits[0]][1]);
+    if (key.split("+").includes("u:*") || hits.some(k => tgtKey(NAMES[k][1]) !== key)) continue;
+    const [n, o, , c] = NAMES[hits[0]];
+    (Array.isArray(o) ? o : [o]).forEach(x => { const to = typeof x === "string" ? rule : x.u ? unk : off; if (!to.includes(x)) to.push(x); });
+    if (c && !cls.includes(c)) cls.push(c);
+    if (!near.includes(n)) near.push(n);
+  }
+  return {off, rule, unk:unk.map(x => x.u), cls, near};
 }
 /* 식약처 등록 주성분 가운데 약국이가 모르는 것(scanNames의 unk)을 글로. *는 제품(제형)마다 다른 성분이 더 있음 */
 function unkText(u, max){
@@ -1948,7 +1982,7 @@ function overallPrompt(m){
       : "[약으로 미루어 본 건강 상태 (추정)] 진료 영역별로, 근거가 되는 약과 함께 '~로 추정됨'으로 쓴다\n")
     + "[살펴볼 점] 이 약들로 실무자가 관찰할 것\n"
     + "[주치의·약사 문의사항] 3~5개\n[재활계획 반영 초안] 2~4개. 건강관리와 생활 지원 중심으로 쓴다\n\n"
-    + whoText(m) + "\n먹는 약:\n" + linesOf(m).map(l => "- " + l).join("\n") + krIngText(linesOf(m))
+    + whoText(m) + "\n먹는 약:\n" + linesOf(m).map(l => "- " + l + (nearText(scanNames(l)) ? " (프로그램이 " + nearText(scanNames(l)) + ")" : "")).join("\n") + krIngText(linesOf(m))
     + "\n내장 규칙 점검 결과:\n" + (checks.join("\n") || "- 걸린 규칙 없음")
     + (vt ? "\n\n" + vt : "") + (gt ? "\n\n" + gt : "") + factsFor(a.drugs);
 }
@@ -2176,7 +2210,7 @@ function drugCard(m, x, ids, flagged){
       el("span", {class:"muted", text:" 개정 " + ymd(o.dt)}))), ...krLinks(), el("div", null, nedrug));
   } else {
     const ask = AI_RULES + "\n\n이번 일: 실무자에게 약을 설명한다. 아래 약의 성분, 쓰임, 흔한 부작용, 실무자가 관찰할 점을 쉬운 말로 짧게 정리하라. "
-      + "확실하지 않으면 모른다고 답하라. 진단하지 말고, 약을 끊거나 바꾸라고 권하지 마라.\n\n약: " + str(x.input)
+      + "확실하지 않으면 모른다고 답하라. 진단하지 말고, 약을 끊거나 바꾸라고 권하지 마라.\n\n약: " + str(x.input) + (nearText(S) ? " (프로그램이 " + nearText(S) + ")" : "")
       + (unk.length ? "\n식약처 등록 주성분(프로그램이 식약처 품목 자료에서 찾음. 성분은 이와 어긋나게 쓰지 마라): " + S.rule.map(k => RULE_KO[k]).concat([unkText(unk)]).join(", ") : "")
       + (clsText(S) ? "\n식약처 분류: " + clsText(S) : "");
     row("성분·분류", el("div", {text:arr(x.ingredient_en).length ? str(x.ingredient) + " (" + arr(x.ingredient_en).join(", ") + ") · " + (str(x.class) || "규칙 점검만")
@@ -2198,6 +2232,7 @@ function drugCard(m, x, ids, flagged){
       others.length ? el("span", {class:"tag common", text:"공통 약 · 회원 " + ids.length + "명"}) : null,
       off.length ? el("span", {class:"tag off", text:srcTag(off)}) : el("span", {class:"tag low", text:"내장 자료 없음"}),
       (K.lab.length || K.dur.length || unk.length) && !(off.length && off.every(o => o.src === "kr")) ? el("span", {class:"tag kr", text:"식약처"}) : null,
+      nearText(S) ? el("span", {class:"tag mid", title:"입력한 이름과 한 글자 다른 국내 제품명으로 알아봄", text:nearText(S)}) : null,
       flagged.has(str(x.input)) ? el("span", {class:"tag mid", text:"확인할 점 있음"}) : null),
     plainLine(x),
     kv);
