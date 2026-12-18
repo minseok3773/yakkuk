@@ -6,7 +6,7 @@ data/mfds/에 올린 것입니다(이 작업 환경은 해외라 의약품안전
 쓰는 법:
   git fetch origin mfds-data
   mkdir -p /tmp/mfds && git archive origin/mfds-data data/mfds | tar -x -C /tmp/mfds
-  python3 tools/mfds_build.py /tmp/mfds/data/mfds
+  python3 tools/mfds_build.py /tmp/mfds/data/mfds          (--dry를 붙이면 두 파일에 쓰지 않고 숫자만 봄)
 
 두 파일의 `/* @@mfds-begin` 줄부터 `/* @@mfds-end */` 줄까지를 새로 만든 같은 자료로 바꿉니다.
 그 구간은 직접 고치지 말고 이 도구로 다시 만듭니다. 처음(2026-11-29)에는 클로드 약국이에만 넣었고,
@@ -18,14 +18,20 @@ data/mfds/에 올린 것입니다(이 작업 환경은 해외라 의약품안전
   MFDS_DUR    성분 id → {p: 임부금기 [[등급, 사유]], o: 노인주의, a: 노인 나이 금기 [[나이, 사유]],
                          d: 용량주의 문장, t: 투여기간주의 문장, g: 효능군중복 ["효능군|번호"]}
   MFDS_PAIR   DUR 병용금기 [성분 id, 성분 id, 사유]  (두 쪽 모두 단일 성분인 줄, 두 성분 모두 약국이가 아는 것)
-  MFDS_NAMES  "성분id+성분id" → "제품명 제품명 …"  (식약처 품목명에서 제형·함량을 뗀 이름.
+  MFDS_CLS    식약처 분류(약효분류) 번호 → 이름  (예: "02220" → "진해거담제")
+  MFDS_NAMES  "성분id+성분id|분류번호" → "제품명 제품명 …"  (식약처 품목명에서 제형·함량을 뗀 이름.
               주성분이 모두 약국이가 아는 성분인 품목만. 성분명이 이미 다 들어 있는 이름은 뺌)
   MFDS_ING    약국이가 모르는 주성분의 식약처 표기 목록(많이 쓰인 것부터)
-  MFDS_MIX    "성분id+번호+…" → "제품명 제품명 …"  (약국이가 모르는 주성분이 든 품목. 번호는 MFDS_ING의 자리.
+  MFDS_MIX    "성분id+번호+…|분류번호" → "제품명 제품명 …"  (약국이가 모르는 주성분이 든 품목. 번호는 MFDS_ING의 자리.
               2026-12-17 사용자 답 "받아 넣자": 코푸정처럼 이름에 성분이 없는 약도 무엇이 든 약인지 보이게)
 성분 id는 tools/mfds_targets.json의 id(영문 성분명, 띄어쓰기는 _)입니다.
 같은 줄기(제형·함량을 뗀 이름)의 품목끼리 주성분이 다르면 줄기에는 함께 든 성분만 두고,
-제형까지 붙인 이름(코푸정·코푸시럽)에 각자의 주성분을 둡니다.
+제형까지 붙인 이름(코푸정·코푸시럽)에 각자의 주성분을 둡니다. 분류번호는 그 이름의 품목이 모두 같은 분류일 때만 붙입니다.
+
+제품명의 바탕(2026-12-18부터): data/mfds/items.json(식약처 전체 품목 목록, 사용자 컴퓨터에서 tools/mfds_items_request.md대로 받음)의
+허가가 살아 있는 완제의약품 전부(약국이가 아는 성분이 하나도 없는 약도). 주성분은 우리말 표기로 맞추고, 안 맞으면 같은 자리의 영문 표기로 맞춤
+(한 글자 다른 표기 규칙은 이 목록에 쓰지 않음: 니모디핀 → 니페디핀처럼 다른 약으로 읽음). 이 목록에 없는 예전 품목(그 사이 취하·만료)은
+성분별 제품 목록(products/)과 식약처 낱알식별 목록으로, 이 목록에 없는 줄기만 보탭니다. items.json이 없으면 예전처럼 products/와 낱알식별 목록만 씁니다.
 """
 import difflib
 import glob
@@ -51,12 +57,18 @@ BEGIN, END = "/* @@mfds-begin", "/* @@mfds-end */"
 
 # 제품명 끝의 제형(긴 것부터)
 FORM = re.compile(r"(서방정|장용정|필름코팅정|구강붕해정|츄어블정|발포정|분산정|서방캡슐|장용캡슐|연질캡슐|경질캡슐|캡슐|캅셀|건조시럽|시럽|"
-                  r"현탁액|현탁|내용액|액|세립|과립|산|정|주사|주|패취|패치|크림|연고|겔|좌제|좌|점안액|흡입|분말|필름|트로키)$")
+                  r"현탁액|현탁|내용액|액|세립|과립|산|정|주사|주|패취|패치|크림|연고|겔|좌제|좌|점안액|흡입|분말|필름|트로키|"
+                  # 전체 품목 목록에서 남던 제형(2026-12-18): 판콜에이내복액 → 판콜에이, 케토톱플라스타 → 케토톱, 한풍쌍화탕엑스과립 → 한풍쌍화탕
+                  r"카타플라스마|플라스타|프라스타|나잘스프레이|스프레이|에어로솔|에어로졸|로션|페이스트|네일라카|프리필드시린지|프리필드펜|"
+                  r"연조엑스|건조엑스|엑스과립|엑스세립|엑스산|외용액|내복액|가글액|점비액|점이액|구강용해필름|구강붕해필름|당의정|츄정|질정|좌약|첩부제|산제|흡입제|흡입액)$")
 UNIT = re.compile(r"[\d.,/~·\-]+(밀리그램|밀리그람|마이크로그램|그램|밀리리터|리터|mg|g|ml|%|퍼센트|단위|국제단위|iu|아이유|mcg|μg|밀리|정).*$", re.I)
 # 약 이름 줄에 흔히 같이 적는 말: 제품명 줄기로 쓰지 않음
 STOP = set("아침 점심 저녁 취침 자기전 하루 매일 식후 식전 필요시 정신 내과 외과 신경 비뇨 피부 안과 치과 병원 의원 약국 센터 반알 한알 두알 "
            "비타민 칼슘 철분 마그네슘 유산균 영양제 소화제 감기약 진통제 수면제 "
-           "페이지".split())   # 페이지: 복사한 글의 '페이지 1/2'를 약(같은 이름의 감기약)으로 읽지 않게
+           "페이지 "   # 복사한 글의 '페이지 1/2'를 약(같은 이름의 감기약)으로 읽지 않게
+           # 전체 품목 목록(2026-12-18)에서 흔한 말과 같은 제품명: 메모·복용법 글을 약으로 읽지 않게
+           "그래서 내린다 나들이 심박 연휴 한해 제일 안정 편해 시원 추천 미안 평안 평온 다짐 호의 상위 정비 모아 위드 하이 프로 이지 "
+           "구구 나나 보일 조인 활짝 탄탄 홈런 원투 유턴 퓨어 파인 히든 자모".split())
 
 
 def single(s):
@@ -71,7 +83,7 @@ def clean(t):
     return re.sub(r"\n{3,}", "\n\n", t).strip()
 
 
-def main(data):
+def main(data, dry=False):
     targets = json.load(open(TARGETS, encoding="utf-8"))["targets"]
     ids = [t["id"] for t in targets]
     alias = sorted(((a.lower(), t["id"]) for t in targets for a in t["k"]), key=lambda x: -len(x[0]))
@@ -102,13 +114,39 @@ def main(data):
             a, b = b, a
         return any(b[:k] + b[k + 1:] == a for k in range(len(b)))
 
-    typo = Counter()
+    typo, by_en = Counter(), Counter()
 
-    def ko_id(name):
+    def en_strict(s):
+        """영문 주성분 표기가 약국이가 아는 성분명으로 시작하는지(낱말 경계까지 맞춤)"""
+        s = re.sub(r"\s+", " ", re.sub(r"\([^()]*\)", " ", str(s).lower())).strip()
+        s = re.sub(r"^(dilute|diluted|microencapsulated|concentrated)\s+", "", s)
+        for a, i in alias:
+            if re.match(re.escape(a) + r"(?![a-z])", s):
+                return i
+        return None
+
+    ko_memo = {}
+
+    def ko_id(name, en=None):
+        """우리말 주성분 표기 → 약국이 성분 id. en(같은 자리의 영문 표기)이 있으면(전체 품목 목록) 우리말 → 영문 순서로만 맞추고,
+        한 글자 다른 표기 규칙은 쓰지 않음(니모디핀을 니페디핀으로, 로바스타틴을 로수바스타틴으로 읽은 적이 있음, 2026-12-18)"""
         name = re.sub(r"^(희석한|희석된|희석|묽은|농축)", "", re.sub(r"\s+", "", str(name)))
+        if (name, en) not in ko_memo:
+            ko_memo[(name, en)] = ko_find(name, en)
+        got, via_en = ko_memo[(name, en)]
+        if via_en:
+            by_en[(name, got)] += 1
+        return got
+
+    def ko_find(name, en=None):
+        """(성분 id, 영문으로 맞췄는지)"""
         for n, i in ko_list:
             if name.startswith(n):
-                return i
+                return i, False
+        # 전체 품목 목록(items.json)은 같은 자리에 영문 표기가 있음: 우리말 표기가 다르게 적힌 것(올메사탄메독소밀, 독시라민석시네이트, 토라세미드 등)은 영문으로 맞춤
+        if en is not None:
+            i = en_strict(en) if en else None
+            return i, bool(i)
         # 식약처 상세 화면의 표기가 한 글자 다른 것(예: 아몰비카정10/40mg의 '올메사탄메독소밀'): 첫 글자가 같고 네 글자 이상인 이름에 한 글자만 다르고 나머지가 염 표기일 때만
         low = name.lower()
         for n, i in ko_list:
@@ -116,8 +154,8 @@ def main(data):
                 for k in (len(n) - 1, len(n), len(n) + 1):
                     if lev1(low[:k], n.lower()) and SALT.fullmatch(low[k:]):
                         typo[(name, i)] += 1
-                        return i
-        return None
+                        return i, False
+        return None, False
 
     def en_id(s):
         s = re.sub(r"\([^()]*\)", " ", str(s).lower())
@@ -221,22 +259,85 @@ def main(data):
     # 열쇠는 수화물·과립·배산(희석 분말)·함량% 표기와 앞의 '농축'을 떼고 맞춤(시트르산칼슘수화물 = 시트르산칼슘, 시아노코발라민1000배산 = 시아노코발라민)
     U_TAIL = re.compile(r"(?:\d+(?:\.\d+)?%|\d*배산|과립|분말형?|농축물|(?:[일이삼사]|\d+(?:\.\d+)?)?수화물|무수물)+$")
 
+    def debracket(s):
+        """괄호(겹친 것까지)와 그 안의 글을 뗌"""
+        s = str(s)
+        while True:
+            t = re.sub(r"[\[(（][^\[\]()（）]*[\])）]", "", s)
+            if t == s:
+                return t
+            s = t
+
     def u_tok(name):
-        shown = re.sub(r"\s+", "", re.sub(r"[\[(（][^\])）]*[\])）]", "", str(name))).strip()
+        shown = re.sub(r"\s+", "", debracket(name)).strip()
         key = U_TAIL.sub("", re.sub(r"^농축", "", shown.lower().replace("γ-", "감마-")))
         if not key:
             return None
-        unames["u:" + key][shown] += 1
+        unames["u:" + key][shown if len(shown) <= 30 else shown[:29] + "…"] += 1   # 백신 항원처럼 아주 긴 표기는 줄여 보임
         return "u:" + key
 
     stems, forms = defaultdict(Counter), defaultdict(lambda: defaultdict(Counter))
+    scls, fcls = defaultdict(Counter), defaultdict(lambda: defaultdict(Counter))   # 줄기·제형 이름마다 품목들의 분류(약효분류 번호)
 
-    def add_item(name, toks):
+    def add_item(name, toks, cls=""):
         s = stem_of(name)
-        if s:
-            stems[s][toks] += 1
-            forms[s][stem_of(name, True) or s][toks] += 1
+        if not s:
+            return False
+        f = stem_of(name, True) or s
+        stems[s][toks] += 1
+        forms[s][f][toks] += 1
+        scls[s][cls] += 1
+        fcls[s][f][cls] += 1
+        return True
 
+    # 3-1) 식약처 전체 품목 목록(items.json, 사용자 컴퓨터에서 tools/mfds_items_request.md대로 받음. 2026-12-18 처음).
+    #      허가가 살아 있는 완제의약품 전부의 제품명·주성분(우리말·영문)·분류. 이 목록이 있으면 제품명은 이것으로 만듦
+    def split_top(s):
+        """주성분 칸을 '/'로 나눔. 괄호 속의 '/'(백신 균주 이름, 비율)는 나누지 않음"""
+        out, depth, buf = [], 0, ""
+        for ch in str(s):
+            if ch in "([（":
+                depth += 1
+            elif ch in ")]）" and depth:
+                depth -= 1
+            if ch == "/" and not depth:
+                out.append(buf)
+                buf = ""
+            else:
+                buf += ch
+        out.append(buf)
+        return [x.strip() for x in out if x.strip()]
+
+    files = glob.glob(os.path.join(data, "items.json")) or sorted(glob.glob(os.path.join(data, "items-*.json")))
+    items, iinfo, cls_name = [], {}, {}
+    for f in files:
+        d = json.load(open(f, encoding="utf-8"))
+        iinfo = {"fetched": d.get("fetched", ""), "total": d.get("total")}
+        ix = {c: k for k, c in enumerate(d["columns"])}
+        col = lambda r, c: str(r[ix[c]]) if c in ix and ix[c] < len(r) else ""
+        for r in d["items"]:
+            if col(r, "완제/원료") != "완제의약품" or col(r, "취소/취하") not in ("정상", ""):
+                continue   # 원료의약품·한약재·의약외품과 취소·취하 품목은 뺌
+            m = re.match(r"^\[(\d+)\]\s*(.+)$", col(r, "분류").strip())
+            if m:
+                cls_name[m.group(1)] = re.sub(r",(?=\S)", ", ", m.group(2).strip().replace(".", "·"))
+            items.append((col(r, "품목기준코드"), re.sub(r"\s+", " ", col(r, "제품명")).strip(), col(r, "주성분"), col(r, "주성분영문"), m.group(1) if m else ""))
+    all_seq = {it[0] for it in items}
+    item_n = 0
+    for seq, name, ko, en, c in items:
+        kp, ep = split_top(ko), split_top(en)
+        toks = []
+        for k, part in enumerate(kp):
+            t = ko_id(part, ep[k] if len(ep) == len(kp) else "") or u_tok(part)
+            if t and t not in toks:
+                toks.append(t)
+        if toks and add_item(name, frozenset(toks), c):
+            item_n += 1
+    item_stems = set(stems)
+
+    # 3-2) 성분별 제품 목록(products/, 2026-11-29 받음)과 식약처 낱알식별 목록의 품목. 전체 품목 목록이 있으면
+    #      거기에 없는 품목(그 사이 취하·유효기간 만료)만 보고, 전체 목록에 없는 줄기만 보탬(예전에 알아보던 이름이 빠지지 않게)
+    old = []
     # 품목이 든 성분별 목록: 그 목록의 성분이 들어 있다는 증거(식약처 검색 결과). 상세 화면의 성분 표기가 조금 다르면
     # (예: 아몰비카정10/40mg의 '올메사탄메독소밀') 가장 비슷한 모르는 주성분을 그 성분으로 봄
     in_lists = defaultdict(set)
@@ -254,6 +355,8 @@ def main(data):
             if it.get("itemSeq") in known_seq:
                 continue   # 복합제는 성분마다의 목록에 겹쳐 나옴
             known_seq.add(it.get("itemSeq"))
+            if it.get("itemSeq") in all_seq:
+                continue
             toks = []
             for x in it.get("ingredients", []):
                 t = ko_id(x.get("name", "")) or u_tok(x.get("name", ""))
@@ -264,10 +367,9 @@ def main(data):
                 if cand and cand[-1][0] >= 0.75:
                     toks[toks.index(cand[-1][1])] = j
             if toks:
-                add_item(it.get("name", ""), frozenset(toks))
+                old.append((it.get("name", ""), frozenset(toks)))
 
-    # 3-2) 식약처 낱알식별 목록의 품목명: 괄호에 적힌 성분이 모두 약국이가 아는 성분(염·수화물 표기만 다름)인 품목.
-    #      위 제품 목록은 성분마다 500개까지만 받아(메트포르민·암로디핀 등 11개 성분이 잘림) 빠진 품목을 채움. 위 목록에 있는 품목은 그 자료를 씀
+    # 낱알식별 목록의 품목명: 괄호에 적힌 성분이 모두 약국이가 아는 성분(염·수화물 표기만 다름)인 품목(2026-12-17, 500개 제한으로 빠진 품목 채움)
     def ko_exact(part):
         p = re.sub(r"^(희석한|희석된|희석|묽은)", "", re.sub(r"\s+|\([^()]*\)", "", part))
         for n, i in ko_list:
@@ -296,49 +398,55 @@ def main(data):
         return out
 
     photo = json.load(open(PHOTOS, encoding="utf-8")) if os.path.exists(PHOTOS) else {"items": [], "asOf": ""}
-    added = 0
     for row in photo["items"]:
         name, code = row[0], row[1]
-        if code in known_seq:
+        if code in known_seq or code in all_seq:
             continue
         groups = [g for g in outer_parens(name) if g and not NOT_ING.match(g) and re.search(r"[가-힣]{2,}", g)]
         if not groups:
             continue
         parts = [x for x in re.split(r"[,+/·]", groups[0]) if x.strip()]
         got = [ko_exact(x) for x in parts]
-        if not got or None in got:
-            continue
-        if stem_of(name):
-            add_item(name, frozenset(got))
+        if got and None not in got:
+            old.append((name, frozenset(got)))
+    added = 0
+    for name, toks in old:
+        s = stem_of(name)
+        if s and s not in item_stems and add_item(name, toks):
             added += 1
 
-    # 줄기마다 주성분: 품목끼리 같으면 그대로. 다르면 줄기에는 함께 든 성분만 두고, 제형까지 붙인 이름(코푸정·코푸시럽)에 각자의 주성분을 둠
+    # 줄기마다 주성분: 품목끼리 같으면 그대로. 다르면 줄기에는 함께 든 성분만 두고, 제형까지 붙인 이름(코푸정·코푸시럽)에 각자의 주성분을 둠.
+    # 분류는 그 이름의 품목들이 모두 같은 분류일 때만 붙임
+    one = lambda c: next(iter(c)) if len(c) == 1 else ""
     entries = {}
     for s, c in stems.items():
         sets = list(c)
         if len(sets) == 1:
-            entries[s] = sets[0]
+            entries[s] = (sets[0], one(scls[s]))
             continue
         common = frozenset.intersection(*sets)
         if common:
-            entries[s] = common | {"u:*"}   # *: 제품(제형)마다 다른 성분이 더 있음
+            entries[s] = (common | {"u:*"}, one(scls[s]))   # *: 제품(제형)마다 다른 성분이 더 있음
         for f, cc in forms[s].items():
             fs_ = list(cc)
             v = fs_[0] if len(fs_) == 1 else frozenset.intersection(*fs_) | {"u:*"}
             if f != s and v - {"u:*"}:
-                entries[f] = v
+                entries[f] = (v, one(fcls[s][f]))
     names, mix = defaultdict(list), defaultdict(list)
-    for s, toks in entries.items():
+    for s, (toks, c) in entries.items():
         if any(t.startswith("u:") for t in toks):
-            mix[toks].append(s)
+            mix[(toks, c)].append(s)
         elif not all(any(n in s for n in kon[i]) for i in toks):   # 성분명이 다 들어 있는 이름(예: 명문쿠에티아핀)은 성분명으로 알아봄
-            names["+".join(sorted(toks))].append(s)
-    used = Counter(t for toks in mix for t in toks if t.startswith("u:") and t != "u:*")
+            names[("+".join(sorted(toks)), c)].append(s)
+    used = Counter(t for toks, _ in mix for t in toks if t.startswith("u:") and t != "u:*")
     ing = sorted(used, key=lambda t: (-used[t], t))   # 많이 쓰인 것부터(번호가 짧게)
     num = {t: str(n) for n, t in enumerate(ing)}
     num["u:*"] = "*"
     ing_names = [min(unames[t], key=lambda x: (len(x), -unames[t][x])) for t in ing]   # 같은 성분의 표기 가운데 가장 짧은 것(수화물·배산 표기 없는 것)
-    mix_out = {"+".join(sorted(num.get(t, t) for t in toks)): " ".join(sorted(v)) for toks, v in mix.items()}
+    ck = lambda c: "|" + c if c else ""
+    names_out = {k + ck(c): " ".join(sorted(v)) for (k, c), v in sorted(names.items())}
+    mix_out = {"+".join(sorted(num.get(t, t) for t in toks)) + ck(c): " ".join(sorted(v)) for (toks, c), v in mix.items()}
+    cls_out = {c: cls_name[c] for c in sorted({c for _, c in list(names) + list(mix) if c})}
 
     js = []
     put = lambda name, val: js.append("const " + name + " = " + json.dumps(val, ensure_ascii=False, separators=(",", ":")) + ";")
@@ -350,12 +458,15 @@ def main(data):
     put("MFDS_DUR", dur)
     js.append("/* DUR 병용금기: [성분 id, 성분 id, 사유] */")
     put("MFDS_PAIR", pair)
-    js.append("/* 국내 제품명(식약처 품목명에서 제형·함량을 뗀 이름) → 성분 id. 주성분이 모두 약국이가 아는 성분인 품목만."
-              " 식약처 낱알식별 목록(" + str(photo.get("asOf", "")) + ")의 품목명 괄호 성분으로 보탬 */")
-    put("MFDS_NAMES", {k: " ".join(sorted(v)) for k, v in sorted(names.items())})
+    src_txt = ("식약처 전체 품목 목록(" + str(iinfo.get("fetched", "")) + " 받음, 완제의약품 " + str(len(items)) + "개)" if items else "성분별 제품 목록")
+    js.append("/* 식약처 분류(약효분류 번호 → 이름). 제품명 열쇠 끝의 |번호 */")
+    put("MFDS_CLS", cls_out)
+    js.append("/* 국내 제품명(식약처 품목명에서 제형·함량을 뗀 이름) → \"성분id+성분id|분류번호\". 주성분이 모두 약국이가 아는 성분인 품목만. "
+              + src_txt + "에서 만들고, 거기 없는 예전 품목은 성분별 제품 목록과 식약처 낱알식별 목록(" + str(photo.get("asOf", "")) + ")으로 보탬 */")
+    put("MFDS_NAMES", names_out)
     js.append("/* 약국이가 모르는 주성분(식약처 표기, 비율·규격 괄호만 뗌) */")
     put("MFDS_ING", ing_names)
-    js.append("/* 약국이가 모르는 주성분이 든 국내 제품명 → \"성분id+MFDS_ING 번호+…\". *는 제품(제형)마다 다른 성분이 더 있다는 뜻 */")
+    js.append("/* 약국이가 모르는 주성분이 든 국내 제품명 → \"성분id+MFDS_ING 번호+…|분류번호\". *는 제품(제형)마다 다른 성분이 더 있다는 뜻 */")
     put("MFDS_MIX", dict(sorted(mix_out.items())))
     js.append(END)
     block = "\n".join(js)
@@ -367,16 +478,24 @@ def main(data):
         if a < 0 or b < 0 or b < a:
             sys.exit(os.path.relpath(path, ROOT) + "에 " + BEGIN + " ~ " + END + " 구간이 없습니다.")
         pages.append((path, page[:a] + block + page[b + len(END):]))
-    for path, page in pages:   # 두 파일 모두 구간을 찾은 뒤에 씀
-        open(path, "w", encoding="utf-8").write(page)
+    if not dry:
+        for path, page in pages:   # 두 파일 모두 구간을 찾은 뒤에 씀
+            open(path, "w", encoding="utf-8").write(page)
     n = sum(len(v) for v in names.values())
     for (name, i), c in sorted(typo.items()):
         print("  표기가 한 글자 다른 성분: %s → %s (%d번)" % (name, i, c))
-    print("허가사항 %d개, DUR %d개 성분, 병용금기 짝 %d개, 제품명 %d개(%d개 조합, 낱알식별 품목 %d개 보탬), 모르는 주성분이 든 제품명 %d개(주성분 %d개), 자료 %d KB"
-          % (len(lab), len(dur), len(pair), n, len(names), added, sum(len(v) for v in mix.values()), len(ing), len(block.encode()) // 1024))
+    for (name, i), c in sorted(by_en.items()):
+        print("  영문 표기로 맞춘 성분: %s → %s (%d번)" % (name, i, c))
+    if items:
+        print("전체 품목 목록: 완제의약품 %d개 가운데 제품명을 만든 품목 %d개, 예전 자료에서 보탠 품목 %d개" % (len(items), item_n, added))
+    print("허가사항 %d개, DUR %d개 성분, 병용금기 짝 %d개, 제품명 %d개(%d개 조합), 모르는 주성분이 든 제품명 %d개(주성분 %d개), 분류 %d개, 자료 %d KB%s"
+          % (len(lab), len(dur), len(pair), n, len(names), sum(len(v) for v in mix.values()), len(ing), len(cls_out), len(block.encode()) // 1024,
+             " (시험: 파일에 쓰지 않음)" if dry else ""))
+    return {"names": names_out, "mix": mix_out, "ing": ing_names, "cls": cls_out}
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2 or not os.path.isdir(sys.argv[1]):
-        sys.exit("쓰는 법: python3 tools/mfds_build.py <data/mfds 폴더>")
-    main(sys.argv[1])
+    args = [a for a in sys.argv[1:] if a != "--dry"]
+    if len(args) != 1 or not os.path.isdir(args[0]):
+        sys.exit("쓰는 법: python3 tools/mfds_build.py <data/mfds 폴더> [--dry]  (--dry: 두 파일에 쓰지 않고 숫자만 봄)")
+    main(args[0], "--dry" in sys.argv[1:])
