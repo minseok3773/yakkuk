@@ -21,7 +21,7 @@ data/mfds/에 올린 것입니다(이 작업 환경은 해외라 의약품안전
   MFDS_CLS    식약처 분류(약효분류) 번호 → 이름  (예: "02220" → "진해거담제")
   MFDS_NAMES  "성분id+성분id|분류번호" → "제품명 제품명 …"  (식약처 품목명에서 제형·함량을 뗀 이름.
               주성분이 모두 약국이가 아는 성분인 품목만. 성분명이 이미 다 들어 있는 이름은 뺌)
-  MFDS_ING    약국이가 모르는 주성분의 식약처 표기 목록(많이 쓰인 것부터)
+  MFDS_ING    약국이가 모르는 주성분의 식약처 표기 목록(많이 쓰인 것부터. 영문 표기가 같은 비슷한 표기는 하나로, 2026-12-24)
   MFDS_MIX    "성분id+번호+…|분류번호" → "제품명 제품명 …"  (약국이가 모르는 주성분이 든 품목. 번호는 MFDS_ING의 자리.
               2026-12-17 사용자 답 "받아 넣자": 코푸정처럼 이름에 성분이 없는 약도 무엇이 든 약인지 보이게)
 성분 id는 tools/mfds_targets.json의 id(영문 성분명, 띄어쓰기는 _)입니다.
@@ -32,6 +32,12 @@ data/mfds/에 올린 것입니다(이 작업 환경은 해외라 의약품안전
 허가가 살아 있는 완제의약품 전부(약국이가 아는 성분이 하나도 없는 약도). 주성분은 우리말 표기로 맞추고, 안 맞으면 같은 자리의 영문 표기로 맞춤
 (한 글자 다른 표기 규칙은 이 목록에 쓰지 않음: 니모디핀 → 니페디핀처럼 다른 약으로 읽음). 이 목록에 없는 예전 품목(그 사이 취하·만료)은
 성분별 제품 목록(products/)과 식약처 낱알식별 목록으로, 이 목록에 없는 줄기만 보탭니다. items.json이 없으면 예전처럼 products/와 낱알식별 목록만 씁니다.
+
+2026-12-24 손질(사용자 답 "두 약국이 다 고치기"): 예전 방법(stem_of)으로 만든 줄기를 먼저 다 만든 뒤, 줄기가 안 나오는 품목만 나중에 넣습니다.
+줄기가 흔한 낱말(STOP)이면 제형까지 붙인 이름(심박정·연휴정·오메가엑스과립), 줄기가 안 나오는 꼴이면 stem_new(150㎎ 같은 단위를 NFKC로 고침,
+{수출명}·쉼표 뒤를 뗌, 이름 가운데 숫자: 오라메디·타프콤·아노로), 줄기가 한 글자면 제형까지 붙인 이름(웰정·웰서방정). 새로 만든 줄기가
+예전 줄기와 같으면 그 줄기에 끼우지 않습니다(로페낙주: 로페낙 줄기가 빠지지 않게). 약국이가 모르는 주성분은 영문 표기가 같고 우리말 표기가
+비슷하면 하나로 셉니다(우루소데옥시콜산 → 우르소데옥시콜산. 한약·혈액·백신·방사성 의약품은 한 글자 다른 것만). 빌드가 찍는 목록을 새 자료마다 봅니다.
 """
 import difflib
 import glob
@@ -40,6 +46,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -68,7 +75,11 @@ STOP = set("아침 점심 저녁 취침 자기전 하루 매일 식후 식전 �
            "페이지 "   # 복사한 글의 '페이지 1/2'를 약(같은 이름의 감기약)으로 읽지 않게
            # 전체 품목 목록(2026-12-18)에서 흔한 말과 같은 제품명: 메모·복용법 글을 약으로 읽지 않게
            "그래서 내린다 나들이 심박 연휴 한해 제일 안정 편해 시원 추천 미안 평안 평온 다짐 호의 상위 정비 모아 위드 하이 프로 이지 "
-           "구구 나나 보일 조인 활짝 탄탄 홈런 원투 유턴 퓨어 파인 히든 자모".split())
+           "구구 나나 보일 조인 활짝 탄탄 홈런 원투 유턴 퓨어 파인 히든 자모 "
+           # 2026-12-24: 영양제 '오메가3'을 한약 오메가엑스과립으로 읽던 것, 이름 가운데 숫자를 떼면 남는 '포스터'(포스터100/6에이치에프에이)
+           "오메가 포스터".split())
+# 줄기로 쓸 수 있는 꼴: 한글·영문 소문자·숫자, 하이픈은 이름 안에서만(그리펜-에스)
+NAME_OK = re.compile(r"[가-힣a-z0-9]+(?:-[가-힣a-z0-9]+)*")
 
 
 def single(s):
@@ -93,6 +104,8 @@ def main(data, dry=False):
 
     # 우리말 성분명(약국이 표기 + 식약처 표기), 긴 것부터
     kon = {t["id"]: [k.lstrip("^") for k in t["ko"]] for t in targets}
+    # 페이지가 스스로 읽는 우리말 성분명(약국이 표기)만. 아래에서 kon에 더하는 식약처 표기(mfdsName: 피모짓, 페르페나진 등)는 페이지가 모름
+    kon_page = {i: [k for k in v if k] for i, v in kon.items()}
     # 식약처 표기는 그 성분 이름과 비슷한 것만 씀. 받은 목록에는 같은 품목의 다른 성분이 섞여 있음
     # (2026-12-17 확인: 산화마그네슘에 '산화아연', 클로르페니라민에 'DL-메틸에페드린염산염', 콜레칼시페롤에 '시아노코발라민 1000배산' 등)
     def plausible(m, kos):
@@ -239,9 +252,9 @@ def main(data, dry=False):
     pair = [[a, b, " / ".join(rs)[:300]] for (a, b), rs in sorted(pairs.items())]
 
     # 3) 국내 제품명
-    def stem_of(name, form=False):
+    def stem_of(name, form=False, stop=True):
         """품목명에서 제형·함량을 뗀 줄기. 제형은 한 번만 떼고(두 번 떼면 발산정 → 발처럼 잘림, 2026-12-17) 주사액·확산정의 앞 조각만 더 뗌.
-        하이픈은 이름 안에서만 둠(그리펜-에스). form이면 제형은 남김(코푸정, 코푸시럽)"""
+        하이픈은 이름 안에서만 둠(그리펜-에스). form이면 제형은 남김(코푸정, 코푸시럽). stop=False면 흔한 낱말(STOP)인 줄기도 돌려줌"""
         s = re.split(r"[(\[（]", name)[0]
         s = re.sub(r"\s+", "", s)
         s = UNIT.sub("", s)
@@ -249,7 +262,27 @@ def main(data, dry=False):
         if not form:
             s = re.sub(r"(주사|확산)$", "", FORM.sub("", s))   # 두 조각 제형만 한 번 더(가스터주사액 → 가스터, 푸록틴확산정 → 푸록틴)
         s = s.lower()
-        if len(s) < 2 or s in STOP or not re.fullmatch(r"[가-힣a-z0-9]+(?:-[가-힣a-z0-9]+)*", s) or re.fullmatch(r"[a-z0-9]{1,2}", s):
+        if len(s) < 2 or (stop and s in STOP) or not NAME_OK.fullmatch(s) or re.fullmatch(r"[a-z0-9]{1,2}", s):
+            return None
+        return s
+
+    def stem_new(name, form=False):
+        """stem_of로는 줄기가 안 나오는 품목명에만 쓰는 방법(2026-12-24). 페이지처럼 NFKC로 고친 뒤 자르고(150㎎ → 150mg),
+        { 와 쉼표 뒤(수출명, 같은 약의 다른 이름)는 뗌(오라메디연고{수출명:…} → 오라메디, '타프콤점안액, 타프콤점안액(1회용)' → 타프콤).
+        이름 가운데 숫자가 끼어 줄기 꼴이 안 되면 앞의 한글 세 글자 이상만 씀(아노로62.5엘립타 → 아노로, 제노벨라0.3에스디점안액 → 제노벨라)"""
+        s = re.split(r"[(\[{,]", unicodedata.normalize("NFKC", name))[0]
+        s = re.sub(r"\s+", "", s)
+        s = UNIT.sub("", s)
+        s = re.sub(r"[\d.,/~\-]+$", "", s)
+        m = re.match(r"([가-힣]{3,})\d", s)
+        if m and not NAME_OK.fullmatch(s.lower()):
+            s = m.group(1)
+        if not form:
+            s = re.sub(r"(주사|확산)$", "", FORM.sub("", s))
+            if not NAME_OK.fullmatch(s.lower()):
+                s = re.sub(r"[\d.,/~\-]+$", "", s)   # 제형 앞에 남은 숫자·하이픈(지로티프-주 → 지로티프)
+        s = s.lower()
+        if len(s) < 2 or s in STOP or not NAME_OK.fullmatch(s) or re.fullmatch(r"[a-z0-9]{1,2}", s):
             return None
         return s
 
@@ -268,22 +301,61 @@ def main(data, dry=False):
                 return t
             s = t
 
-    def u_tok(name):
+    u_alias = {}   # 표기만 조금 다른 같은 모르는 주성분 → 하나로 셀 열쇠(아래 3-1에서 영문 표기로 정함, 2026-12-24)
+
+    def u_key(name):
         shown = re.sub(r"\s+", "", debracket(name)).strip()
-        key = U_TAIL.sub("", re.sub(r"^농축", "", shown.lower().replace("γ-", "감마-")))
+        return shown, U_TAIL.sub("", re.sub(r"^농축", "", shown.lower().replace("γ-", "감마-")))
+
+    unames_alias = defaultdict(Counter)   # 하나로 센 다른 표기(보일 이름은 가장 많이 쓰인 표기의 것에서 고름: 암브록솔염산염이 염산암브록솔로 바뀌지 않게)
+
+    def u_tok(name):
+        shown, key = u_key(name)
         if not key:
             return None
-        unames["u:" + key][shown if len(shown) <= 30 else shown[:29] + "…"] += 1   # 백신 항원처럼 아주 긴 표기는 줄여 보임
-        return "u:" + key
+        to = u_alias.get(key, key)
+        (unames if to == key else unames_alias)["u:" + to][shown if len(shown) <= 30 else shown[:29] + "…"] += 1   # 백신 항원처럼 아주 긴 표기는 줄여 보임
+        return "u:" + to
 
     stems, forms = defaultdict(Counter), defaultdict(lambda: defaultdict(Counter))
     scls, fcls = defaultdict(Counter), defaultdict(lambda: defaultdict(Counter))   # 줄기·제형 이름마다 품목들의 분류(약효분류 번호)
 
+    stop_named, new_named, one_named = [], [], []   # 흔한 낱말 줄기라 제형 붙인 이름으로 넣은 것, 새 방법(stem_new)으로 넣은 것(빌드가 찍어 줌)
+    base = {"stems": set(), "forms": set()}   # 예전 방법으로 만든 줄기·제형 이름(아래 3-1의 첫 바퀴가 끝난 뒤 채움)
+
     def add_item(name, toks, cls=""):
         s = stem_of(name)
-        if not s:
-            return False
         f = stem_of(name, True) or s
+        if not s:
+            w = stem_of(name, stop=False)
+            if w:
+                # 줄기가 흔한 낱말(STOP)이면 제형까지 붙인 이름 하나로만 알아봄(2026-12-24: 심박정·연휴정·프로질정·오메가엑스과립.
+                # '심박 80'·'오메가3'처럼 낱말만 쓴 글은 그대로 약으로 읽지 않음)
+                f = stem_of(name, True)
+                if not f or f == w or f in base["stems"] or f in base["forms"]:
+                    return False
+                s = f
+                stop_named.append(f)
+            else:
+                # 예전 방법으로는 줄기가 안 나오는 품목명(150㎎, {수출명}, 쉼표, 가운데 숫자): 새 방법으로 넣되 예전 줄기에는 끼우지 않음.
+                # 끼우면 그 줄기의 품목끼리 성분이 갈려 줄기가 빠짐(로페낙: 로페낙정 아세클로페낙 + 로페낙주2㎖ 디클로페낙). 그때는 제형 붙인 이름만 따로 둠
+                s = stem_new(name)
+                if s:
+                    f = stem_new(name, True) or s
+                    if s in base["stems"]:
+                        if f == s or f in base["forms"] or f in base["stems"]:
+                            return False
+                        s = f
+                    new_named.append(s)
+                else:
+                    # 줄기가 한 글자인 품목은 제형까지 붙인 이름 하나로만(2026-12-24: 웰정·웰서방정(부프로피온), 쉬정).
+                    # 두 글자 이름은 페이지가 바로 뒤에 숫자·제형이 올 때만 읽음(krTail: '웰정 150mg')
+                    f = stem_of(name, True)
+                    if not (f and re.fullmatch(r"[가-힣]", re.sub(r"(주사|확산)$", "", FORM.sub("", f)))
+                            and f not in base["stems"] and f not in base["forms"]):
+                        return False
+                    s = f
+                    one_named.append(f)
         stems[s][toks] += 1
         forms[s][f][toks] += 1
         scls[s][cls] += 1
@@ -323,7 +395,47 @@ def main(data, dry=False):
                 cls_name[m.group(1)] = re.sub(r",(?=\S)", ", ", m.group(2).strip().replace(".", "·"))
             items.append((col(r, "품목기준코드"), re.sub(r"\s+", " ", col(r, "제품명")).strip(), col(r, "주성분"), col(r, "주성분영문"), m.group(1) if m else ""))
     all_seq = {it[0] for it in items}
-    item_n = 0
+
+    # 같은 모르는 주성분이 식약처 표기만 조금 다르게 적힌 것(2026-12-24: 우루사정300밀리그램만 '우루소데옥시콜산'이라 우루사정이 다른 약끼리로 보여 빠짐):
+    # 같은 자리의 영문 표기(그 표기에 가장 많이 붙은 것)가 같고 우리말 표기도 비슷하면(SequenceMatcher 0.6 이상) 가장 많이 쓰인 표기 하나로 셈.
+    # 이름만 보고 맞추지는 않음(한 글자 다른 표기 규칙은 니모디핀을 니페디핀으로 읽었음. 둘은 영문 표기가 다름)
+    def ko_quiet(name, en=None):
+        """ko_id와 같되 '영문 표기로 맞춘 성분' 수를 세지 않음"""
+        name = re.sub(r"^(희석한|희석된|희석|묽은|농축)", "", re.sub(r"\s+", "", str(name)))
+        if (name, en) not in ko_memo:
+            ko_memo[(name, en)] = ko_find(name, en)
+        return ko_memo[(name, en)][0]
+
+    norm_en = lambda e: re.sub(r"[^a-z0-9]", "", debracket(e).lower())
+    en_of, u_n = defaultdict(Counter), Counter()
+    for seq, name, ko, en, c in items:
+        kp, ep = split_top(ko), split_top(en)
+        for k, part in enumerate(kp):
+            e = ep[k] if len(ep) == len(kp) else ""
+            key = u_key(part)[1]
+            if not key or ko_quiet(part, e):
+                continue
+            u_n[key] += 1
+            if len(norm_en(e)) >= 4:
+                en_of[key][norm_en(e)] += 1
+    by_e, u_merged = defaultdict(list), []
+    for key, cnt in en_of.items():
+        by_e[cnt.most_common(1)[0][0]].append(key)
+    # 한약 처방·생약 추출물·혈액·백신·방사성 제제는 영문 표기가 틀리게 같은 것이 있어(소함흉탕연조엑스의 영문이 소청룡탕, 동결침전사람혈장과
+    # 동결침전물제거혈장, 플루오르화나트륨액과 플루오르화나트륨f-18액) 한 글자만 다른 표기일 때만 하나로 셈
+    STRICT = re.compile(r"엑스|틴크|추출|탕|혈장|혈액|바이러스|항원|백신|인자|세포|단백|18f|f-18")
+    same = lambda h, k: (lev1(h, k) if STRICT.search(h) or STRICT.search(k) else difflib.SequenceMatcher(None, h, k).ratio() >= 0.6)
+    for e, keys in sorted(by_e.items()):
+        heads = []
+        for key in sorted(keys, key=lambda k: (-u_n[k], k)):
+            h = next((h for h in heads if same(h, key)), None)
+            if h:
+                u_alias[key] = h
+                u_merged.append((key, h, e))
+            else:
+                heads.append(key)
+
+    item_n, later = 0, []
     for seq, name, ko, en, c in items:
         kp, ep = split_top(ko), split_top(en)
         toks = []
@@ -331,7 +443,16 @@ def main(data, dry=False):
             t = ko_id(part, ep[k] if len(ep) == len(kp) else "") or u_tok(part)
             if t and t not in toks:
                 toks.append(t)
-        if toks and add_item(name, frozenset(toks), c):
+        if not toks:
+            continue
+        if not stem_of(name):   # 흔한 낱말 줄기와 예전 방법으로 줄기가 안 나오는 품목은 예전 줄기를 다 만든 뒤에(2026-12-24)
+            later.append((name, frozenset(toks), c))
+        elif add_item(name, frozenset(toks), c):
+            item_n += 1
+    base["stems"] = set(stems)
+    base["forms"] = {f for x in forms.values() for f in x}
+    for name, toks, c in later:
+        if add_item(name, toks, c):
             item_n += 1
     item_stems = set(stems)
 
@@ -436,13 +557,21 @@ def main(data, dry=False):
     for s, (toks, c) in entries.items():
         if any(t.startswith("u:") for t in toks):
             mix[(toks, c)].append(s)
-        elif not all(any(n in s for n in kon[i]) for i in toks):   # 성분명이 다 들어 있는 이름(예: 명문쿠에티아핀)은 성분명으로 알아봄
+        elif not all(any(n in s for n in kon_page[i]) for i in toks):
+            # 성분명이 다 들어 있는 이름(예: 명문쿠에티아핀)은 페이지가 성분명으로 알아봄. 페이지가 모르는 식약처 표기만 든 이름은
+            # 제품명으로 넣음(2026-12-24: 명인피모짓의 '피모짓', 명인페르페나진의 '페르페나진'. 약국이 표기는 피모지드·퍼페나진)
             names[("+".join(sorted(toks)), c)].append(s)
     used = Counter(t for toks, _ in mix for t in toks if t.startswith("u:") and t != "u:*")
     ing = sorted(used, key=lambda t: (-used[t], t))   # 많이 쓰인 것부터(번호가 짧게)
     num = {t: str(n) for n, t in enumerate(ing)}
     num["u:*"] = "*"
-    ing_names = [min(unames[t], key=lambda x: (len(x), -unames[t][x])) for t in ing]   # 같은 성분의 표기 가운데 가장 짧은 것(수화물·배산 표기 없는 것)
+    def shown_of(t):
+        """같은 성분의 표기 가운데 가장 짧은 것(수화물·배산 표기 없는 것). 표기를 하나로 센 성분은 가장 많이 쓰인 표기의 것에서 고르고
+        끝의 함량%는 뗌(β-카로틴10%가 든 품목에 '베타카로틴20%'로 보이지 않게, 2026-12-24)"""
+        c = unames[t] or unames_alias[t]
+        x = min(c, key=lambda x: (len(x), -c[x]))
+        return re.sub(r"\d+(?:\.\d+)?%$", "", x) or x if t in unames_alias else x
+    ing_names = [shown_of(t) for t in ing]   # 같은 성분의 표기 가운데 가장 짧은 것(수화물·배산 표기 없는 것)
     ck = lambda c: "|" + c if c else ""
     names_out = {k + ck(c): " ".join(sorted(v)) for (k, c), v in sorted(names.items())}
     mix_out = {"+".join(sorted(num.get(t, t) for t in toks)) + ck(c): " ".join(sorted(v)) for (toks, c), v in mix.items()}
@@ -486,6 +615,14 @@ def main(data, dry=False):
         print("  표기가 한 글자 다른 성분: %s → %s (%d번)" % (name, i, c))
     for (name, i), c in sorted(by_en.items()):
         print("  영문 표기로 맞춘 성분: %s → %s (%d번)" % (name, i, c))
+    for key, h, e in sorted(u_merged):
+        print("  영문 표기가 같아 하나로 센 모르는 주성분: %s → %s (%s)" % (key, h, e))
+    if stop_named:
+        print("  줄기가 흔한 낱말이라 제형까지 붙인 이름으로 넣은 것: " + " ".join(sorted(set(stop_named))))
+    if new_named:
+        print("  예전 방법으로 줄기가 안 나와 새 방법으로 넣은 이름 %d개: " % len(set(new_named)) + " ".join(sorted(set(new_named))))
+    if one_named:
+        print("  줄기가 한 글자라 제형까지 붙인 이름으로 넣은 것: " + " ".join(sorted(set(one_named))))
     if items:
         print("전체 품목 목록: 완제의약품 %d개 가운데 제품명을 만든 품목 %d개, 예전 자료에서 보탠 품목 %d개" % (len(items), item_n, added))
     print("허가사항 %d개, DUR %d개 성분, 병용금기 짝 %d개, 제품명 %d개(%d개 조합), 모르는 주성분이 든 제품명 %d개(주성분 %d개), 분류 %d개, 자료 %d KB%s"
