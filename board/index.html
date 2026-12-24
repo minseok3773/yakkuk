@@ -730,6 +730,13 @@ function vowelSlip(a, b){
   const [cx, vx, jx] = [Math.floor(x / 588), Math.floor(x % 588 / 28), x % 28], [cy, vy, jy] = [Math.floor(y / 588), Math.floor(y % 588 / 28), y % 28];
   return cx === cy && jx === jy && vx !== vy && VOWEL_GROUP[vx] === VOWEL_GROUP[vy];
 }
+/* 사람들이 흔히 헷갈려 쓰는 모음(ㅐ·ㅔ, ㅒ·ㅖ, ㅙ·ㅚ·ㅞ)만 다른가: 네 글자·다섯 글자 짧은 제품명은 이것만 알아봄(2026-12-24, 뮤코팩트→뮤코펙트) */
+const AE_SLIP = ["1,5", "3,7", "10,11", "10,15", "11,15"];
+function aeSlip(a, b){
+  if (!vowelSlip(a, b)) return false;
+  const x = Math.floor((a.charCodeAt(0) - 0xAC00) % 588 / 28), y = Math.floor((b.charCodeAt(0) - 0xAC00) % 588 / 28);
+  return AE_SLIP.includes(Math.min(x, y) + "," + Math.max(x, y));
+}
 /* 이름표 대상(성분)을 비교용 글로: 내장 약 정보는 영문 성분명, 규칙 성분은 id, 모르는 성분은 식약처 표기 */
 const tgtKey = o => (Array.isArray(o) ? o : [o]).map(x => typeof x === "string" ? "r:" + x : x.u ? "u:" + x.u : "o:" + x.k[0]).sort().join("+");
 /* 한 글자 틀린 이름으로 알아본 약의 짧은 표시(약 카드 딱지, 저장 글, AI 요청문): ‘자누메트엑스알’로 읽음 */
@@ -772,21 +779,24 @@ function scanFresh(line){
   }
   /* 한 글자 틀린 국내 제품명(글자 인식이 '자누메트엑스알'을 '자누메트역스알'로 읽는 등, 2026-12-18): 한글 여섯 글자 이상인 제품명과 앞 두 글자가 같고
      한 글자만 모음이 비슷한 꼴로 다르며(자음은 같음, vowelSlip) 바로 뒤에 제형·함량이 올 때, 그렇게 읽힐 수 있는 제품명들의 성분이 모두 같으면 알아봄.
+     네 글자·다섯 글자 제품명은 흔히 헷갈려 쓰는 모음(aeSlip: 뮤코팩트→뮤코펙트)이 틀린 것만 알아봄(2026-12-24). 성분이 같은지는 비슷한 꼴의 후보를 모두 넣어 따짐.
      near에 그 제품명을 적어 카드에 딱지로 보임. 자음이 다른 글자(잘탄·칸탄처럼 성분이 갈리는 이름)나, 성분이 제품마다 다른 이름(*), 후보끼리 성분이 다르면 알아보지 않음 */
   const near = [];
-  if (/[가-힣]{6}/.test(s)) for (const m of s.matchAll(/(^|[^a-z가-힣])([가-힣]{6,})/g)){
-    const at = m.index + m[1].length, run = m[2], hits = [];
+  if (/[가-힣]{4}/.test(s)) for (const m of s.matchAll(/(^|[^a-z가-힣])([가-힣]{4,})/g)){
+    const at = m.index + m[1].length, run = m[2], hits = [], read = [];
     for (const k of NAME_AT.get(run.slice(0, 2)) || []){
       const n = NAMES[k][0];
-      if (NAMES[k][2] !== "kr" || n.length < 6 || n.length > run.length || !/^[가-힣]+$/.test(n)) continue;
-      let d = 0;
-      for (let j = 2; j < n.length && d < 2; j++) if (n[j] !== run[j]) d += vowelSlip(n[j], run[j]) ? 1 : 2;
-      if (d === 1 && krTail(s.slice(at + n.length), n.length)) hits.push(k);
+      if (NAMES[k][2] !== "kr" || n.length < 4 || n.length > run.length || !/^[가-힣]+$/.test(n)) continue;
+      let d = 0, ae = false;
+      for (let j = 2; j < n.length && d < 2; j++) if (n[j] !== run[j]){ if (vowelSlip(n[j], run[j])){ d++; ae = aeSlip(n[j], run[j]); } else d += 2; }
+      if (d === 1 && krTail(s.slice(at + n.length), n.length)){ hits.push(k); if (n.length >= 6 || ae) read.push(k); }
     }
-    if (!hits.length) continue;
-    const key = tgtKey(NAMES[hits[0]][1]);
-    if (key.split("+").includes("u:*") || hits.some(k => tgtKey(NAMES[k][1]) !== key)) continue;
-    const [n, o, , c] = NAMES[hits[0]];
+    /* 한 후보가 다른 후보의 앞부분이면(앤지비드·앤지비드서방정) 글자가 더 많이 맞는 긴 쪽만 봄 */
+    const top = hits.filter(k => !hits.some(h => NAMES[h][0].length > NAMES[k][0].length && NAMES[h][0].startsWith(NAMES[k][0]))), pick = read.filter(k => top.includes(k));
+    if (!pick.length) continue;
+    const key = tgtKey(NAMES[pick[0]][1]);
+    if (key.split("+").includes("u:*") || top.some(k => tgtKey(NAMES[k][1]) !== key)) continue;
+    const [n, o, , c] = NAMES[pick[0]];
     (Array.isArray(o) ? o : [o]).forEach(x => { const to = typeof x === "string" ? rule : x.u ? unk : off; if (!to.includes(x)) to.push(x); });
     if (c && !cls.includes(c)) cls.push(c);
     if (!near.includes(n)) near.push(n);
@@ -2184,7 +2194,8 @@ function drugCard(m, x, ids, flagged){
   const each = f => off.map(o => el("div", null, multi ? el("b", {text:o.ko[0] + ": "}) : null, f(o)));
   const others = ids.filter(id => id !== m.id);
   const name = drugName(x.input) || str(x.input);
-  const nedrug = el("a", {href:"https://nedrug.mfds.go.kr/searchDrug?itemName=" + encodeURIComponent(name), target:"_blank", rel:"noopener", text:"식약처 의약품안전나라에서 찾기"});
+  /* 한 글자 틀린 이름으로 알아본 약은 바로잡은 제품명으로 찾음(2026-12-24, 뮤코팩트정 → 뮤코펙트) */
+  const nedrug = el("a", {href:"https://nedrug.mfds.go.kr/searchDrug?itemName=" + encodeURIComponent(S.near.length ? S.near[0] : name), target:"_blank", rel:"noopener", text:"식약처 의약품안전나라에서 찾기"});
   if (others.length) row("같이 먹음", el("div", {class:"chips"}, ...others.map(id => memberLink(id, "drugs"))));
   /* 식약처 자료: 국내 허가(대표 품목 효능·효과)와 DUR, 허가사항 원문 고리 */
   const K = krInfo(x), multiK = K.ids.length > 1, who = id => multiK ? el("b", {text:idName(id) + ": "}) : null;
