@@ -120,6 +120,8 @@ button:disabled{opacity:.55;cursor:not-allowed}
 .kv{grid-template-columns:6.2em minmax(0,1fr);gap:5px 12px}
 .kv dt{font-size:13px;color:var(--muted);padding-top:1px}
 .kv dd{color:var(--ink);font-size:14.5px;display:flex;flex-direction:column;gap:3px;overflow-wrap:anywhere}
+.kv [hidden]{display:none}
+.web-found{display:flex;flex-direction:column;gap:2px}.web-found .tags{display:flex;gap:6px;flex-wrap:wrap}
 details.care{border:1px solid var(--line);border-radius:6px;padding:10px 12px}
 details.care summary{font-size:15px}
 details.care summary > * + *{margin-left:8px}
@@ -755,7 +757,7 @@ function el(tag, attrs, ...kids){
 const arr = v => Array.isArray(v) ? v : [];
 const str = v => (v==null ? "" : String(v));
 
-let imgLim = null, sample = null, busy = false, lastData = null, downloads = null, notes = [], lastInput = null, vitals = [];
+let imgLim = null, sample = null, busy = false, lastData = null, downloads = null, notes = [], lastInput = null, vitals = [], webOK = false, webFound = {};
 (async () => { try { downloads = window.claude ? await window.claude.use("downloads") : null; } catch (e) { downloads = null; } })();
 const runBtn = $("run"), statusEl = $("status");
 function setStatus(msg, err){ statusEl.textContent = msg; statusEl.className = "status" + (err ? " err" : ""); }
@@ -770,7 +772,9 @@ $("photoField").hidden = false;   /* 캡처 읽기: Claude판은 AI로, AI로 �
 (async () => {
   try { sample = window.claude ? await window.claude.use("sample") : null; } catch(e){ sample = null; }
   if (sample){ runBtn.disabled = false; runBtn.textContent = "정리하기";
-    try { const lim = await sample.limits(); if (lim && lim.images){ imgLim = lim.images; $("photoField").hidden = false; } } catch(e){} }
+    try { const lim = await sample.limits(); if (lim && lim.images){ imgLim = lim.images; $("photoField").hidden = false; }
+      /* 인터넷 검색(webSearch)을 쓸 수 있으면 내장 자료 없는 약 카드의 'AI로 인터넷에서 찾기'를 보임(2026-12-24) */
+      if (lim && lim.webSearch){ webOK = true; document.querySelectorAll(".web-row, .web-ask").forEach(e => { e.hidden = false; }); } } catch(e){} }
   else if (!WEB) runBtn.textContent = "AI를 쓸 수 없음";
 })();
 /* 웹사이트판: AI 단추를 숨기고 내장 자료로 정리하는 단추를 앞에 둠 */
@@ -2793,6 +2797,7 @@ function collect(rec){
   const memo = $("memo");
   if (memo) rec.memo = memo.value;
   rec.notes = notes.slice(-30);
+  rec.web = webClean(webFound);
   rec.updated = new Date().toISOString();
 }
 function saveNow(){
@@ -2828,7 +2833,7 @@ function dropExample(){
   const gone = [];
   [["drugs", "약 목록"], ["obs", "관찰 내용"]].forEach(([id, t]) => { const e = $(id); if (e.value.trim() && e.value.trim() === e.defaultValue.trim()){ e.value = ""; gone.push(t); } });
   [["age", "연령대"], ["sex", "성별"]].forEach(([id, t]) => { const e = $(id), d = [...e.options].find(o => o.defaultSelected); if (d && d.value && e.value === d.value){ e.value = ""; gone.push(t); } });
-  if (lastData){ lastData = null; lastInput = null; notes = []; $("result").innerHTML = BLANK; gone.push("정리 결과"); }
+  if (lastData){ lastData = null; lastInput = null; notes = []; webFound = {}; $("result").innerHTML = BLANK; gone.push("정리 결과"); }
   if (gone.includes("약 목록")) updateInputPhotos();
   exScreen = false;
   return gone;
@@ -2837,7 +2842,7 @@ function blankScreen(){
   $("drugs").value = ""; $("obs").value = ""; $("age").value = ""; $("sex").value = ""; $("height").value = ""; vitals = []; paintVitals(); setBgWhen();
   updateInputPhotos();
   document.querySelectorAll("#conds input").forEach(c => c.checked = false);
-  lastData = null; lastInput = null; notes = [];
+  lastData = null; lastInput = null; notes = []; webFound = {};
   $("result").innerHTML = BLANK;
   isExample = false; exScreen = false; $("exTag").style.display = "none";
 }
@@ -2908,6 +2913,7 @@ function openMember(id){
   document.querySelectorAll("#conds input").forEach(c => c.checked = arr(i.conds).includes(c.value));
   isExample = false; exScreen = false; $("exTag").style.display = "none";
   snapshot();
+  webFound = webClean(rec.web);
   lastData = rec.data && Array.isArray(rec.data.drugs) ? rec.data : null;
   if (lastData){
     render(lastData);
@@ -3217,6 +3223,102 @@ function durBits(u){
   return b;
 }
 
+/* ---------- 인터넷에서 찾기(2026-12-24 사용자 답 "둘 다 넣기"): 내장 자료 없는 약 카드에
+   ① 두 판 모두 '인터넷에서 찾기 (네이버)' 고리(누를 때 약 이름만 네이버로 감)
+   ② Claude판은 sample.limits().webSearch일 때 'AI로 인터넷에서 찾기': AI가 인터넷을 찾아 제품명·주성분·쓰임·회사·출처를 정리(webSearch).
+   보내는 것은 약 이름뿐(먹는 때·개수는 뗌). 찾은 것은 회원 기록 rec.web(열쇠: 보낸 이름을 붙여 쓴 것)에 두어 정리하기를 다시 해도 남음 ---------- */
+const WEB_DOSE = /^(?:(?:\d+(?:[.,/]\d+)?|반|한|두|세)\s*(?:정|알|캡슐|캅셀|포|봉|매|장|개|회|번|방울|t|tab|tabs|cap|caps)\.?|bid|tid|qid|qd|hs|prn|po|1일|주\d.*)$/i;
+function webName(line){
+  const out = [];
+  for (const w of cleanDrugLine(line).split(" ")){
+    if (out.length && (DOSE_WORD.test(w) || WEB_DOSE.test(w))) break;
+    if (w) out.push(w);
+  }
+  return out.join(" ").slice(0, 40).trim();
+}
+/* 한 글자 틀린 이름으로 알아본 약은 바로잡은 제품명으로 찾음 */
+const webQuery = x => { const S = scanNames(str(x.input)); return S.near.length ? S.near[0] : webName(x.input); };
+const webKey = q => squash(q).slice(0, 60);
+const naverLink = q => el("div", null, el("a", {href:"https://search.naver.com/search.naver?query=" + encodeURIComponent(q), target:"_blank", rel:"noopener noreferrer", referrerpolicy:"no-referrer", text:"인터넷에서 찾기 (네이버)"}));
+const WEB_KIND = ["전문의약품", "일반의약품", "건강기능식품", "한약(생약)제제", "의약외품", "기타", "모름"];
+function webPrompt(q){
+  return "너는 한국 정신재활시설의 정신건강사회복지사를 돕는 도우미다. 실무자가 회원 약 목록에 적은 이름 하나가 어떤 제품인지 인터넷에서 찾아 확인한다. "
+    + "진단하지 않는다. 약의 중단·감량·변경을 권하지 않는다. 찾은 자료에 있는 내용만 쓰고, 확인하지 못한 칸은 빈 문자열로 둔다. "
+    + "식약처 의약품안전나라(nedrug.mfds.go.kr), 약학정보원(health.kr), 식품안전나라(건강기능식품), 제약회사 공식 자료를 먼저 보고, 쇼핑몰·광고·블로그 글은 근거로 쓰지 않는다. "
+    + "적힌 이름은 글자 인식이나 손으로 쳐서 조금 틀렸을 수 있다. 가장 가까운 실제 제품을 찾되, 후보가 여럿이거나 확실하지 않으면 sure를 false로 하고 note에 후보를 적는다. 쉬운 우리말로 짧게 쓴다.\n"
+    + "답은 아래 모양의 JSON 하나만 쓴다(다른 글이나 마크다운 없이):\n"
+    + '{"name":"확인한 제품명","kind":"' + WEB_KIND.join("|") + '","ingredients":"주성분(우리말, 함량이 있으면 함께)","ingredients_en":"주성분 영문","use":"허가된 효능·효과(건강기능식품이면 기능성) 한 줄","maker":"회사","sure":true,"note":"비슷한 이름의 다른 제품 등 확인할 점(없으면 빈 문자열)"}\n\n'
+    + "적힌 이름: " + q;
+}
+/* 출처: https 주소만, 같은 주소는 한 번, 다섯 개까지 */
+const webSrc = list => { const seen = new Set(); return arr(list).map(v => ({url:str(v && v.url).trim(), title:str(v && v.title).replace(/\s+/g, " ").trim().slice(0, 90)}))
+  .filter(v => /^https:\/\/\S+$/i.test(v.url) && v.url.length < 600 && !seen.has(v.url) && seen.add(v.url)).slice(0, 5); };
+function webData(j){
+  const f = (k, n) => str(j[k]).replace(/\s+/g, " ").trim().slice(0, n);
+  return {name:f("name", 80), kind:WEB_KIND.includes(f("kind", 20)) ? f("kind", 20) : "모름", ing:f("ing", 200), en:f("en", 200), use:f("use", 200), maker:f("maker", 60), sure:j.sure === true, note:f("note", 200)};
+}
+/* AI 답(JSON)과 출처를 저장할 모양으로. 제품명·성분·쓰임이 다 비면 못 찾은 것 */
+function webParse(r){
+  const t = str(r && r.text);
+  let j = null;
+  try { j = JSON.parse(t.slice(t.indexOf("{"), t.lastIndexOf("}") + 1)); } catch (e) { j = null; }
+  if (!j || typeof j !== "object" || Array.isArray(j)) return null;
+  const d = webData({name:j.name, kind:j.kind, ing:j.ingredients, en:j.ingredients_en, use:j.use, maker:j.maker, sure:j.sure, note:j.note});
+  return d.name || d.ing || d.use ? {d, src:webSrc(r.sources), at:new Date().toISOString()} : null;
+}
+/* 저장된 rec.web 정리(모양이 틀린 것은 버림, 최근 60개) */
+function webClean(o){
+  const out = [];
+  Object.entries(o && typeof o === "object" && !Array.isArray(o) ? o : {}).forEach(([k, v]) => {
+    if (!k || k.length > 60 || !v || typeof v !== "object" || !v.d || typeof v.d !== "object") return;
+    const at = str(v.at);
+    out.push([k, {d:webData(v.d), src:webSrc(v.src), at:at && !isNaN(new Date(at)) ? at : ""}]);
+  });
+  return Object.fromEntries(out.sort((a, b) => b[1].at.localeCompare(a[1].at)).slice(0, 60));
+}
+const hostOf = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return u.slice(0, 40); } };
+const webName2 = d => d.name ? d.name + (d.kind !== "모름" ? " (" + d.kind + ")" : "") : d.kind !== "모름" ? d.kind : "";
+const webLine = w => [webName2(w.d) ? "제품명 " + webName2(w.d) : "", w.d.ing ? "주성분 " + w.d.ing + (w.d.en ? " (" + w.d.en + ")" : "") : "", w.d.use ? "쓰임 " + w.d.use : "",
+  w.d.maker ? "회사 " + w.d.maker : "", w.d.note ? "확인할 점 " + w.d.note : "", w.src.length ? "출처 " + w.src.map(v => v.url).join(", ") : ""].filter(Boolean).join(" · ");
+function webBox(w){
+  const d = w.d, line = (k, v) => v ? el("div", null, el("b", {text:k + ": "}), v) : null;
+  return el("div", {class:"web-found"},
+    el("div", {class:"tags"}, el("span", {class:"tag ai", text:"AI 인터넷 검색" + (w.at ? " · " + when(w.at) : "")}), d.sure ? null : el("span", {class:"tag mid", text:"확인 필요"})),
+    line("제품명", webName2(d)), line("주성분", d.ing ? d.ing + (d.en ? " (" + d.en + ")" : "") : ""), line("쓰임", d.use), line("회사", d.maker), line("확인할 점", d.note),
+    w.src.length ? el("div", null, el("b", {text:"출처: "}), ...w.src.flatMap((v, i) => [i ? " · " : null, el("a", {href:v.url, target:"_blank", rel:"noopener noreferrer", text:v.title || hostOf(v.url)})]))
+      : el("div", {class:"src", text:"출처 고리 없음"}));
+}
+/* 카드의 '인터넷 검색' 줄. 찾은 것이 없고 Claude판 인터넷 검색도 못 쓰면 숨김 */
+function webRow(q, kv){
+  const key = webKey(q), w = webFound[key];
+  const slot = el("div", {class:"web-slot"}, w ? webBox(w) : null);
+  const dt = el("dt", {class:"web-row", text:"인터넷 검색"}), dd = el("dd", {class:"web-row"}, slot);
+  if (!WEB){   /* 그림을 다 그린 뒤에야 sample·limits가 오므로 단추는 늘 만들고, 인터넷 검색을 쓸 수 있을 때 보임 */
+    const msg = el("span", {class:"status", role:"status"});
+    const b = el("button", {type:"button", class:"mini web-ask", text:w ? "AI로 다시 찾기" : "AI로 인터넷에서 찾기"});
+    b.hidden = !webOK;
+    b.addEventListener("click", async () => {
+      if (!sample || !webOK){ msg.className = "status err"; msg.textContent = "이 화면에서는 인터넷 검색을 쓸 수 없습니다."; return; }
+      if (busy){ msg.className = "status err"; msg.textContent = "앞의 작업이 끝난 뒤 다시 눌러 주세요."; return; }
+      busy = true; b.disabled = true; msg.className = "status";
+      const t0 = Date.now(), tick = () => { msg.textContent = "AI가 인터넷에서 찾는 중입니다 (" + Math.round((Date.now() - t0) / 1000) + "초)"; };
+      tick(); const iv = setInterval(tick, 1000);
+      try {
+        const r = await sample(webPrompt(q), {webSearch:true, cache:false});
+        const nw = webParse(r);
+        if (!nw){ msg.className = "status err"; msg.textContent = r && r.truncated ? "답을 끝까지 받지 못했습니다. 다시 눌러 주세요." : "인터넷에서 이 이름의 제품을 찾지 못했습니다. 약 봉투의 이름을 확인해 주세요."; return; }
+        webFound[key] = nw; saveSoon();
+        slot.replaceChildren(webBox(nw)); msg.textContent = ""; b.textContent = "AI로 다시 찾기";
+      } catch (e) {
+        msg.className = "status err"; msg.textContent = aiErr(e).replace("결과를 받지 못했습니다", "인터넷에서 찾지 못했습니다");
+      } finally { clearInterval(iv); busy = false; b.disabled = false; }
+    });
+    dd.append(el("div", {class:"btns"}, b, msg));
+  }
+  if (!w && (WEB || !webOK)) dt.hidden = dd.hidden = true;
+  kv.append(dt, dd);
+}
+
 /* ---------- 약별 정리: 내장 자료(허가사항 요약)에 있는 성분은 그 내용을 쓰고, 없는 성분만 AI 설명을 씀 ---------- */
 function drugCard(x, d, flagged, others){
   others = arr(others);
@@ -3259,7 +3361,9 @@ function drugCard(x, d, flagged, others){
     if (str(x.watch)) row("관찰할 점", el("div", {text:str(x.watch)}));
     if (str(x.caution)) row("복용 시 주의", el("div", {text:str(x.caution)}));
     krRows();
-    row("출처", el("div", {class:"src", text: d.local ? "내장 자료에서 찾지 못함" : "AI가 쓴 설명 (내장 자료에 없는 성분)"}), ...krLinks(), nedrug);
+    const q = webQuery(x);
+    if (q) webRow(q, kv);
+    row("출처", el("div", {class:"src", text: d.local ? "내장 자료에서 찾지 못함" : "AI가 쓴 설명 (내장 자료에 없는 성분)"}), ...krLinks(), nedrug, q ? naverLink(q) : null);
   }
   if (others.length) kv.prepend(el("dt", {text:"같이 먹음"}), el("dd", null, el("div", {class:"chips"}, ...others.map(memberChip))));
   const paste = off.length || WEB ? null : pasteBox(x);
@@ -3503,6 +3607,8 @@ function toText(d){
     if (clsText(S) && (unk.length || !off.length)) L.push("    식약처 분류: " + clsText(S));
     const rest = plainRest(x, pl), who = plainWho(pl, rest);
     if (pl) L.push("    쉬운 설명(" + pl.src + " 기준): " + (who ? who + ": " : "") + plainText(pl) + (rest ? " · " + rest : ""));
+    const w = !off.length && webFound[webKey(webQuery(x))];
+    if (w) L.push("    인터넷 검색(AI가 찾음" + (w.d.sure ? "" : ", 확인 필요") + (w.at ? ", " + when(w.at) : "") + "): " + webLine(w));
   });
   L.push(...healthText(d, drugs));
   L.push("", "■ 함께 복용할 때 확인할 조합");
