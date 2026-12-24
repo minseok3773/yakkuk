@@ -2335,13 +2335,13 @@ function twoStep(btn, askText, fn){
    브라우저 내려받기·인쇄를 씀. 기록은 두 곳이 따로 가짐(백업 파일로 옮김). ChatGPT로 묻기는 2026-11-30 사용자 요청으로 뺌 ---------- */
 const IN_CLAUDE = !!window.claude;
 const BOARD_CLAUDE = "https://claude.ai/artifact/KvuyyDz1kH9qECzP5pjnSu";
-let aiSample = null, dlCap = null, aiImg = null;
+let aiSample = null, dlCap = null, aiImg = null, aiWeb = false;
 if (IN_CLAUDE){
   window.claude.use("sample").then(x => {
     aiSample = x || null;
     if (!aiSample) return;
     repaintSoft();
-    aiSample.limits().then(l => { aiImg = (l && l.images) || null; if (aiImg) repaintSoft(); }).catch(() => {});   /* 그림 읽기가 되면 단추를 보임 */
+    aiSample.limits().then(l => { aiImg = (l && l.images) || null; aiWeb = !!(l && l.webSearch); if (aiImg || aiWeb) repaintSoft(); }).catch(() => {});   /* 그림 읽기·인터넷 검색이 되면 단추를 보임 */
   }).catch(() => {});
   window.claude.use("downloads").then(x => { dlCap = x || null; }).catch(() => {});
 }
@@ -2621,6 +2621,92 @@ function plainLine(x){
         rest ? el("span", {class:"plain-more", text:rest}) : null)
     : el("p", {class:"plain none"}, el("span", {class:"plain-k", text:"쉬운 설명"}), el("b", {text:"자료 없음"}));
 }
+/* ---------- 인터넷에서 찾기(2026-12-24 사용자 답 "둘 다 넣기"): 내장 자료 없는 약 카드의 '찾아보기'에
+   ① 두 판 모두 '인터넷에서 찾기 (네이버)' 고리(누를 때 약 이름만 네이버로 감)
+   ② Claude판은 aiSample.limits().webSearch일 때 'AI로 인터넷에서 찾기': AI가 인터넷을 찾아 제품명·주성분·쓰임·회사·출처를 정리(webSearch).
+   보내는 것은 약 이름뿐(먹는 때·개수는 뗌, 회원 별칭·기록은 보내지 않음). 찾은 것은 회원 기록 m.ai.web(열쇠: 보낸 이름을 붙여 쓴 것) ---------- */
+const WEB_DOSE = /^(?:(?:\d+(?:[.,/]\d+)?|반|한|두|세)\s*(?:정|알|캡슐|캅셀|포|봉|매|장|개|회|번|방울|t|tab|tabs|cap|caps)\.?|bid|tid|qid|qd|hs|prn|po|1일|주\d.*)$/i;
+function webName(line){
+  const out = [];
+  for (const w of cleanDrugLine(line).split(" ")){
+    if (out.length && (DOSE_WORD.test(w) || WEB_DOSE.test(w))) break;
+    if (w) out.push(w);
+  }
+  return out.join(" ").slice(0, 40).trim();
+}
+/* 한 글자 틀린 이름으로 알아본 약은 바로잡은 제품명으로 찾음 */
+const webQuery = x => { const S = scanNames(str(x.input)); return S.near.length ? S.near[0] : webName(x.input); };
+const webKey = q => squash(q).slice(0, 60);
+const naverLink = q => el("div", null, el("a", {href:"https://search.naver.com/search.naver?query=" + encodeURIComponent(q), target:"_blank", rel:"noopener noreferrer", referrerpolicy:"no-referrer", text:"인터넷에서 찾기 (네이버)"}));
+const WEB_KIND = ["전문의약품", "일반의약품", "건강기능식품", "한약(생약)제제", "의약외품", "기타", "모름"];
+function webPrompt(q){
+  return AI_RULES + "\n\n이번 일: 실무자가 회원 약 목록에 적은 이름 하나가 어떤 제품인지 인터넷에서 찾아 확인한다. 찾은 자료에 있는 내용만 쓰고, 확인하지 못한 칸은 빈 문자열로 둔다. "
+    + "식약처 의약품안전나라(nedrug.mfds.go.kr), 약학정보원(health.kr), 식품안전나라(건강기능식품), 제약회사 공식 자료를 먼저 보고, 쇼핑몰·광고·블로그 글은 근거로 쓰지 않는다. "
+    + "적힌 이름은 글자 인식이나 손으로 쳐서 조금 틀렸을 수 있다. 가장 가까운 실제 제품을 찾되, 후보가 여럿이거나 확실하지 않으면 sure를 false로 하고 note에 후보를 적는다. 짧게 쓴다.\n"
+    + "답은 아래 모양의 JSON 하나만 쓴다(다른 글이나 마크다운 없이):\n"
+    + '{"name":"확인한 제품명","kind":"' + WEB_KIND.join("|") + '","ingredients":"주성분(우리말, 함량이 있으면 함께)","ingredients_en":"주성분 영문","use":"허가된 효능·효과(건강기능식품이면 기능성) 한 줄","maker":"회사","sure":true,"note":"비슷한 이름의 다른 제품 등 확인할 점(없으면 빈 문자열)"}\n\n'
+    + "적힌 이름: " + q;
+}
+/* 출처: https 주소만, 같은 주소는 한 번, 다섯 개까지 */
+const webSrc = list => { const seen = new Set(); return arr(list).map(v => ({url:str(v && v.url).trim(), title:str(v && v.title).replace(/\s+/g, " ").trim().slice(0, 90)}))
+  .filter(v => /^https:\/\/\S+$/i.test(v.url) && v.url.length < 600 && !seen.has(v.url) && seen.add(v.url)).slice(0, 5); };
+function webData(j){
+  const f = (k, n) => str(j[k]).replace(/\s+/g, " ").trim().slice(0, n);
+  return {name:f("name", 80), kind:WEB_KIND.includes(f("kind", 20)) ? f("kind", 20) : "모름", ing:f("ing", 200), en:f("en", 200), use:f("use", 200), maker:f("maker", 60), sure:j.sure === true, note:f("note", 200)};
+}
+/* AI 답(JSON)과 출처를 저장할 모양으로. 제품명·성분·쓰임이 다 비면 못 찾은 것 */
+function webParse(r){
+  const t = str(r && r.text);
+  let j = null;
+  try { j = JSON.parse(t.slice(t.indexOf("{"), t.lastIndexOf("}") + 1)); } catch (e) { j = null; }
+  if (!j || typeof j !== "object" || Array.isArray(j)) return null;
+  const d = webData({name:j.name, kind:j.kind, ing:j.ingredients, en:j.ingredients_en, use:j.use, maker:j.maker, sure:j.sure, note:j.note});
+  return d.name || d.ing || d.use ? {d, src:webSrc(r.sources), at:new Date().toISOString()} : null;
+}
+/* 저장된 m.ai.web 정리(모양이 틀린 것은 버림, 최근 60개) */
+function webAll(m){
+  const o = (m.ai || {}).web, out = [];
+  Object.entries(o && typeof o === "object" && !Array.isArray(o) ? o : {}).forEach(([k, v]) => {
+    if (!k || k.length > 60 || !v || typeof v !== "object" || !v.d || typeof v.d !== "object") return;
+    const at = str(v.at);
+    out.push([k, {d:webData(v.d), src:webSrc(v.src), at:at && !isNaN(new Date(at)) ? at : ""}]);
+  });
+  return Object.fromEntries(out.sort((a, b) => b[1].at.localeCompare(a[1].at)).slice(0, 60));
+}
+const hostOf = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return u.slice(0, 40); } };
+const webName2 = d => d.name ? d.name + (d.kind !== "모름" ? " (" + d.kind + ")" : "") : d.kind !== "모름" ? d.kind : "";
+function webBox(w){
+  const d = w.d, line = (k, v) => v ? el("div", null, el("b", {text:k + ": "}), v) : null;
+  return el("div", null,
+    el("div", {class:"tags"}, el("span", {class:"tag low", text:"AI 인터넷 검색" + (w.at ? " · " + aiDate(w.at) : "")}), d.sure ? null : el("span", {class:"tag mid", text:"확인 필요"})),
+    line("제품명", webName2(d)), line("주성분", d.ing ? d.ing + (d.en ? " (" + d.en + ")" : "") : ""), line("쓰임", d.use), line("회사", d.maker), line("확인할 점", d.note),
+    w.src.length ? el("div", null, el("b", {text:"출처: "}), ...w.src.flatMap((v, i) => [i ? " · " : null, el("a", {href:v.url, target:"_blank", rel:"noopener noreferrer", text:v.title || hostOf(v.url)})]))
+      : el("div", {class:"muted", text:"출처 고리 없음"}));
+}
+/* 'AI로 인터넷에서 찾기'를 누르면 바로 찾음(실패하면 까닭과 '다시 찾기'). 찾으면 m.ai.web에 두고 약별 정리를 다시 그림 */
+function webAsk(m, q, wkey){
+  const box = el("div", {class:"ask-paste"});
+  const msg = el("span", {class:"status", role:"status"});
+  const again = el("button", {type:"button", class:"mini", text:"다시 찾기"}); again.hidden = true;
+  const run = async () => {
+    again.hidden = true; msg.className = "status";
+    const t0 = Date.now(), tick = () => { msg.textContent = "AI가 인터넷에서 찾는 중입니다 (" + Math.round((Date.now() - t0) / 1000) + "초)"; };
+    tick(); const iv = setInterval(tick, 1000);
+    try {
+      const r = await aiSample(webPrompt(q), {webSearch:true, cache:false});
+      clearInterval(iv);
+      const nw = webParse(r);
+      if (!nw){ msg.className = "status err"; msg.textContent = r && r.truncated ? "답을 끝까지 받지 못했습니다. '다시 찾기'를 눌러 주세요." : "인터넷에서 이 이름의 제품을 찾지 못했습니다. 약 봉투의 이름을 확인해 주세요."; again.hidden = false; return; }
+      m = live(m); setAI(m, {web:Object.assign(webAll(m), {[wkey]:nw})}); drugResult(m);
+    } catch (e) {
+      msg.className = "status err"; msg.textContent = aiErr(e).replace(/'다시 묻기'/g, "'다시 찾기'"); again.hidden = false;
+    } finally { clearInterval(iv); }
+  };
+  again.addEventListener("click", run);
+  box.append(el("div", {class:"tags"}, msg, again));
+  run();
+  return box;
+}
 function drugCard(m, x, ids, flagged){
   const off = offOf(x), multi = off.length > 1, kv = el("dl", {class:"kv"}), S = scanNames(str(x.input)), unk = S.unk;
   const row = (k, ...v) => kv.append(el("dt", {text:k}), el("dd", null, ...v));
@@ -2662,13 +2748,18 @@ function drugCard(m, x, ids, flagged){
     if (clsText(S)) row("식약처 분류", el("div", {text:clsText(S)}));
     krRows();
     const key = nameKey(x.input) || str(x.input), exp = ((m.ai || {}).explain || {})[key];
+    /* 인터넷에서 찾기(2026-12-24): 두 판 모두 네이버 고리, Claude판은 인터넷 검색을 쓸 수 있으면 'AI로 인터넷에서 찾기'(찾은 것은 m.ai.web) */
+    const q = webQuery(x), wkey = webKey(q), wf = q ? webAll(m)[wkey] : null;
     if (aiSample){
       const slot = el("div", {class:"wrapcol"});
       const ab = el("button", {type:"button", class:"mini", text:exp ? "AI에게 다시 묻기" : "AI에게 묻기"});
       ab.addEventListener("click", () => { slot.textContent = ""; slot.append(askAI(ask, t => {
         m = live(m); setAI(m, {explain:Object.assign({}, (m.ai || {}).explain, {[key]:{text:t, at:new Date().toISOString()}})}); drugResult(m); return ""; })); });
-      row("찾아보기", ...krLinks(), el("div", null, nedrug), el("div", {class:"chips"}, ab), slot);
-    } else row("찾아보기", ...krLinks(), el("div", null, nedrug));
+      const wb = aiWeb && q ? el("button", {type:"button", class:"mini", text:wf ? "AI로 다시 찾기" : "AI로 인터넷에서 찾기"}) : null;
+      if (wb) wb.addEventListener("click", () => { slot.textContent = ""; slot.append(webAsk(m, q, wkey)); });
+      row("찾아보기", ...krLinks(), el("div", null, nedrug), q ? naverLink(q) : null, el("div", {class:"chips"}, ab, wb), slot);
+    } else row("찾아보기", ...krLinks(), el("div", null, nedrug), q ? naverLink(q) : null);
+    if (wf) row("인터넷 검색", webBox(wf));
     if (exp && str(exp.text).trim()) row("AI 설명", el("div", null, el("span", {class:"tag low", text:"AI 설명 · " + aiDate(exp.at)})), el("p", {class:"ai-text", text:str(exp.text)}));
   }
   return el("article", {class:"drug" + (others.length ? " common" : "")},
