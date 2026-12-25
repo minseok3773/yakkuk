@@ -149,6 +149,10 @@ details.paste summary{font-size:13px;font-weight:500;color:var(--accent)}
 .photo{border:1px dashed var(--line);border-radius:6px;padding:10px;display:flex;flex-direction:column;gap:6px;align-items:flex-start;font-size:13px;min-width:0}
 .photo img{max-width:100%;border-radius:4px;display:block}
 .photo a{font-size:12.5px}
+.photo-zone{display:flex;flex-direction:column;gap:6px;width:100%}
+.photo-zone textarea{width:100%;box-sizing:border-box;font-size:13px;min-height:56px;resize:vertical}
+.photo.drop{outline:2px dashed var(--accent);outline-offset:2px}
+.photo .status{font-size:12.5px;min-height:0}
 .pill-previews{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
 .pill-figure{margin:0;min-width:0;width:100%;max-width:100%;font-size:12.5px;overflow-wrap:anywhere}
 .pill-previews .pill-figure{width:132px}
@@ -1865,14 +1869,40 @@ const photos = (() => {
     all: () => run("readonly", s => [s.getAllKeys(), s.getAll()]).then(([k, v]) => { const o = {}; k.result.forEach((key, i) => { o[key] = v.result[i]; }); return o; }).catch(() => ({}))
   };
 })();
-/* 같은 약·같은 용량이면 회원이 달라도 같은 사진을 쓰도록, 이름과 첫 용량까지만 열쇠로 삼음 */
-function photoKey(x){
+/* 예전 사진 열쇠(2026-12-25 전): 이름과 첫 용량까지, 띄어쓰기만 뺌. 예전에 넣은 사진을 찾고 지울 때만 씀 */
+function photoKeyOld(x){
   const base = str(x.input).replace(SHOT_PAREN_STRENGTH, " $1 ").replace(/\([^)]*\)/g, " ").trim();
   const m = /^(.*?\d+(?:[.,]\d+)?(?:\s*\/\s*\d+(?:[.,]\d+)?)*\s*(?:mg|㎎|밀리그램|mcg|μg|ug|g|그램|ml|㎖|iu|단위|%)?)/i.exec(base);
   const strength = base.match(PILL_STRENGTH);
   const name = strength && strength.index > 0 ? base.slice(0, strength.index + strength[0].length)
     : m && /[가-힣a-z]/i.test(m[1].replace(/\d.*$/, "")) ? m[1] : base;
   return name.toLowerCase().replace(/\s+/g, "");
+}
+/* 약 사진 열쇠(2026-12-25 사용자 요청 "약 사진 없는것도 캡쳐해서 넣으면 약국이가 영구적으로 기억하게"): 제품 이름(제형까지)과 첫 함량.
+   번호·괄호·띄어쓰기·단위 표기(밀리그램=mg, 0.50=0.5)·먹는 개수와 때(1정, 반알, 아침)는 빼서, 회원마다 적은 방식이 달라도
+   같은 약·같은 함량이면 같은 사진을 찾음. 함량이나 제형(정·서방정)이 다르면 다른 사진 */
+const PHOTO_CUT = /\s+(?=(?:하루|매일|아침|점심|저녁|취침|자기\s*전|잠자기|식[전후]|필요\s*시|필요할|(?:\d+(?:[./]\d+)?|반|한|두|세|네)\s*(?:정|알|캡슐|캅셀|포|개|매|봉|t|tabs?|c|caps?)\.?(?=\s|$|[,;])|\d+\s*(?:회|번|일분|일치|일)(?=\s|$|[,;])))/i;
+const photoStrength = t => squash(t).replace(/마이크로그[램람]|[μu]g/g, "mcg").replace(/밀리그[램람]/g, "mg").replace(/밀리리터/g, "ml")
+  .replace(/그[램람]/g, "g").replace(/단위/g, "iu")
+  .replace(/\d+(?:[.,]\d+)*/g, n => { const v = Number(n.replace(/,(?=\d{3}(?!\d))/g, "").replace(/,/g, ".")); return isFinite(v) ? String(v) : n; });
+function photoKey(x){
+  const s = cleanDrugLine(shotText(x.input)), m = s.match(PILL_STRENGTH), lead = m && m.index > 0;
+  const name = squash((lead ? s.slice(0, m.index) : s).split(PHOTO_CUT)[0]).replace(/[-‐‑–—·ㆍ.,]/g, "");
+  if (!/[가-힣a-z]/i.test(name)) return "";
+  return "p2:" + name + (lead ? "|" + photoStrength(m[0]) : "");
+}
+/* 찾는 순서: 새 열쇠, 예전 열쇠. 넣을 때는 새 열쇠, 지울 때는 둘 다 */
+const photoKeys = x => Array.from(new Set([photoKey(x), photoKeyOld(x)])).filter(Boolean);
+/* 붙여 넣은 그림 하나 (files가 비면 items에서) */
+function clipImage(d){
+  const f = imageFiles(d && d.files, 1)[0];
+  if (f) return f;
+  const it = Array.from((d && d.items) || []).find(i => i.kind === "file" && /^image\//.test(str(i.type)));
+  return it ? it.getAsFile() : null;
+}
+/* 같은 사진을 쓰는 다른 약 카드도 다시 그림 */
+function photoSync(keys, except){
+  document.querySelectorAll(".photo").forEach(b => { if (b !== except && b._refresh && b._keys.some(k => keys.includes(k))) b._refresh(); });
 }
 function shrinkImage(blob){
   return new Promise((res, rej) => {
@@ -1890,60 +1920,98 @@ function shrinkImage(blob){
     img.src = url;
   });
 }
-function photoBox(x){
-  const key = photoKey(x), name = str(x.input);
-  const box = el("div", {class:"photo", tabindex:"0", "aria-label": name + " 약 사진 칸", title:"그림을 복사한 뒤 이 칸을 누르고 Ctrl+V로 붙일 수 있습니다"});
-  const file = el("input", {type:"file", accept:"image/*", "aria-label": name + " 약 사진 파일 고르기"});
-  file.hidden = true;
-  const msg = el("span", {class:"src", role:"status"});
+/* 약 사진 칸: 직접 넣은 사진(이 브라우저에 기억, 같은 약·같은 함량이면 다른 회원 카드에도 나옴)이 먼저, 없으면 식약처 등록 사진
+   (웹사이트판, Claude판은 고리). '사진 넣기'·'바꾸기'는 붙여 넣는 칸(Ctrl+V, 오른쪽 단추 붙여넣기, 그림 고르기)을 열고, 칸 어디에나
+   끌어 놓아도 됨. 이 칸에 붙인 그림은 약 목록 읽기(화면 어디서든 Ctrl+V)로 가지 않음.
+   hasNaver: 카드에 이미 '인터넷에서 찾기 (네이버)'가 있으면(내장 자료 없는 약) 같은 고리를 또 두지 않음 */
+function photoBox(x, hasNaver){
+  const keys = photoKeys(x), key = keys[0], name = str(x.input), q = webQuery(x) || drugName(x.input) || name;
+  const box = el("div", {class:"photo", tabindex:"0", "aria-label": name + " 약 사진 칸", title:"캡처한 약 사진을 붙여 넣거나 끌어 놓을 수 있습니다"});
+  const msg = el("span", {class:"status", role:"status"});
   const find = el("a", {href:"https://nedrug.mfds.go.kr/searchDrug?itemName=" + encodeURIComponent(searchOf(x)), target:"_blank", rel:"noopener", text:"식약처에서 약 사진 찾기"});
-  let revision = 0;
-  const paint = (url, product) => {
+  const naver = el("a", {href:"https://search.naver.com/search.naver?query=" + encodeURIComponent(q), target:"_blank", rel:"noopener noreferrer", referrerpolicy:"no-referrer", text:"네이버에서 사진 찾기"});
+  const links = hasNaver ? [find] : [find, naver];
+  let revision = 0, url = null, product = null, open = false;
+  const say = (t, err) => { msg.className = "status" + (err ? " err" : ""); msg.textContent = t; };
+  const zone = () => {
+    const z = el("textarea", {rows:"3", placeholder:"여기를 누르고 Ctrl+V (캡처한 약 사진)", "aria-label": name + " 약 사진 붙여 넣기"});
+    const pick = el("input", {type:"file", accept:"image/*", "aria-label": name + " 약 사진 파일 고르기"});
+    const close = el("button", {type:"button", class:"mini", text:"닫기"});
+    z.addEventListener("paste", e => {
+      e.stopPropagation(); e.preventDefault();
+      const f = clipImage(e.clipboardData);
+      if (f) put(f); else say("그림을 붙여 넣어 주세요.", true);
+    });
+    z.addEventListener("input", () => { z.value = ""; });
+    pick.addEventListener("change", () => { const f = imageFiles(pick.files, 1)[0]; pick.value = ""; if (f) put(f); else say("PNG나 JPG 그림을 골라 주세요.", true); });
+    close.addEventListener("click", () => { open = false; say(""); paint(); box.focus(); });
+    return el("div", {class:"photo-zone"}, z, el("div", {class:"btns"}, el("label", {class:"lrn-pick"}, "그림 고르기", pick), close));
+  };
+  const openZone = () => { open = true; say(""); paint(); const z = box.querySelector(".photo-zone textarea"); if (z) z.focus(); };
+  const paint = () => {
     box.textContent = "";
-    if (url){
+    if (url) box.append(el("img", {src:url, alt:name + " 사진 (직접 넣은 것)"}), el("span", {class:"src", text:"직접 넣은 사진"}));
+    else if (product) box.append(pillFigure(product));
+    else box.append(el("span", {class:"what", text:"약 사진 없음"}));
+    if (open) box.append(zone(), ...links);
+    else if (url){
       const chg = el("button", {type:"button", class:"mini", text:"바꾸기"}), del = el("button", {type:"button", class:"mini", text:"지우기"});
-      chg.addEventListener("click", () => file.click());
+      chg.addEventListener("click", openZone);
       del.dataset.guard = "1";
       twoStep(del, "한 번 더 누르면 지움", async () => {
-        try { await photos.del(key); refresh(); msg.textContent = "직접 넣은 사진을 지웠습니다."; }
-        catch (e) { msg.textContent = "사진을 지우지 못했습니다."; }
+        try { await Promise.all(keys.map(k => photos.del(k))); await refresh(); say("직접 넣은 사진을 지웠습니다."); photoSync(keys, box); }
+        catch (e) { say("사진을 지우지 못했습니다.", true); }
       });
-      box.append(el("img", {src:url, alt:name + " 사진 (직접 넣은 것)"}),
-        el("span", {class:"src", text:"직접 넣은 사진"}),
-        el("div", {class:"btns"}, chg, del), find, msg, file);
+      box.append(el("div", {class:"btns"}, chg, del), find);
     } else {
       const add = el("button", {type:"button", class:"mini", text:"사진 넣기"});
-      add.addEventListener("click", () => file.click());
-      if (product) box.append(pillFigure(product), add, msg, file);
-      else box.append(el("span", {class:"what", text:"약 사진 없음"}), add, find, msg, file);
+      add.addEventListener("click", openZone);
+      box.append(add);
+      if (!product) box.append(...links);
     }
+    box.append(msg);
   };
   const refresh = async () => {
     const current = ++revision;
-    const saved = await photos.get(key);
+    let saved = null;
+    for (const k of keys){ saved = await photos.get(k); if (saved) break; }
     const index = !saved ? await pillPhotoIndex() : null;
-    if (current === revision && box.isConnected) paint(saved, index?.get(pillInputKey(name)));
+    if (current === revision && box.isConnected){ url = saved; product = (index && index.get(pillInputKey(name))) || null; paint(); }
   };
   const put = async blob => {
-    if (!blob || !/^image\//.test(blob.type || "")){ msg.textContent = "그림 파일이 아닙니다."; return; }
+    if (!blob || !/^image\//.test(str(blob.type))){ say("그림 파일이 아닙니다.", true); return; }
+    if (!key){ say("약 이름을 알 수 없어 사진을 넣지 못했습니다.", true); return; }
     const current = ++revision;
+    say("사진을 넣는 중입니다.");
     try {
-      const url = await shrinkImage(blob);
+      const data = await shrinkImage(blob);
       if (current !== revision) return;
-      await photos.set(key, url);
-      if (current === revision){ paint(url); msg.textContent = "사진을 넣었습니다."; }
-    }
-    catch (e) {
-      if (current === revision){ refresh(); msg.textContent = "사진을 넣지 못했습니다. 이 화면에서 저장이 막혀 있을 수 있습니다."; }
+      await photos.set(key, data);
+      if (current !== revision) return;
+      url = data; open = false; paint();
+      say("사진을 기억했습니다. 같은 약·같은 함량이면 다른 회원 카드에도 나옵니다.");
+      photoSync(keys, box);
+    } catch (e) {
+      if (current === revision) say(e && e.message === "image" ? "그림을 읽지 못했습니다. 다시 캡처해 주세요." : "사진을 넣지 못했습니다. 이 화면에서 저장이 막혀 있을 수 있습니다.", true);
     }
   };
-  file.addEventListener("change", () => { const f = file.files && file.files[0]; file.value = ""; if (f) put(f); });
   box.addEventListener("paste", e => {
-    const it = Array.from((e.clipboardData && e.clipboardData.items) || []).find(i => i.kind === "file" && /^image\//.test(i.type));
-    if (!it) return;
-    e.preventDefault(); e.stopPropagation(); put(it.getAsFile());
+    const f = clipImage(e.clipboardData);
+    if (!f) return;
+    e.preventDefault(); e.stopPropagation(); put(f);
   });
-  paint(null);
+  /* 칸 안에 끌어 놓은 것은 페이지가 그 그림·주소로 넘어가지 않게 막고, 그림 파일만 받음 */
+  box.addEventListener("dragover", e => { if (e.dataTransfer){ e.preventDefault(); box.classList.add("drop"); } });
+  box.addEventListener("dragleave", e => { if (!box.contains(e.relatedTarget)) box.classList.remove("drop"); });
+  box.addEventListener("drop", e => {
+    box.classList.remove("drop");
+    if (!e.dataTransfer) return;
+    e.preventDefault(); e.stopPropagation();
+    const f = imageFiles(e.dataTransfer.files, 1)[0];
+    if (f) put(f); else say("그림 파일만 넣을 수 있습니다. 인터넷 사진은 캡처해서 붙여 넣어 주세요.", true);
+  });
+  box._keys = keys; box._refresh = refresh;
+  paint();
   refresh();
   return box;
 }
@@ -3671,7 +3739,7 @@ function drugCard(x, d, flagged, others){
       flagged.has(str(x.input)) ? el("span", {class:"tag mid", text:"확인할 점 있음"}) : null),
     plainLine(x),
     mismatch ? el("p", {class:"alert", text:"입력한 이름은 내장 사전에서 " + lm.map(o => o.ko[0]).join(", ") + "(으)로 읽히는데, AI는 " + (str(x.ingredient) || "다른 성분") + "(으)로 읽었습니다. 약 봉투의 성분명을 확인하세요."}) : null,
-    el("div", {class:"drug-body"}, kv, photoBox(x)), paste);
+    el("div", {class:"drug-body"}, kv, photoBox(x, !off.length && !!webQuery(x))), paste);
   card._redo = () => drugCard(x, d, flagged, others); card._lk = learnKeys(x);   /* 배운 약을 기억·고치면 이 카드만 다시 그림 */
   return card;
 }
