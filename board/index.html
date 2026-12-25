@@ -149,6 +149,21 @@ details.minfo summary{cursor:pointer;font-weight:500;font-size:14px;color:var(--
 .plain-k{font-size:12px;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:0 6px}
 .plain-more{color:var(--muted);font-size:14px}
 .plain.none b{font-weight:400;color:var(--muted);font-size:14px}
+/* 약 사진 칸 (2026-12-25) */
+.drug-body{display:grid;grid-template-columns:minmax(0,1fr) 170px;gap:14px;align-items:start}
+@media (max-width:640px){.drug-body{grid-template-columns:1fr}}
+.photo{border:1px dashed var(--line);border-radius:6px;padding:10px;display:flex;flex-direction:column;gap:6px;align-items:flex-start;font-size:13px;min-width:0}
+.photo img{max-width:100%;border-radius:4px;display:block}
+.photo a{font-size:12.5px}
+.photo .src,.photo .what{font-size:12.5px;color:var(--muted)}
+.photo .btns{display:flex;gap:6px;flex-wrap:wrap}
+.photo .status{font-size:12.5px;min-height:0}
+.photo.drop{outline:2px dashed var(--accent);outline-offset:2px}
+.photo-zone{display:flex;flex-direction:column;gap:6px;width:100%}
+.photo-zone textarea{width:100%;box-sizing:border-box;font-size:13px;min-height:56px;resize:vertical}
+.pill-figure{margin:0;min-width:0;width:100%;max-width:100%;font-size:12.5px;overflow-wrap:anywhere}
+.pill-figure img{display:block;width:100%;aspect-ratio:2 / 1;object-fit:contain;border-radius:4px}
+.pill-figure figcaption{margin-top:4px}
 dl.kv{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:4px 12px;margin:0}
 .kv dt{font-size:13px;color:var(--muted);padding-top:1px}
 .kv dd{margin:0;font-size:14.5px;overflow-wrap:anywhere;display:flex;flex-direction:column;gap:2px}
@@ -229,7 +244,8 @@ details.desk summary{cursor:pointer;font-weight:600;font-size:15px}
 <!-- websave-begin --><script>
 window.WEBSAVE_CONFIG={app:'yakkuk-board',title:'약국이 현황판',slot:'.wrap>header .top-actions',bar:'.wrap>header',
  ls:['yakkuk.board.v1'],
- blank:(k,v)=>{try{const x=JSON.parse(v);return !x.members.length&&!Object.keys(x.logs||{}).length}catch(e){return false}}};
+ blank:(k,v)=>{try{const x=JSON.parse(v);return !x.members.length&&!Object.keys(x.logs||{}).length}catch(e){return false}},
+ idb:[{name:'yakkuk-board-photos',version:1,stores:['p'],up:db=>{db.createObjectStore('p')}}]};
 /* 웹 저장(websave) 1.0 — 2026-12-24 사용자 요청: "웹에 영구적으로 저장되도록 만들어줘", "당번노트처럼 하면 좋을거같아"
    - 기록이 바뀌면 저절로 잠가서(AES-GCM) 사용자의 Firebase(bok-mu, 복무상황부·당번노트와 같은 아이디)에 저장한다.
    - 프로그램 코드는 그대로 두고, 프로그램이 쓰는 localStorage 열쇠와 IndexedDB 저장소의 바뀐 것만 따라가며 옮긴다.
@@ -2987,6 +3003,303 @@ function learnText(lines){
   const ls = lines.map(l => [l, scanNames(l).off.length ? null : learnOf({input:l})]).filter(p => p[1]);
   return ls.length ? "\n실무자가 알려 준 약(실무자가 인터넷 검색 결과를 보고 적음, 확인 전 자료. 어긋나 보이면 확인할 점으로 적는다):\n" + ls.map(([l, e]) => "- " + l + " → " + learnLine(e)).join("\n") : "";
 }
+/* ---------- 약 사진 칸(2026-12-25 사용자 요청: 클로드 약국이의 "약 사진 없는것도 캡쳐해서 넣으면 약국이가 영구적으로 기억하게해줘"에 이어
+   "현황판에도 약 사진 칸을 만들까요?" → "만들어"). 클로드 약국이 것을 이 파일에 따로 옮김(코드는 함께 쓰지 않음).
+   약별 정리 카드마다: 직접 넣은 사진(이 현황판에 기억, 같은 약·같은 함량이면 다른 회원 카드에도 나옴)이 먼저, 웹사이트판은 같은 브라우저의
+   기존 약국이가 넣은 사진(읽기만 함), 그다음 식약처 등록 사진(웹사이트판은 사진, Claude판은 고리).
+   저장: IndexedDB yakkuk-board-photos의 p(열쇠 → 360px JPEG data URL). 웹 저장 설정(WEBSAVE_CONFIG의 idb)과 백업 파일 photos에도 들어감 ---------- */
+const BOARD_PHOTO_DB = "yakkuk-board-photos";
+const PHOTO_DATA = /^data:image\/(?:jpeg|png|webp|gif);base64,[A-Za-z0-9+/=]+$/;
+const photoOk = v => typeof v === "string" && v.length < 3000000 && PHOTO_DATA.test(v);
+const boardPhotos = (() => {
+  let dbp = null;
+  const open = () => dbp || (dbp = new Promise((res, rej) => {
+    try {
+      const r = indexedDB.open(BOARD_PHOTO_DB, 1);
+      r.onupgradeneeded = () => r.result.createObjectStore("p");
+      r.onsuccess = () => { const d = r.result; d.onversionchange = () => { d.close(); dbp = null; }; res(d); };
+      r.onerror = () => { dbp = null; rej(r.error); };
+      r.onblocked = () => { dbp = null; rej(new Error("blocked")); };
+    } catch (e) { dbp = null; rej(e); }
+  }));
+  const run = (mode, fn) => open().then(db => new Promise((res, rej) => {
+    const t = db.transaction("p", mode), out = fn(t.objectStore("p"));
+    t.oncomplete = () => res(out); t.onerror = () => rej(t.error); t.onabort = () => rej(t.error);
+  }));
+  return {
+    get: k => run("readonly", s => s.get(k)).then(r => photoOk(r.result) ? r.result : null).catch(() => null),
+    set: (k, v) => run("readwrite", s => s.put(v, k)),
+    del: k => run("readwrite", s => s.delete(k)),
+    all: () => run("readonly", s => [s.getAllKeys(), s.getAll()]).then(([k, v]) => {
+      const o = {}; k.result.forEach((key, i) => { if (typeof key === "string" && photoOk(v.result[i])) o[key] = v.result[i]; }); return o; }).catch(() => ({}))
+  };
+})();
+/* 같은 브라우저의 기존 약국이(클로드 약국이 웹사이트판)가 넣은 사진: 읽기만 하고, 그 저장소가 없으면 만들지 않음(웹사이트판만) */
+const oldPhotos = (() => {
+  let dbp = null;
+  const open = () => dbp || (dbp = new Promise(res => {
+    let r;
+    try { r = indexedDB.open("yakkuk-photos"); } catch (e) { res(null); return; }
+    r.onupgradeneeded = () => { try { r.transaction.abort(); } catch (e) {} };   /* 없던 저장소면 만들지 않고 그만둠 */
+    r.onsuccess = () => {
+      const d = r.result;
+      if (!d.objectStoreNames.contains("p")){ d.close(); res(null); return; }
+      d.onversionchange = () => { d.close(); dbp = null; };   /* 기존 약국이가 저장소를 바꾸려 하면 비켜 줌 */
+      res(d);
+    };
+    r.onerror = () => res(null);
+    r.onblocked = () => res(null);
+  }).then(d => { if (!d) setTimeout(() => { dbp = null; }, 30000); return d; }));
+  return {
+    get: k => IN_CLAUDE ? Promise.resolve(null) : open().then(d => d && new Promise(res => {
+      try { const q = d.transaction("p").objectStore("p").get(k); q.onsuccess = () => res(photoOk(q.result) ? q.result : null); q.onerror = () => res(null); }
+      catch (e) { res(null); }
+    })).catch(() => null)
+  };
+})();
+/* 사진 열쇠: 클로드 약국이와 같은 규칙(같은 열쇠여야 기존 약국이 사진과 그 백업 파일의 사진을 찾음).
+   제품 이름(제형까지)과 첫 함량. 번호·괄호·띄어쓰기·단위 표기(밀리그램=mg, 0.50=0.5)·먹는 개수와 때(1정, 반알, 아침)는 빼서,
+   회원마다 적은 방식이 달라도 같은 약·같은 함량이면 같은 사진. 함량이나 제형(정·서방정)이 다르면 다른 사진 */
+const PILL_STRENGTH = new RegExp(SHOT_STRENGTH + "(?![a-z])", "i");
+/* 예전 열쇠(기존 약국이가 2026-12-25 전에 넣은 사진): 찾고 지울 때만 씀 */
+function photoKeyOld(x){
+  const base = str(x.input).replace(SHOT_PAREN_STRENGTH, " $1 ").replace(/\([^)]*\)/g, " ").trim();
+  const m = /^(.*?\d+(?:[.,]\d+)?(?:\s*\/\s*\d+(?:[.,]\d+)?)*\s*(?:mg|㎎|밀리그램|mcg|μg|ug|g|그램|ml|㎖|iu|단위|%)?)/i.exec(base);
+  const strength = base.match(PILL_STRENGTH);
+  const name = strength && strength.index > 0 ? base.slice(0, strength.index + strength[0].length)
+    : m && /[가-힣a-z]/i.test(m[1].replace(/\d.*$/, "")) ? m[1] : base;
+  return name.toLowerCase().replace(/\s+/g, "");
+}
+const PHOTO_CUT = /\s+(?=(?:하루|매일|아침|점심|저녁|취침|자기\s*전|잠자기|식[전후]|필요\s*시|필요할|(?:\d+(?:[./]\d+)?|반|한|두|세|네)\s*(?:정|알|캡슐|캅셀|포|개|매|봉|t|tabs?|c|caps?)\.?(?=\s|$|[,;])|\d+\s*(?:회|번|일분|일치|일)(?=\s|$|[,;])))/i;
+const photoStrength = t => squash(t).replace(/마이크로그[램람]|[μu]g/g, "mcg").replace(/밀리그[램람]/g, "mg").replace(/밀리리터/g, "ml")
+  .replace(/그[램람]/g, "g").replace(/단위/g, "iu")
+  .replace(/\d+(?:[.,]\d+)*/g, n => { const v = Number(n.replace(/,(?=\d{3}(?!\d))/g, "").replace(/,/g, ".")); return isFinite(v) ? String(v) : n; });
+function photoKey(x){
+  const s = cleanDrugLine(shotText(x.input)), m = s.match(PILL_STRENGTH), lead = m && m.index > 0;
+  const name = squash((lead ? s.slice(0, m.index) : s).split(PHOTO_CUT)[0]).replace(/[-‐‑–—·ㆍ.,]/g, "");
+  if (!/[가-힣a-z]/i.test(name)) return "";
+  return "p2:" + name + (lead ? "|" + photoStrength(m[0]) : "");
+}
+/* 찾는 순서: 새 열쇠, 예전 열쇠. 넣을 때는 새 열쇠, 지울 때는 둘 다 */
+const photoKeys = x => Array.from(new Set([photoKey(x), photoKeyOld(x)])).filter(Boolean);
+/* 붙여 넣은 그림 하나 (files가 비면 items에서) */
+function clipImage(d){
+  const f = imageFiles(d && d.files, 1)[0];
+  if (f) return f;
+  const it = Array.from((d && d.items) || []).find(i => i.kind === "file" && /^image\//.test(str(i.type)));
+  return it ? it.getAsFile() : null;
+}
+/* 다시 그릴 때(약을 적는 중에도 약별 정리가 다시 그려짐) 깜박이지 않게 마지막으로 찾은 사진을 기억. 사진을 넣거나 지우면 그 열쇠의 것만 비움 */
+const photoSeen = new Map();
+function photoForget(keys){ for (const [k, v] of photoSeen) if (v.keys.some(x => keys.includes(x))) photoSeen.delete(k); }
+/* 같은 사진을 쓰는 다른 약 카드도 다시 그림 */
+function photoSync(keys, except){
+  photoForget(keys);
+  document.querySelectorAll(".photo").forEach(b => { if (b !== except && b._refresh && b._keys.some(k => keys.includes(k))) b._refresh(); });
+}
+function shrinkImage(blob){
+  return new Promise((res, rej) => {
+    const url = URL.createObjectURL(blob), img = new Image();
+    img.onload = () => {
+      const k = Math.min(1, 360 / Math.max(img.naturalWidth, img.naturalHeight));
+      const c = document.createElement("canvas");
+      c.width = Math.max(1, Math.round(img.naturalWidth * k)); c.height = Math.max(1, Math.round(img.naturalHeight * k));
+      const g = c.getContext("2d");
+      g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(img, 0, 0, c.width, c.height);
+      URL.revokeObjectURL(url);
+      try { res(c.toDataURL("image/jpeg", 0.85)); } catch (e) { rej(e); }
+    };
+    img.onerror = () => { URL.revokeObjectURL(url); rej(new Error("image")); };
+    img.src = url;
+  });
+}
+/* 백업 파일(현황판·기존 약국이)의 사진을 더함: 이 현황판에 없는 열쇠만(있는 사진은 덮지 않음) */
+async function photoMerge(pics){
+  if (!pics || typeof pics !== "object" || Array.isArray(pics)) return 0;
+  const have = await boardPhotos.all();
+  let n = 0;
+  for (const k of Object.keys(pics)){
+    if (k.length > 300 || have[k] || !photoOk(pics[k])) continue;
+    try { await boardPhotos.set(k, pics[k]); n++; } catch (e) { break; }
+  }
+  if (n) photoSeen.clear();
+  return n;
+}
+/* 식약처 낱알식별 등록 사진(클로드 약국이와 같은 목록 파일 docs/mfds-pill-photos.json): 제품이 하나로 확인될 때만.
+   웹사이트판은 ../docs/의 파일을 읽어 사진을 보여 주고, Claude판은 Claude 화면이 바깥 사진을 막아 아티팩트에 함께 올린 파일을 읽어 고리만 보여 줌 */
+const PILL_IMAGE = "https://nedrug.mfds.go.kr/pbp/cmn/itemImageDownload/";
+const PILL_QUALIFIERS = /(?:\s*(?:\((?:[^()]|\([^()]*\))*\)|\[[^\]]*\]))+\s*$/;
+const PILL_STRENGTH_END = new RegExp(SHOT_STRENGTH + "$", "i");
+function pillNameKey(name){
+  return shotText(name).toLowerCase().replace(/\s+/g, "")
+    .replace(/(\d)(마이크로그[램람]|[μu]g)/g, "$1mcg").replace(/(\d)밀리그[램람]/g, "$1mg")
+    .replace(/(\d)밀리리터/g, "$1ml").replace(/(\d)그[램람]/g, "$1g").replace(/(\d)단위/g, "$1iu")
+    .replace(/\d+\.\d+(?=mcg|mg|ml|g|iu|%|\/)/g, n => String(Number(n)))
+    .replace(/(\d)(mcg|mg|ml|g|iu|%)(?=\/\d+(?:\.\d+)?\2(?:$|\/|\())/g, "$1");
+}
+function pillInputKey(line){
+  const name = str(line).trim().replace(/^(?:\d+[.)]\s+|[-•·*]\s*)/, "")
+    .split(/\s+(?=하루|매일|아침|점심|저녁|취침|자기\s*전|식[전후]|필요\s*시|(?:\d+\s*[회일]|(?:\d+(?:[./]\d+)?|반|한|두|세)\s*(?:정|알|캡슐))(?=\s|$))/, 1)[0]
+    .replace(/\s*\((?:정신건강의학과|정신과|내과|가정의학과|신경과|비뇨기과)\)\s*$/, "");
+  return pillNameKey(name);
+}
+function buildPillPhotoIndex(rows){
+  const index = new Map();
+  const add = (key, product) => {
+    if (key) index.set(key, index.has(key) && index.get(key) !== product ? null : product);
+  };
+  for (const row of arr(rows)){
+    const [name, code, image] = arr(row);
+    if (!/^\d{9}$/.test(code) || typeof name !== "string") continue;
+    const product = image && /^[A-Za-z0-9_-]+$/.test(image) ? row : null;
+    const full = pillNameKey(name), base = full.replace(PILL_QUALIFIERS, "");
+    add(full, product);
+    /* 괄호에 별도 제형·함량·수출 구분이 적힌 품목은 줄인 이름으로 보여 주지 않음 */
+    const short = /수출용|서방|장용|구강붕해|코팅|연질|경질|\d+(?:mcg|mg|ml|g|%)/.test(full.slice(base.length)) ? null : product;
+    if (base !== full) add(base, short);
+    const strength = base.match(PILL_STRENGTH_END);
+    if (!strength) continue;
+    const stem = base.slice(0, strength.index);
+    add(stem, null);
+    const form = stem.match(FORM_END);
+    if (form){
+      const brand = stem.slice(0, form.index);
+      /* 제형을 생략하면 같은 함량의 다른 제형도 후보에 넣어 모호한 이름을 막음 */
+      if (brand) add(brand + strength[0], ["정","캡슐","캅셀"].includes(form[0]) ? short : null);
+    }
+  }
+  return index;
+}
+let pillPhotoRequest = null, pillPhotoFailed = 0;
+function pillPhotoIndex(){
+  if (!IN_CLAUDE && !/^https?:$/.test(location.protocol)) return null;
+  if (!pillPhotoRequest && Date.now() - pillPhotoFailed > 30000){   /* 못 읽었으면 30초 뒤에 다시(약을 적는 동안 자꾸 묻지 않게) */
+    pillPhotoRequest = fetch(IN_CLAUDE ? "docs/mfds-pill-photos.json" : "../docs/mfds-pill-photos.json", {referrerPolicy:"no-referrer"})
+      .then(r => { if (!r.ok) throw new Error("photo index"); return r.json(); })
+      .then(data => buildPillPhotoIndex(data && data.items))
+      .catch(() => { pillPhotoRequest = null; pillPhotoFailed = Date.now(); return null; });
+  }
+  return pillPhotoRequest;
+}
+function pillFigure([name, code, image]){
+  if (IN_CLAUDE) return el("div", {class:"pill-figure"},
+    el("a", {href:NEDRUG_ITEM + code, target:"_blank", rel:"noopener noreferrer", text:"식약처 등록 사진 보기"}),
+    el("div", {class:"src", text:name}));
+  const img = el("img", {alt:name + " 식약처 등록 사진", loading:"lazy", decoding:"async", referrerpolicy:"no-referrer"});
+  const link = el("a", {href:NEDRUG_ITEM + code, target:"_blank", rel:"noopener noreferrer", title:name, text:"식약처 · " + name});
+  img.addEventListener("error", () => img.replaceWith(el("span", {class:"src", text:"식약처 사진을 불러오지 못했습니다."})), {once:true});
+  img.src = PILL_IMAGE + image;
+  return el("figure", {class:"pill-figure"}, img, el("figcaption", null, link));
+}
+/* 약 사진 칸. '사진 넣기'·'바꾸기'는 붙여 넣는 칸(Ctrl+V, 오른쪽 단추 붙여넣기, 그림 고르기)을 열고, 칸 어디에나 끌어 놓아도 됨.
+   이 칸에 붙인 그림은 약 목록 읽기(회원 화면 Ctrl+V)로 가지 않음.
+   hasNaver: 카드에 이미 '인터넷에서 찾기 (네이버)'가 있으면(내장 자료 없는 약) 같은 고리를 또 두지 않음 */
+function photoBox(x, hasNaver){
+  const keys = photoKeys(x), key = keys[0], name = str(x.input), q = webQuery(x) || drugName(x.input) || name;
+  const S = scanNames(name), sq = S.near.length ? S.near[0] : drugName(x.input) || name;   /* 카드의 '식약처 의약품안전나라에서 찾기'와 같은 이름 */
+  const ck = keys.join("\n") + "\u0001" + pillInputKey(name);
+  const box = el("div", {class:"photo", tabindex:"0", "aria-label":name + " 약 사진 칸", title:"캡처한 약 사진을 붙여 넣거나 끌어 놓을 수 있습니다"});
+  const msg = el("span", {class:"status", role:"status"});
+  const find = el("a", {href:"https://nedrug.mfds.go.kr/searchDrug?itemName=" + encodeURIComponent(sq), target:"_blank", rel:"noopener", text:"식약처에서 약 사진 찾기"});
+  const naver = el("a", {href:"https://search.naver.com/search.naver?query=" + encodeURIComponent(q), target:"_blank", rel:"noopener noreferrer", referrerpolicy:"no-referrer", text:"네이버에서 사진 찾기"});
+  const links = hasNaver ? [find] : [find, naver];
+  const seen = photoSeen.get(ck) || {};
+  let url = seen.url || null, old = !!seen.old, product = seen.product || null, revision = 0, open = false;
+  const say = (t, err) => { msg.className = "status" + (err ? " err" : ""); msg.textContent = t; };
+  const zone = () => {
+    const z = el("textarea", {rows:"3", placeholder:"여기를 누르고 Ctrl+V (캡처한 약 사진)", "aria-label":name + " 약 사진 붙여 넣기"});
+    const pick = el("input", {type:"file", accept:"image/*", "aria-label":name + " 약 사진 파일 고르기"});
+    const close = el("button", {type:"button", class:"mini", text:"닫기"});
+    z.addEventListener("paste", e => {
+      e.stopPropagation(); e.preventDefault();
+      const f = clipImage(e.clipboardData);
+      if (f) put(f); else say("그림을 붙여 넣어 주세요.", true);
+    });
+    z.addEventListener("input", () => { z.value = ""; });
+    pick.addEventListener("change", () => { const f = imageFiles(pick.files, 1)[0]; pick.value = ""; if (f) put(f); else say("PNG나 JPG 그림을 골라 주세요.", true); });
+    close.addEventListener("click", () => { open = false; say(""); paint(); box.focus(); });
+    return el("div", {class:"photo-zone"}, z, el("div", {class:"btns"}, el("label", {class:"lrn-pick"}, "그림 고르기", pick), close));
+  };
+  const openZone = () => { open = true; say(""); paint(); const z = box.querySelector(".photo-zone textarea"); if (z) z.focus(); };
+  const paint = () => {
+    box.textContent = "";
+    if (url) box.append(el("img", {src:url, alt:name + " 사진 (" + (old ? "기존 약국이에서 넣은 것" : "직접 넣은 것") + ")"}),
+      el("span", {class:"src", text:old ? "기존 약국이에서 넣은 사진" : "직접 넣은 사진"}));
+    else if (product) box.append(pillFigure(product));
+    else box.append(el("span", {class:"what", text:"약 사진 없음"}));
+    if (open) box.append(zone(), ...links);
+    else if (url){
+      const chg = el("button", {type:"button", class:"mini", text:"바꾸기"});
+      chg.addEventListener("click", openZone);
+      const btns = el("div", {class:"btns"}, chg);
+      if (!old){   /* 기존 약국이의 사진은 읽기만 하므로 여기서 지우지 않음(바꾸면 현황판 사진이 먼저 나옴) */
+        const del = el("button", {type:"button", class:"mini", text:"지우기"});
+        twoStep(del, "한 번 더 누르면 지움", async () => {
+          try { await Promise.all(keys.map(k => boardPhotos.del(k))); photoSync(keys, box); await refresh(); say("직접 넣은 사진을 지웠습니다."); }
+          catch (e) { say("사진을 지우지 못했습니다.", true); }
+        });
+        btns.append(del);
+      }
+      box.append(btns, find);
+    } else {
+      const add = el("button", {type:"button", class:"mini", text:"사진 넣기"});
+      add.addEventListener("click", openZone);
+      box.append(add);
+      if (!product) box.append(...links);
+    }
+    box.append(msg);
+  };
+  const refresh = async () => {
+    const current = ++revision;
+    let saved = null, fromOld = false;
+    for (const k of keys){ saved = await boardPhotos.get(k); if (saved) break; }
+    if (!saved) for (const k of keys){ saved = await oldPhotos.get(k); if (saved){ fromOld = true; break; } }
+    const index = !saved ? await pillPhotoIndex() : null;
+    if (current !== revision) return;
+    const p = (index && index.get(pillInputKey(name))) || null;
+    photoSeen.set(ck, {keys, url:saved, old:fromOld, product:p});
+    if (!box.isConnected || (saved === url && fromOld === old && p === product)) return;   /* 그대로면 다시 그리지 않음 */
+    url = saved; old = fromOld; product = p; paint();
+  };
+  const put = async blob => {
+    if (!blob || !/^image\//.test(str(blob.type))){ say("그림 파일이 아닙니다.", true); return; }
+    if (!key){ say("약 이름을 알 수 없어 사진을 넣지 못했습니다.", true); return; }
+    const current = ++revision;
+    say("사진을 넣는 중입니다.");
+    try {
+      const data = await shrinkImage(blob);
+      if (current !== revision) return;
+      await boardPhotos.set(key, data);
+      if (current !== revision) return;
+      url = data; old = false; open = false; paint();
+      say("사진을 기억했습니다. 같은 약·같은 함량이면 다른 회원 카드에도 나옵니다.");
+      photoSync(keys, box);
+      photoSeen.set(ck, {keys, url:data, old:false, product});
+    } catch (e) {
+      if (current === revision) say(e && e.message === "image" ? "그림을 읽지 못했습니다. 다시 캡처해 주세요." : "사진을 넣지 못했습니다. 이 화면에서 저장이 막혀 있을 수 있습니다.", true);
+    }
+  };
+  box.addEventListener("paste", e => {
+    const f = clipImage(e.clipboardData);
+    if (!f) return;
+    e.preventDefault(); e.stopPropagation(); put(f);
+  });
+  /* 칸 안에 끌어 놓은 것은 페이지가 그 그림·주소로 넘어가지 않게 막고, 그림 파일만 받음 */
+  box.addEventListener("dragover", e => { if (e.dataTransfer){ e.preventDefault(); box.classList.add("drop"); } });
+  box.addEventListener("dragleave", e => { if (!box.contains(e.relatedTarget)) box.classList.remove("drop"); });
+  box.addEventListener("drop", e => {
+    box.classList.remove("drop");
+    if (!e.dataTransfer) return;
+    e.preventDefault(); e.stopPropagation();
+    const f = imageFiles(e.dataTransfer.files, 1)[0];
+    if (f) put(f); else say("그림 파일만 넣을 수 있습니다. 인터넷 사진은 캡처해서 붙여 넣어 주세요.", true);
+  });
+  box._keys = keys; box._refresh = refresh;
+  paint();
+  refresh();
+  return box;
+}
+
 function drugCard(m, x, ids, flagged){
   const off = offOf(x), multi = off.length > 1, kv = el("dl", {class:"kv"}), S = scanNames(str(x.input)), unk = S.unk, lr = off.length ? null : learnOf(x);
   const row = (k, ...v) => kv.append(el("dt", {text:k}), el("dd", null, ...v));
@@ -3054,7 +3367,7 @@ function drugCard(m, x, ids, flagged){
       nearText(S) ? el("span", {class:"tag mid", title:"입력한 이름과 한 글자 다른 국내 제품명으로 알아봄", text:nearText(S)}) : null,
       flagged.has(str(x.input)) ? el("span", {class:"tag mid", text:"확인할 점 있음"}) : null),
     plainLine(x),
-    kv);
+    el("div", {class:"drug-body"}, kv, photoBox(x, !off.length && !!webQuery(x))));
   card._lk = learnKeys(x);   /* 배운 약을 기억·고친 뒤 알림을 붙일 카드 찾기 */
   return card;
 }
@@ -3394,19 +3707,24 @@ function importOld(){
 }
 $("importOld").addEventListener("click", importOld);
 $("addMember").addEventListener("click", () => { const m = addMember(); focusDrugs = true; go("#m-" + m.id); });
-$("backupSave").addEventListener("click", () => {
+/* "A과 B를", "A, B, C를"처럼 목록 끝 낱말에 맞는 토씨 */
+const hasBatchim = w => { const c = str(w).charCodeAt(str(w).length - 1) - 0xAC00; return c >= 0 && c <= 11171 && c % 28 !== 0; };
+const listObj = list => (list.length === 2 ? list[0] + (hasBatchim(list[0]) ? "과 " : "와 ") + list[1] : list.join(", ")) + (hasBatchim(list[list.length - 1]) ? "을" : "를");
+$("backupSave").addEventListener("click", async () => {
   saveNow();
+  const pics = await boardPhotos.all(), picN = Object.keys(pics).length;   /* 약 사진(2026-12-25)도 함께 */
   const name = "약국이현황판_백업_" + today() + ".json";
-  const text = JSON.stringify({app:"약국이 현황판", v:1, saved:new Date().toISOString(), members:db.members, logs:db.logs, learned:arr(db.learned)}, null, 1);
+  const text = JSON.stringify({app:"약국이 현황판", v:1, saved:new Date().toISOString(), members:db.members, logs:db.logs, learned:arr(db.learned), photos:pics}, null, 1);
+  const what = ["회원 " + db.members.length + "명의 기록"].concat(arr(db.learned).length ? ["배운 약 " + db.learned.length + "개"] : [], picN ? ["약 사진 " + picN + "장"] : []);
   saveFile(name, text, "application/json")
-    .then(() => dataMsg("회원 " + db.members.length + "명의 기록" + (arr(db.learned).length ? "과 배운 약 " + db.learned.length + "개를" : "을") + " 백업 파일로 내려받았습니다."))
+    .then(() => dataMsg(listObj(what) + " 백업 파일로 내려받았습니다."))
     .catch(e => dataMsg(e && e.code === "declined" ? "내려받기를 취소했습니다." : "백업 파일을 내려받지 못했습니다.", true));
 });
 $("backupLoad").addEventListener("change", e => {
   const f = e.target.files && e.target.files[0];
   if (!f) return;
   const r = new FileReader();
-  r.onload = () => {
+  r.onload = async () => {
     try {
       const v = JSON.parse(String(r.result).replace(/^﻿/, ""));
       if (v && v.app === "약국이 현황판" && Array.isArray(v.members)){
@@ -3421,11 +3739,14 @@ $("backupLoad").addEventListener("change", e => {
         });
         const ln = learnMerge(v.learned);
         anaCache.clear(); saveNow();
-        dataMsg("불러왔습니다. 새 회원 " + add + "명, 더 새 기록으로 바뀐 회원 " + upd + "명, 날짜별 기록 " + days + "일" + (ln ? ", 배운 약 " + ln + "개" : "") + ".");
+        const pn = await photoMerge(v.photos);   /* 약 사진: 이 현황판에 없는 것만 */
+        dataMsg("불러왔습니다. 새 회원 " + add + "명, 더 새 기록으로 바뀐 회원 " + upd + "명, 날짜별 기록 " + days + "일" + (ln ? ", 배운 약 " + ln + "개" : "") + (pn ? ", 약 사진 " + pn + "장" : "") + ".");
       } else if (v && Array.isArray(v.list)){
         const pl = syncPlan(v.list); applyPlan(pl);
         const ln = learnMerge(v.learned); if (ln) saveNow();   /* 클로드 약국이 백업 파일의 배운 약(같은 모양) */
-        dataMsg(planText(pl, "약국이 백업 파일") + (ln ? " 배운 약 " + ln + "개를 더했습니다." : ""));
+        const pn = await photoMerge(v.photos);   /* 클로드 약국이 백업 파일의 약 사진(같은 열쇠 규칙), 이 현황판에 없는 것만 */
+        const more = [ln ? "배운 약 " + ln + "개" : "", pn ? "약 사진 " + pn + "장" : ""].filter(Boolean);
+        dataMsg(planText(pl, "약국이 백업 파일") + (more.length ? " " + listObj(more) + " 더했습니다." : ""));
       } else throw new Error("shape");
       paint();
     } catch (x) { dataMsg("백업 파일을 읽지 못했습니다. 약국이나 약국이 현황판에서 내려받은 .json 파일인지 확인해 주세요.", true); }
