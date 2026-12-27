@@ -178,11 +178,12 @@ def main(data, dry=False):
                 return i
         return None
 
-    # 1) 허가사항
+    # 1) 허가사항. 받아 둔 대표 품목이 주사제이거나 흔히 쓰는 제품과 쓰임이 달라, 먹는 약의 "국내 허가"로 보이면 틀리는 것은 뺌(2026-12-27):
+    #    아스피린 = 알타질주(암성동통), 아세트아미노펜 = 프로파인퓨전주(정맥 투여가 필요한 경우), 락툴로오스 = 레보락시럽(간성혼수만)
     lab = {}
     for i in ids:
         l = labels.get(i)
-        if not l or not l.get("efficacy"):
+        if not l or not l.get("efficacy") or i in ("aspirin", "acetaminophen", "lactulose"):
             continue
         name = re.split(r"\((?![^()]*수출)", l.get("name", ""))[0].strip() or l.get("name", "")
         lab[i] = [l["itemSeq"], name, l.get("company", ""), l.get("revised", ""), clean(l["efficacy"]), clean(l.get("note", ""))]
