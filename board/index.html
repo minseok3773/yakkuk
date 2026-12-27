@@ -194,6 +194,8 @@ details.care summary > * + *{margin-left:8px}
 .gitem:first-of-type{border-top:0;padding-top:0}
 .gitem label{font-size:13px;color:var(--muted);font-weight:500}
 .gitem h3{font-size:16px;color:var(--ink)}
+.week-slots{display:inline-flex;flex-wrap:wrap;gap:4px 12px;align-items:center;font-size:13px}
+.week-slots[hidden]{display:none}
 .ai-text{white-space:pre-wrap;background:var(--note-bg);border-radius:8px;padding:10px 12px;font-size:14.5px;line-height:1.65}
 .ask-paste{display:flex;flex-direction:column;gap:8px;border:1px dashed var(--line);border-radius:8px;padding:10px}
 .ask-paste textarea{min-height:80px;font-size:13.5px}
@@ -237,8 +239,8 @@ details.desk summary{cursor:pointer;font-weight:600;font-size:15px}
   .p-guide h1{font-size:26pt}
   .p-drug{border:2px solid #000;border-radius:8pt;padding:8pt 12pt;margin:0 0 10pt;break-inside:avoid}
   .p-drug h2{font-size:21pt;margin:0 0 4pt}
-  .p-drug p{font-size:15pt;margin:2pt 0;line-height:1.45}
-  .p-drug b{display:inline-block;min-width:6.5em}
+  .p-drug p{display:flex;gap:.6em;font-size:15pt;margin:2pt 0;line-height:1.45}
+  .p-drug b{flex:none;min-width:6.6em}
   .p-foot{font-size:15pt;font-weight:600;margin-top:10pt;line-height:1.5}
   .p-week table{width:100%;border-collapse:collapse;font-size:15pt}
   .p-week th,.p-week td{border:2px solid #000;height:16mm;text-align:center}
@@ -2956,7 +2958,7 @@ function overallCard(m){
 function paintOverall(m){ const box = $("aiBox"); if (!box) return; box.textContent = ""; const c = linesOf(m).length ? overallCard(m) : null; if (c) box.append(c); }
 /* 쉬운 안내문 다듬기 */
 let guideNote = "";
-function guideItems(m){ return linesOf(m).map((line, i) => { const g = guideOf(m, line, i); return {key:g.key, name:drugName(line) || line, when:g.when, use:g.use, tell:g.tell}; }); }
+function guideItems(m){ return linesOf(m).map((line, i) => { const g = guideOf(m, line, i); return {key:g.key, name:drugCall(line) || line, when:g.when, use:g.use, tell:g.tell}; }); }
 function guidePrompt(m){
   return AI_RULES + "\n\n이번 일: 정신재활시설 회원에게 줄 약 안내문을 다듬는다. 아래 JSON 목록의 use(무엇을 돕나요)와 tell(이럴 땐 말해 주세요)을 회원이 읽기 쉬운 아주 쉬운 우리말(해요체)로 다듬어라.\n"
     + "지킬 것: 뜻을 바꾸지 않는다. 새로운 의학 내용을 더하지 않는다. 약을 끊거나 줄이라는 말을 쓰지 않는다. use는 한두 문장, tell은 짧은 문장 2~4개를 ' / '로 이어 쓴다. "
@@ -3965,8 +3967,26 @@ const EASY_ING = {
   domperidone:["구역과 구토를 줄여 주는 약이에요.", "가슴이 두근거리거나 어지러워요 / 몸이 떨리거나 뻣뻣해요"],
   mosapride:["음식이 잘 내려가도록 소화를 도와주는 약이에요.", "많이 피곤하거나 소변 색이 진해져요 / 눈이 노래져요"],
   finasteride:["전립선을 줄여 소변을 편하게 보도록 도와주는 약이에요.", "가슴이 커지거나 아파요 / 성욕이나 성기능이 달라졌어요"],
-  trimebutine:["장의 움직임을 고르게 해 배 아픔과 설사·변비를 줄여 주는 약이에요.", "몸에 발진이 생기거나 가려워요"]
+  trimebutine:["장의 움직임을 고르게 해 배 아픔과 설사·변비를 줄여 주는 약이에요.", "몸에 발진이 생기거나 가려워요"],
+  /* 2026-12-27: 리튬의 물·소금, 클로자핀의 열·변비·거른 날·담배처럼 회원이 알아 두어야 하는 것(허가사항에서 확인) */
+  lithium:["기분이 너무 들뜨거나 가라앉지 않게 도와주는 약이에요. 물은 평소처럼 넉넉히 마시고, 음식은 너무 싱겁지 않게 평소대로 먹어요.", "손이 많이 떨려요 / 토하거나 설사를 해요 / 땀을 많이 흘렸어요 / 비틀거리거나 말이 어눌해요"],
+  clozapine:["생각과 마음을 편안하게 해 주는 약이에요. 정해진 날에 꼭 피검사를 해요.", "변이 며칠째 안 나와요 / 열이 나거나 목이 아파요 / 가슴이 아프거나 숨이 차요 / 약을 이틀 넘게 못 먹었어요 / 담배를 끊거나 다시 피워요"],
+  valproate:["기분이 너무 들뜨거나 가라앉지 않게 하고 경련을 막아 주는 약이에요.", "배가 많이 아프거나 토해요 / 눈이나 피부가 노래졌어요 / 멍이 잘 들거나 피가 잘 안 멈춰요 / 많이 졸리고 멍해요"],
+  lamotrigine:["기분이 너무 들뜨거나 가라앉지 않게 하고 경련을 막아 주는 약이에요.", "몸에 발진이 생겼어요 / 입안이 헐거나 열이 나요 / 약을 며칠 못 먹었어요"],
+  carbamazepine:["경련을 막고 기분을 고르게 해 주는 약이에요.", "몸에 발진이 생겼어요 / 열이 나거나 목이 아파요 / 멍이 잘 들어요 / 많이 졸리거나 어지러워요"],
+  warfarin:["피가 굳어 혈관이 막히는 것을 막아 주는 약이에요. 정해진 날에 꼭 피검사를 해요.", "멍이 잘 들거나 피가 잘 안 멈춰요 / 검은 변을 보거나 소변이 붉어요 / 다른 약이나 건강식품을 새로 먹게 됐어요"],
+  naltrexone:["술을 줄이고 끊도록 도와주는 약이에요. 다른 병원에 가면 이 약을 먹는다고 꼭 말해요.", "속이 메스껍거나 머리가 아파요 / 배가 아프고 소변 색이 진해요 / 마음이 많이 가라앉아요"]
 };
+/* 내장 요약이 없는 성분(내장 규칙에만 있는 성분)의 '이럴 땐 말해 주세요': [성분, 글]. 허가사항에서 확인. 없으면 식약처 분류로(CLS_TELL) */
+const TELL_RULE = [
+  [["isotretinoin", "acitretin", "alitretinoin"], "임신했거나 임신하려고 해요 / 마음이 많이 가라앉아요 / 머리가 많이 아프거나 앞이 흐려요"],
+  [["disulfiram"], "술을 마셨어요 / 얼굴이 빨개지고 가슴이 두근거려요 / 눈이나 피부가 노래졌어요"],
+  [["montelukast"], "마음이 가라앉거나 짜증이 많이 나요 / 잠을 잘 못 자거나 나쁜 꿈을 꿔요"],
+  [["levetiracetam", "brivaracetam", "perampanel"], "짜증이 많이 나거나 마음이 가라앉아요 / 많이 졸리거나 어지러워요"],
+  [["prednisolone", "methylprednisolone", "dexamethasone", "prednisone", "triamcinolone", "hydrocortisone", "deflazacort"], "잠이 안 오거나 기분이 들떠요 / 목이 많이 마르고 소변이 잦아요 / 몸이 부어요"],
+  [["ethinyl estradiol", "drospirenone", "levonorgestrel", "desogestrel", "gestodene", "dienogest"], "다리가 붓고 아파요 / 가슴이 아프거나 숨이 차요 / 머리가 갑자기 심하게 아파요"]
+];
+const CLS_TELL = [[/^0396/, /당뇨약/], [/^0214/, /혈압/], [/^0213/, /이뇨제/], [/^0218/, /고지혈증/], [/^0238/, /변비약/], [/^0333/, /항응고/], [/^0141/, /항히스타민/], [/^0122/, /근이완제/]];
 const EASY = [
   [/항정신병약/, "생각과 마음을 편안하게 해 주는 약이에요.", "몸이 뻣뻣하거나 떨려요 / 가만히 있기 힘들어요 / 많이 졸리거나 어지러워요"],
   [/기분조절제/, "기분이 너무 들뜨거나 가라앉지 않게 도와주는 약이에요.", "손이 많이 떨려요 / 토하거나 설사를 해요 / 몸에 발진이 생겨요"],
@@ -3985,7 +4005,10 @@ const EASY = [
   [/전립선/, "소변을 편하게 보도록 도와주는 약이에요.", "일어설 때 어지러워요"],
   [/과민성 방광/, "소변을 너무 자주 보지 않게 도와주는 약이에요.", "입이 말라요 / 변이 잘 안 나와요 / 소변이 잘 안 나와요"],
   [/항응고|항혈소판/, "피가 굳어 혈관이 막히는 것을 막아 주는 약이에요.", "멍이 잘 들거나 피가 잘 안 멈춰요 / 검은 변을 봐요"],
-  [/혈압/, "혈압을 낮춰 주는 약이에요.", "일어설 때 어지러워요 / 다리가 붓거나 마른기침이 나요"],
+  [/베타 차단제/, "혈압과 맥박을 낮춰 심장을 편하게 해 주는 약이에요.", "많이 어지럽거나 맥박이 느려요 / 숨이 차요 / 많이 피곤해요"],
+  [/칼슘통로차단제/, "혈압을 낮춰 주는 약이에요.", "다리가 부어요 / 일어설 때 어지러워요"],
+  [/전환효소 억제제/, "혈압을 낮춰 주는 약이에요.", "마른기침이 계속 나요 / 얼굴이나 입술이 부어요 / 일어설 때 어지러워요"],
+  [/혈압/, "혈압을 낮춰 주는 약이에요.", "일어설 때 어지러워요"],
   [/고지혈증/, "피 속의 기름(콜레스테롤)을 낮춰 주는 약이에요.", "이유 없이 근육이 아파요"],
   [/갑상선/, "부족한 갑상선 호르몬을 채워 주는 약이에요.", "가슴이 두근거리거나 땀이 많이 나요 / 많이 피곤해요"],
   [/위산/, "속쓰림을 줄이고 위를 보호해 주는 약이에요.", "배가 계속 아파요 / 검은 변을 봐요"],
@@ -4001,26 +4024,107 @@ const EASY = [
   [/가래/, "끈적한 가래를 묽게 해서 잘 나오게 도와주는 약이에요.", "속이 메스껍거나 토해요 / 몸에 발진이 생기거나 가려워요"]
 ];
 const TELL_DEFAULT = "몸이 불편하거나 이상한 점이 있어요";
-function whenOf(line){
+/* 예전 기본 문장(2026-12-27 전에 저장된 base와 견줄 때만 씀) */
+function whenRaw(line){
   const s = str(line).replace(/^\s*(?:\d+\s*[.)]|[-•·*])\s*/, "").replace(/\([^)]*\)|\[[^\]]*\]/g, " ").replace(/[(\[].*$/, " ").replace(/\s+/g, " ").trim();
   const name = drugName(line);
   let rest = name && s.startsWith(name) ? s.slice(name.length) : s;
-  /* 앞에 붙은 용량을 모두 뗌 (예: "10000 1캡슐"). "1일 2회"처럼 숫자 뒤에 글자가 이어지면 그대로 둠 */
   const dose = /^\s*(?:\d+(?:[.,/]\d+)*\s*(?:mg|ml|mcg|μg|µg|g|iu|밀리그램|밀리그람|밀리|그램|정|캡슐|알|포|방울)(?![가-힣a-z])|\d+(?:[.,/]\d+)*(?=\s|$))/i;
   while (dose.test(rest)) rest = rest.replace(dose, "");
   rest = rest.trim();
   return rest.replace(/(\d+)\s*회/g, "$1번").replace(/취침\s*전/g, "자기 전").replace(/식후/g, "밥 먹고").replace(/식전/g, "밥 먹기 전").trim();
+}
+/* ---------- 안내문의 먹는 때를 쉬운 말로(2026-12-27 사용자가 고른 개선점) ----------
+   처방 약어(bid·hs·prn·1T#2·2-0-2)와 "(1일 2회)"처럼 괄호 속에 적은 것까지 바꾸고, 받은 일수(28일분)는 뺌. 먹는 때가 하나도 없으면 빈 글 */
+const WHEN_IN = /\d\s*(?:회|번|정|알|캡슐|포|매|장|단위|방울|시간마다)|\d\s*[tc]\b|1일|하루|매일|격일|아침|점심|저녁|취침|잠자기|자기 ?전|식전|식후|식간|식사|공복|필요|마다|매달|매월|첫째|둘째|셋째|넷째|[월화수목금토일]요일|\b(?:bid|tid|qid|qd|qod|q?hs|prn|ac|pc)\b/i;
+const WHEN_TIME = /하루|매일|아침|점심|저녁|오전|오후|자기|밤|밥|빈속|때|마다|매달|매월|번|요일|시간|[월화수목금토일]·|\d시/;
+/* 약어·처방 말 → 쉬운 말. 앞의 것부터 차례로 바꿈 */
+const WHEN_SAY = [
+  [/(?:[x×*/]\s*|총\s*)?\d+\s*(?:일|주|개월|달)\s*(?:분|치)|[x×*/]\s*(?:[2-9]|\d{2,3})\s*일(?:간)?(?![가-힣])|총\s*\d+\s*(?:정|t|캡슐|포)(?![a-z])/gi, " "],
+  [/\bq\.?\s?o\.?\s?d\b\.?|격일(?:로|제)?/gi, "하루 걸러 한 번"], [/\bb\.?\s?i\.?\s?d\b\.?/gi, "하루 2번"], [/\bt\.?\s?i\.?\s?d\b\.?/gi, "하루 3번"], [/\bq\.?\s?i\.?\s?d\b\.?/gi, "하루 4번"], [/\bq\.?\s?d\b\.?/gi, "하루 1번"],
+  [/\bq\s?(\d{1,2})\s?h(?:rs?)?\b/gi, "$1시간마다"], [/\bq\s?(\d{1,2})\s?w(?:ks?|eeks?)?\b/gi, "$1주마다"], [/\bq\.?\s?a\.?\s?m\b\.?/gi, "아침"], [/\bq\.?\s?p\.?\s?m\b\.?/gi, "저녁"],
+  [/\bq?\.?h\.?\s?s\b\.?/gi, "자기 전"], [/\bp\.?\s?r\.?\s?n\b\.?/gi, "필요할 때"], [/\ba\.?c\b\.?/gi, "밥 먹기 전"], [/\bp\.?c\b\.?/gi, "밥 먹고"], [/\bs\.?l\b\.?/gi, "혀 밑에 녹여"], [/\b(?:p\.?o|stat)\b\.?/gi, " "],
+  [/(\d{1,2})\s*am\b/gi, "아침 $1시"], [/(\d{1,2})\s*pm\b/gi, "저녁 $1시"], [/(^|[\s,])am\b/gi, "$1아침"], [/(^|[\s,])pm\b/gi, "$1저녁"], [/(\d+)\s*(?:iu|units?|u)\b/gi, "$1단위"],
+  [/(\d+(?:\s*[~∼-]\s*\d+)?)\s*(?:회|번)\s*\/\s*(?:일|day|d)(?![가-힣a-z])/gi, "하루 $1번"], [/(?:1일|하루|매일)\s*(?:에\s*)?(\d+(?:\s*[~∼-]\s*\d+)?)\s*(?:회|번)/g, "하루 $1번"], [/(^|[\s,(])1일(?=\s|\d)/g, "$1하루"],
+  [/(^|[\s,])1\s*회(?:량|에|당)?\s*(?=(?:\d+(?:\.\d+)?|반)\s*(?:정|캡슐|포|알|mg|ml|단위|방울|매|장))/gi, "$1한 번에 "], [/(\d+)\s*회/g, "$1번"],
+  [/취침\s*(\d+\s*(?:시간|분))\s*전/g, "자기 $1 전"], [/취침(?:\s*(?:직전|전|시))?(?:에)?|잠(?:자기|들기)\s*(?:직전|전)(?:에)?|자기\s*(?:직전|전)(?:에)?/g, "자기 전"],
+  [/매\s*(?:식|끼)\s*후/g, "세 끼 밥 먹고"], [/매\s*(?:식|끼)\s*전/g, "세 끼 밥 먹기 전"], [/식후\s*(?:즉시|바로|직후)|식사?\s*직후/g, "밥 먹고 바로"], [/식사?\s*직전|식전\s*바로/g, "밥 먹기 바로 전"],
+  [/식사?\s*후\s*(\d+\s*(?:분|시간))(?:\s*(?:뒤|후))?/g, "밥 먹고 $1 뒤"], [/식사?\s*전\s*(\d+\s*(?:분|시간))(?:\s*전)?/g, "밥 먹기 $1 전"], [/식사\s*(?:와\s*함께|도중|중|시|하면서)(?:에)?/g, "밥 먹으면서"], [/식간/g, "밥과 밥 사이"],
+  [/식사?\s*후/g, "밥 먹고"], [/식사?\s*전/g, "밥 먹기 전"], [/공복\s*(?:에|시)?/g, "빈속에"], [/필요\s*(?:시|할\s*때|때)(?:에|마다)?/g, "필요할 때"],
+  [/(아침|점심|저녁)(?=밥|빈속)/g, "$1 "], [/(아침|점심|저녁|자기 전)\s*[,/·&+]?\s*(?=아침|점심|저녁|자기 전)/g, "$1, "]
+];
+const WHEN_IF = {통증:"아플 때", 두통:"머리 아플 때", 편두통:"머리 아플 때", 치통:"이가 아플 때", 불안:"불안할 때", 초조:"초조할 때", 불면:"잠이 안 올 때", 발열:"열날 때", 고열:"열날 때", 변비:"변이 안 나올 때", 설사:"설사할 때", 기침:"기침할 때", 구토:"토할 때", 구역:"속이 메스꺼울 때", 오심:"속이 메스꺼울 때",
+  복통:"배 아플 때", 경련:"경련할 때", 근육통:"근육이 아플 때", 생리통:"생리로 배 아플 때", 소화불량:"소화가 안 될 때", 코막힘:"코가 막힐 때", 긴장:"긴장될 때", 흥분:"흥분될 때", 가려움:"가려울 때", 소양감:"가려울 때", 호흡곤란:"숨찰 때", 흉통:"가슴 아플 때", 어지러움:"어지러울 때", 속쓰림:"속 쓰릴 때"};
+/* 먹는 수: 0.5정·1/2T → 반 알, 1T → 1정 */
+const unitOf = (u, line) => /^(?:c|cap|캡)/i.test(u || "") || !u && /캡슐/.test(line) ? "캡슐" : /^(?:p|포)/i.test(u || "") ? "포" : "정";
+const amtSay = (n, u) => n === 0.5 ? (u === "정" ? "반 알" : "반 " + u) : n + u;
+/* 약 이름 뒤에 바로 이어진 먹는 때("변비시", "매식후", "격일", "SL")는 이름에서 뺌. 저장 열쇠(nameKey)가 바뀌지 않게 drugName은 그대로 둠 */
+const WHEN_CUT = new RegExp("^(?:매(?:식|끼|일|주|월|달)|격일|식간|공복|필요|(?:" + Object.keys(WHEN_IF).join("|") + ")(?:시(?:에)?|때)?$|(?:bid|tid|qid|qd|qod|q?hs|prn|ac|pc|sl|po|stat|qam|qpm|am|pm)\\.?$|q\\d)", "i");
+function drugCall(line){
+  const w = drugName(str(line).normalize("NFKC")).split(" "), i = w.findIndex((x, n) => n && WHEN_CUT.test(x));
+  return (i > 0 ? w.slice(0, i) : w).join(" ");
+}
+function whenOf(line){
+  const s = str(line).normalize("NFKC").replace(/^\s*(?:\d+\s*[.)]|[-•·*])\s*/, ""), name = drugCall(s), num = "(\\d+(?:\\.\\d+)?|1/2|½)", val = x => /\//.test(x) || x === "½" ? 0.5 : parseFloat(x);
+  /* 괄호 속은 먹는 때가 적힌 것만(진료과·성분은 뺌) */
+  const extra = (s.match(/\([^()]*\)|\[[^\[\]]*\]/g) || []).map(x => x.slice(1, -1).trim()).filter(x => WHEN_IN.test(x) && !DEPT.test(x)).map(x => x.slice(x.search(WHEN_IN)));
+  const bare = s.replace(/\([^()]*\)|\[[^\[\]]*\]/g, " ").replace(/[(\[].*$/, " ").replace(/\s+/g, " ").trim();
+  let t = name && bare.startsWith(name) ? bare.slice(name.length) : bare;
+  t = t.replace(/^\d+[가-힣a-z]{2,}?(?:정|캡슐|시럽|액|산|과립|패취|패치)(?=$|[\s\d])/i, "");   /* 이름 속 숫자(타이레놀8시간이알서방정)의 뒷부분 */
+  const dose = /^\s*(?:\d+(?:[.,/]\d+)*\s*(?:mg|ml|mcg|μg|g|iu|밀리그램|밀리그람|밀리|그램)(?![가-힣a-z])(?:\s*\/\s*\d+(?:[.,]\d+)?\s*(?:mg|ml|g)?)?|\d+(?:[.,/]\d+)*(?=\s+\S|\s*$)(?!\s*(?:정|t\b|tab|c\b|cap|캡슐|알|p\b|포|회|번|매(?![일주월달식끼])|장|단위|u\b|방울|시간|주|일|개월|-|#))|\d+\s*(?:단위|iu|u)\s*\/\s*ml)/i;
+  /* "1mg 아침 2mg 저녁"처럼 때마다 다른 용량이면 앞의 용량도 남김 */
+  if ((t.match(/\d\s*(?:mg|밀리그[램람])(?![가-힣a-z])/gi) || []).length < 2 || !/^\s*\d+(?:\.\d+)?\s*(?:mg|밀리그[램람])\s*(?:아침|점심|저녁|자기|취침|am\b|pm\b|hs\b)/i.test(t)) while (dose.test(t)) t = t.replace(dose, "");
+  t = [t.trim()].concat(extra).filter(Boolean).join(", ");
+  /* 1T#2 = 하루 1정을 2번으로 나눔, 2-0-2 = 아침·점심·저녁(·자기 전) */
+  t = t.replace(new RegExp(num + "\\s*(t|tabs?|정|c|caps?|캡슐|p|포)?\\s*#\\s*(\\d)", "gi"), (x, a, u, b) => { const n = val(a), each = n / b, w = unitOf(u, line); return " 하루 " + b + "번" + (Number.isInteger(each * 2) ? " " + amtSay(each, w) + (b > 1 ? "씩" : "") : " (하루 " + amtSay(n, w) + "을 나눠서)") + " "; });
+  t = t.replace(/(^|[\s,])(\d(?:\.5)?)\s*-\s*(\d(?:\.5)?)\s*-\s*(\d(?:\.5)?)(?:\s*-\s*(\d(?:\.5)?))?(?=$|[\s,])/g, (x, p, ...v) => p + ["아침", "점심", "저녁", "자기 전"].map((w, i) => +v[i] ? w + " " + amtSay(+v[i], unitOf("", line)) : "").filter(Boolean).join(", "));
+  t = t.replace(new RegExp(num + "\\s*(tablets?|tabs?|t|capsules?|caps?|c|p)(?![a-z])", "gi"), (x, a, u) => amtSay(val(a), unitOf(u, line)) + " ").replace(/(?:^|\s)(?:0\.5|1\/2|½)\s*정/g, " 반 알");
+  WHEN_SAY.forEach(([re, to]) => { t = t.replace(re, to); });
+  t = t.replace(/([가-힣]{2,4})\s?(?:시(?:에)?|때)(?=$|[\s,])/g, (x, w) => WHEN_IF[w] || x);
+  /* 먹는 수가 앞에 오면("1정 하루 2번") 뒤로 */
+  t = t.replace(/\s+/g, " ").trim().replace(/^((?:반 알|반 캡슐|\d+(?:\.\d+)?(?:정|캡슐|포|알)))(?:씩)?[ ,]+(?=하루|아침|점심|저녁|자기 전|밥|빈속|필요할|[가-힣 ]{1,8} 때)(.+)$/, (x, a, r) => r + " " + a + (/하루 [2-9]|,/.test(r) ? "씩" : ""));
+  t = t.replace(/(?:\s*,\s*)+/g, ", ").replace(/^[\s,·/~-]+|[\s,·/~-]+$/g, "").replace(/\s+/g, " ").trim();
+  return WHEN_TIME.test(t) ? t : "";
+}
+/* 먹는 약이 아니면 물음말을 바꿈(주사는 '언제 맞나요'). 줄에 적힌 이름으로 */
+const SHOT_WORD = /주사|프리필드|시린지|바이알|앰플|솔로스타|퀵펜|플렉스펜|플렉스터치|펜필|인슐린|서스티나|트린자|하피에라|메인테나|아심투파이|콘스타|퍼세리스|데카노|데포|란투스|투제오|트레시바|레버미어|레벨미어|노보래피드|노보믹스|노보로그|휴마로그|휴물린|애피드라|피아스프|룸제브|베이사글라|바살로그|믹스타드|인슐라타드|라이조덱|솔리쿠아|줄토피|오젬픽|위고비|삭센다|빅토자|트루리시티|마운자로|바이에타/;
+const ASKS = [
+  ["언제 맞나요", s => SHOT_WORD.test(s) || /[가-힣]{2,}주(?=$|[\s\d(])/.test(drugName(s))],
+  ["언제 들이마시나요", s => /흡입|에보할러|할러|헬러|디스커스|레스피맷|레스피마트|엘립타|제뉴에어|네뷸/.test(s)],
+  ["언제 붙이나요", s => /패취|패치|디트랜스|플라스타|플라스터|카타플|파스(?![가-힣])|첩부/.test(s)],
+  ["언제 넣나요", s => /점안|안약|안연고|점이|점비|좌제|좌약|질정|질연질|관장/.test(s)],
+  ["언제 뿌리나요", s => /나잘|비강|비액|스프레이/.test(s)],
+  ["언제 바르나요", s => { const c = scanNames(s).cls; return /연고|크림|로션|외용|네일라카/.test(s) || /겔(?![가-힣])/.test(s) && (!c.length || c.some(x => LOCAL_CLS.test(x))); }]
+];
+const askOf = line => { const s = str(line).normalize("NFKC"), a = ASKS.find(x => x[1](s)); return a ? a[0] : "언제 먹나요"; };
+/* 일주일 체크표에 쓸 칸: 먹는 약의 '언제'에서 찾음(필요할 때 먹는 약, 주사·붙이는 약은 뺌) */
+const SLOTS = ["아침", "점심", "저녁", "자기 전"];
+function slotsOf(items){
+  const on = new Set(); let un = 0;
+  items.filter(g => g.ask === "언제 먹나요" && !(/때/.test(g.when) && !/아침|점심|저녁|자기 전|하루 \d/.test(g.when)) && !/마다|매달|매월/.test(g.when.replace(/\d+시간마다/, ""))).forEach(g => {
+    const w = g.when, my = [[/아침|오전/, 0], [/점심|낮/, 1], [/저녁|오후/, 2], [/자기|밤/, 3]].filter(x => x[0].test(w)).map(x => x[1]), n = +(w.match(/하루 (\d)/) || [])[1];
+    const l = my.length ? my : /세 끼/.test(w) || n === 3 ? [0, 1, 2] : n === 2 ? [0, 2] : n >= 4 ? [0, 1, 2, 3] : [];
+    if (!l.length) un++;
+    l.forEach(i => on.add(SLOTS[i]));
+  });
+  return un || !on.size ? SLOTS.slice() : SLOTS.filter(s => on.has(s));   /* 때를 모르는 약이 있으면 네 칸 모두 */
 }
 function guideDefault(line){
   /* 약국이가 모르는 성분이 더 든 약(코푸정·종합비타민 등)은 아는 성분 하나의 쓰임이 그 약의 쓰임이 아닐 수 있어, '무엇을 돕나요'는 제품 전체의 식약처 분류로 쓰고
      분류의 쉬운 말이 없으면 비워 둠(2026-12-18). 내장 자료가 없는 약도 분류로 씀. 이럴 땐 말해 주세요는 아는 성분으로 씀 */
   const S = scanNames(line), lm = S.off, ip = ingPlain(S, line), part = noText(S) || ip !== undefined, ing = lm.map(o => o.k[0]).find(k => EASY_ING[k]);
   const cp = ip === undefined ? clsPlain(S) : ip, cu = cp ? easyUse(cp.main[0]) : "";
-  if (ing) return {when:whenOf(line), use:part ? cu : EASY_ING[ing][0], tell:EASY_ING[ing][1]};
+  /* 정신과 주사: 주사 맞은 곳과 놓친 날도 말해 달라고 */
+  const shot = askOf(line) === "언제 맞나요" && lm.some(o => /항정신병약/.test(o.cls)) ? " / 주사 맞은 곳이 붓거나 아파요 / 주사 맞는 날에 못 갔어요" : "";
+  if (ing) return {when:whenOf(line), use:part ? cu : EASY_ING[ing][0], tell:EASY_ING[ing][1] + shot};
   const uses = [], tells = [];
   if (!(ip && ip.src === "식약처 분류")) lm.forEach(o => { const c = o.k[0] === "aspirin" && aspirinKeys(line, S)[0] !== "clot" ? "해열진통제" : o.cls, e = EASY.find(p => p[0].test(c)); if (e){ if (!uses.includes(e[1])) uses.push(e[1]); e[2].split(" / ").forEach(x => { if (!tells.includes(x)) tells.push(x); }); } });
+  if (!tells.length){
+    const own = TELL_RULE.find(r => S.rule.some(g => r[0].includes(g))), row = own || !lm.length && CLS_TELL.find(r => S.cls.some(c => r[0].test(c)));
+    if (row) tells.push(own ? own[1] : EASY.find(e => e[0].source === row[1].source)[2]);
+  }
   const lp = !lm.length && !cu ? learnPlain({input:line}) : null;   /* 배운 약(2026-12-24): 쓰임을 쉬운 말로 바꿀 수 있을 때만 */
-  return {when:whenOf(line), use:part ? cu : uses.join(" ") || (lm.length ? "" : cu || (lp && !lp.raw ? easyUse(lp.main[0]) : "")), tell:(tells.length ? tells : [TELL_DEFAULT]).join(" / ")};
+  return {when:whenOf(line), use:part ? cu : uses.join(" ") || (lm.length ? "" : cu || (lp && !lp.raw ? easyUse(lp.main[0]) : "")), tell:(tells.length ? tells : [TELL_DEFAULT]).join(" / ") + shot};
 }
 /* 쉬운 말 "…하는 약" → 안내문 문장 "…하는 약이에요." (받침 없으면 "예요") */
 function easyUse(t){
@@ -4031,25 +4135,42 @@ function easyUse(t){
    쓰임과 '이럴 땐'은 함께 씀(2026-12-27: 한 줄을 고치면 두 줄의 먹는 때가 같은 글로 바뀌던 것). i = linesOf(m)에서의 자리 */
 function guideSlot(m, line, i){
   const keyOf = l => nameKey(l) || l, amt = l => (photoStrength(cleanDrugLine(shotText(l))).match(PILL_STRENGTH) || [""])[0];
-  const all = linesOf(m), key = keyOf(line), a = amt(line), name = drugName(line) || line, twins = all.filter(l => keyOf(l) === key).length > 1;
+  const all = linesOf(m), key = keyOf(line), a = amt(line), name = drugCall(line) || line, twins = all.filter(l => keyOf(l) === key).length > 1;
   const no = all.slice(0, i || 0).filter(l => keyOf(l) === key && amt(l) === a).length, rowKey = key + "|" + a + (no ? "#" + (no + 1) : "");
   return {key, rowKey, whenKey:twins ? rowKey : key, name:twins && a ? name + " " + a : name, twins};
 }
-/* 저장된 '언제 먹나요'에는 고칠 때의 약 목록 글(base)도 함께 둠: 그 뒤에 약 목록의 먹는 때가 바뀌면 옛글을 인쇄하지 않고 목록대로 보여 줌(고쳐 쓴 글은 oldWhen) */
+/* 저장된 '언제 먹나요'에는 고칠 때의 약 목록 글(base)도 함께 둠: 그 뒤에 약 목록의 먹는 때가 바뀌면 옛글을 인쇄하지 않고 목록대로 보여 줌(고쳐 쓴 글은 oldWhen).
+   쉬운 말로 바꾸기 전(2026-12-27)에 저장된 base는 예전 꼴(whenRaw)과 견줌 */
 function guideOf(m, line, i){
   const at = guideSlot(m, line, i), g = m.guide || {}, saved = g[at.key] || {}, d = guideDefault(line);
   const own = [g[at.whenKey], g[at.rowKey]].find(x => x && x.when != null) || {};   /* 두 줄이었다가 한 줄만 남은 약은 그 줄의 것 */
-  const moved = own.when != null && own.base != null && own.base !== d.when && own.when !== d.when, when = own.when != null && !moved ? own.when : null;
-  return {...at, when:when != null ? when : d.when, oldWhen:moved ? own.when : "", use:saved.use != null ? saved.use : d.use, tell:saved.tell != null ? saved.tell : d.tell,
+  const moved = own.when != null && own.base != null && own.base !== d.when && own.base !== whenRaw(line) && own.when !== d.when, when = own.when != null && !moved ? own.when : null;
+  return {...at, ask:askOf(line), when:when != null ? when : d.when, oldWhen:moved ? own.when : "", use:saved.use != null ? saved.use : d.use, tell:saved.tell != null ? saved.tell : d.tell,
     edited:when != null || saved.use != null || saved.tell != null, own, def:d};
 }
 let guideWeek = true;
+/* 체크표 칸: 약의 먹는 때로 정하고, 실무자가 고친 칸은 회원 기록의 week에 둠(약의 먹는 때가 바뀌면 다시 정함) */
+function weekOf(m){
+  const auto = slotsOf(linesOf(m).map((line, i) => guideOf(m, line, i))), base = auto.join(","), w = m.week;
+  return {base, on:w && w.base === base && arr(w.on).length ? SLOTS.filter(s => w.on.includes(s)) : auto};
+}
 function paintGuide(m){
   const body = $("guideBox"); if (!body) return; body.textContent = "";
   const ls = linesOf(m);
   if (!ls.length) return;
   const week = el("input", {type:"checkbox", id:"gWeek", checked:guideWeek});
-  week.addEventListener("change", () => { guideWeek = week.checked; });
+  const slotBox = el("span", {class:"week-slots", role:"group", "aria-label":"체크표 칸"});
+  const paintSlots = () => {
+    slotBox.textContent = ""; slotBox.hidden = !guideWeek;
+    const w = weekOf(live(m));
+    SLOTS.forEach(s => slotBox.append(el("label", {class:"muted"}, el("input", {type:"checkbox", checked:w.on.includes(s), on:{change:e => {
+      const on = SLOTS.filter(x => x === s ? e.target.checked : w.on.includes(x));
+      if (!on.length){ e.target.checked = true; return; }   /* 한 칸은 남김 */
+      m = live(m); m.week = {base:w.base, on}; touch(m); saveSoon(); paintSlots();
+    }}}), " " + s)));
+  };
+  week.addEventListener("change", () => { guideWeek = week.checked; paintSlots(); });
+  paintSlots();
   const items = ls.map((line, i) => {
     const g = guideOf(m, line, i);
     if (g.own.when != null && g.own.base == null) g.own.base = g.def.when;   /* 예전에 고쳐 쓴 글: 지금 목록을 기준으로 삼음 */
@@ -4057,22 +4178,23 @@ function paintGuide(m){
       const k = field === "when" ? g.whenKey : g.key;
       m = live(m); m.guide = m.guide || {}; const s = m.guide[k] = Object.assign({}, m.guide[k]); s[field] = val; if (field === "when") s.base = g.def.when;
       touch(m); saveSoon();
+      if (field === "when") paintSlots();
     };
-    const when = el("input", {value:g.when, "aria-label":"언제 먹나요"}), use = el("textarea", {rows:"2", "aria-label":"무엇을 돕나요"}), tell = el("textarea", {rows:"2", "aria-label":"이럴 땐 말해 주세요"});
+    const when = el("input", {value:g.when, "aria-label":g.ask}), use = el("textarea", {rows:"2", "aria-label":"무엇을 돕나요"}), tell = el("textarea", {rows:"2", "aria-label":"이럴 땐 말해 주세요"});
     use.value = g.use; tell.value = g.tell;
     when.addEventListener("input", () => put("when", when.value)); use.addEventListener("input", () => put("use", use.value)); tell.addEventListener("input", () => put("tell", tell.value));
     const reset = el("button", {type:"button", class:"mini", text:"기본 문장으로 되돌리기", on:{click:() => { m = live(m); if (m.guide) [g.key, g.rowKey].forEach(k => { delete m.guide[k]; }); touch(m); saveNow(); paintGuide(m); }}});
     const moved = g.oldWhen ? el("div", {class:"tags"}, el("span", {class:"tag mid", text:"약 목록의 먹는 때가 바뀌어 목록대로 적음"}),
       el("button", {type:"button", class:"mini", text:"고쳐 쓴 글로: " + g.oldWhen, on:{click:() => { put("when", g.oldWhen); saveNow(); paintGuide(m); }}})) : null;
     return el("div", {class:"gitem"}, el("div", {class:"drug-head"}, el("h3", {text:g.name}), el("span", {class:"muted", text:line}), g.edited ? el("span", {class:"tag low", text:"고쳐 씀"}) : null),
-      el("label", null, "언제 먹나요", when), moved, el("label", null, "무엇을 돕나요", use), el("label", null, "이럴 땐 말해 주세요", tell), g.edited ? el("div", null, reset) : null);
+      el("label", null, g.ask, when), moved, el("label", null, "무엇을 돕나요", use), el("label", null, "이럴 땐 말해 주세요", tell), g.edited ? el("div", null, reset) : null);
   });
   const aiSlot = el("div", {class:"wrapcol"});
   const aiBtn = el("button", {type:"button", text:"AI로 문장 다듬기", on:{click:() => { aiSlot.textContent = ""; aiSlot.append(askAI(guidePrompt(m), t => applyGuideAI(m, t))); }}});
   const note = guideNote; guideNote = "";
   body.append(el("section", {class:"card"},
     el("div", {class:"card-head"}, el("h2", {text:"쉬운 안내문"}),
-      el("div", {class:"tags"}, el("label", {class:"muted", for:"gWeek"}, week, " 일주일 복약 체크표 함께 인쇄"), IN_CLAUDE ? aiBtn : null, el("button", {type:"button", class:"primary", text:"안내문 " + PRINT_LABEL, on:{click:e => printGuide(m, e.currentTarget)}}))),
+      el("div", {class:"tags"}, el("label", {class:"muted", for:"gWeek"}, week, " 일주일 복약 체크표 함께 인쇄"), slotBox, IN_CLAUDE ? aiBtn : null, el("button", {type:"button", class:"primary", text:"안내문 " + PRINT_LABEL, on:{click:e => printGuide(m, e.currentTarget)}}))),
     note ? el("p", {class:"status", role:"status", text:note}) : null, aiSlot,
     ...items));
 }
@@ -4126,13 +4248,13 @@ function printGuide(m, btn){
   const pages = [el("div", {class:"p-page p-guide"},
     el("h1", {text:str(m.label) + "의 약 안내"}),
     ...linesOf(m).map((line, i) => { const g = guideOf(m, line, i); return el("div", {class:"p-drug"}, el("h2", {text:g.name}),
-      g.when ? el("p", null, el("b", {text:"언제 먹나요"}), g.when) : null,
+      g.when ? el("p", null, el("b", {text:g.ask}), g.when) : null,
       g.use ? el("p", null, el("b", {text:"무엇을 돕나요"}), g.use) : null,
       g.tell ? el("p", null, el("b", {text:"이럴 땐 말해 주세요"})) : null,
       ...g.tell.split("/").map(x => x.trim()).filter(Boolean).map(x => el("p", {text:"· " + x}))); }),
     el("p", {class:"p-foot", text:"몸이 이상하거나 궁금한 것이 있으면 언제든 선생님께 말해 주세요. 약은 마음대로 끊거나 늘리지 말아요."}))];
   if (guideWeek){
-    const slots = ["아침", "점심", "저녁", "자기 전"];
+    const slots = weekOf(live(m)).on;
     pages.push(el("div", {class:"p-page p-week"}, el("h1", {text:str(m.label) + "의 일주일 약 체크표"}),
       el("p", {class:"p-meta", style:"font-size:14pt", text:"약을 먹으면 칸에 ○ 표시를 해요."}),
       el("table", null, el("thead", null, el("tr", null, el("th", {text:""}), ...slots.map(s => el("th", {text:s})))),
