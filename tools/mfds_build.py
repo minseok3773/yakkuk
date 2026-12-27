@@ -38,6 +38,11 @@ data/mfds/에 올린 것입니다(이 작업 환경은 해외라 의약품안전
 {수출명}·쉼표 뒤를 뗌, 이름 가운데 숫자: 오라메디·타프콤·아노로), 줄기가 한 글자면 제형까지 붙인 이름(웰정·웰서방정). 새로 만든 줄기가
 예전 줄기와 같으면 그 줄기에 끼우지 않습니다(로페낙주: 로페낙 줄기가 빠지지 않게). 약국이가 모르는 주성분은 영문 표기가 같고 우리말 표기가
 비슷하면 하나로 셉니다(우루소데옥시콜산 → 우르소데옥시콜산. 한약·혈액·백신·방사성 의약품은 한 글자 다른 것만). 빌드가 찍는 목록을 새 자료마다 봅니다.
+
+2026-12-27 손질(사용자 요청 "모두 순차적으로 해서 다 수정해줘"의 7번): 처방전·약 봉투에 흔히 적는 짧은 이름도 알아보게, 위에서 만든 이름은 그대로 두고
+두 가지를 보탭니다. ① 기구 이름을 뗀 이름(bare_of: 란투스주솔로스타 → 란투스, 스피리바레스피맷 → 스피리바). '펜'은 인슐린·항체 같은 주사일 때만 뗍니다
+(라이트펜주·탐펜주 같은 아세트아미노펜 주사의 '라이트'가 이름이 되지 않게). ② 약국이가 모르는 주성분의 이름 자체(콜린알포세레이트, 세티리진).
+그 성분 하나만 든 품목이 있는 것만. 빌드가 찍는 두 목록을 새 자료마다 보고, 흔한 낱말은 STOP에 넣습니다.
 """
 import difflib
 import glob
@@ -60,6 +65,16 @@ NOT_ING = re.compile(r"^(수출명|수출용|군납명|내수용|수입|구\s*:|
 SALT = re.compile(r"(?:(?:염산|황산|인산|질산|아세트산|초산|말레산|푸마르산|베실산|메실산|타르타르산|주석산|시트르산|숙신산|브롬화수소산|"
                   r"살리실산|옥살산|락트산|글루콘산|토실산|에실산|파모산|스테아르산)염|나트륨|칼륨|칼슘|마그네슘|아연|무수물|[\d.]*수화물|"
                   r"브롬화물|염화물|요오드화물|메독소밀|실렉세틸|트로메타민|농축물|분말형|분말|에스테르|[\d.,]+)*")
+# 성분명 앞에 붙는 염 표기(염산세티리진 → 세티리진)
+SALT_HEAD = re.compile(r"^(?:염산|황산|인산|질산|초산|아세트산|말레산|푸마르산|베실산|메실산|타르타르산|주석산|시트르산|구연산|숙신산|호박산|브롬화수소산|브롬화|옥살산|젖산|락트산|토실산|에실산|파모산)")
+# 성분명 뒤에 붙는 염·에스테르·수화물 표기(모르는 주성분의 이름을 보탤 때만 되풀이해 뗌: 니라파립토실산염일수화물 → 니라파립, 클로베타솔프로피오네이트 → 클로베타솔)
+SALT_TAIL = re.compile(r"(?:(?:헤미|이|일|반|삼|사|오|육|칠)?(?:수화물|이수화물|메탄올레이트|염산염|황산염|인산염|질산염|아세트산염|초산염|말레산염|푸마르산염|베실산염|메실산염|타르타르산염|주석산염|시트르산염|숙신산염|"
+                       r"브롬화수소산염|브롬화물|염화물|요오드화물|살리실산염|옥살산염|락트산염|글루콘산염|토실산염|에실산염|파모산염|말산염|말론산염|아디프산염|니코틴산염|아스파르트산염|오로트산염|에디실산염|캄실산염|지나포산염|"
+                       r"메실레이트|토실레이트|시트레이트|설포네이트|글루코네이트|설페이트|포스페이트|아세테이트|프로피오네이트|푸로에이트|발레레이트|트리페나테이트|나트륨|칼륨|칼슘|메글루민|트로메타민|디히드레이트)|"
+                       r"수화물|무수물|혼합|고체분산체|분무건조|파우더|과립|[이일반삼사오칠])$")
+# 약 이름으로 보탤 까닭이 없는 흔한 물질(약국이가 모르는 주성분의 이름을 보탤 때 뺌)
+PLAIN_CHEM = re.compile(r"산화|염화|탄산|수산|알코올|에탄올|글리세|포도당|아미노산|정제수|산소|질소|요오드|유당|전분|셀룰로오스|바셀린|파라핀|라놀린|식염|꽃가루|진드기|알레르겐|^(?:무수)?(?:시트르산|구연산|아세트산|글루콘산|락트산|살리실산|아스파르트산|니코틴산|오로트산)$|"
+                        r"혼합물|용액|액$|배양|농축|적혈구|혈소판|분해물|분획물|착염|균$|균주|용해물|제피|멸균|방사선|장용성|증류수|주사용수|토끼|돼지|종자유|꽃유|대두유|민트유|어유$|독소|항독|밀봉독")
 BEGIN, END = "/* @@mfds-begin", "/* @@mfds-end */"
 
 # 제품명 끝의 제형(긴 것부터)
@@ -77,7 +92,9 @@ STOP = set("아침 점심 저녁 취침 자기전 하루 매일 식후 식전 �
            "그래서 내린다 나들이 심박 연휴 한해 제일 안정 편해 시원 추천 미안 평안 평온 다짐 호의 상위 정비 모아 위드 하이 프로 이지 "
            "구구 나나 보일 조인 활짝 탄탄 홈런 원투 유턴 퓨어 파인 히든 자모 "
            # 2026-12-24: 영양제 '오메가3'을 한약 오메가엑스과립으로 읽던 것, 이름 가운데 숫자를 떼면 남는 '포스터'(포스터100/6에이치에프에이)
-           "오메가 포스터".split())
+           "오메가 포스터 "
+           # 2026-12-27: 기구 이름을 뗀 이름과 같은 흔한 말(휴가프리필드시린지주), 제품명이 아니라 회사 이름(휴온스2%염화칼슘주 → '휴온스'가 염화칼슘으로 읽히던 것)
+           "휴가 휴온스 제이더블유 제이케이".split())
 # 줄기로 쓸 수 있는 꼴: 한글·영문 소문자·숫자, 하이픈은 이름 안에서만(그리펜-에스)
 NAME_OK = re.compile(r"[가-힣a-z0-9]+(?:-[가-힣a-z0-9]+)*")
 
@@ -436,6 +453,25 @@ def main(data, dry=False):
             else:
                 heads.append(key)
 
+    # 기구 이름(주사 펜·미리 채운 주사기·흡입기)을 뗀 이름. '펜'은 생물의약품 주사일 때만(라이트펜주·탐펜주는 아세트아미노펜 주사)
+    DEVICE = re.compile(r"솔로스타|퀵펜|플렉스펜|플렉스터치|펜필|카트리지|프리필드|오토인젝터|센소레디|바이알|레스피맷|핸디할러|터부헬러|라피헬러|디스커스|엘립타|"
+                        r"제뉴에어|에보할러|넥스트할러|네뷸|레스퓰|에어로스피어|액티베어|스피로맥스|흡입용캡슐|흡입제|흡입액|분무용현탁액")
+    BIO = re.compile(r"인슐린|글루티드|글루타이드|파타이드|맙(?![가-힣])|소마트로|인터페론|셉트|트로핀|테리파라타이드|에피네프린")
+
+    def bare_of(name, ko):
+        s = re.sub(r"\s+", "", re.split(r"[(\[{,]", unicodedata.normalize("NFKC", name))[0])
+        m = DEVICE.search(s) or (re.search(r"펜(?=주|\d|$)", s) if BIO.search(ko) else None)
+        if not m:
+            return None
+        b = s[:m.start()]
+        m = re.match(r"([가-힣]{2,})\d", b)   # 노보믹스30플렉스펜주 → 노보믹스
+        if m:
+            b = m.group(1)
+        b = re.sub(r"(?:주사액|주사|주)$", "", b).lower()
+        return b if len(b) >= 2 and b not in STOP and re.fullmatch(r"[가-힣a-z]+", b) else None
+
+    bares = []               # (기구 이름을 뗀 이름, 주성분, 분류)
+    u_solo = defaultdict(Counter)   # 약국이가 모르는 주성분 → 그 성분 하나만 든 품목의 분류 수
     item_n, later = 0, []
     for seq, name, ko, en, c in items:
         kp, ep = split_top(ko), split_top(en)
@@ -446,6 +482,11 @@ def main(data, dry=False):
                 toks.append(t)
         if not toks:
             continue
+        b = bare_of(name, ko)
+        if b:
+            bares.append((b, frozenset(toks), c))
+        if len(toks) == 1 and toks[0].startswith("u:"):
+            u_solo[toks[0]][c] += 1
         if not stem_of(name):   # 흔한 낱말 줄기와 예전 방법으로 줄기가 안 나오는 품목은 예전 줄기를 다 만든 뒤에(2026-12-24)
             later.append((name, frozenset(toks), c))
         elif add_item(name, frozenset(toks), c):
@@ -537,6 +578,13 @@ def main(data, dry=False):
         if s and s not in item_stems and add_item(name, toks):
             added += 1
 
+    def shown_of(t):
+        """같은 성분의 표기 가운데 가장 짧은 것(수화물·배산 표기 없는 것). 표기를 하나로 센 성분은 가장 많이 쓰인 표기의 것에서 고르고
+        끝의 함량%는 뗌(β-카로틴10%가 든 품목에 '베타카로틴20%'로 보이지 않게, 2026-12-24)"""
+        c = unames[t] or unames_alias[t]
+        x = min(c, key=lambda x: (len(x), -c[x]))
+        return re.sub(r"\d+(?:\.\d+)?%$", "", x) or x if t in unames_alias else x
+
     # 줄기마다 주성분: 품목끼리 같으면 그대로. 다르면 줄기에는 함께 든 성분만 두고, 제형까지 붙인 이름(코푸정·코푸시럽)에 각자의 주성분을 둠.
     # 분류는 그 이름의 품목들이 모두 같은 분류일 때만 붙임
     one = lambda c: next(iter(c)) if len(c) == 1 else ""
@@ -554,6 +602,51 @@ def main(data, dry=False):
             v = fs_[0] if len(fs_) == 1 else frozenset.intersection(*fs_) | {"u:*"}
             if f != s and v - {"u:*"}:
                 entries[f] = (v, one(fcls[s][f]))
+    # 3-3) 기구 이름을 뗀 이름(2026-12-27). 이미 있는 줄기·제형 이름은 건드리지 않고, 그 이름으로 묶인 품목의 주성분이 모두 같을 때만 보탬
+    taken = set(entries) | set(stems) | {f for x in forms.values() for f in x}
+    bare, bcls = defaultdict(set), defaultdict(Counter)
+    for b, toks, c in bares:
+        bare[b].add(toks)
+        bcls[b][c] += 1
+    bare_named = []
+    for b, sets in bare.items():
+        if b in taken or len(sets) != 1:
+            continue
+        entries[b] = (next(iter(sets)), one(bcls[b]))
+        bare_named.append(b)
+    # 3-4) 약국이가 모르는 주성분의 이름 자체(2026-12-27). 분류는 그 성분 하나만 든 품목의 열에 여덟 이상이 같은 분류일 때만
+    gen_named = []
+    kon_all = {n for v in kon_page.values() for n in v}
+
+    def generic(t):
+        """모르는 주성분의 표기에서 염·에스테르·수화물을 뗀 이름(한글 네 글자가 안 남으면 그 앞에서 멈춤)"""
+        g = U_TAIL.sub("", shown_of(t)).lower()
+        while True:
+            h = SALT_TAIL.sub("", g)
+            if h == g or len(re.findall(r"[가-힣]", h)) < 4:
+                break
+            g = h
+        h = SALT_HEAD.sub("", g)
+        return h if len(re.findall(r"[가-힣]", h)) >= 4 else g
+
+    # 짧은 이름이 다른 성분의 긴 이름 속에 들어 있으면(세티리진 ⊂ 레보세티리진) 긴 이름도 함께 보탬: 페이지는 긴 이름부터 맞추므로 다른 성분으로 읽지 않음
+    g_of = {t: generic(t) for t in unames}
+    solo = set(u_solo)
+    while True:
+        short = {g_of[t] for t in solo}
+        more = {t for t, g in g_of.items() if t not in solo and any(x != g and x in g for x in short if len(x) >= 4)}
+        if not more:
+            break
+        solo |= more
+    for t in sorted(solo, key=lambda t: (-sum(u_solo[t].values()), t)):
+        c = u_solo[t]
+        for g in (g_of[t],):
+            if (len(re.findall(r"[가-힣]", g)) >= 4 and re.fullmatch(r"[가-힣]+(?:-[가-힣]+)*", g) and not STRICT.search(g) and not PLAIN_CHEM.search(g)
+                    and g not in STOP and g not in entries and g not in taken and not any(n in g for n in kon_all)):
+                top, k = c.most_common(1)[0] if c else ("", 0)
+                entries[g] = (frozenset([t]), top if k >= 0.8 * sum(c.values()) else "")
+                gen_named.append(g)
+                break
     names, mix = defaultdict(list), defaultdict(list)
     for s, (toks, c) in entries.items():
         if any(t.startswith("u:") for t in toks):
@@ -566,12 +659,6 @@ def main(data, dry=False):
     ing = sorted(used, key=lambda t: (-used[t], t))   # 많이 쓰인 것부터(번호가 짧게)
     num = {t: str(n) for n, t in enumerate(ing)}
     num["u:*"] = "*"
-    def shown_of(t):
-        """같은 성분의 표기 가운데 가장 짧은 것(수화물·배산 표기 없는 것). 표기를 하나로 센 성분은 가장 많이 쓰인 표기의 것에서 고르고
-        끝의 함량%는 뗌(β-카로틴10%가 든 품목에 '베타카로틴20%'로 보이지 않게, 2026-12-24)"""
-        c = unames[t] or unames_alias[t]
-        x = min(c, key=lambda x: (len(x), -c[x]))
-        return re.sub(r"\d+(?:\.\d+)?%$", "", x) or x if t in unames_alias else x
     ing_names = [shown_of(t) for t in ing]   # 같은 성분의 표기 가운데 가장 짧은 것(수화물·배산 표기 없는 것)
     ck = lambda c: "|" + c if c else ""
     names_out = {k + ck(c): " ".join(sorted(v)) for (k, c), v in sorted(names.items())}
@@ -624,6 +711,10 @@ def main(data, dry=False):
         print("  예전 방법으로 줄기가 안 나와 새 방법으로 넣은 이름 %d개: " % len(set(new_named)) + " ".join(sorted(set(new_named))))
     if one_named:
         print("  줄기가 한 글자라 제형까지 붙인 이름으로 넣은 것: " + " ".join(sorted(set(one_named))))
+    if bare_named:
+        print("  기구 이름을 뗀 이름 %d개: " % len(bare_named) + " ".join(sorted(bare_named)))
+    if gen_named:
+        print("  모르는 주성분의 이름 %d개: " % len(gen_named) + " ".join(sorted(gen_named)))
     if items:
         print("전체 품목 목록: 완제의약품 %d개 가운데 제품명을 만든 품목 %d개, 예전 자료에서 보탠 품목 %d개" % (len(items), item_n, added))
     print("허가사항 %d개, DUR %d개 성분, 병용금기 짝 %d개, 제품명 %d개(%d개 조합), 모르는 주성분이 든 제품명 %d개(주성분 %d개), 분류 %d개, 자료 %d KB%s"
