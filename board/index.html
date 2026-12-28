@@ -2641,10 +2641,12 @@ function mergeDrugLines(cur, lines){
 const imageFiles = (list, n) => Array.from(list || []).filter(f => f && /^image\//.test(str(f.type))).slice(0, n || 5);
 /* 그림 읽기 결과 알림 */
 function shotReport(mg, unsure, who){
-  if (!mg.add.length && mg.skip.length) return "그림의 약(" + mg.skip.join(", ") + ")은 모두 이미 " + (who ? who + "의 " : "") + "약 칸에 있어 넣지 않았습니다.";
+  /* 그림에서 읽은 약 수(겹친 캡처는 한 번만 셈). 빠뜨린 약이 있어도 프로그램은 모르므로 사람이 세어 보게 함(2026-12-28 개선 11번) */
+  const n = new Set(mg.add.concat(mg.skip).map(l => shotDrugKey(l) || l)).size, count = " 그림의 약이 모두 " + n + "개인지 세어 보고";
+  if (!mg.add.length && mg.skip.length) return "그림의 약(" + mg.skip.join(", ") + ")은 모두 이미 " + (who ? who + "의 " : "") + "약 칸에 있어 넣지 않았습니다." + count + ", 빠진 약이 있으면 직접 적어 주세요.";
   return "그림에서 약 " + mg.add.length + "개를 읽어 " + (who ? who + "의 " : "") + "약 칸에 넣었습니다."
     + (mg.skip.length ? " 이미 있는 약(" + mg.skip.join(", ") + ")은 넣지 않았습니다." : "")
-    + (unsure.length ? " 흐려서 확인이 필요한 약: " + unsure.join(", ") + "." : "") + " 약 봉투와 대조해 주세요.";
+    + (unsure.length ? " 흐려서 확인이 필요한 약: " + unsure.join(", ") + "." : "") + count + " 약 봉투와 대조해 주세요.";
 }
 /* AI로 그림을 읽지 못한 까닭(짧게): 글자 인식으로 대신 읽을 때 알림에 붙임 */
 function shotWhy(e){
@@ -2989,10 +2991,18 @@ function loadDb(){
   return blankDb();
 }
 let db = loadDb();
+/* 컴퓨터의 저장 공간이 모자랄 때 브라우저가 이 페이지의 기록부터 지우지 않게 부탁함(2026-12-28 개선 11번). 들어주지 않아도 저장은 그대로 됨 */
+let keptAsk = false;
+function keepStore(){
+  if (keptAsk) return;
+  keptAsk = true;
+  try { const s = navigator.storage; if (s && s.persist && s.persisted) s.persisted().then(yes => yes || s.persist()).catch(() => {}); } catch (e) { /* 저장 공간을 못 쓰는 화면 */ }
+}
 function saveNow(){
   clearTimeout(saveTimer);
   try { localStorage.setItem(KEY, JSON.stringify(db)); storeOk = true; }
   catch (e) { storeOk = false; }
+  if (storeOk && db.members.length) keepStore();
   const m = $("saveMsg");
   m.hidden = storeOk;
   m.className = "status err";

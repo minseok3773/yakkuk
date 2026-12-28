@@ -3656,10 +3656,12 @@ function mergeDrugLines(cur, lines){
 const imageFiles = (list, n) => Array.from(list || []).filter(f => f && /^image\//.test(str(f.type))).slice(0, n || 5);
 /* 그림 읽기 결과 알림 */
 function shotReport(mg, unsure, who){
-  if (!mg.add.length && mg.skip.length) return "그림의 약(" + mg.skip.join(", ") + ")은 모두 이미 " + (who ? who + "의 " : "") + "약 칸에 있어 넣지 않았습니다.";
+  /* 그림에서 읽은 약 수(겹친 캡처는 한 번만 셈). 빠뜨린 약이 있어도 프로그램은 모르므로 사람이 세어 보게 함(2026-12-28 개선 11번) */
+  const n = new Set(mg.add.concat(mg.skip).map(l => shotDrugKey(l) || l)).size, count = " 그림의 약이 모두 " + n + "개인지 세어 보고";
+  if (!mg.add.length && mg.skip.length) return "그림의 약(" + mg.skip.join(", ") + ")은 모두 이미 " + (who ? who + "의 " : "") + "약 칸에 있어 넣지 않았습니다." + count + ", 빠진 약이 있으면 직접 적어 주세요.";
   return "그림에서 약 " + mg.add.length + "개를 읽어 " + (who ? who + "의 " : "") + "약 칸에 넣었습니다."
     + (mg.skip.length ? " 이미 있는 약(" + mg.skip.join(", ") + ")은 넣지 않았습니다." : "")
-    + (unsure.length ? " 흐려서 확인이 필요한 약: " + unsure.join(", ") + "." : "") + " 약 봉투와 대조해 주세요.";
+    + (unsure.length ? " 흐려서 확인이 필요한 약: " + unsure.join(", ") + "." : "") + count + " 약 봉투와 대조해 주세요.";
 }
 /* ---------- 웹사이트판 그림 읽기(2026-11-30 사용자 요청 "클로드판, 웹사이트판 둘다 캡쳐하면 자동으로 약이름이 입력되도록"):
    AI가 아니라 브라우저 안의 글자 인식(Tesseract.js 7.0.0, 한국어 자료)으로 약 이름만 읽는다. 그림은 밖으로 보내지 않고,
@@ -4104,9 +4106,17 @@ function storeRead(){
   try { localStorage.setItem(STORE + ".broken", raw); } catch (e) {}   /* 읽지 못한 자료는 덮어쓰기 전에 따로 보관 */
   return [];
 }
+/* 컴퓨터의 저장 공간이 모자랄 때 브라우저가 이 페이지의 기록부터 지우지 않게 부탁함(2026-12-28 개선 11번). 들어주지 않아도 저장은 그대로 됨 */
+let keptAsk = false;
+function keepStore(){
+  if (keptAsk) return;
+  keptAsk = true;
+  try { const s = navigator.storage; if (s && s.persist && s.persisted) s.persisted().then(yes => yes || s.persist()).catch(() => {}); } catch (e) { /* 저장 공간을 못 쓰는 화면 */ }
+}
 function storeWrite(){
   const raw = JSON.stringify({v:1, list:members, learned});
   try { localStorage.setItem(STORE, raw); storeRaw = raw; storeOk = true; } catch (e) { storeOk = false; }
+  if (storeOk && members.length) keepStore();
   return storeOk;
 }
 const curRec = () => members.find(m => m.id === cur) || null;
@@ -5297,7 +5307,7 @@ function render(d){
   const copyBox = el("textarea", {id:"copyBox", readonly:"", "aria-label":"복사할 내용"});
   const copyBtn = el("button", {type:"button", text:"전체 결과 복사"});
   copyBtn.addEventListener("click", async () => {
-    const t = toText(d);
+    const t = toText(d, true) + (memo.value.trim() ? "\n\n■ 내 메모\n" + memo.value.trim() : "");   /* 관찰 내용·메모도 함께(2026-12-28 개선 11번: 메모장 파일에만 있었음) */
     try { await navigator.clipboard.writeText(t); copyBtn.textContent = "복사됨"; setTimeout(() => copyBtn.textContent = "전체 결과 복사", 1500); }
     catch(e){ copyBox.value = t; copyBox.style.display = "block"; copyBox.focus(); copyBox.select(); copyBtn.textContent = "아래 내용을 직접 복사하세요"; }
   });
@@ -5347,10 +5357,11 @@ function alertText(d){
   if (L.length === 1) L.push("- 내장 규칙에 걸린 것 없음 (규칙에 없는 조합도 있으니 안전하다는 뜻은 아님)");
   return L;
 }
-function toText(d){
+function toText(d, withInput){
   const L = [], drugs = arr(d.drugs);
   L.push("[약국이 복약 관찰 정리] ※ 참고자료, 진단 아님. 약은 그대로 두며 약 조정은 주치의 결정.");
   if (d === lastData && staleWhat()) L.push("※ 이 정리를 만든 뒤 " + staleWhat().replace(/바뀜$/, "바뀌었으나") + " 다시 정리하지 않음.");
+  if (withInput) L.push("", ...inputLines());
   if (arr(d.urgent).length){ L.push("", "■ 바로 의료기관에 연락할 신호"); arr(d.urgent).forEach(u => L.push("- " + str(u.sign) + " → " + str(u.action))); }
   L.push("", ...alertText(d));
   L.push("", "■ 약별 정리 ([FDA 요약]·[일본 요약]·[식약처 요약] 등 = 그 나라 허가사항을 간추린 내장 자료, [AI] = AI가 쓴 설명, 국내 허가·DUR = 식약처 자료 " + MFDS_ASOF + ")");
