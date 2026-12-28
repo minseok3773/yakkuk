@@ -96,7 +96,7 @@ button:disabled{opacity:.55;cursor:not-allowed}
 .tag.crit{color:var(--crit-bg);background:var(--crit);font-weight:700}
 .tag.mid{color:var(--warn);background:var(--warn-bg)}
 .tag.low{color:var(--muted)}
-.result{display:flex;flex-direction:column;gap:14px;min-width:0}
+.result{display:flex;flex-direction:column;gap:14px;min-width:0;scroll-margin-top:12px}
 .sec{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px;display:flex;flex-direction:column;gap:10px;min-width:0}
 .sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
 .sec .what{color:var(--muted);font-size:13.5px}
@@ -3382,6 +3382,17 @@ function snapshot(){
   lastInput = {...inputNow(), vit: [vitalsText(vitals, $("height").value, 20), bgText(bgFrom(vitals), 20), dates.length ? "[다음 날짜] 날짜가 지난 것이 있으면 questions에 확인할 것으로 넣는다.\n" + dates.map(x => "- " + dateLine(x, true)).join("\n") : ""].filter(Boolean).join("\n\n")};
   return lastInput;
 }
+/* 정리 단추는 입력 칸 맨 아래에 있어, 누른 뒤 결과의 맨 위(먼저 확인할 점)가 보이게 옮김(2026-12-28). 이미 보이면 그대로.
+   from = AI에게 맡길 때의 {y: 화면 자리, t: 때}: 정리하는 동안 화면을 옮겼거나 글을 적었으면 옮기지 않음. more = 결과 위에도 적을 알림 */
+let typedAt = 0;
+document.addEventListener("input", () => { typedAt = Date.now(); }, true);
+function showTop(more, from){
+  const box = $("result"), y = box.getBoundingClientRect().top;
+  if (more) box.prepend(el("p", {class:"status", text:more.trim()}));
+  if (y >= 0 && y < innerHeight / 2) return;
+  if (from && (typedAt > from.t || Math.abs(scrollY - from.y) > 80)) return;
+  box.scrollIntoView({block:"start", behavior:"smooth"});
+}
 $("localRun").addEventListener("click", () => {
   if (busy) return;
   const none = () => { if ($("drugs").value.trim()) return false; setStatus("복용 중인 약을 먼저 입력해 주세요.", true); $("drugs").focus(); return true; };
@@ -3394,6 +3405,7 @@ $("localRun").addEventListener("click", () => {
   saveNow();
   const miss = d.drugs.filter(x => x.unsure).length;
   setStatus("내장 자료로 정리했습니다." + (miss ? " " + miss + "개 약은 이름으로 찾지 못했습니다." : "") + more);
+  showTop(more);
 });
 
 function parseJSON(text){
@@ -3414,6 +3426,7 @@ $("form").addEventListener("submit", async (e) => {
   if (!drugs){ setStatus("복용 중인 약을 한 줄에 하나씩 입력해 주세요.", true); $("drugs").focus(); return; }
   ensureMember();
   if (!$("drugs").value.trim()){ setStatus("복용 중인 약을 한 줄에 하나씩 입력해 주세요.", true); $("drugs").focus(); return; }
+  const from = {y:scrollY, t:Date.now()};
   busy = true; runBtn.disabled = true; setStatus("정리하는 중입니다. 약이 많으면 1분쯤 걸립니다.");
   try {
     const i = snapshot(), ran = ranOf();
@@ -3428,6 +3441,7 @@ $("form").addEventListener("submit", async (e) => {
     saveNow();
     setStatus("정리를 마쳤습니다." + (curRec() ? " " + str(curRec().label) + "에 저장했습니다." : "") + more);
     staleMark();   /* 정리하는 동안 입력을 고쳤을 때 */
+    showTop(more, from);
   } catch (err) {
     setStatus(aiErr(err), true);
   } finally { busy = false; runBtn.disabled = false; }
