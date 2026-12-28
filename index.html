@@ -186,6 +186,20 @@ button.tag.jump{cursor:pointer;font-size:12.5px;padding:3px 10px}
 .vlist{display:flex;flex-direction:column;gap:4px;font-size:13.5px}
 .vitem{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
 .vitem button{margin-left:auto}
+/* 다음 날짜 */
+.nd-box{display:flex;flex-direction:column;gap:8px}
+.nd-form,.nd-edit{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.nd-form select,.nd-form input,.nd-edit select,.nd-edit input{width:auto;min-width:0}
+.nd-form .nd-what,.nd-edit .nd-what{flex:1 1 150px;max-width:340px}
+.nd-form .mini{align-self:center}
+.nd-hints{display:flex;gap:6px;flex-wrap:wrap}
+.nd-hints:empty,.nd-list:empty{display:none}
+.nd-hints button{border-style:dashed;font-weight:500}
+.nd-item{display:flex;gap:4px 10px;align-items:center;flex-wrap:wrap;padding:7px 0;border-top:1px solid var(--line);font-size:14px}
+.nd-item:first-child{border-top:0}
+.nd-more{color:var(--muted);font-size:13px}
+.nd-btns{display:flex;gap:6px;margin-left:auto}
+.nd-lab{display:inline-flex;gap:6px;align-items:center;font-size:13px;color:var(--muted);font-weight:500}
 </style>
 <meta name="claude:search" content="회원이 복용하는 약을 넣으면 약 정보와 함께 먹을 때 살펴볼 점, 관찰할 변화를 정리해 주는 복약 관찰 연계 도구입니다. 약 목록 입력 칸, 회원 저장, 약별 카드와 정리 결과가 분홍·라벤더 파스텔 화면에 나옵니다. 약 정리 도우미, 복약 관리 노트와 비슷합니다.">
 <style id="pastel-theme">/* seok'office 파스텔톤 (화면 색만, 2026-12-15) */
@@ -692,6 +706,10 @@ window.WebSave={sync,state:()=>({state,trouble,asking,savedAt,dirty:getDirty()})
         <div class="vlist" id="vList"></div>
       </div>
       <div class="field">
+        <label id="datesLabel">다음 날짜: 진료·주사·혈액검사 (선택)</label>
+        <div id="dates" role="group" aria-labelledby="datesLabel"></div>
+      </div>
+      <div class="field">
         <label for="obs">최근 관찰된 변화 (선택)</label>
         <textarea id="obs" rows="4">최근 2주 변비가 심해짐. 낮에 졸려서 프로그램 참여가 줄어듦. 일어설 때 어지럽다고 함.</textarea>
       </div>
@@ -774,7 +792,7 @@ function el(tag, attrs, ...kids){
 const arr = v => Array.isArray(v) ? v : [];
 const str = v => (v==null ? "" : String(v));
 
-let imgLim = null, sample = null, busy = false, lastData = null, downloads = null, notes = [], lastInput = null, vitals = [], webOK = false, webFound = {};
+let imgLim = null, sample = null, busy = false, lastData = null, downloads = null, notes = [], lastInput = null, vitals = [], webOK = false, webFound = {}, dates = [], dateUi = null;
 (async () => { try { downloads = window.claude ? await window.claude.use("downloads") : null; } catch (e) { downloads = null; } })();
 const runBtn = $("run"), statusEl = $("status");
 function setStatus(msg, err){ statusEl.textContent = msg; statusEl.className = "status" + (err ? " err" : ""); }
@@ -809,7 +827,7 @@ function aiErr(e){
 
 function clearInputs(){
   if (cur){
-    $("drugs").value = ""; $("obs").value = ""; $("age").value = ""; $("sex").value = ""; $("height").value = ""; vitals = []; paintVitals(); setBgWhen(); resetVitalForm();
+    $("drugs").value = ""; $("obs").value = ""; $("age").value = ""; $("sex").value = ""; $("height").value = ""; vitals = []; paintVitals(); setBgWhen(); resetVitalForm(); dates = []; dateUi._reset();
     document.querySelectorAll("#conds input").forEach(c => c.checked = false);
     updateInputPhotos();
   } else blankScreen();   /* 저장된 회원이 없으면 정리 결과도 함께 비움 */
@@ -819,6 +837,8 @@ function clearInputs(){
 }
 let isExample = true, exScreen = true;   /* exScreen: 처음 채워 둔 예시가 화면에 남아 있을 수 있음(비우거나 회원을 열면 false) */
 ["drugs","obs"].forEach(id => $(id).addEventListener("input", () => { isExample = false; $("exTag").style.display = "none"; }));
+let dateHintTimer = null;
+$("drugs").addEventListener("input", () => { clearTimeout(dateHintTimer); dateHintTimer = setTimeout(() => { if (dateUi) dateUi._hints(); }, 700); });
 
 /* ---------- 혈압·체중·혈당: 회원 기록(input.vitals, input.height)에 날짜별로 둠 {date, sys, dia, wt, bg, bgWhen}.
    범위 판정은 vitalsSum(혈압·체중)과 bgLevel·bgFrom(혈당, 2026-11-24 추가) ---------- */
@@ -880,11 +900,14 @@ function vitalsChanged(){
   if (old && nb) old.replaceWith(nb); else if (old) old.remove();
   refreshAlerts();
 }
-/* 창을 켜 둔 채 날이 바뀌면 잰 날도 오늘로 옮김(직접 고른 날짜는 그대로) */
+/* 다음 날짜(회원 기록의 input.dates)가 바뀌면 저장하고 확인할 점을 다시 그림 */
+function datesChanged(){ isExample = false; $("exTag").style.display = "none"; saveSoon(); refreshAlerts(); }
+/* 창을 켜 둔 채 날이 바뀌면 잰 날도 오늘로 옮김(직접 고른 날짜는 그대로). 다음 날짜의 '며칠 남음'도 다시 그림 */
 let vDay = "";
 function vDayCheck(){
   const t = todayIso();
   if (t === vDay) return;
+  if (vDay && dateUi){ dateUi._paint(); refreshAlerts(); }
   if (!vDay || $("vDate").value === vDay) $("vDate").value = t;
   $("vDate").max = t; vDay = t;
 }
@@ -1321,6 +1344,143 @@ function durText(t){
   t = str(t).replace(/\s+/g, " ").replace(/([가-힣)])\.(?=[가-힣(])/g, "$1. ").trim();
   if (t.length > 170) t = t.slice(0, 168).trim() + "…";
   return /[.…!?]$/.test(t) ? t : t + ".";
+}
+/* ---------- 다음 날짜(2026-12-28 사용자가 고른 개선점): 진료, 장기지속형 주사, 혈액검사의 다음 날짜. 날짜별 일지가 아니라 앞으로의 날짜와 지난번에 한 날 하나만 둠.
+   한 항목 = {id, kind 종류, what 진료과·약 이름, date 다음 날짜(없으면 ""), every 주기("4w" 4주마다, "1m" 매달, "" 한 번), done 지난번에 한 날, at 고친 때} ---------- */
+const DATE_KINDS = ["진료", "주사", "혈액검사", "기타"];
+const DATE_EVERY = [["", "한 번"], ["1w", "매주"], ["2w", "2주마다"], ["3w", "3주마다"], ["4w", "4주마다"], ["6w", "6주마다"], ["8w", "8주마다"], ["12w", "12주마다"], ["1m", "매달"], ["2m", "2달마다"], ["3m", "3달마다"], ["6m", "6달마다"], ["12m", "1년마다"]];
+const everyText = v => v ? (DATE_EVERY.find(e => e[0] === v) || ["", ""])[1] : "";
+const isoDay = d => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+const dayParts = s => str(s).split("-").map(Number);
+const isDay = s => { const p = dayParts(s); return /^\d{4}-\d{2}-\d{2}$/.test(str(s)) && isoDay(new Date(p[0], p[1] - 1, p[2])) === s; };
+function cleanDates(list){
+  const ids = new Set();
+  return arr(list).map(x => {
+    if (!x || typeof x !== "object") return null;
+    let id = str(x.id).slice(0, 40);
+    if (!id || ids.has(id)) id = "d" + Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+    ids.add(id);
+    return {id, kind:DATE_KINDS.includes(x.kind) ? x.kind : "기타", what:str(x.what).replace(/\s+/g, " ").trim().slice(0, 40), date:isDay(x.date) ? x.date : "", every:DATE_EVERY.some(e => e[0] === x.every) ? x.every : "",
+      done:isDay(x.done) ? x.done : "", at:str(x.at) && !isNaN(new Date(str(x.at))) ? str(x.at) : ""};
+  }).filter(x => x && (x.date || x.done)).slice(0, 40).sort((a, b) => (a.date || "9") < (b.date || "9") ? -1 : (a.date || "9") > (b.date || "9") ? 1 : 0);
+}
+/* 주기만큼 뒤의 날. 달 단위는 같은 날짜(그 달에 없는 날이면 말일) */
+function nextBy(day, every){
+  const m = /^(\d+)([wm])$/.exec(str(every)), [y, mo, d] = dayParts(day), n = m ? +m[1] : 0;
+  if (!m || !isDay(day)) return "";
+  return isoDay(m[2] === "w" ? new Date(y, mo - 1, d + 7 * n) : new Date(y, mo - 1 + n, Math.min(d, new Date(y, mo + n, 0).getDate())));
+}
+const dayGap = s => { const [y, m, d] = dayParts(s), t = new Date(); return Math.round((Date.UTC(y, m - 1, d) - Date.UTC(t.getFullYear(), t.getMonth(), t.getDate())) / 864e5); };
+/* "1월 5일 (화)". 반년 넘게 떨어진 날은 해도 적음 */
+const dateDay = s => { const [y, m, d] = dayParts(s); return (Math.abs(dayGap(s)) > 180 ? y + "년 " : "") + m + "월 " + d + "일 (" + "일월화수목금토"[new Date(y, m - 1, d).getDay()] + ")"; };
+const dateName = x => x.kind === "기타" && x.what ? x.what : x.kind + (x.what ? " · " + x.what : "");
+/* 며칠 남았는지 딱지 */
+function dateTag(x){
+  if (!x.date) return {lv:"mid", text:"다음 날짜 없음"};
+  const g = dayGap(x.date);
+  return g < 0 ? {lv:"hi", text:-g + "일 지남"} : {lv:g <= 3 ? "mid" : "low", text:g === 0 ? "오늘" : g === 1 ? "내일" : g + "일 남음"};
+}
+const DATE_ASK = {
+  "주사":"맞았는지 확인. 못 맞았으면 오늘 주사 맞는 곳에 알려 날짜를 다시 잡고, 늦어진 날수를 주치의에게 알림.",
+  "혈액검사":"검사를 받았는지 확인. 못 받았으면 약을 처방한 곳에 알려 날짜를 다시 잡음.",
+  "진료":"진료를 받았는지 확인. 못 갔으면 병원에 알려 날짜를 다시 잡고, 남은 약이 며칠치인지 셈.",
+  "기타":"했는지 확인하고, 못 했으면 날짜를 다시 잡음."
+};
+/* 날짜가 지난 것을 '먼저 확인할 점'의 줄(alertRows와 같은 모양)로. lines 약 줄: 무엇에 적은 약이 있으면 그 카드에도 이어짐 */
+const dateRows = (list, lines) => cleanDates(list).filter(x => x.date && dayGap(x.date) < 0).map(x => {
+  const w = squash(x.what), names = w.length > 1 ? arr(lines).map(str).filter(l => squash(l).includes(w) || w.includes(squash(drugName(l)) || "\u0001")) : [];
+  return {lv:x.kind === "기타" ? "보통" : "높음", kind:"날짜", head:dateName(x) + " " + -dayGap(x.date) + "일 지남", label:"예정일 " + dateDay(x.date), names, msgs:[DATE_ASK[x.kind]]};
+});
+/* 저장·인쇄·AI 요청문용 글. safe: 무엇에 약 이름이나 진료과가 아닌 말(병원·사람 이름일 수 있음)이 있으면 뺌 */
+const dateLine = (x, safe) => {
+  const S = safe && x.what ? scanNames(x.what) : null, ok = !S || S.off.length || S.rule.length || S.unk.length || S.food.length || /^[가-힣]{1,8}과$/.test(squash(x.what)), g = x.date ? dayGap(x.date) : 0;
+  return dateName(ok ? x : Object.assign({}, x, {what:""})) + ": " + [x.date ? x.date + " (" + (g < 0 ? -g + "일 지남" : g === 0 ? "오늘" : g + "일 남음") + ")" : "다음 날짜 없음", everyText(x.every), x.done ? "지난번 " + x.done : ""].filter(Boolean).join(", ");
+};
+/* 약 줄에 적힌 주사 간격 → 주기 */
+function everyOf(line){
+  const s = str(line).normalize("NFKC").replace(/\s+/g, ""), m = /(\d{1,2})(주|개월|달)(?:마다|간격|에1?(?:한)?번|에1회|1회)/.exec(s) || /q(\d{1,2})(w)/i.exec(s);
+  const v = m ? m[1] + (/주|w/i.test(m[2]) ? "w" : "m") : /격주/.test(s) ? "2w" : /매주|주1회|주1번|일주일에(?:한|1)번/.test(s) ? "1w" : /매달|매월|월1회|월1번|한달에(?:한|1)번|달에1번/.test(s) ? "1m" : "";
+  return DATE_EVERY.some(e => e[0] === v) ? v : "";
+}
+/* 오래 가는 주사(장기지속형). 날마다 맞는 인슐린은 빼고 */
+const LONG_SHOT = /서스티나|트린자|하피에라|메인테나|아심투파이|콘스타|퍼세리스|데카노|데포|디카노산/;
+/* 약 목록에서 날짜를 적어 두면 좋은 것: 진료, 장기지속형 주사, 정기 혈액검사가 필요한 약. 이미 적은 것은 뺌 */
+function dateHints(drugs, list){
+  const out = [], have = (kind, what) => list.some(x => x.kind === kind && (!what || !x.what || squash(x.what).includes(squash(what)) || squash(what).includes(squash(x.what))));
+  const add = (kind, what, every) => { if (!have(kind, what) && !out.some(h => h.kind === kind && h.what === what)) out.push({kind, what, every}); };
+  if (drugs.length) add("진료", "", "");
+  drugs.forEach(d => { if (LONG_SHOT.test(str(d.input))) add("주사", drugName(d.input), everyOf(d.input)); });
+  LABS.forEach(l => drugs.forEach(d => { if (hitR(d, l.list, l)) add("혈액검사", drugName(d.input), ""); }));
+  return out.slice(0, 6);
+}
+/* 날짜 칸. o = {get() 목록, set(목록) 저장, drugs() 정리한 약}. 돌려준 칸의 _paint() 다시 그리기, _hints() 넣어 보기 단추만, _reset() 회원이 바뀔 때, _half() 적다 만 것 */
+function dateBox(o){
+  const pick = (label, list) => el("select", {"aria-label":label}, ...list.map(([v, t]) => el("option", {value:v, text:t}))), kinds = DATE_KINDS.map(k => [k, k]);
+  const dayIn = label => el("input", {type:"date", "aria-label":label}), whatIn = () => el("input", {type:"text", class:"nd-what", maxlength:"40", placeholder:"예: 정신과, 주사 이름", "aria-label":"무엇 (진료과나 약 이름)"});
+  const btn = (t, fn, cls) => { const b = el("button", {type:"button", class:cls || "mini", text:t}); if (fn) b.addEventListener("click", fn); return b; };
+  const kind = pick("종류", kinds), what = whatIn(), day = dayIn("다음 날짜"), every = pick("주기", DATE_EVERY), msg = el("p", {class:"status", role:"status"}), hints = el("div", {class:"nd-hints"}), list = el("div", {class:"nd-list"});
+  let open = null;
+  const say = (t, err) => { msg.hidden = !t; msg.textContent = t || ""; msg.className = "status" + (err ? " err" : ""); };
+  const clear = () => { kind.value = DATE_KINDS[0]; what.value = ""; day.value = ""; every.value = ""; };
+  const stamp = () => new Date().toISOString();
+  const save = (l, t) => { open = null; o.set(cleanDates(l)); paint(); say(t); };
+  const bad = d => { if (isDay(d) && Math.abs(dayGap(d)) <= 1100) return false; say("날짜를 확인해 주세요.", true); return true; };
+  const add = () => {
+    if (!day.value){ say("다음 날짜를 골라 주세요.", true); day.focus(); return; }
+    if (bad(day.value)){ day.focus(); return; }
+    const x = {id:"", kind:kind.value, what:what.value.trim(), date:day.value, every:every.value, done:"", at:stamp()}, l = o.get(), same = l.find(y => y.kind === x.kind && squash(y.what) === squash(x.what));
+    const t = same && same.date && same.date !== x.date ? dateName(x) + " 날짜를 바꿨습니다: " + dateDay(same.date) + " → " + dateDay(x.date) + "." + (x.what ? "" : " 따로 넣으려면 진료과나 약 이름도 적어 주세요.")
+      : dateName(x) + " 날짜를 적었습니다: " + dateDay(x.date) + ".";
+    clear(); save(same ? l.map(y => y === same ? Object.assign({}, same, {date:x.date, every:x.every, at:x.at}) : y) : l.concat([x]), t);
+  };
+  const onEnter = (nodes, fn) => nodes.forEach(n => n.addEventListener("keydown", e => { if (e.key === "Enter" && !e.isComposing){ e.preventDefault(); fn(); } }));
+  /* 했음: 한 날(오늘)과 다음 날짜(주기만큼 뒤)를 적음. 고치기: 네 칸 모두 */
+  const editRow = (x, mode) => {
+    const k = pick("종류", kinds), w = whatIn(), e = pick("주기", DATE_EVERY), d = dayIn("다음 날짜"), did = dayIn("한 날");
+    k.value = x.kind; w.value = x.what; e.value = x.every; d.value = x.date; did.value = isoDay(new Date()); did.max = did.value;
+    let own = false;
+    if (mode === "done"){ d.value = nextBy(did.value, x.every); d.addEventListener("input", () => { own = true; }); did.addEventListener("input", () => { if (!own) d.value = nextBy(did.value, x.every); }); }
+    const put = () => {
+      if (mode === "done"){
+        if (!isDay(did.value) || dayGap(did.value) > 0){ say("한 날을 확인해 주세요.", true); did.focus(); return; }
+        if (d.value && (bad(d.value) || d.value <= did.value)){ say("다음 날짜는 한 날 뒤의 날이어야 합니다.", true); d.focus(); return; }
+        const rest = o.get().filter(y => y.id !== x.id);
+        if (x.kind === "기타" && !d.value){ save(rest, dateName(x) + "을(를) 마쳐 목록에서 뺐습니다."); return; }
+        save(rest.concat([Object.assign({}, x, {done:did.value, date:d.value, at:stamp()})]), dateName(x) + ": " + dateDay(did.value) + "에 한 것으로 적었습니다." + (d.value ? " 다음은 " + dateDay(d.value) + "입니다." : " 다음 날짜가 정해지면 고치기에서 적어 주세요."));
+      } else {
+        if (d.value ? bad(d.value) : !x.done){ if (!d.value) say("다음 날짜를 골라 주세요.", true); d.focus(); return; }
+        save(o.get().map(y => y.id === x.id ? Object.assign({}, x, {kind:k.value, what:w.value.trim(), date:d.value, every:e.value, at:stamp()}) : y), "고쳤습니다.");
+      }
+    };
+    onEnter([w, d, did], put);
+    const lab = (t, n) => el("label", {class:"nd-lab"}, t, n);
+    return el("div", {class:"nd-item nd-edit"}, ...(mode === "done" ? [el("b", {text:dateName(x)}), lab("한 날", did), lab("다음 날짜", d)] : [k, w, d, e]),
+      el("span", {class:"nd-btns"}, btn("저장", put), btn("취소", () => { open = null; paint(); say(""); })));
+  };
+  const row = x => {
+    if (open && open.id === x.id) return editRow(x, open.mode);
+    const t = dateTag(x), del = btn("지우기"), show = mode => () => { open = {id:x.id, mode}; paint(); say(""); const f = list.querySelector(".nd-edit input[type=date]"); if (f) f.focus(); };
+    del.dataset.guard = "1"; del.setAttribute("aria-label", dateName(x) + " 날짜 지우기");
+    twoStep(del, "한 번 더 누르면 지움", () => save(o.get().filter(y => y.id !== x.id), dateName(x) + " 날짜를 지웠습니다."));
+    return el("div", {class:"nd-item"}, el("b", {text:dateName(x)}), x.date ? el("span", {text:dateDay(x.date)}) : null, el("span", {class:"tag " + t.lv, text:t.text}),
+      x.every || x.done ? el("span", {class:"nd-more", text:[everyText(x.every), x.done ? "지난번 " + dateDay(x.done) : ""].filter(Boolean).join(" · ")}) : null,
+      el("span", {class:"nd-btns"}, btn("했음", show("done")), btn("고치기", show("edit")), del));
+  };
+  function paintHints(){
+    hints.textContent = "";
+    dateHints(arr(o.drugs()), o.get()).forEach(h => hints.append(btn("+ " + (h.what ? h.kind + " · " + h.what : h.kind) + (h.every ? " (" + everyText(h.every) + ")" : ""), () => {
+      kind.value = h.kind; what.value = h.what; every.value = h.every; say(""); (h.what ? day : what).focus();
+    })));
+  }
+  function paint(){ list.textContent = ""; o.get().forEach(x => list.append(row(x))); paintHints(); }
+  onEnter([what, day], add);
+  say("");
+  const box = el("div", {class:"nd-box"}, el("div", {class:"nd-form"}, kind, what, day, every, btn("날짜 넣기", add)), hints, msg, list);
+  box._paint = paint; box._hints = paintHints;
+  box._reset = () => { open = null; clear(); say(""); paint(); };
+  box._half = () => what.value.trim() || day.value ? [kind.value, what.value.trim(), day.value ? dateDay(day.value) : ""].filter(Boolean).join(" ") : "";
+  paint();
+  return box;
 }
 /* 진료과·병원이 적힌 괄호. 예: (정신과), (○○의원) */
 const DEPT = /(?:과|병원|의원|의료원|클리닉|보건소)$|^(?:정신|내과|외과|비뇨|피부|이비인후|안과|치과|신경|산부인|가정의학)/;
@@ -3007,17 +3167,26 @@ async function saveFile(name, data, type){
   document.body.append(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(a.href), 30000);
 }
+/* 저장 글의 "■ 입력한 내용". 정리할 때가 아니라 지금 화면에 적힌 내용(2026-12-27: 정리한 뒤 관찰 내용을 고치면 파일에 옛 관찰이 들어가던 오류).
+   정리한 뒤 약·상태가 바뀐 것은 toText의 ※ 줄이 알림 */
+function inputLines(){
+  const i = inputNow(), L = ["■ 입력한 내용", ...(curRec() ? ["회원: " + str(curRec().label)] : []), "연령대: " + (i.age || "미입력") + " / 성별: " + (i.sex || "미입력") + (i.height ? " / 키: " + i.height + "cm" : ""), "회원 상태: " + (i.conds || "선택 없음"), "복용 중인 약:"];
+  i.drugs.split("\n").forEach(x => { if (x.trim()) L.push("  " + x.trim()); });
+  L.push("최근 관찰된 변화: " + (i.obs || "입력 없음"));
+  if (i.dates.length) L.push("다음 날짜:", ...i.dates.map(x => "  " + dateLine(x)));
+  return L;
+}
 /* 지금 화면에 적힌 입력 내용 */
 function inputNow(){
   const on = Array.from(document.querySelectorAll("#conds input:checked")).map(c => c.value);
   return {age:$("age").value, sex:$("sex").value, drugs:$("drugs").value.trim(), obs:$("obs").value.trim(), conds:CONDS.filter(c => on.includes(c.id)).map(c => c.label).join(", "),
-    height:$("height").value.trim(), vitals:vitals.slice()};
+    height:$("height").value.trim(), vitals:vitals.slice(), dates:dates.slice()};
 }
 /* 정리할 때의 입력을 적어 둠(결과의 상태별 점검과 AI 요청문이 이것을 씀) */
 function snapshot(){
   lastConds = Array.from(document.querySelectorAll("#conds input:checked")).map(c => c.value);
   lastAge = $("age").value;
-  lastInput = {...inputNow(), vit: [vitalsText(vitals, $("height").value, 20), bgText(bgFrom(vitals), 20)].filter(Boolean).join("\n\n")};
+  lastInput = {...inputNow(), vit: [vitalsText(vitals, $("height").value, 20), bgText(bgFrom(vitals), 20), dates.length ? "[다음 날짜] 날짜가 지난 것이 있으면 questions에 확인할 것으로 넣는다.\n" + dates.map(x => "- " + dateLine(x, true)).join("\n") : ""].filter(Boolean).join("\n\n")};
   return lastInput;
 }
 $("localRun").addEventListener("click", () => {
@@ -3778,7 +3947,7 @@ function when(iso){
 function screenOf(){
   const memo = $("memo"), on = (sel, a, b) => Array.from(document.querySelectorAll("#result input[" + sel + "]:checked")).map(c => c.getAttribute(a) + "|" + c.getAttribute(b));
   return {input:{age:$("age").value, sex:$("sex").value, drugs:$("drugs").value, obs:$("obs").value,
-      conds:Array.from(document.querySelectorAll("#conds input:checked")).map(c => c.value), height:$("height").value.trim(), vitals:vitals.slice()},
+      conds:Array.from(document.querySelectorAll("#conds input:checked")).map(c => c.value), height:$("height").value.trim(), vitals:vitals.slice(), dates:dates.slice()},
     data:lastData, signs:on("data-sign", "data-area", "data-sign"), acts:on("data-act", "data-topic", "data-act"),
     memo:memo ? memo.value : shownMemo, notes:notes.slice(-30), web:webClean(webFound)};
 }
@@ -3803,8 +3972,8 @@ function flush(){ clearTimeout(saveTimer); if (cur) saveNow(); else adoptScreen(
 function ownContent(){
   if (isExample) return false;
   const d = $("drugs").value.trim(), o = $("obs").value.trim();
-  if (!d && !o && !vitals.length) return false;
-  return vitals.length > 0 || d !== $("drugs").defaultValue.trim() || o !== $("obs").defaultValue.trim();   /* 예시를 그대로 두었으면 저장하지 않음 */
+  if (!d && !o && !vitals.length && !dates.length) return false;
+  return vitals.length > 0 || dates.length > 0 || d !== $("drugs").defaultValue.trim() || o !== $("obs").defaultValue.trim();   /* 예시를 그대로 두었으면 저장하지 않음 */
 }
 function adoptScreen(say){
   if (cur || !storeOk || !ownContent()) return null;
@@ -3828,7 +3997,7 @@ function blankScreen(){
   $("drugs").value = ""; $("obs").value = ""; $("age").value = ""; $("sex").value = ""; $("height").value = ""; vitals = []; paintVitals(); setBgWhen();
   updateInputPhotos();
   document.querySelectorAll("#conds input").forEach(c => c.checked = false);
-  resetVitalForm();
+  resetVitalForm(); dates = []; dateUi._reset();
   lastData = null; lastInput = null; notes = []; webFound = {}; shown = ""; shownMemo = "";
   $("result").innerHTML = BLANK;
   isExample = false; exScreen = false; $("exTag").style.display = "none";
@@ -3878,7 +4047,7 @@ function newMember(adopt){
   const n = members.reduce((mx, m) => { const k = /^회원 (\d+)$/.exec(str(m.label)); return k ? Math.max(mx, +k[1]) : mx; }, 0) + 1;
   const now = new Date().toISOString();
   const rec = {id:"m" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), label:"회원 " + n, created:now, updated:now,
-    input:{age:"", sex:"", drugs:"", obs:"", conds:[], height:"", vitals:[]}, data:null, signs:[], acts:[], memo:"", notes:[]};
+    input:{age:"", sex:"", drugs:"", obs:"", conds:[], height:"", vitals:[], dates:[]}, data:null, signs:[], acts:[], memo:"", notes:[]};
   members.push(rec); cur = rec.id;
   if (adopt) Object.assign(rec, screenOf()); else blankScreen();
   isExample = false; $("exTag").style.display = "none";
@@ -3891,7 +4060,7 @@ function ensureMember(){ if (!cur && storeOk && !isExample) newMember(true); }
 function openMember(id){
   if (busy){ setStatus("앞의 작업이 끝난 뒤 다시 눌러 주세요.", true); return; }
   clearTimeout(saveTimer);
-  const same = cur === id, half = same ? "" : halfVital(), who = curRec() ? str(curRec().label) + "에서 " : "";
+  const same = cur === id, half = same ? "" : halfVital(), halfD = same ? "" : dateUi._half(), who = curRec() ? str(curRec().label) + "에서 " : "";
   const kept = cur ? (saveNow(), null) : adoptScreen(false);   /* 회원을 고르지 않고 입력하던 내용은 새 회원으로 남김 */
   cur = id;
   const rec = curRec();
@@ -3901,15 +4070,16 @@ function openMember(id){
   paintMembers();
   setStatus((kept ? "입력하던 내용은 " + kept.label + "(으)로 저장했습니다. " : "") + str(rec.label) + "의 기록을 열었습니다."
     + (lastData ? " 마지막 저장 " + when(rec.updated) + "." : " 아직 정리한 결과가 없습니다.")
-    + (half ? " " + who + "적다 만 측정값(" + half + ")은 넣지 않고 비웠습니다." : ""));
+    + (half ? " " + who + "적다 만 측정값(" + half + ")은 넣지 않고 비웠습니다." : "") + (halfD ? " " + who + "적다 만 다음 날짜(" + halfD + ")는 넣지 않고 비웠습니다." : ""));
 }
 /* 회원 기록을 화면에 그림. follow: 다른 창에서 고친 같은 회원이면, 정리 결과가 그대로일 때 결과를 새로 그리지 않고 체크·메모만 맞춤 */
 function drawMember(rec, follow){
-  const i = rec.input || {}, key = () => JSON.stringify([$("age").value, $("sex").value, $("height").value, vitals, Array.from(document.querySelectorAll("#conds input:checked")).map(c => c.value)]);
+  const i = rec.input || {}, key = () => JSON.stringify([$("age").value, $("sex").value, $("height").value, vitals, dates, Array.from(document.querySelectorAll("#conds input:checked")).map(c => c.value)]);
   const old = follow && lastData ? JSON.stringify([lastData, webClean(webFound)]) + key() : "";
   $("age").value = str(i.age); $("sex").value = str(i.sex); $("drugs").value = str(i.drugs); $("obs").value = str(i.obs);
   updateInputPhotos();
   $("height").value = str(i.height); vitals = cleanVitals(i.vitals); if (!follow) vMsg(""); paintVitals(); setBgWhen();
+  dates = cleanDates(i.dates); if (follow) dateUi._paint(); else dateUi._reset();
   document.querySelectorAll("#conds input").forEach(c => c.checked = arr(i.conds).includes(c.value));
   isExample = false; exScreen = false; $("exTag").style.display = "none";
   snapshot();
@@ -4095,6 +4265,8 @@ members = storeRead();
 const reopenId = (() => { try { return localStorage.getItem(OPEN_KEY) || ""; } catch (e) { return ""; } })();
 paintMembers();
 setBgWhen();
+dateUi = dateBox({get:() => dates, set:l => { dates = l; datesChanged(); }, drugs:() => localData($("drugs").value.split("\n").map(x => x.trim()).filter(Boolean)).drugs});
+$("dates").append(dateUi);
 
 /* ---------- 공부 기능 ---------- */
 const TEACH = "너는 '약국이'다. 약을 잘 모르는 정신건강사회복지사에게 약을 가르치는 친절한 선생님이다. 쉬운 한국어 존댓말로 설명하고, 전문용어는 처음 나올 때 괄호로 풀이한다. 마크다운 기호(#, *, -)를 쓰지 않는다. 진단하지 않고, 약의 중단·감량·변경을 권하지 않는다. 확실하지 않은 내용은 지어내지 말고 모른다고 쓴다.\n\n";
@@ -4733,7 +4905,7 @@ function careCard(t, open){
 function alertData(d){
   const drugs = arr(d.drugs), lc = localCheck(drugs), cc = condCheck(drugs), obsText = str(d.ran ? d.ran.obs : d.local && lastInput ? lastInput.obs : "").trim();
   const obs = obsCheck(obsText, drugs), mc = measureCheck(drugs, vitalsSum(vitals, $("height").value), bgFrom(vitals), todayIso());
-  const rows = alertRows(lc, cc, mc, obsAlerts(obs));
+  const rows = dateRows(dates, drugs.map(x => x.input)).concat(alertRows(lc, cc, mc, obsAlerts(obs))).sort((x, y) => lvRank[x.lv] - lvRank[y.lv]);
   return {lc, rows, obs, obsText, n:drugs.length, flags:flagMap(rows, lc)};
 }
 const lvCount = (A, lv) => A.rows.filter(r => r.lv === lv).length;
@@ -4908,12 +5080,7 @@ function render(d){
     const now = new Date(), z = n => String(n).padStart(2, "0");
     const stamp = now.getFullYear() + "-" + z(now.getMonth() + 1) + "-" + z(now.getDate());
     const L = ["약국이 저장 기록", "저장한 날: " + stamp + " " + z(now.getHours()) + ":" + z(now.getMinutes()), ""];
-    /* 정리할 때가 아니라 지금 화면에 적힌 내용(2026-12-27: 정리한 뒤 관찰 내용을 고치면 파일에 옛 관찰이 들어가던 오류). 정리한 뒤 약·상태가 바뀐 것은 toText의 ※ 줄이 알림 */
-    const i = inputNow();
-    L.push("■ 입력한 내용", ...(curRec() ? ["회원: " + str(curRec().label)] : []), "연령대: " + (i.age || "미입력") + " / 성별: " + (i.sex || "미입력") + (i.height ? " / 키: " + i.height + "cm" : ""), "회원 상태: " + (i.conds || "선택 없음"), "복용 중인 약:");
-    i.drugs.split("\n").forEach(x => { if (x.trim()) L.push("  " + x.trim()); });
-    L.push("최근 관찰된 변화: " + (i.obs || "입력 없음"), "");
-    L.push(toText(d));
+    L.push(...inputLines(), "", toText(d));
     if (notes.length){ L.push("", "■ 공부 노트 (이번에 읽은 설명)"); notes.forEach(n => L.push("", "▶ " + n.title, n.text)); }
     if (memo.value.trim()) L.push("", "■ 내 메모", memo.value.trim());
     try {
