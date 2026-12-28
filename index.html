@@ -141,6 +141,12 @@ details.paste summary{font-size:13px;font-weight:500;color:var(--accent)}
 .chip.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
 .member-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
 .member-head label{font-weight:600}
+.member-find{display:flex;gap:6px;align-items:center}
+.member-find input{flex:1 1 auto;width:auto;min-width:0}
+.member-find button{flex:none;align-self:center}
+#members:empty{display:none}
+#members{max-height:min(50vh,330px);overflow-y:auto;padding:1px}
+.chip .tag{margin-left:6px;padding:0 7px;font-size:11.5px}
 .member-tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .member-tools input{flex:1 1 140px;width:auto;padding:4px 8px;font-size:13.5px}
 .steps{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:14px}
@@ -660,6 +666,10 @@ window.WebSave={sync,state:()=>({state,trouble,asking,savedAt,dirty:getDirty()})
       <div class="sec-head"><h2>입력</h2><span class="tag ex" id="exTag">예시가 채워져 있음</span></div>
       <div class="field" id="memberField">
         <div class="member-head"><label id="memberLabel">회원</label><span class="hint" id="memberState" role="status"></span></div>
+        <div class="member-find">
+          <input type="search" id="memberFind" placeholder="회원 찾기 (이름·약)" aria-label="회원 찾기" hidden>
+          <button type="button" class="mini" id="memberAdd">+ 새 회원</button>
+        </div>
         <div class="chips" id="members" role="group" aria-labelledby="memberLabel"></div>
         <div class="member-tools" id="memberTools" hidden>
           <label for="memberName" class="hint">표시 이름 바꾸기</label>
@@ -4002,24 +4012,57 @@ function blankScreen(){
   $("result").innerHTML = BLANK;
   isExample = false; exScreen = false; $("exTag").style.display = "none";
 }
+/* 회원 찾기: 표시 이름이나 약 이름·성분에 찾는 말이 든 회원 */
+function findHit(label, drugs, q){
+  const k = squash(q);
+  if (!k || squash(label).includes(k)) return true;
+  return k.length > 1 && str(drugs).split("\n").some(l => l.trim() && (squash(l).includes(k) || (S => S.off.some(o => o.ko.concat(o.k).some(n => squash(n).includes(k))) || S.rule.some(r => squash(RULE_KO[r] || r).includes(k)) || S.unk.some(n => squash(n).includes(k)))(scanNames(l.trim()))));
+}
+/* 회원 단추의 딱지(2026-12-28 사용자가 고른 개선점): 저장된 기록으로 센 '높음' 알림 수와 가장 급한 날짜(지난 것, 사흘 안의 것).
+   기록이 그대로면 다시 세지 않고(chipMemo), 처음 셀 때는 화면이 늦지 않게 나눠서 셈 */
+const chipMemo = new Map();
+let chipTimer = null, findText = "", chipCur = null;
+const chipKey = m => { const i = m.input || {}; return JSON.stringify([i.drugs, i.conds, i.age, i.sex, i.obs, i.height, i.vitals, i.dates, todayIso()]); };
+function chipSum(m){
+  const i = m.input && typeof m.input === "object" ? m.input : {}, keep = [lastConds, lastAge], out = {key:chipKey(m), tags:[]};
+  try {
+    lastConds = arr(i.conds).map(str); lastAge = str(i.age);
+    const v = cleanVitals(i.vitals), drugs = localData(str(i.drugs).split("\n").map(x => x.trim()).filter(Boolean)).drugs;
+    const hi = alertRows(localCheck(drugs), condCheck(drugs), measureCheck(drugs, vitalsSum(v, str(i.height)), bgFrom(v), todayIso()), obsAlerts(obsCheck(str(i.obs).trim(), drugs))).filter(r => r.lv === "높음").length;
+    if (hi) out.tags.push(["hi", "높음 " + hi]);
+    const x = cleanDates(i.dates).find(x => x.date && dayGap(x.date) <= 3);
+    if (x) out.tags.push([dateTag(x).lv, x.kind + " " + dateTag(x).text]);
+  } finally { [lastConds, lastAge] = keep; }
+  chipMemo.set(m.id, out);
+  return out;
+}
 function paintMembers(){
-  const box = $("members");
+  const box = $("members"), find = $("memberFind"), todo = [], top = box.scrollTop;
   box.textContent = "";
-  members.forEach(m => {
-    const on = m.id === cur;
+  find.hidden = members.length < 2;
+  if (find.hidden) find.value = findText = "";
+  const shownM = members.filter(m => findHit(m.label, m.input && m.input.drugs, findText));
+  shownM.forEach(m => {
+    const on = m.id === cur, had = chipMemo.get(m.id);
     const b = el("button", {type:"button", class:"mini chip" + (on ? " on" : ""), "aria-pressed": on ? "true" : "false", title: "마지막 저장 " + when(m.updated), text: str(m.label)});
     b.addEventListener("click", () => openMember(m.id));
+    const mark = s => s.tags.forEach(([lv, t]) => b.append(" ", el("span", {class:"tag " + lv, text:t})));
+    if (had && had.key === chipKey(m)) mark(had); else todo.push(() => mark(chipSum(m)));
     box.append(b);
   });
-  const add = el("button", {type:"button", class:"mini", id:"memberAdd", text:"+ 새 회원"});
-  add.addEventListener("click", () => {
-    const adopt = !cur && !isExample && !!$("drugs").value.trim();
-    const rec = newMember(adopt);
-    if (!rec) return;
-    setStatus(adopt ? "지금 화면의 내용을 " + rec.label + "(으)로 저장했습니다." : rec.label + "을(를) 만들었습니다. 약을 입력해 주세요.");
-    if (!adopt) $("drugs").focus();
-  });
-  box.append(add);
+  if (findText.trim()){
+    const all = el("button", {type:"button", class:"mini", text:"모두 보기"});
+    all.addEventListener("click", () => { find.value = findText = ""; paintMembers(); find.focus(); });
+    box.append(el("span", {class:"hint", text:shownM.length ? shownM.length + "명 찾음" : "찾은 회원 없음"}), all);
+  }
+  /* 회원이 많아 목록이 길면 그 안에서만 넘김: 보던 자리를 두고, 다른 회원을 열었을 때만 그 회원이 보이게 */
+  box.scrollTop = top;
+  const onB = box.querySelector(".chip.on");
+  if (onB && chipCur !== cur){ const y = onB.offsetTop - box.offsetTop; if (y < box.scrollTop || y + onB.offsetHeight > box.scrollTop + box.clientHeight) box.scrollTop = y - 40; }
+  chipCur = cur;
+  clearTimeout(chipTimer);
+  const step = () => { const t = Date.now(); while (todo.length && Date.now() - t < 25){ try { todo.shift()(); } catch (e) {} } if (todo.length) chipTimer = setTimeout(step, 0); };
+  if (todo.length) chipTimer = setTimeout(step, 0);
   const rec = curRec();
   $("memberTools").hidden = !rec;
   if (rec && document.activeElement !== $("memberName")) $("memberName").value = str(rec.label);
@@ -4031,6 +4074,21 @@ function paintMembers(){
   paintBackup();
   paintCommon();
 }
+$("memberAdd").addEventListener("click", () => {
+  const adopt = !cur && !isExample && !!$("drugs").value.trim();
+  $("memberFind").value = findText = "";
+  const rec = newMember(adopt);
+  if (!rec) return;
+  setStatus(adopt ? "지금 화면의 내용을 " + rec.label + "(으)로 저장했습니다." : rec.label + "을(를) 만들었습니다. 약을 입력해 주세요.");
+  if (!adopt) $("drugs").focus();
+});
+$("memberFind").addEventListener("input", () => { findText = $("memberFind").value; paintMembers(); });
+$("memberFind").addEventListener("keydown", e => {
+  if (e.key !== "Enter" || e.isComposing) return;
+  e.preventDefault();   /* 정리하기로 넘어가지 않게. 한 명만 남았으면 그 회원을 엶 */
+  const l = members.filter(m => findHit(m.label, m.input && m.input.drugs, findText));
+  if (findText.trim() && l.length === 1) openMember(l[0].id);
+});
 /* 머리의 마지막 백업 딱지: 백업한 적이 없거나, 백업한 지 7일이 지났고 그 뒤에 바뀐 기록이 있으면 눈에 띄게 */
 function backupAt(){ try { return localStorage.getItem(BACKUP_KEY) || ""; } catch (e) { return ""; } }
 function paintBackup(){

@@ -3001,6 +3001,12 @@ function memberLink(id, tab, extra){
 
 /* ---------- 현황판 ---------- */
 let findText = "";
+/* 회원 찾기: 표시 이름이나 약 이름·성분에 찾는 말이 든 회원 */
+function findHit(label, drugs, q){
+  const k = squash(q);
+  if (!k || squash(label).includes(k)) return true;
+  return k.length > 1 && str(drugs).split("\n").some(l => l.trim() && (squash(l).includes(k) || (S => S.off.some(o => o.ko.concat(o.k).some(n => squash(n).includes(k))) || S.rule.some(r => squash(RULE_KO[r] || r).includes(k)) || S.unk.some(n => squash(n).includes(k)))(scanNames(l.trim()))));
+}
 function paintBoard(){
   const v = $("view"); v.textContent = "";
   const cm = boardCommon();
@@ -3027,10 +3033,12 @@ function paintBoard(){
     list.textContent = "";
     list.append(el("div", {class:"row head", "aria-hidden":"true"}, el("span", {text:"회원"}), el("span", {text:"마지막 측정"}), el("span", {text:"확인할 점"})));
     const q = findText.trim();
-    db.members.filter(m => !q || str(m.label).includes(q)).forEach(m => list.append(memberRow(m)));
+    const l = db.members.filter(m => findHit(m.label, m.drugs, q));
+    l.forEach(m => list.append(memberRow(m)));
+    if (q && !l.length) list.append(el("p", {class:"muted", text:"찾은 회원이 없습니다."}));
   };
   fill();
-  const find = el("input", {type:"search", class:"find", placeholder:"회원 찾기", "aria-label":"회원 찾기", value:findText});
+  const find = el("input", {type:"search", class:"find", placeholder:"회원 찾기 (이름·약)", "aria-label":"회원 찾기", value:findText});
   find.addEventListener("input", () => { findText = find.value; fill(); });
   const main = el("section", {class:"card"}, el("div", {class:"card-head"}, el("h2", {text:"회원 현황"}), find), list);
 
