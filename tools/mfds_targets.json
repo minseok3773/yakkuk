@@ -409,6 +409,9 @@
   {"id": "dronedarone", "k": ["dronedarone"], "ko": ["드로네다론"], "br": [], "kind": "rule"},
   {"id": "propafenone", "k": ["propafenone"], "ko": ["프로파페논"], "br": [], "kind": "rule"},
   {"id": "coenzyme_q10", "k": ["coenzyme q10"], "ko": ["유비데카레논"], "br": [], "kind": "rule"},
-  {"id": "vitamin_k", "k": ["vitamin k"], "ko": ["메나테트레논", "피토나디온"], "br": [], "kind": "rule"}
+  {"id": "vitamin_k", "k": ["vitamin k"], "ko": ["메나테트레논", "피토나디온"], "br": [], "kind": "rule"},
+  {"id": "dutasteride", "k": ["dutasteride"], "ko": ["두타스테리드"], "br": [], "kind": "rule"},
+  {"id": "tetrabenazine", "k": ["tetrabenazine"], "ko": ["테트라베나진"], "br": [], "kind": "rule"},
+  {"id": "deutetrabenazine", "k": ["deutetrabenazine"], "ko": ["듀테트라베나진"], "br": [], "kind": "rule"}
  ]
 }
