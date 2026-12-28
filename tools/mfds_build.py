@@ -42,7 +42,10 @@ data/mfds/에 올린 것입니다(이 작업 환경은 해외라 의약품안전
 2026-12-27 손질(사용자 요청 "모두 순차적으로 해서 다 수정해줘"의 7번): 처방전·약 봉투에 흔히 적는 짧은 이름도 알아보게, 위에서 만든 이름은 그대로 두고
 두 가지를 보탭니다. ① 기구 이름을 뗀 이름(bare_of: 란투스주솔로스타 → 란투스, 스피리바레스피맷 → 스피리바). '펜'은 인슐린·항체 같은 주사일 때만 뗍니다
 (라이트펜주·탐펜주 같은 아세트아미노펜 주사의 '라이트'가 이름이 되지 않게). ② 약국이가 모르는 주성분의 이름 자체(콜린알포세레이트, 세티리진).
-그 성분 하나만 든 품목이 있는 것만. 빌드가 찍는 두 목록을 새 자료마다 보고, 흔한 낱말은 STOP에 넣습니다.
+그 성분 하나만 든 품목이 있는 것만. ③ 제품명 앞의 회사 이름을 뗀 이름(no_corp: 종근당글리아티린 → 글리아티린, 광동경옥고 → 경옥고. 한글 세 글자 이상).
+빌드가 찍는 세 목록을 새 자료마다 보고, 흔한 낱말은 STOP에 넣습니다.
+MFDS_ICLS는 약 이름 대신 성분 이름만 적은 약(메티마졸)의 쉬운 설명에 씁니다: 허가사항 요약도 국내 허가 글도 없는 규칙 성분마다,
+그 성분 하나만 든 품목의 열에 여덟 이상이 같은 식약처 분류일 때 그 번호.
 """
 import difflib
 import glob
@@ -114,6 +117,7 @@ def clean(t):
 def main(data, dry=False):
     targets = json.load(open(TARGETS, encoding="utf-8"))["targets"]
     ids = [t["id"] for t in targets]
+    kind_of = {t["id"]: t.get("kind", "") for t in targets}
     alias = sorted(((a.lower(), t["id"]) for t in targets for a in t["k"]), key=lambda x: -len(x[0]))
     load = lambda sub: {json.load(open(f, encoding="utf-8"))["id"]: json.load(open(f, encoding="utf-8")) for f in glob.glob(os.path.join(data, sub, "*.json"))}
     products, labels, durs = load("products"), load("labels"), load("dur")
@@ -399,7 +403,7 @@ def main(data, dry=False):
         return [x.strip() for x in out if x.strip()]
 
     files = glob.glob(os.path.join(data, "items.json")) or sorted(glob.glob(os.path.join(data, "items-*.json")))
-    items, iinfo, cls_name = [], {}, {}
+    items, iinfo, cls_name, corp_of = [], {}, {}, {}
     for f in files:
         d = json.load(open(f, encoding="utf-8"))
         iinfo = {"fetched": d.get("fetched", ""), "total": d.get("total")}
@@ -411,6 +415,7 @@ def main(data, dry=False):
             m = re.match(r"^\[(\d+)\]\s*(.+)$", col(r, "분류").strip())
             if m:
                 cls_name[m.group(1)] = re.sub(r",(?=\S)", ", ", m.group(2).strip().replace(".", "·"))
+            corp_of[col(r, "품목기준코드")] = col(r, "업체명")
             items.append((col(r, "품목기준코드"), re.sub(r"\s+", " ", col(r, "제품명")).strip(), col(r, "주성분"), col(r, "주성분영문"), m.group(1) if m else ""))
     all_seq = {it[0] for it in items}
 
@@ -458,6 +463,25 @@ def main(data, dry=False):
                         r"제뉴에어|에보할러|넥스트할러|네뷸|레스퓰|에어로스피어|액티베어|스피로맥스|흡입용캡슐|흡입제|흡입액|분무용현탁액")
     BIO = re.compile(r"인슐린|글루티드|글루타이드|파타이드|맙(?![가-힣])|소마트로|인터페론|셉트|트로핀|테리파라타이드|에피네프린")
 
+    # 제품명 앞에 붙은 회사 이름을 뗌(2026-12-28: 종근당글리아티린연질캡슐 → 글리아티린). 그 품목의 업체명과 같은 말로 시작할 때만.
+    # 회사 이름 전체(대한뉴팜)를 먼저 보고, 다음에 '제약·약품' 앞까지(종근당, 보령)를 봄. 태극팜시클로버는 태극제약이라 '태극'만 떼어 '팜시클로버'
+    CORP_CUT = re.compile(r"(제약|약품|신약|바이오|파마|팜|헬스케어|메디칼|생명과학|산업|테크|사이언스|코리아|홀딩스|케미칼|양행).*$")
+    # 회사 이름을 떼면 흔한 말이나 건강식품 이름만 남는 것(아미노 → '아미노산'을 약으로 읽음, 비타민이 → '비타민이 부족함')
+    CORP_STOP = set("포인트 타이밍 울트라 프레쉬 아미노 도파민 마음정 비타민이 비타민씨 글루코사민 셀레늄 비오틴 관장약 구강청".split())
+    HERB_FORM = re.compile(r"(연조엑스|건조엑스|엑스산|엑스과립|탕산|탕정|산산)$")
+
+    def no_corp(name, corp):
+        s = stem_of(name)
+        full = re.sub(r"\([^()]*\)|주식회사|유한회사|㈜|\s", "", corp).lower()
+        for h in (full, CORP_CUT.sub("", full), "제이더블유" if full.startswith("제이더블유") else ""):
+            if s and len(h) >= 2 and s.startswith(h):
+                b = re.sub(r"^(제약|약품|신약|바이오|파마|생명|팜(?!시클로))", "", s[len(h):])
+                ok = (len(re.findall(r"[가-힣]", b)) >= 3 and re.match(r"[가-힣a-z]", b) and not re.search(r"\d", b) and NAME_OK.fullmatch(b)
+                      and b not in STOP and b not in CORP_STOP
+                      and not PLAIN_CHEM.search(b) and not HERB_FORM.search(b) and not re.search(r"혈장|혈액|바이러스|항원|백신", b))
+                return b if ok else None
+        return None
+
     def bare_of(name, ko):
         s = re.sub(r"\s+", "", re.split(r"[(\[{,]", unicodedata.normalize("NFKC", name))[0])
         m = DEVICE.search(s) or (re.search(r"펜(?=주|\d|$)", s) if BIO.search(ko) else None)
@@ -470,13 +494,19 @@ def main(data, dry=False):
         b = re.sub(r"(?:주사액|주사|주)$", "", b).lower()
         return b if len(b) >= 2 and b not in STOP and re.fullmatch(r"[가-힣a-z]+", b) else None
 
+    # 한약제제의 주성분 칸 끝에 붙는 말('작약/감초/이상 연조엑스로서 2.3그램')은 성분이 아님(2026-12-28)
+    BLEND = re.compile(r"이상(?:수침|물)?(?:건조|연조)?엑스|(?:건조|연조)엑스로서")
     bares = []               # (기구 이름을 뗀 이름, 주성분, 분류)
     u_solo = defaultdict(Counter)   # 약국이가 모르는 주성분 → 그 성분 하나만 든 품목의 분류 수
+    i_solo = defaultdict(Counter)   # 약국이가 아는 성분 → 그 성분 하나만 든 품목의 분류 수
+    plains = []              # (회사 이름을 뗀 이름, 주성분, 분류)
     item_n, later = 0, []
     for seq, name, ko, en, c in items:
         kp, ep = split_top(ko), split_top(en)
         toks = []
         for k, part in enumerate(kp):
+            if len(kp) > 1 and BLEND.match(re.sub(r"\s+", "", part)):
+                continue
             t = ko_id(part, ep[k] if len(ep) == len(kp) else "") or u_tok(part)
             if t and t not in toks:
                 toks.append(t)
@@ -485,8 +515,11 @@ def main(data, dry=False):
         b = bare_of(name, ko)
         if b:
             bares.append((b, frozenset(toks), c))
-        if len(toks) == 1 and toks[0].startswith("u:"):
-            u_solo[toks[0]][c] += 1
+        if len(toks) == 1:
+            (u_solo if toks[0].startswith("u:") else i_solo)[toks[0]][c] += 1
+        b = no_corp(name, corp_of.get(seq, ""))
+        if b and not any(re.search(r"18f|f-18", t) for t in toks):   # 방사성 의약품은 뺌(치약의 '플루오르화나트륨'이 F-18 주사로 읽힘)
+            plains.append((b, frozenset(toks), c))
         if not stem_of(name):   # 흔한 낱말 줄기와 예전 방법으로 줄기가 안 나오는 품목은 예전 줄기를 다 만든 뒤에(2026-12-24)
             later.append((name, frozenset(toks), c))
         elif add_item(name, frozenset(toks), c):
@@ -614,6 +647,18 @@ def main(data, dry=False):
             continue
         entries[b] = (next(iter(sets)), one(bcls[b]))
         bare_named.append(b)
+    # 3-3-2) 회사 이름을 뗀 이름(2026-12-28). 이미 있는 이름은 건드리지 않고, 그 이름으로 묶인 품목의 주성분이 모두 같을 때만 보탬
+    taken |= set(entries)
+    bare, bcls = defaultdict(set), defaultdict(Counter)
+    for b, toks, c in plains:
+        bare[b].add(toks)
+        bcls[b][c] += 1
+    corp_named = []
+    for b, sets in bare.items():
+        if b in taken or len(sets) != 1:
+            continue
+        entries[b] = (next(iter(sets)), one(bcls[b]))
+        corp_named.append(b)
     # 3-4) 약국이가 모르는 주성분의 이름 자체(2026-12-27). 분류는 그 성분 하나만 든 품목의 열에 여덟 이상이 같은 분류일 때만
     gen_named = []
     kon_all = {n for v in kon_page.values() for n in v}
@@ -663,7 +708,13 @@ def main(data, dry=False):
     ck = lambda c: "|" + c if c else ""
     names_out = {k + ck(c): " ".join(sorted(v)) for (k, c), v in sorted(names.items())}
     mix_out = {"+".join(sorted(num.get(t, t) for t in toks)) + ck(c): " ".join(sorted(v)) for (toks, c), v in mix.items()}
-    cls_out = {c: cls_name[c] for c in sorted({c for _, c in list(names) + list(mix) if c})}
+    # 허가사항 요약(OFFICIAL)도 국내 허가 글(MFDS_LABEL)도 없는 규칙 성분의 흔한 분류(2026-12-28)
+    icls = {}
+    for i, c in sorted(i_solo.items()):
+        top, k = c.most_common(1)[0]
+        if kind_of.get(i) == "rule" and i not in lab and top and k >= 0.8 * sum(c.values()):
+            icls[i] = top
+    cls_out = {c: cls_name[c] for c in sorted({c for _, c in list(names) + list(mix) if c} | set(icls.values()))}
 
     js = []
     put = lambda name, val: js.append("const " + name + " = " + json.dumps(val, ensure_ascii=False, separators=(",", ":")) + ";")
@@ -678,6 +729,8 @@ def main(data, dry=False):
     src_txt = ("식약처 전체 품목 목록(" + str(iinfo.get("fetched", "")) + " 받음, 완제의약품 " + str(len(items)) + "개)" if items else "성분별 제품 목록")
     js.append("/* 식약처 분류(약효분류 번호 → 이름). 제품명 열쇠 끝의 |번호 */")
     put("MFDS_CLS", cls_out)
+    js.append("/* 성분 이름만 적은 약의 식약처 분류: 허가사항 요약도 국내 허가 글도 없는 규칙 성분 id → 분류번호(그 성분 하나만 든 품목의 열에 여덟 이상이 같은 분류일 때) */")
+    put("MFDS_ICLS", icls)
     js.append("/* 국내 제품명(식약처 품목명에서 제형·함량을 뗀 이름) → \"성분id+성분id|분류번호\". 주성분이 모두 약국이가 아는 성분인 품목만. "
               + src_txt + "에서 만들고, 거기 없는 예전 품목은 성분별 제품 목록과 식약처 낱알식별 목록(" + str(photo.get("asOf", "")) + ")으로 보탬 */")
     put("MFDS_NAMES", names_out)
@@ -713,6 +766,8 @@ def main(data, dry=False):
         print("  줄기가 한 글자라 제형까지 붙인 이름으로 넣은 것: " + " ".join(sorted(set(one_named))))
     if bare_named:
         print("  기구 이름을 뗀 이름 %d개: " % len(bare_named) + " ".join(sorted(bare_named)))
+    if corp_named:
+        print("  회사 이름을 뗀 이름 %d개: " % len(corp_named) + " ".join(sorted(corp_named)))
     if gen_named:
         print("  모르는 주성분의 이름 %d개: " % len(gen_named) + " ".join(sorted(gen_named)))
     if items:
