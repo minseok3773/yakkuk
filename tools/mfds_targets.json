@@ -412,6 +412,9 @@
   {"id": "vitamin_k", "k": ["vitamin k"], "ko": ["메나테트레논", "피토나디온"], "br": [], "kind": "rule"},
   {"id": "dutasteride", "k": ["dutasteride"], "ko": ["두타스테리드"], "br": [], "kind": "rule"},
   {"id": "tetrabenazine", "k": ["tetrabenazine"], "ko": ["테트라베나진"], "br": [], "kind": "rule"},
-  {"id": "deutetrabenazine", "k": ["deutetrabenazine"], "ko": ["듀테트라베나진"], "br": [], "kind": "rule"}
+  {"id": "deutetrabenazine", "k": ["deutetrabenazine"], "ko": ["듀테트라베나진"], "br": [], "kind": "rule"},
+  {"id": "udenafil", "k": ["udenafil"], "ko": ["유데나필"], "br": [], "kind": "rule"},
+  {"id": "mirodenafil", "k": ["mirodenafil"], "ko": ["미로데나필"], "br": [], "kind": "rule"},
+  {"id": "nicorandil", "k": ["nicorandil"], "ko": ["니코란딜"], "br": [], "kind": "rule"}
  ]
 }
