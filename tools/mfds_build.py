@@ -6,7 +6,8 @@ data/mfds/에 올린 것입니다(이 작업 환경은 해외라 의약품안전
 쓰는 법:
   git fetch origin mfds-data
   mkdir -p /tmp/mfds && git archive origin/mfds-data data/mfds | tar -x -C /tmp/mfds
-  python3 tools/mfds_build.py /tmp/mfds/data/mfds          (--dry를 붙이면 두 파일에 쓰지 않고 숫자만 봄)
+  python3 tools/mfds_build.py /tmp/mfds/data/mfds          (--dry를 붙이면 두 파일에 쓰지 않고 숫자만 봄,
+                                                            --tails를 붙이면 맞춘 성분명 뒤에 남은 글을 모두 찍음)
 
 두 파일의 `/* @@mfds-begin` 줄부터 `/* @@mfds-end */` 줄까지를 새로 만든 같은 자료로 바꿉니다.
 그 구간은 직접 고치지 말고 이 도구로 다시 만듭니다. 처음(2026-11-29)에는 클로드 약국이에만 넣었고,
@@ -46,6 +47,14 @@ data/mfds/에 올린 것입니다(이 작업 환경은 해외라 의약품안전
 빌드가 찍는 세 목록을 새 자료마다 보고, 흔한 낱말은 STOP에 넣습니다.
 MFDS_ICLS는 약 이름 대신 성분 이름만 적은 약(메티마졸)의 쉬운 설명에 씁니다: 허가사항 요약도 국내 허가 글도 없는 규칙 성분마다,
 그 성분 하나만 든 품목의 열에 여덟 이상이 같은 식약처 분류일 때 그 번호.
+
+2026-12-28 손질(같은 요청의 10번·12번):
+- 업체명의 일부만 제품명 앞에 붙은 것(동아에스티의 '동아오팔몬' → 오팔몬, plains2)은 다른 이름을 다 만든 뒤 빈자리에만 넣습니다
+  (프라임클로로퀸 → '클로로퀸'이 히드록시클로로퀸이 되지 않게).
+- 회사마다 든 약재가 다른 한약 처방 이름(HERB_RX: 공진단·가미소요산)은 회사 이름을 뗀 이름으로 넣지 않고, 페이지의 FOODS가 '한약'으로 알아봅니다.
+- DUR 용량주의·투여기간주의에 한 성분의 값이 여럿이면 DOSE·DAYS 표의 한 줄을 씁니다. 원자료에 제형이 없어, 허가사항에서 확인한 것만 제형을 붙였습니다. None은 넣지 않음.
+- 앞 글자만 같은 다른 물질은 NOT_SAME에 적습니다: 이소바이드액의 '이소소르비드액'(메니에르병에 쓰는 물 빼는 약)이 협심증약 이소소르비드질산염으로
+  읽혀 비아그라와 '높음'이 나왔습니다. 새 자료를 넣을 때는 --tails로 맞춘 성분명 뒤에 남은 글과 영문 표기를 보고 다른 물질이 없는지 확인합니다.
 """
 import difflib
 import glob
@@ -114,7 +123,7 @@ def clean(t):
     return re.sub(r"\n{3,}", "\n\n", t).strip()
 
 
-def main(data, dry=False):
+def main(data, dry=False, show_tails=False):
     targets = json.load(open(TARGETS, encoding="utf-8"))["targets"]
     ids = [t["id"] for t in targets]
     kind_of = {t["id"]: t.get("kind", "") for t in targets}
@@ -148,7 +157,7 @@ def main(data, dry=False):
             a, b = b, a
         return any(b[:k] + b[k + 1:] == a for k in range(len(b)))
 
-    typo, by_en = Counter(), Counter()
+    typo, by_en, tails = Counter(), Counter(), defaultdict(Counter)
 
     def en_strict(s):
         """영문 주성분 표기가 약국이가 아는 성분명으로 시작하는지(낱말 경계까지 맞춤)"""
@@ -160,6 +169,9 @@ def main(data, dry=False):
         return None
 
     ko_memo = {}
+    # 앞 글자는 같지만 다른 물질(2026-12-28): 이소바이드액의 이소소르비드는 메니에르병·안압에 쓰는 물 빼는 약(일본 허가사항 확인)이고, 협심증약은 이소소르비드'질산염'임.
+    # 전체 품목 목록에서 맞춘 성분명 뒤에 남는 글을 모두 찍어 보니 이것 하나였음. 페이지도 같은 이름을 다른 성분으로 읽게 아래(3-4)에서 이름으로 넣음
+    NOT_SAME = {"이소소르비드액"}
 
     def ko_id(name, en=None):
         """우리말 주성분 표기 → 약국이 성분 id. en(같은 자리의 영문 표기)이 있으면(전체 품목 목록) 우리말 → 영문 순서로만 맞추고,
@@ -174,8 +186,11 @@ def main(data, dry=False):
 
     def ko_find(name, en=None):
         """(성분 id, 영문으로 맞췄는지)"""
+        if name in NOT_SAME:
+            return None, False
         for n, i in ko_list:
             if name.startswith(n):
+                tails[(n, i)][(name[len(n):], en or "")] += 1
                 return i, False
         # 전체 품목 목록(items.json)은 같은 자리에 영문 표기가 있음: 우리말 표기가 다르게 적힌 것(올메사탄메독소밀, 독시라민석시네이트, 토라세미드 등)은 영문으로 맞춤
         if en is not None:
@@ -737,6 +752,10 @@ def main(data, dry=False):
                 entries[g] = (frozenset([t]), top if k >= 0.8 * sum(c.values()) else "")
                 gen_named.append(g)
                 break
+    for g in NOT_SAME:
+        t = u_tok(g)
+        if t in unames and g not in entries:
+            entries[g] = (frozenset([t]), one(u_solo[t]) if u_solo[t] else "")
     # 업체명의 일부만 뗀 이름은 성분 이름까지 다 넣은 뒤 빈자리만
     add_corp(plains2)
     names, mix = defaultdict(list), defaultdict(list)
@@ -817,6 +836,12 @@ def main(data, dry=False):
         print("  회사 이름을 뗀 이름 %d개: " % len(corp_named) + " ".join(sorted(corp_named)))
     if gen_named:
         print("  모르는 주성분의 이름 %d개: " % len(gen_named) + " ".join(sorted(gen_named)))
+    if show_tails:
+        # 맞춘 성분명 뒤에 남은 글. 염·에스테르·수화물·함량·과립 같은 말이면 같은 성분이고, 영문 표기가 다른 물질이면 NOT_SAME에 적음
+        for (w, i), c in sorted(tails.items(), key=lambda x: x[0][1]):
+            rest = {(SALT.sub("", t), t, e) for t, e in c if not re.fullmatch(r"(?:[\d.,%~·\-]|\([^()]*\))*", t) and not SALT.fullmatch(t)}
+            if rest:
+                print("  남은 글 %s(%s): " % (w, i) + " ; ".join("%s = %s" % (t, e or "-") for _, t, e in sorted(rest)))
     if items:
         print("전체 품목 목록: 완제의약품 %d개 가운데 제품명을 만든 품목 %d개, 예전 자료에서 보탠 품목 %d개" % (len(items), item_n, added))
     print("허가사항 %d개, DUR %d개 성분, 병용금기 짝 %d개, 제품명 %d개(%d개 조합), 모르는 주성분이 든 제품명 %d개(주성분 %d개), 분류 %d개, 자료 %d KB%s"
@@ -826,7 +851,7 @@ def main(data, dry=False):
 
 
 if __name__ == "__main__":
-    args = [a for a in sys.argv[1:] if a != "--dry"]
+    args = [a for a in sys.argv[1:] if a not in ("--dry", "--tails")]
     if len(args) != 1 or not os.path.isdir(args[0]):
-        sys.exit("쓰는 법: python3 tools/mfds_build.py <data/mfds 폴더> [--dry]  (--dry: 두 파일에 쓰지 않고 숫자만 봄)")
-    main(args[0], "--dry" in sys.argv[1:])
+        sys.exit("쓰는 법: python3 tools/mfds_build.py <data/mfds 폴더> [--dry] [--tails]  (--dry: 두 파일에 쓰지 않고 숫자만 봄)")
+    main(args[0], "--dry" in sys.argv[1:], "--tails" in sys.argv[1:])
