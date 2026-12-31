@@ -124,10 +124,16 @@ button:disabled{opacity:.55;cursor:not-allowed}
 .web-found{display:flex;flex-direction:column;gap:2px}.web-found .tags{display:flex;gap:6px;flex-wrap:wrap}
 .lrn-box{display:flex;flex-direction:column;gap:6px;border:1px dashed var(--line);border-radius:8px;padding:8px;margin-top:4px;max-width:640px}
 .lrn-box textarea,.lrn-box input[type=text],.lrn-box select{width:100%;box-sizing:border-box;font-size:14px}
-.lrn-box textarea{min-height:52px}
+.lrn-box textarea{min-height:52px;max-height:320px;field-sizing:content}
+@media (max-width:640px){.kv dt:has(+ dd .lrn-box),.kv dd:has(.lrn-box){grid-column:1/-1}}
 .lrn-grid{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:4px 8px;align-items:center}
 .lrn-k{font-size:12.5px;color:var(--muted)}
 .lrn-found{display:flex;flex-direction:column;gap:2px}.lrn-found .tags{display:flex;gap:6px;flex-wrap:wrap}
+.lrn-text{white-space:pre-line}
+.lrn-box .btns [hidden],.lrn-pic [hidden]{display:none}
+.lrn-pic{display:flex;gap:6px 8px;flex-wrap:wrap;align-items:center;min-width:0}
+.lrn-pic img{width:104px;max-height:104px;object-fit:contain;border:1px solid var(--line);border-radius:6px;background:#fff}
+.lrn-pic textarea{flex:1 1 150px;width:auto;min-width:0;min-height:40px}
 .tag.lrn{color:var(--accent);background:var(--surface);border-style:dashed}
 .lrn-pick{display:inline-block;position:relative;font-size:12.5px;font-weight:500;border-radius:6px;padding:3px 10px;cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
 .lrn-pick input{position:absolute;left:0;top:0;width:1px;height:1px;padding:0;border:0;opacity:0}
@@ -217,7 +223,7 @@ button.tag.jump{cursor:pointer;font-size:12.5px;padding:3px 10px}
 <!-- websave-begin --><script>
 window.WEBSAVE_CONFIG={app:'yakkuk',title:'약국이',slot:'.wrap>header .top-actions',bar:'.wrap>header',
  ls:['yakkuk.members.v1','yakkuk.wrong.v1','yakkuk.members.v1.backup'],minor:['yakkuk.members.v1.backup'],
- blank:(k,v)=>{if(k.endsWith('.backup'))return !v;try{return !JSON.parse(v).list.length}catch(e){return false}},
+ blank:(k,v)=>{if(k.endsWith('.backup'))return !v;try{const x=JSON.parse(v);return !x.list.length&&!(x.learned||[]).length}catch(e){return false}},
  idb:[{name:'yakkuk-photos',version:1,stores:['p'],up:db=>{db.createObjectStore('p')}}]};
 /* 웹 저장(websave) 1.0 — 2026-12-24 사용자 요청: "웹에 영구적으로 저장되도록 만들어줘", "당번노트처럼 하면 좋을거같아"
    - 기록이 바뀌면 저절로 잠가서(AES-GCM) 사용자의 Firebase(bok-mu, 복무상황부·당번노트와 같은 아이디)에 저장한다.
@@ -1831,6 +1837,12 @@ function flagMap(rows, lc){
 /* '변비 없음', '자살 생각은 없다고 함', '구토나 설사는 안 함', '떨림이 줄었음'처럼 바로 뒤에서 아니라고 하거나 나아졌다고 한 말은 빼고 찾는 식 */
 const NOT = "(?!(?:하|되|리|나)?지(?:는|도|를)? ?(?:않|안 ))(?! ?(?:다는|다고|는|한|할|된|던)? ?(?:(?:생각|사고|충동|계획|시도|위험|증상|느낌|호소|기미|소견|양상|가능성|문제|이야기|얘기|말|횟수|빈도)(?:이나|나|과|와|및|·|,|/)? ?){0,2}(?:(?:이나|나|과|와|및|·|,|/) ?[가-힣]{1,7}){0,3}(?:은|는|이|가|도|을|를)? ?(?:전혀|별로|따로|특별히|거의|많이|조금|좀|다)? ?(?:없(?!어지지|애지)|아님|아니|안 ?(?:함|하|보|생|나|마|먹)|괜찮|정상|나아(?:졌|짐|지고)|좋아(?:졌|짐|지고)|사라(?:졌|짐)|호전|멎|줄(?:었|어[듦들])(?!지)|덜))";
 const said = w => new RegExp("(?:" + w + ")" + NOT);
+/* '어지러움은 없음', '식욕 저하나 불면증은 보이지 않음'처럼 증상 이름을 들어 없다고 적은 말은 찾기 전에 통째로 지움(2026-12-31: '어지러움은 없음'도 어지럼으로 잡던 오류).
+   '식욕이 없음', '기운 없음', '말이 없음'은 증상이므로 여기에 넣지 않음 */
+const SYM = "(?:(?:손|몸|다리|눈꺼풀) ?떨림|떨림|어지러움|어지럼증|어지럼|현기증|메스꺼움|울렁거림|구역질|구역감|구역|구토|설사|변비|속 ?쓰림|속 ?불편함?|소화 ?불량|복통|배탈|배 ?아픔|불면증|불면|잠 ?못 ?잠|입 ?마름|갈증|두근거림|가슴 ?(?:두근거림|통증|답답함|아픔)|흉통|숨 ?(?:참|가쁨|막힘)|호흡 ?곤란|시야 ?흐림|눈 ?(?:침침함|충혈|통증)|침 ?흘림|(?:다리|발|얼굴|손|입술|눈) ?(?:부음|부기|붓기|부종)|부종|붓기|부기|부음|"
+  + "통증|두통|머리 ?아픔|근육통|근육 ?(?:통증|경직|뭉침|뻣뻣함)|몸 ?굳음|뻣뻣함|경직|안절부절 ?못함|초조함|초조|불안감|불안함|불안|우울감|우울함|우울|흥분|들뜸|짜증|공격성|공격적(?:인)? ?행동|폭력|폭언|욕설|환청|환시|환각|망상|의심|혼잣말|혼란|섬망|졸림|졸음|피곤함|피로감|피로|무기력감|무기력|발진|두드러기|가려움|반점|발열|미열|고열|열감|열|오한|몸살|인후통|목 ?아픔|기침|멍|코피|(?:잇몸 ?)?출혈|혈변|혈뇨|검은 ?(?:변|대변)|"
+  + "식욕 ?(?:저하|감소|부진|증가)|입맛 ?(?:저하|떨어짐)|체중 ?(?:증가|감소|변화|늘어남|줄어듦)|살찜|폭식|과식|야식|소변 ?(?:못 ?봄|문제|불편함?|실수|지림)|잔뇨감?|요실금|야뇨|유즙(?: ?분비)?|생리 ?불순|성욕 ?저하|성기능 ?(?:장애|저하|불편)|발기 ?부전|탈모|황달|식은땀|땀 ?(?:많이 ?)?(?:남|흘림)|말 ?어눌함|혀 ?꼬임|턱 ?굳음|비틀거림|휘청거림|넘어짐|낙상|실신|쓰러짐|경련|발작|과소비|소변량 ?증가|자살 ?(?:생각|충동|사고|시도|계획|위험)|자해 ?(?:생각|충동|시도|행동|위험)|약 ?거름|복약 ?거부|부작용|이상 ?반응|특이 ?(?:사항|증상))";
+const DENY = new RegExp(SYM + "(?: ?(?:이나|나|과|와|및|·|,|/) ?" + SYM + ")*(?: ?등)?(?:은|는|이|가|도|을|를)? ?(?:현재|최근|지금|요즘|아직|이제|더는|전혀|별로|따로|특별히|거의)? ?(?:호소|증상|느낌|소견|양상|기미|이야기|얘기|말)?(?:은|는|이|가|도|을|를)? ?(?:없(?!어지지|애지|지)|(?:보이|관찰되|나타나|느끼|느껴지|호소하|확인되|있)지(?:는|도)? ?(?:않|안)|아님|아니(?:다|라|고)|안 ?(?:보임|보인|느낌))[가-힣]*|(?:불안|초조|우울|피곤|어지러워|졸려|아파)(?:해|스러워|한 ?것으로)? ?보이지(?:는|도)? ?않[가-힣]*", "g");
 /* 다른 뜻으로 쓰인 말(cut)을 지우고 찾음 */
 const sans = (cut, re) => ({test:t => re.test(t.replace(cut, " "))});
 const FEVER = said("고열|발열|열감|열이 ?(?:나(?!지)|남|있|오르|올)|열 ?남|(?<![\\d.])(?:3[89](?:\\.\\d)?|37\\.[5-9]) ?(?:도|℃)");
@@ -1866,10 +1878,10 @@ const OBS = [
     hot:[{list:["lithium"], when:/구토|토함|토하|토했|울렁|메스|구역|설사|비틀|어눌|졸[려린림리음고]|멍하|힘이? ?(?:없|빠)|흐느|못 ?(?:걷|일어)/, msg:"떨림이 울렁거림·구토·설사·졸림·비틀거림과 함께 있으면 리튬 중독일 수 있음(FDA 허가사항 경고). 오늘 바로 주치의에게 알리고 마지막 농도 검사일을 확인."}],
     warn:[{list:["lithium"], msg:"리튬은 가는 손 떨림이 흔하지만, 심해지거나 울렁거림·구토·설사·비틀거림이 더해지면 중독 신호일 수 있음(FDA 허가사항)."}, {list:G.dm, msg:"식은땀, 멍함이 함께 있으면 저혈당일 수 있으니 혈당을 재 봄."}],
     other:"카페인, 불안, 저혈당, 술을 갑자기 끊음, 파킨슨병", todo:"가만히 있을 때 심한지 움직일 때 심한지, 컵을 들 수 있는지 적음.", ask:"떨림이 약 때문일 수 있는지, 농도 검사가 필요한지"},
-  {id:"stiff", label:"몸이 굳거나 가만히 못 있음", re:[/뻣뻣|몸이? ?굳|안절부절|가만히[^,.\n]{0,8}못|서성|좌불안석|종종걸음|(?:걸음|동작|움직임)[^,.\n]{0,6}(?:느려|느림|둔)|표정이? ?(?:없어|굳)|로봇/, /(?:눈|눈동자|목|고개)(?:이|가)?[^,.\n]{0,8}(?:돌아[가감갔]|치켜|꺾|젖혀)/, /입을? ?(?:오물|쩝쩝|우물)|혀를? ?(?:내밀|날름)/], see:/정좌불능|추체외로|파킨슨 증상|근긴장이상|움직임 부작용|안절부절|이상운동|운동이상/, add:G.ap.concat(["metoclopramide","levosulpiride","flunarizine","deutetrabenazine","tetrabenazine"]),
+  {id:"stiff", label:"몸이 굳거나 가만히 못 있음", re:[/뻣뻣|몸이? ?굳|턱이? ?(?:굳|돌아)|(?:근육|몸|목|턱)(?:이|의)? ?(?:경직|강직)|안절부절|가만히[^,.\n]{0,8}못|서성|좌불안석|종종걸음|(?:걸음|동작|움직임)[^,.\n]{0,6}(?:느려|느림|둔)|표정이? ?(?:없어|굳)|로봇/, /(?:눈|눈동자|목|고개)(?:이|가)?[^,.\n]{0,8}(?:돌아[가감갔]|치켜|꺾|젖혀)/, /입을? ?(?:오물|쩝쩝|우물)|혀를? ?(?:내밀|날름)/], see:/정좌불능|추체외로|파킨슨 증상|근긴장이상|움직임 부작용|안절부절|이상운동|운동이상/, add:G.ap.concat(["metoclopramide","levosulpiride","flunarizine","deutetrabenazine","tetrabenazine"]),
     hot:[{list:G.ap.concat(["metoclopramide","levosulpiride"]), when:FEVER, msg:"열과 몸 굳음이 함께 있으면 신경이완제 악성증후군일 수 있음(허가사항 경고). 바로 응급실로 가고 먹는 약 목록을 가져감."}],
     other:"불안, 통증, 파킨슨병", todo:"언제 시작됐는지, 약이 바뀐 때와 겹치는지 적고 넘어지지 않게 살핌.", ask:"약 때문에 생긴 움직임인지 진찰이 필요한지"},
-  {id:"speech", label:"말 어눌함·비틀거림", re:[said("어눌|발음이? ?(?:이상|안|꼬|새)|혀가 ?(?:꼬|굳)|비틀|걸음[^,.\\n]{0,6}(?:이상|불안)|술 ?취한 ?(?:것|듯)")], see:/말이? ?어눌|비틀거림|협응|걸음이 불안정|휘청/,
+  {id:"speech", label:"말 어눌함·비틀거림", re:[said("어눌|발음이? ?(?:이상|안|꼬|새)|혀가? ?(?:꼬|굳)|비틀|걸음[^,.\\n]{0,6}(?:이상|불안)|술 ?취한 ?(?:것|듯)")], see:/말이? ?어눌|비틀거림|협응|걸음이 불안정|휘청/,
     hot:[{list:["lithium"], msg:"말 어눌함·비틀거림은 리튬 중독 신호일 수 있음(FDA 허가사항 경고). 오늘 바로 주치의나 응급실에 알림."}],
     red:[{when:/갑자기|한쪽|입이? ?(?:돌아|비뚤)|마비/, msg:"갑자기 말이 어눌하거나 한쪽 힘이 빠지면 뇌졸중일 수 있음. 바로 119."}],
     other:"뇌졸중, 술, 저혈당", todo:"갑자기 생겼는지, 한쪽 팔다리에 힘이 빠지는지 먼저 봄. 넘어지지 않게 곁에서 도움.", ask:"약 농도 검사나 진찰이 필요한지"},
@@ -1893,15 +1905,15 @@ const OBS = [
       {list:G.thy, msg:"갑상선 기능항진증약은 백혈구를 크게 줄일 수 있어, 열·목 아픔이 첫 신호일 수 있음(FDA 허가사항 경고). 오늘 바로 진료해 혈액검사가 필요한지 확인."}],
     warn:[{list:["lithium"], msg:"열이 나고 땀을 흘려 몸의 물이 빠지면 리튬 농도가 오를 수 있음. 물을 자주 마시게 하고 주치의에게 알림."}],
     other:"감기, 코로나19, 장염, 요로 감염", todo:"체온을 재서 시간과 함께 적고 물을 자주 마시게 함. 감기약을 사기 전에 약사에게 먹는 약 목록을 보여 줌.", ask:"혈액검사가 필요한지"},
-  {id:"chest", label:"가슴·숨·두근거림", re:[/가슴(?:이|도)? ?(?:아|답답|조|두근)|숨(?:이|도)? ?(?:차|찬|참|가쁘|막)|숨쉬기 ?(?:힘|어)/, said("두근|흉통|호흡 ?곤란|맥박이? ?(?:빠|느)")], see:/두근거림|빠른 맥박|느린 맥박|심장 리듬|숨참|심부전|QT|심장마비/, add:["cilostazol"],
+  {id:"chest", label:"가슴·숨·두근거림", re:[/가슴(?:이|도)? ?(?:아|답답|조|두근)|숨(?:이|도)? ?(?:차|찬|참|가[쁘쁨빠빴]|막)|숨쉬기 ?(?:힘|어)/, said("두근|흉통|호흡 ?곤란|맥박이? ?(?:빠|느)")], see:/두근거림|빠른 맥박|느린 맥박|심장 리듬|숨참|심부전|QT|심장마비/, add:["cilostazol"],
     hot:[{list:["clozapine"], msg:"가슴 통증·숨참·두근거림은 심장 염증 신호일 수 있고, 먹기 시작한 첫 두 달에 가장 많음(FDA 경고문). 바로 진료."}, {list:G.estro, msg:"에스트로겐이 든 피임약은 혈전 위험을 높임(FDA 허가사항). 숨참·가슴 통증이 있으면 바로 응급실."}],
     red:[{msg:"가슴 통증이나 숨참이 갑자기 생겼거나 쉬어도 가라앉지 않으면 바로 119."}],
     other:"불안·공황, 빈혈, 카페인, 심장·폐 질환", todo:"맥박과 혈압을 재고, 무엇을 할 때 생겼는지 적음.", ask:"심전도 검사가 필요한지"},
-  {id:"urine", label:"소변 변화", re:[/(?:소변|오줌)(?![^,.\n]{0,8}(?:문제|이상|불편|어려움)(?:은|는|이|가|도)? ?없)[^,.\n]{0,12}(?:못|안 ?(?:나|봄|보|눔)|찔끔|자주|많|실수|지[리렸림]|새|참지|아프|아픔|힘)|화장실(?:을|에)? ?자주/, said("야뇨|잔뇨|요실금|이불에")], see:/소변 보기 어려움|소변이 잘|소변량|요저류|배뇨|소변·|소변 /, add:G.achol,
+  {id:"urine", label:"소변 변화", re:[/(?:소변|오줌)(?![^,.\n]{0,8}(?:문제|이상|불편|어려움)(?:은|는|이|가|도)? ?없)[^,.\n]{0,12}(?:못|안 ?(?:나|봄|보|눔)|찔끔|자주|많|실수|지[리렸림]|새|참지|아프|아픔|힘)|소변량(?:이|도)? ?(?:늘|많|증가)|화장실(?:을|에)? ?자주/, said("야뇨|잔뇨|요실금|이불에")], see:/소변 보기 어려움|소변이 잘|소변량|요저류|배뇨|소변·|소변 /, add:G.achol,
     hot:[{list:G.achol.concat(G.decon, G.opioid), when:/(?:소변|오줌)[^,.\n]{0,8}(?:못 ?(?:봄|보|봤|눔|누)|안 ?나)/, msg:"소변을 막을 수 있는 약을 먹고 있음. 반나절 넘게 소변이 나오지 않거나 아랫배가 아프면 바로 진료."}],
     warn:[{list:["lithium"], msg:"소변이 많고 물을 계속 찾으면 리튬 때문일 수 있음(FDA 허가사항 경고). 물을 억지로 막지 말고 주치의에게 알림."}],
     other:"방광염, 전립선비대, 당뇨, 물을 많이 마심", todo:"하루 소변 횟수와 마신 물의 양을 이틀 적음. 아프거나 열이 나면 그날 진료.", ask:"소변 변화가 약 때문일 수 있는지"},
-  {id:"thirst", label:"물을 많이 마심", re:[/(?:^|[^약선])물을?[^,.\n]{0,6}(?:많이|계속|자주|벌컥|찾)|목(?:이|을)? ?(?:마르|말라|마름)/, said("갈증")], see:/갈증|소변량 증가/, add:["lithium"],
+  {id:"thirst", label:"물을 많이 마심", re:[/(?:^|[^약선])물을?[^,.\n]{0,6}(?:많이|계속|자주|벌컥|찾)|목(?:이|을)? ?(?:마[르른름]|말라|말랐)/, said("갈증")], see:/갈증|소변량 증가/, add:["lithium"],
     hot:[{list:["desmopressin"], msg:"야뇨증약 데스모프레신을 쓰는 동안 물을 많이 마시면 나트륨이 위험하게 떨어질 수 있음(FDA 허가사항 경고). 오늘 바로 처방 의사에게 알리고 두통, 구역, 멍함, 경련이 있으면 바로 응급실."}],
     warn:[{list:["lithium"], msg:"리튬은 소변을 늘려 목마름을 부를 수 있고, 몸의 물이 모자라면 농도가 오름(FDA 허가사항 경고). 물을 억지로 막지 말고 주치의에게 알림."},
       {list:G.ap, msg:"물을 많이 찾고 소변이 잦으면 혈당이 오른 신호일 수 있음(FDA 허가사항 경고). 혈당을 재서 알림."},
@@ -1935,7 +1947,7 @@ const OBS = [
   {id:"psych", label:"환청·의심·짜증", re:[said("환청|환각|환시|헛것|망상|의심|짜증|화를 ?(?:자주|많이|냄|내(?!지))|욕을|욕설|공격|때[리렸림]|폭력|폭언|소리를 ?(?:지(?!지)|질)|예민|혼잣말")], see:/환각|공격|적대|흥분|정신병적|신경과민|짜증/, add:["montelukast","levetiracetam","brivaracetam","perampanel","zonisamide","varenicline","modafinil","armodafinil","oseltamivir","peramivir"].concat(G.steroid, G.diet),
     warn:[{list:["levodopa","ropinirole","pramipexole","amantadine"], msg:"파킨슨약은 환각·망상을 일으킬 수 있음(FDA 허가사항 경고). 주치의에게 알림."}],
     other:"약을 거름, 재발, 술, 잠 부족, 스트레스", todo:"약을 거르지 않았는지 약 봉투로 확인하고, 언제 무엇 뒤에 심해지는지 적음.", ask:"약을 바꾸거나 새로 먹기 시작한 때와 겹치는지"},
-  {id:"awake", label:"잠 못 잠·들뜸", re:[/잠을? ?(?:못|안|설)|못 ?잠|못 ?(?:자|잤)|밤새(?! ?(?:잘|푹|편))|밤을 ?(?:새|샜)|뜬눈|말이 ?(?:많|빨라|빨)|돈을? ?(?:막|많이)/, said("불면|들뜨|들떠|들뜸|흥분")], see:/불면(?!이)|잠 문제|조증|들뜸/, add:G.steroid.concat(G.diet, ["modafinil","armodafinil","varenicline"]),
+  {id:"awake", label:"잠 못 잠·들뜸", re:[/잠을? ?(?:못|안|설)|못 ?잠|못 ?(?:자|잤)|밤새(?! ?(?:잘|푹|편))|밤을 ?(?:새|샜)|뜬눈|말이 ?(?:많|빨라|빨)|돈을? ?(?:막|많이|펑펑)|과소비/, said("불면|들뜨|들떠|들뜸|흥분")], see:/불면(?!이)|잠 문제|조증|들뜸/, add:G.steroid.concat(G.diet, ["modafinil","armodafinil","varenicline"]),
     warn:[{list:G.ssri.concat(tca, ["bupropion","mirtazapine","trazodone"]), msg:"항우울제는 들뜬 상태(조증)를 일으킬 수 있음(FDA 허가사항 경고). 거의 안 자고도 기운이 넘치거나 말·씀씀이가 갑자기 늘면 바로 주치의에게 알림."}],
     other:"걱정, 카페인, 낮잠, 재발 초기 신호, 안정제를 거름", todo:"사흘 동안 잠든 때와 깬 때, 커피·담배를 적음.", ask:"잠 문제가 약 때문일 수 있는지, 먹는 때를 의논할 수 있는지"},
   {id:"anx", label:"불안·초조", re:[said("불안|초조")], see:/불안|초조|정좌불능|안절부절/,
@@ -1962,11 +1974,11 @@ const OBS = [
   {id:"muscle", label:"근육통", re:[/근육(?:이|도)?[^,.\n]{0,6}(?:아프|아픔|뭉|통증)|온몸이? ?(?:쑤|아프)|다리에 ?힘/, said("근육통")], see:/근육병|근육통|횡문근|근육 힘 빠짐/, add:G.fib,
     warn:[{list:G.statin.concat(G.fib), msg:"고지혈증약은 드물게 근육이 상할 수 있음(FDA 허가사항 경고). 소변이 콜라색이면 바로 진료."}],
     other:"운동, 몸살, 근육 긴장", todo:"아픈 곳과 시작한 때를 적고 소변 색을 확인.", ask:"근육 검사가 필요한지"},
-  {id:"period", label:"월경·가슴 변화", re:[/생리(?:가|를|도|주기)?[^,.\n]{0,10}(?:없|안 ?(?:함|하|나|해)|불규칙|늦|끊|건너)|월경[^,.\n]{0,10}(?:없|안 ?(?:함|하|나|해)|불규칙|늦|끊|건너)|젖이|유즙|가슴(?:이|에서)?[^,.\n]{0,6}(?:커|젖|멍울)/], see:/프로락틴|월경 이상|젖 분비|여성형 유방|가슴 커짐/,
+  {id:"period", label:"월경·가슴 변화", re:[/생리(?:가|를|도|주기)?[^,.\n]{0,10}(?:없|안 ?(?:함|하|나|해)|불규칙|불순|늦|끊|건너)|월경[^,.\n]{0,10}(?:없|안 ?(?:함|하|나|해)|불규칙|늦|끊|건너)|젖이|유즙|가슴(?:이|에서)?[^,.\n]{0,6}(?:커|젖|멍울)/], see:/프로락틴|월경 이상|젖 분비|여성형 유방|가슴 커짐/,
     other:"임신, 갑상선 질환, 스트레스, 체중 변화", todo:"마지막 월경 시작일을 적고, 임신 가능성을 사생활을 지키며 확인.", ask:"프로락틴 검사나 임신 검사가 필요한지"},
   {id:"drool", label:"침 흘림", re:[/(?:^|[^아기지])침(?:을|이)?[^,.\n]{0,6}(?:흘|많|고이|고임)/], see:/침 흘림|침이 늘어남/,
     other:"잇몸·치아 문제, 삼키기 어려움, 파킨슨 증상", todo:"언제 심한지 적고, 잘 때 머리를 조금 높이고, 먹다가 사레들리지 않는지 봄.", ask:"침 흘림이 약 때문일 수 있는지"},
-  {id:"dry", label:"입 마름", re:[/입(?:이|안이)? ?(?:마르|말라|마름|바짝)/], see:/입 마름|갈증/,
+  {id:"dry", label:"입 마름", re:[/입(?:이|안이)? ?(?:마[르른름]|말라|말랐|바짝)/], see:/입 마름|갈증/,
     other:"물 부족, 입으로 숨 쉬기", todo:"물을 조금씩 자주 마시고 단 음료·사탕 대신 설탕 없는 껌을 씀. 치과 검진을 챙김.", ask:"입 마름을 줄일 방법이 있는지"},
   {id:"head", label:"두통", re:[said("두통|머리가? ?(?:아프|아픔|지끈|깨질)")], see:/두통/, red:[{when:/갑자기|벼락|깨질|토/, msg:"벼락 치듯 갑자기 아프거나 토하거나 한쪽 힘이 빠지면 바로 119."}],
     other:"긴장, 잠 부족, 높은 혈압, 카페인", todo:"혈압을 재고 아픈 때와 얼마나 가는지 적음.", ask:"두통이 약 때문일 수 있는지"},
@@ -1981,10 +1993,13 @@ const OBS = [
 const OBS_COND = [["alc", said("술을|술 ?(?:마|먹|냄)|음주|소주|맥주|막걸리|양주|과음")], ["smoke", /금연|담배(?:를|도)?[^,.\n]{0,8}(?:끊|줄|바꿈|바꿨)|전자담배/], ["preg", said("임신|입덧")]];
 /* 약 목록에 없는 약·건강식품을 먹는다는 말 */
 const OBS_OTC = said("감기약|한약|보약|건강식품|건강기능식품|영양제|홍삼|약국에서 ?(?:산|사)|(?:남의|다른 사람|가족|친구)[^,.\\n]{0,6} ?약을");
-/* → [{id, label, names, hot:[{names,msg}], warn:[{names,msg}], red:[글], other, todo, ask}] */
+/* 실무자가 적어 둔 부작용(배운 약의 se)을 쉼표·줄로 나눈 것 */
+const seItems = e => e && e.se ? e.se.normalize("NFKC").split(/[,，、·;/\n]|\.\s|\s및\s/).map(s => s.replace(/\([^)]*\)/g, "").replace(/\s*(?:등|등등)\s*$/, "").trim()).filter(s => s.length > 1) : [];
+/* → [{id, label, names, mine:[배운 부작용에 있는 약], hot:[{names,msg}], warn:[{names,msg}], red:[글], other, todo, ask}] */
 function obsCheck(text, drugs){
-  const t = str(text).normalize("NFKC").replace(/\s+/g, " ").trim(), sys = {sys:1};
+  const t = str(text).normalize("NFKC").replace(/\s+/g, " ").replace(DENY, ", ").trim(), sys = {sys:1};
   if (!t) return [];
+  const own = drugs.map(d => [str(d.input), seItems(learnOf(d))]).filter(v => v[1].length), used = new Set();
   const out = OBS.filter(o => o.re.some(r => r.test(t))).map(o => {
     const pick = list => drugs.filter(d => hitR(d, list, sys)).map(d => str(d.input));
     const say = l => arr(l).filter(h => !h.when || h.when.test(t)).map(h => ({names:pick(h.list), msg:h.msg})).filter(h => h.names.length);
@@ -1992,8 +2007,13 @@ function obsCheck(text, drugs){
     /* 부작용 칸에 있거나 표에 적은 약은 names, 경고·관찰 글에만 있는 약은 rare */
     const at = drugs.map(d => { const n = str(d.input); return [n, o.add && hitR(d, o.add, sys) || hot.concat(warn).some(h => h.names.includes(n)) ? 2 : o.see && !isLocal(d) ? offSays(d, o.see, o.raw) && (o.all ? 2 : offSays(d, o.see, o.raw)) : 0]; });
     const tier = k => Array.from(new Set(at.filter(x => x[1] === k).map(x => x[0]))), main = tier(2), rare = tier(1).filter(n => !main.includes(n));
-    return {id:o.id, cid:o.cid, label:o.label, names:main, rare, hot, warn, red:arr(o.red).filter(r => !r.when || r.when.test(t)).map(r => r.msg), other:o.other, todo:o.todo, ask:o.ask};
+    const mine = own.filter(([n, l]) => l.filter(s => o.see && o.see.test(s) || o.re.some(r => r.test(s))).map(s => used.add(n + "|" + s)).length && !main.includes(n)).map(v => v[0]);
+    return {id:o.id, cid:o.cid, label:o.label, names:main, mine, rare, hot, warn, red:arr(o.red).filter(r => !r.when || r.when.test(t)).map(r => r.msg), other:o.other, todo:o.todo, ask:o.ask};
   });
+  /* 표에 없는 말도, 적어 둔 부작용이 관찰 글에 그대로 있으면 이음 */
+  const extra = new Map();
+  own.forEach(([n, l]) => l.filter(s => s.length < 13 && !used.has(n + "|" + s) && new RegExp("(?:" + s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")" + NOT).test(t)).forEach(s => extra.set(s, (extra.get(s) || []).concat(n))));
+  extra.forEach((names, s) => out.push({id:"lrn", label:s, names:[], mine:names, rare:[], hot:[], warn:[], red:[], other:"", todo:"언제부터, 얼마나 자주인지 적음.", ask:"약 때문일 수 있는지"}));
   const said1 = new Set(); out.forEach(o => { o.hot = o.hot.filter(h => { const k = h.names.join("|") + h.msg; return !said1.has(k) && said1.add(k); }); });
   /* 관찰 글에 술·금연·임신이 있는데 회원 상태에서 고르지 않은 것 */
   OBS_COND.forEach(([id, re]) => {
@@ -2001,9 +2021,9 @@ function obsCheck(text, drugs){
     const c = CONDS.find(x => x.id === id), l = condCheck(drugs, [id]).filter(x => x.cond.indexOf(c.label) === 0);
     if (!l.length) return;
     const put = lv => l.filter(x => lv === (x.lv === "높음")).map(x => ({names:x.names, msg:x.msgs.join(" ")}));
-    out.push({id, label:c.label, cond:true, names:Array.from(new Set(l.flatMap(x => x.names))), rare:[], hot:put(true), warn:put(false), red:[], other:"", todo:"회원 상태에서 '" + c.label + "'를 고르면 다음에도 함께 점검됨.", ask:""});
+    out.push({id, label:c.label, cond:true, names:Array.from(new Set(l.flatMap(x => x.names))), mine:[], rare:[], hot:put(true), warn:put(false), red:[], other:"", todo:"회원 상태에서 '" + c.label + "'를 고르면 다음에도 함께 점검됨.", ask:""});
   });
-  if (OBS_OTC.test(t)) out.push({id:"otc", label:"따로 먹는 약·건강식품", cond:true, names:[], rare:[], hot:[], warn:[], red:[], other:"", todo:"제품 이름을 약 목록에 더 적고 다시 정리하면 함께 점검됨.", ask:"지금 먹는 약과 함께 먹어도 되는지 약사에게 물어봄"});
+  if (OBS_OTC.test(t)) out.push({id:"otc", label:"따로 먹는 약·건강식품", cond:true, names:[], mine:[], rare:[], hot:[], warn:[], red:[], other:"", todo:"제품 이름을 약 목록에 더 적고 다시 정리하면 함께 점검됨.", ask:"지금 먹는 약과 함께 먹어도 되는지 약사에게 물어봄"});
   return out;
 }
 /* 맨 위 확인할 점에 올릴 것: 바로 알려야 하는 조합(hot)과 급한 신호(red) */
@@ -2745,6 +2765,8 @@ function plainOf(x){
   /* 약국이가 모르는(또는 설명 자료가 없는) 성분이 든 제품(코푸정·종합비타민 등)은 성분 하나의 쓰임보다 제품 전체의 식약처 분류로 설명(2026-12-18) */
   const cp = clsPlain(S);
   if (cp && noText(S)) return cp;
+  const lp = noText(S) ? learnPlain(x) : null;   /* 성분 하나의 쓰임보다 실무자가 적은 약 전체의 쓰임(2026-12-31) */
+  if (lp) return lp;
   const off = offOf(x), mains = [], rest = [], who = [];
   let src = "";
   const take = (keys, name) => { if (!keys.length) return; if (!mains.includes(keys[0])) mains.push(keys[0]); if (!who.includes(name)) who.push(name); keys.slice(1).forEach(k => rest.push(k)); };
@@ -2950,7 +2972,36 @@ const photos = (() => {
     get: k => run("readonly", s => s.get(k)).then(r => r.result || null).catch(() => null),
     set: (k, v) => run("readwrite", s => s.put(v, k)),
     del: k => run("readwrite", s => s.delete(k)),
+    keys: () => run("readonly", s => s.getAllKeys()).then(r => r.result.map(String)).catch(() => []),
     all: () => run("readonly", s => [s.getAllKeys(), s.getAll()]).then(([k, v]) => { const o = {}; k.result.forEach((key, i) => { o[key] = v.result[i]; }); return o; }).catch(() => ({}))
+  };
+})();
+/* 같은 브라우저의 현황판(새 약국이 웹사이트판)에 넣은 약 사진: 읽기만 하고, 그 저장소가 없으면 만들지 않음(웹사이트판만, 2026-12-31) */
+const picOk = v => typeof v === "string" && /^data:image\/(?:jpeg|png|webp|gif);base64,/.test(v);
+const boardPics = (() => {
+  let dbp = null;
+  const open = () => dbp || (dbp = new Promise(res => {
+    let r;
+    try { r = indexedDB.open("yakkuk-board-photos"); } catch (e) { res(null); return; }
+    r.onupgradeneeded = () => { try { r.transaction.abort(); } catch (e) {} };   /* 없던 저장소면 만들지 않고 그만둠 */
+    r.onsuccess = () => {
+      const d = r.result;
+      if (!d.objectStoreNames.contains("p")){ d.close(); res(null); return; }
+      d.onversionchange = () => { d.close(); dbp = null; };   /* 현황판이 저장소를 바꾸려 하면 비켜 줌 */
+      res(d);
+    };
+    r.onerror = () => res(null);
+    r.onblocked = () => res(null);
+  }).then(d => { if (!d) setTimeout(() => { dbp = null; }, 30000); return d; }));
+  return {
+    get: k => !WEB ? Promise.resolve(null) : open().then(d => d && new Promise(res => {
+      try { const q = d.transaction("p").objectStore("p").get(k); q.onsuccess = () => res(picOk(q.result) ? q.result : null); q.onerror = () => res(null); }
+      catch (e) { res(null); }
+    })).catch(() => null),
+    keys: () => !WEB ? Promise.resolve([]) : open().then(d => d ? new Promise(res => {
+      try { const q = d.transaction("p").objectStore("p").getAllKeys(); q.onsuccess = () => res(arr(q.result).filter(k => typeof k === "string")); q.onerror = () => res([]); }
+      catch (e) { res([]); }
+    }) : []).catch(() => [])
   };
 })();
 /* 예전 사진 열쇠(2026-12-25 전): 이름과 첫 용량까지, 띄어쓰기만 뺌. 예전에 넣은 사진을 찾고 지울 때만 씀 */
@@ -2991,9 +3042,27 @@ const clipData = (d, type) => { try { return str(d.getData(type)); } catch (e) {
 /* 그림이 없을 때 알림: 글만 복사된 경우(웹페이지에서 글과 그림을 함께 긁으면 그림은 빠짐)는 그림만 복사하는 방법을 알려 줌 */
 const clipNoImage = d => clipData(d, "text/html") || clipData(d, "text/plain")
   ? "그림이 아니라 글이 복사되어 있습니다. 그림 위에서 오른쪽 단추를 눌러 ‘이미지 복사’를 하거나, 화면을 캡처해 붙여 넣어 주세요." : "그림을 붙여 넣어 주세요.";
-/* 같은 사진을 쓰는 다른 약 카드도 다시 그림 */
+/* 같은 사진을 쓰는 다른 약 카드도 다시 그림(자기 사진이 없는 카드는 비슷하게 적은 약의 사진을 쓸 수 있어 함께) */
 function photoSync(keys, except){
-  document.querySelectorAll(".photo").forEach(b => { if (b !== except && b._refresh && b._keys.some(k => keys.includes(k))) b._refresh(); });
+  document.querySelectorAll(".photo").forEach(b => { if (b !== except && b._refresh && (!b._own || b._keys.some(k => keys.includes(k)))) b._refresh(); });
+}
+/* 함량이나 제형을 적지 않아 열쇠가 다른 같은 약의 사진(2026-12-31 "그 약에 대해서 영구적으로 기억"): 이름이 같고(배운 약이면 알려 준 제품명도),
+   제형·함량이 서로 어긋나지 않는(한쪽에 안 적힌) 사진이 하나로 정해질 때만. 정·서방정이나 25mg·100mg처럼 둘 다 적혀 있고 다르면 쓰지 않음 */
+const FORM_SAME = {"캅셀":"캡슐", "연질캡슐":"캡슐", "경질캡슐":"캡슐", "필름코팅정":"정"};
+function photoParts(k){
+  const m = /^p2:([^|]+)(?:\|(.+))?$/.exec(str(k));
+  if (!m) return null;
+  const end = (m[1].match(FORM_END) || [""])[0], base = end.length < m[1].length ? m[1].slice(0, m[1].length - end.length) : m[1];
+  return {key:m[0], base, form:base === m[1] ? "" : FORM_SAME[end] || end, amt:str(m[2]), label:m[1] + (m[2] ? " " + m[2] : "")};
+}
+async function photoNear(x){
+  const me = photoParts(photoKey(x)), e = learnOf(x), dig = t => (t.match(/\d+/g) || []).join();
+  if (!me) return null;
+  const names = [me.base].concat(e ? e.keys.map(k => k.slice(2)) : []), mine = await photos.keys(), theirs = (await boardPics.keys()).filter(k => !mine.includes(k));
+  const near = mine.concat(theirs).map(photoParts).filter(p => p && p.key !== me.key && names.includes(p.base) && dig(p.base) === dig(me.base)
+    && (!p.form || !me.form || p.form === me.form) && (!p.amt || !me.amt || p.amt === me.amt)).map(p => Object.assign(p, {n:(p.amt === me.amt ? 2 : 0) + (p.form === me.form ? 1 : 0)}));
+  const top = Math.max(...near.map(p => p.n)), best = near.filter(p => p.n === top), board = best.length === 1 && theirs.includes(best[0].key), url = best.length === 1 ? await (board ? boardPics : photos).get(best[0].key) : null;
+  return url ? {url, board, label:best[0].label} : null;
 }
 function shrinkImage(blob){
   return new Promise((res, rej) => {
@@ -3022,7 +3091,7 @@ function photoBox(x, hasNaver){
   const find = el("a", {href:"https://nedrug.mfds.go.kr/searchDrug?itemName=" + encodeURIComponent(searchOf(x)), target:"_blank", rel:"noopener", text:"식약처에서 약 사진 찾기"});
   const naver = el("a", {href:"https://search.naver.com/search.naver?query=" + encodeURIComponent(q), target:"_blank", rel:"noopener noreferrer", referrerpolicy:"no-referrer", text:"네이버에서 사진 찾기"});
   const links = scanNames(name).food.length ? (hasNaver ? [] : [naver]) : hasNaver ? [find] : [find, naver];
-  let revision = 0, url = null, product = null, open = false;
+  let revision = 0, url = null, board = false, product = null, like = null, open = false;   /* board: 현황판에 넣은 사진(읽기만) */
   const say = (t, err) => { msg.className = "status" + (err ? " err" : ""); msg.textContent = t; };
   const zone = () => {
     const z = el("textarea", {rows:"3", placeholder:"여기를 누르고 Ctrl+V (캡처한 약 사진)", "aria-label": name + " 약 사진 붙여 넣기"});
@@ -3041,9 +3110,13 @@ function photoBox(x, hasNaver){
   const openZone = () => { open = true; say(""); paint(); const z = box.querySelector(".photo-zone textarea"); if (z) z.focus(); };
   const paint = () => {
     box.textContent = "";
-    if (url) box.append(el("img", {src:url, alt:name + " 사진 (직접 넣은 것)"}), el("span", {class:"src", text:"직접 넣은 사진"}));
-    else if (product) box.append(pillFigure(product));
-    else box.append(el("span", {class:"what", text:"약 사진 없음"}));
+    const from = b => b ? "현황판에서 넣은 사진" : "직접 넣은 사진";
+    if (url) box.append(el("img", {src:url, alt:name + " 사진 (" + from(board).replace("사진", "것") + ")"}), el("span", {class:"src", text:from(board)}));
+    else {
+      if (like) box.append(el("img", {src:like.url, alt:like.label + " 사진 (" + from(like.board).replace("사진", "것") + ")"}), el("span", {class:"src", text:from(like.board) + " (" + like.label + ")"}));
+      if (product) box.append(pillFigure(product));
+      if (!like && !product) box.append(el("span", {class:"what", text:"약 사진 없음"}));
+    }
     if (open) box.append(zone(), ...links);
     else if (url){
       const chg = el("button", {type:"button", class:"mini", text:"바꾸기"}), del = el("button", {type:"button", class:"mini", text:"지우기"});
@@ -3053,21 +3126,23 @@ function photoBox(x, hasNaver){
         try { await Promise.all(keys.map(k => photos.del(k))); await refresh(); say("직접 넣은 사진을 지웠습니다."); photoSync(keys, box); }
         catch (e) { say("사진을 지우지 못했습니다.", true); }
       });
-      box.append(el("div", {class:"btns"}, chg, del), find);
+      box.append(el("div", {class:"btns"}, chg, board ? null : del), find);   /* 현황판의 사진은 읽기만 하므로 여기서 지우지 않음(바꾸면 약국이 사진이 먼저 나옴) */
     } else {
       const add = el("button", {type:"button", class:"mini", text:"사진 넣기"});
       add.addEventListener("click", openZone);
       box.append(add);
-      if (!product) box.append(...links);
+      if (!product && !like) box.append(...links);
     }
     box.append(msg);
   };
   const refresh = async () => {
     const current = ++revision;
-    let saved = null;
+    let saved = null, theirs = false;
     for (const k of keys){ saved = await photos.get(k); if (saved) break; }
-    const index = !saved ? await pillPhotoIndex() : null;
-    if (current === revision && box.isConnected){ url = saved; product = pillFind(index, pillInputKey(name)); paint(); }
+    if (!saved) for (const k of keys){ saved = await boardPics.get(k); if (saved){ theirs = true; break; } }
+    const index = !saved ? await pillPhotoIndex() : null, item = saved ? null : pillFind(index, pillInputKey(name));
+    const near = saved || item && WEB ? null : await photoNear(x);   /* 등록 사진은 웹사이트판에서만 그림으로 보임 */
+    if (current === revision && box.isConnected){ url = saved; board = theirs; product = item; like = near; box._own = !!saved; paint(); }
   };
   const put = async blob => {
     if (!blob || !/^image\//.test(str(blob.type))){ say("그림 파일이 아닙니다.", true); return; }
@@ -3077,9 +3152,9 @@ function photoBox(x, hasNaver){
     try {
       const data = await shrinkImage(blob);
       if (current !== revision) return;
-      await photos.set(key, data);
+      await photos.set(key, data); keepStore();
       if (current !== revision) return;
-      url = data; open = false; paint();
+      url = data; board = false; open = false; box._own = true; paint();
       say("사진을 기억했습니다. 같은 약·같은 함량이면 다른 회원 카드에도 나옵니다.");
       photoSync(keys, box);
     } catch (e) {
@@ -3298,10 +3373,10 @@ ${offs.map(factLine).join("\n")}
   const krU = drugs.split("\n").map(x => x.trim()).filter(Boolean).map(l => [l, scanNames(l)]).filter(p => p[1].unk.length || p[1].rule.length && p[1].cls.length);
   const krText = krU.length ? "\n[식약처 등록 주성분] 프로그램이 식약처 품목 자료에서 찾은 이 약들의 주성분이다. ingredient와 ingredient_en을 이 성분과 어긋나게 쓰지 않는다.\n"
     + krU.map(([l, S]) => "- " + l + (nearText(S) ? " (프로그램이 " + nearText(S) + ")" : "") + " → " + S.off.map(o => o.ko[0]).concat([restIng(S)]).join(", ") + (clsText(S) ? " (식약처 분류: " + clsText(S) + ")" : "")).join("\n") + "\n" : "";
-  /* 실무자가 캡처로 알려 준 약(배운 약, 2026-12-24) */
-  const lrn = drugs.split("\n").map(x => x.trim()).filter(Boolean).map(l => [l, scanNames(l).off.length ? null : learnOf({input:l})]).filter(p => p[1]);
-  const lrnText = lrn.length ? "\n[실무자가 알려 준 약] 실무자가 인터넷 검색 결과를 보고 알려 준 내용이다(확인 전 자료). 이 약의 ingredient·purpose를 쓸 때 참고하되, 어긋나 보이면 unsure를 true로 하고 questions에 확인할 것으로 넣는다.\n"
-    + lrn.map(([l, e]) => "- " + l + " → " + learnLine(e)).join("\n") + "\n" : "";
+  /* 실무자가 알려 준 약(배운 약, 2026-12-24. 부작용·세부사항은 2026-12-31) */
+  const lrn = drugs.split("\n").map(x => x.trim()).filter(Boolean).map(l => [l, scanNames(l)]).map(([l, S]) => [l, S.off.length && !noText(S) ? null : learnOf({input:l})]).filter(p => p[1]);
+  const lrnText = lrn.length ? "\n[실무자가 알려 준 약] 실무자가 인터넷 검색 결과를 보고 알려 준 내용이다(확인 전 자료). 이 약의 ingredient·purpose·side_effects·caution을 쓸 때 참고하되, 어긋나 보이면 unsure를 true로 하고 questions에 확인할 것으로 넣는다.\n"
+    + lrn.map(([l, e]) => "- " + l + " → " + [learnLine(e)].concat(learnNotes(e, 300)).filter(Boolean).join(" · ")).join("\n") + "\n" : "";
   const durHits = localCheck(localData(drugs.split("\n").map(x => x.trim()).filter(Boolean)).drugs).pairs.filter(p => p.dur);
   const durText = durHits.length ? "\n[프로그램이 DUR(식약처)로 찾은 조합] 프로그램이 따로 보여 준다. 이 내용과 어긋나게 쓰지 않고, 필요하면 questions에 확인할 것으로 넣는다.\n" + durHits.map(p => "- " + p.label + ": " + p.msgs.join(" ")).join("\n") + "\n" : "";
   return `너는 한국 정신재활시설 실무자(정신건강사회복지사)의 복약 관찰을 돕는 정리 도우미다.
@@ -4080,50 +4155,93 @@ $("commonSave").addEventListener("click", async () => {
    그래서 백업 파일로 내려받고 불러오는 기능을 함께 둔다. 실명은 받지 않고 번호나 별칭으로 구분한다. */
 const STORE = "yakkuk.members.v1", BLANK = $("result").innerHTML;
 /* ---------- 배운 약(2026-12-24 사용자 요청: "네이버나 구글에서 약국이가 검색하지 못한 약을 스크린샷해서 붙여넣기하면 그 약의 기능을 약국이가 영구적으로 기억",
-   "이것도 웹사이트 클로드판 두군데에 다 넣어줘"): 내장 자료가 없는 약 카드의 '캡처로 알려 주기'에 검색 결과 캡처(그림)나 복사한 글을 붙여 넣으면
-   제품명·종류·주성분·쓰임을 읽어 칸을 채우고(learnBox), 실무자가 확인한 뒤 '기억하기'를 누르면 이 약국이(이 브라우저)의 모든 회원 카드에 그 약이 나올 때 보여 줌.
-   저장: 회원 기록과 같은 yakkuk.members.v1의 learned(웹 저장·백업 파일에도 들어감). 회원 기록을 읽을 때(storeRead) 쓰므로 이 묶음은 그보다 위에 둠.
-   한 항목 = {id, keys:[nameKey…], name, kind, ing, use, how, at}. 같은 이름 열쇠(nameKey: 함량·제형을 뗀 이름)는 가장 새 항목 하나에만 둠 ---------- */
+   "이것도 웹사이트 클로드판 두군데에 다 넣어줘", 2026-12-31 "자료없는약은 내가 사진과 세부사항 부작용을 적어넣으면 앞으로 그 약에대해서 프로그램이 영구적으로 기억해야해"):
+   내장 자료가 없는 약 카드의 '사진·부작용·세부사항 적어 넣기'(learnBox)에 직접 적거나, 검색 결과 캡처(그림)·복사한 글을 붙여 넣으면 칸을 채우고,
+   실무자가 확인한 뒤 '기억하기'를 누르면 이 약국이(이 브라우저)의 모든 회원 카드에 그 약이 나올 때 보여 줌.
+   저장: 회원 기록과 같은 yakkuk.members.v1의 learned(웹 저장·백업 파일에도 들어감), 약 사진은 사진 저장소(photos)에 이 약의 사진 열쇠로. 회원 기록을 읽을 때(storeRead) 쓰므로 이 묶음은 그보다 위에 둠.
+   한 항목 = {id, keys:[nameKey…], name, kind, ing, use, se(부작용), more(세부사항), how, at}. 같은 이름 열쇠(nameKey: 함량·제형을 뗀 이름)는 가장 새 항목 하나에만 둠 ---------- */
 const WEB_KIND = ["전문의약품", "일반의약품", "건강기능식품", "한약(생약)제제", "의약외품", "기타", "모름"];
 const LEARN_HOW = {ai:"캡처·AI", ocr:"캡처·글자 인식", text:"복사한 글", textai:"복사한 글·AI", hand:"직접 적음", web:"AI 인터넷 검색"};
+/* 여러 줄 글: 줄마다 앞뒤 빈칸과 빈 줄을 뺌(부작용·세부사항은 줄바꿈을 남김) */
+const lrnLines = (v, n) => str(v).replace(/\r/g, "").split("\n").map(l => l.replace(/[^\S\n]+/g, " ").trim()).filter(Boolean).join("\n").slice(0, n).trim();
 function learnClean(list){
   const seen = new Set();
   return arr(list).map(e => {
     if (!e || typeof e !== "object") return null;
     const f = (k, n) => str(e[k]).replace(/\s+/g, " ").trim().slice(0, n), at = str(e.at);
     return {id:f("id", 40) || "L" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8), keys:arr(e.keys).map(str).filter(k => /^n:.{1,60}$/.test(k)),
-      name:f("name", 80), kind:WEB_KIND.includes(f("kind", 20)) ? f("kind", 20) : "모름", ing:f("ing", 300), use:f("use", 400),
+      name:f("name", 80), kind:WEB_KIND.includes(f("kind", 20)) ? f("kind", 20) : "모름", ing:f("ing", 300), use:f("use", 400), se:lrnLines(e.se, 600), more:lrnLines(e.more, 1500),
       how:LEARN_HOW[f("how", 10)] ? f("how", 10) : "hand", at:at && !isNaN(new Date(at)) ? at : ""};
-  }).filter(e => e && (e.ing || e.use)).sort((a, b) => b.at.localeCompare(a.at))
+  }).filter(e => e && (e.ing || e.use || e.se || e.more)).sort((a, b) => b.at.localeCompare(a.at))
     .map(e => { e.keys = Array.from(new Set(e.keys)).filter(k => !seen.has(k)).slice(0, 6); e.keys.forEach(k => seen.add(k)); return e; })
     .filter(e => e.keys.length).slice(0, 500);
 }
+/* 배운 약 한 벌 더(2026-12-31): 고치기 전 판을 띄워 둔 창이 나중에 저장하면 그 판이 모르는 칸(부작용·세부사항)이 빠지므로, 배운 약을 따로 한 벌(저장 열쇠 + ".learned") 두었다가 되살림.
+   저장 글에 lv가 없으면 예전 판이 쓴 것이라 한 벌에서 채우고, 지금 판이 쓴 것(lv 있음)은 그대로 믿음(잊은 약이 되살아나지 않게) */
+const learnCopy = key => { try { return learnClean(JSON.parse(localStorage.getItem(key + ".learned") || "[]")); } catch (e) { return []; } };
+function learnBack(list, key){
+  const kept = learnCopy(key), now = learnClean(list);
+  return learnClean(now.map(e => { const o = kept.find(k => k.id === e.id); return o ? Object.assign({}, e, {se:e.se || o.se, more:e.more || o.more}) : e; }).concat(kept.filter(o => !now.some(e => e.id === o.id))));
+}
+let copySeen = null;   /* 이 창이 마지막으로 쓴 한 벌 */
+function learnKeep(list, key){
+  const t = JSON.stringify(list);
+  if (t === copySeen) return;
+  try { if (list.length) localStorage.setItem(key + ".learned", t); else localStorage.removeItem(key + ".learned"); copySeen = t; }
+  catch (e) { try { localStorage.removeItem(key + ".learned"); } catch (x) {} copySeen = null; }   /* 저장 공간이 모자라면 한 벌은 두지 않음 */
+}
 /* 이 줄의 약을 찾는 열쇠: 적은 이름, 한 글자 틀린 이름으로 알아본 제품명 */
 const learnKeys = x => { const S = scanNames(str(x.input)); return Array.from(new Set([nameKey(x.input)].concat(S.near.map(nameKey)).filter(Boolean))); };
-const learnOf = x => { const ks = learnKeys(x); return ks.length ? learned.find(e => e.keys.some(k => ks.includes(k))) || null : null; };
+/* 같은 브라우저의 현황판(새 약국이 웹사이트판)에 적어 넣은 약: 읽기만 함(board 표시, 2026-12-31). 그쪽 기록이 바뀌었을 때만 다시 읽음 */
+const BOARD_STORE = "yakkuk.board.v1";
+let boardSeen = null;
+function boardLearned(){
+  try { const v = JSON.parse(localStorage.getItem(BOARD_STORE) || "null"); return !v ? [] : v.lv ? arr(v.learned) : learnBack(v.learned, BOARD_STORE); }
+  catch (e) { return []; }
+}
+const boardDrugs = () => boardSeen || (boardSeen = WEB ? learnClean(boardLearned()).map(e => Object.assign(e, {board:true})) : []);
+/* 약국이에서 적은 것과 현황판에서 적은 것이 다 있으면 나중에 적은 것 */
+const learnOf = x => {
+  const ks = learnKeys(x), hit = l => l.find(e => e.keys.some(k => ks.includes(k))) || null;
+  if (!ks.length) return null;
+  const a = hit(learned), b = hit(boardDrugs());
+  return a && (!b || a.at >= b.at) ? a : b;
+};
 const learnLine = e => [e.name ? "제품명 " + e.name + (e.kind !== "모름" ? " (" + e.kind + ")" : "") : e.kind !== "모름" ? e.kind : "", e.ing ? "주성분 " + e.ing : "", e.use ? "쓰임 " + e.use : ""].filter(Boolean).join(" · ");
-/* 기억하기: 카드의 열쇠와 적은 제품명의 열쇠로 저장. 저장되면 그 항목, 아니면 null */
+/* 부작용·세부사항을 한 줄로(저장 글·AI 요청문). max = 세부사항 글자 수 */
+const learnNotes = (e, max) => [e.se ? "부작용 " + e.se.replace(/\n/g, ", ") : "", e.more ? "세부사항 " + (max && e.more.length > max ? e.more.slice(0, max) + "…" : e.more).replace(/\n/g, " / ") : ""].filter(Boolean);
+/* 기억하기: 카드의 열쇠와 적은 제품명의 열쇠로 저장(그 이름으로 따로 기억한 다른 약이 있으면 제품명의 열쇠는 뺌: 다른 약의 기억을 밀어내지 않게).
+   고칠 때는 예전에 이 약으로 알아본 다른 이름도 남김. 저장되면 그 항목, 아니면 null */
 function learnSave(x, f){
-  const old = learnOf(x), keys = Array.from(new Set(learnKeys(x).concat(nameKey(f.name)).filter(Boolean))).slice(0, 6);
-  const e = learnClean([{id:old ? old.id : "", keys, name:f.name, kind:f.kind, ing:f.ing, use:f.use, how:f.how, at:new Date().toISOString()}])[0];
+  storeFollow();   /* 그사이 다른 창이 저장한 것을 먼저 읽음 */
+  const old = learnOf(x), nk = nameKey(f.name), taken = learned.some(o => !(old && o.id === old.id) && o.keys.includes(nk));
+  const keys = Array.from(new Set(learnKeys(x).concat(taken ? [] : nk, old ? old.keys.filter(k => k !== nameKey(old.name)) : []).filter(Boolean))).slice(0, 6);
+  const e = learnClean([{id:old ? old.id : "", keys, name:f.name, kind:f.kind, ing:f.ing, use:f.use, se:f.se, more:f.more, how:f.how, at:new Date().toISOString()}])[0];
   if (!e) return null;
   const keep = learned;
   learned = learnClean([e].concat(learned.filter(o => o.id !== e.id)));
-  if (storeWrite()) return e;
+  if (storeWrite()){ paintBackup(); return e; }
   learned = keep; return null;
 }
 function learnForget(e){
+  storeFollow();
   const keep = learned;
   learned = learned.filter(o => o.id !== e.id);
-  if (storeWrite()) return true;
+  if (storeWrite()){ paintBackup(); return true; }
   learned = keep; return false;
 }
-/* 백업 파일의 배운 약을 더함(같은 항목은 더 새 것). 더하거나 바꾼 수 */
+/* 백업 파일의 배운 약을 더함: 같은 항목(id)은 더 새 것. 다른 곳에서 따로 적은 같은 약은 더 새 것을 쓰되 비어 있는 칸은 옛것으로 채움. 더하거나 바꾼 수 */
 function learnMerge(extra){
-  const before = new Map(learned.map(e => [e.id, e.at])), byId = new Map(learned.map(e => [e.id, e]));
+  const before = new Map(learned.map(e => [e.id, JSON.stringify(e)])), byId = new Map(learned.map(e => [e.id, e]));
   learnClean(extra).forEach(e => { const o = byId.get(e.id); if (!o || e.at > o.at) byId.set(e.id, e); });
-  learned = learnClean([...byId.values()]);   /* 같은 이름은 더 새로 배운 것 하나만 남음 */
-  return learned.filter(e => before.get(e.id) !== e.at).length;
+  const all = [...byId.values()].map(e => Object.assign({}, e)).sort((a, b) => b.at.localeCompare(a.at));
+  all.forEach((e, i) => all.slice(i + 1).forEach(o => {
+    if (!o.keys.some(k => e.keys.includes(k))) return;
+    ["name", "ing", "use", "se", "more"].forEach(k => { if (!e[k]) e[k] = o[k]; });
+    if (e.kind === "모름") e.kind = o.kind;
+  }));
+  learned = learnClean(all);   /* 같은 이름은 더 새로 배운 것 하나만 남음 */
+  return learned.filter(e => before.get(e.id) !== JSON.stringify(e)).length;
 }
 let members = [], cur = null, storeOk = true, saveTimer = null;
 /* shown: 화면에 그렸거나 마지막으로 저장한 회원 내용(screenOf를 글로). 지금 화면과 같으면 고친 것이 없음.
@@ -4138,8 +4256,9 @@ function storeRead(){
   try { raw = localStorage.getItem(STORE); } catch (e) { storeOk = false; return []; }
   storeRaw = raw;
   if (!raw) return [];
-  try { const v = JSON.parse(raw); if (v && Array.isArray(v.list)){ learned = learnClean(v.learned); return v.list.filter(m => m && typeof m.id === "string"); } } catch (e) {}
+  try { const v = JSON.parse(raw); if (v && Array.isArray(v.list)){ learned = v.lv ? learnClean(v.learned) : learnBack(v.learned, STORE); if (v.lv) learnKeep(learned, STORE); return v.list.filter(m => m && typeof m.id === "string"); } } catch (e) {}
   try { localStorage.setItem(STORE + ".broken", raw); } catch (e) {}   /* 읽지 못한 자료는 덮어쓰기 전에 따로 보관 */
+  learned = learnCopy(STORE);
   return [];
 }
 /* 컴퓨터의 저장 공간이 모자랄 때 브라우저가 이 페이지의 기록부터 지우지 않게 부탁함(2026-12-28 개선 11번). 들어주지 않아도 저장은 그대로 됨 */
@@ -4150,15 +4269,33 @@ function keepStore(){
   try { const s = navigator.storage; if (s && s.persist && s.persisted) s.persisted().then(yes => yes || s.persist()).catch(() => {}); } catch (e) { /* 저장 공간을 못 쓰는 화면 */ }
 }
 function storeWrite(){
-  const raw = JSON.stringify({v:1, list:members, learned});
+  const raw = JSON.stringify({v:1, lv:1, list:members, learned});
   try { localStorage.setItem(STORE, raw); storeRaw = raw; storeOk = true; } catch (e) { storeOk = false; }
-  if (storeOk && members.length) keepStore();
+  if (storeOk){ learnKeep(learned, STORE); if (members.length || learned.length) keepStore(); }
   return storeOk;
+}
+/* 배운 약 상자에 적다 만 글(2026-12-31): 상자를 연 채 다시 정리하거나 창을 닫아도 남고, 그 약 카드가 나오면 상자를 다시 열어 둠. '기억하기'나 '닫기'를 누르면 지움.
+   열쇠는 적은 약 이름(nameKey). 새로 고른 약 사진은 이 창에서만 들고 있음 */
+const DRAFT_KEY = STORE + ".draft";
+const learnDrafts = new Map((() => {
+  try {
+    return arr(JSON.parse(localStorage.getItem(DRAFT_KEY) || "[]")).filter(v => Array.isArray(v) && /^n:.{1,60}$/.test(str(v[0])) && v[1] && typeof v[1] === "object")
+      .map(([k, v]) => [k, {name:str(v.name).slice(0, 200), kind:str(v.kind), ing:str(v.ing).slice(0, 600), use:str(v.use).slice(0, 800), se:str(v.se).slice(0, 1200), more:str(v.more).slice(0, 3000), how:str(v.how), pic:""}]);
+  } catch (e) { return []; }
+})());
+const draftOf = x => learnDrafts.get(learnKeys(x)[0]) || null;
+function draftPut(x, v){
+  const k = learnKeys(x)[0]; if (!k) return;
+  learnDrafts.delete(k); if (v) learnDrafts.set(k, v);
+  try {
+    if (learnDrafts.size) localStorage.setItem(DRAFT_KEY, JSON.stringify([...learnDrafts].slice(-20).map(([k, v]) => [k, Object.assign({}, v, {pic:""})])));
+    else localStorage.removeItem(DRAFT_KEY);
+  } catch (e) { /* 저장이 막힌 화면: 이 창에서만 남음 */ }
 }
 const curRec = () => members.find(m => m.id === cur) || null;
 function when(iso){
   const d = new Date(iso);
-  return isNaN(d) ? "" : (d.getMonth() + 1) + "월 " + d.getDate() + "일 " + String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0");
+  return isNaN(d) ? "" : (d.getFullYear() !== new Date().getFullYear() ? d.getFullYear() + "년 " : "") + (d.getMonth() + 1) + "월 " + d.getDate() + "일 " + String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0");
 }
 /* 지금 화면에 있는 회원 내용. 회원 기록과 같은 칸(input, data, signs, acts, memo, notes, web) */
 function screenOf(){
@@ -4299,8 +4436,8 @@ $("memberFind").addEventListener("keydown", e => {
 /* 머리의 마지막 백업 딱지: 백업한 적이 없거나, 백업한 지 7일이 지났고 그 뒤에 바뀐 기록이 있으면 눈에 띄게 */
 function backupAt(){ try { return localStorage.getItem(BACKUP_KEY) || ""; } catch (e) { return ""; } }
 function paintBackup(){
-  const t = $("backupState"), at = backupAt(), last = members.reduce((mx, m) => str(m.updated) > mx ? str(m.updated) : mx, ""), d = new Date(at);
-  t.hidden = !members.length && !at;
+  const t = $("backupState"), at = backupAt(), last = members.map(m => str(m.updated)).concat(learned.map(e => e.at)).reduce((mx, v) => v > mx ? v : mx, ""), d = new Date(at);
+  t.hidden = !members.length && !learned.length && !at;
   t.textContent = at && !isNaN(d) ? "마지막 백업 " + (d.getFullYear() !== new Date().getFullYear() ? d.getFullYear() + "년 " : "") + (d.getMonth() + 1) + "월 " + d.getDate() + "일" : "백업 전";
   t.className = "tag " + (!at ? "mid" : last > at && Date.now() - d > 7 * 864e5 ? "mid" : "low");
 }
@@ -4466,8 +4603,14 @@ function followDraw(){
   drawMember(rec, true); paintMembers();
   setStatus("다른 창에서 고친 내용으로 바꿔 보여 줍니다.");
 }
-window.addEventListener("storage", e => { if (e.key === BACKUP_KEY) paintBackup(); if (e.key === STORE) storeFollow(); });
-window.addEventListener("pageshow", e => { if (e.persisted) storeFollow(); });
+/* 현황판(다른 창)에서 적어 넣은 약이 바뀌면 그 약 카드만 다시 그림 */
+function boardFollow(){
+  const was = boardSeen; boardSeen = null;
+  if (!was || JSON.stringify(was) === JSON.stringify(boardDrugs()) || document.querySelector("#result .lrn-box")) return;
+  learnRepaint(was.concat(boardDrugs()).flatMap(e => e.keys));
+}
+window.addEventListener("storage", e => { if (e.key === BACKUP_KEY) paintBackup(); if (e.key === STORE) storeFollow(); if (e.key === BOARD_STORE) boardFollow(); });
+window.addEventListener("pageshow", e => { if (e.persisted){ storeFollow(); boardFollow(); } });
 document.addEventListener("visibilitychange", () => { if (!document.hidden){ vDayCheck(); storeFollow(); } });
 
 /* 백업: 모든 회원 기록을 파일 하나로 내려받고, 그 파일에서 다시 불러옴 */
@@ -4749,7 +4892,7 @@ function webPrompt(q){
     + "식약처 의약품안전나라(nedrug.mfds.go.kr), 약학정보원(health.kr), 식품안전나라(건강기능식품), 제약회사 공식 자료를 먼저 보고, 쇼핑몰·광고·블로그 글은 근거로 쓰지 않는다. "
     + "적힌 이름은 글자 인식이나 손으로 쳐서 조금 틀렸을 수 있다. 가장 가까운 실제 제품을 찾되, 후보가 여럿이거나 확실하지 않으면 sure를 false로 하고 note에 후보를 적는다. 쉬운 우리말로 짧게 쓴다.\n"
     + "답은 아래 모양의 JSON 하나만 쓴다(다른 글이나 마크다운 없이):\n"
-    + '{"name":"확인한 제품명","kind":"' + WEB_KIND.join("|") + '","ingredients":"주성분(우리말, 함량이 있으면 함께)","ingredients_en":"주성분 영문","use":"허가된 효능·효과(건강기능식품이면 기능성) 한 줄","maker":"회사","sure":true,"note":"비슷한 이름의 다른 제품 등 확인할 점(없으면 빈 문자열)"}\n\n'
+    + '{"name":"확인한 제품명","kind":"' + WEB_KIND.join("|") + '","ingredients":"주성분(우리말, 함량이 있으면 함께)","ingredients_en":"주성분 영문","use":"허가된 효능·효과(건강기능식품이면 기능성) 한 줄","side_effects":"허가사항에 적힌 흔한 부작용을 쉼표로","cautions":"먹을 때 주의할 점 한두 줄","maker":"회사","sure":true,"note":"비슷한 이름의 다른 제품 등 확인할 점(없으면 빈 문자열)"}\n\n'
     + "적힌 이름: " + q;
 }
 /* 출처: https 주소만, 같은 주소는 한 번, 다섯 개까지 */
@@ -4757,7 +4900,7 @@ const webSrc = list => { const seen = new Set(); return arr(list).map(v => ({url
   .filter(v => /^https:\/\/\S+$/i.test(v.url) && v.url.length < 600 && !seen.has(v.url) && seen.add(v.url)).slice(0, 5); };
 function webData(j){
   const f = (k, n) => str(j[k]).replace(/\s+/g, " ").trim().slice(0, n);
-  return {name:f("name", 80), kind:WEB_KIND.includes(f("kind", 20)) ? f("kind", 20) : "모름", ing:f("ing", 200), en:f("en", 200), use:f("use", 200), maker:f("maker", 60), sure:j.sure === true, note:f("note", 200)};
+  return {name:f("name", 80), kind:WEB_KIND.includes(f("kind", 20)) ? f("kind", 20) : "모름", ing:f("ing", 200), en:f("en", 200), use:f("use", 200), se:f("se", 300), more:f("more", 400), maker:f("maker", 60), sure:j.sure === true, note:f("note", 200)};
 }
 /* AI 답(JSON)과 출처를 저장할 모양으로. 제품명·성분·쓰임이 다 비면 못 찾은 것 */
 function webParse(r){
@@ -4765,7 +4908,7 @@ function webParse(r){
   let j = null;
   try { j = JSON.parse(t.slice(t.indexOf("{"), t.lastIndexOf("}") + 1)); } catch (e) { j = null; }
   if (!j || typeof j !== "object" || Array.isArray(j)) return null;
-  const d = webData({name:j.name, kind:j.kind, ing:j.ingredients, en:j.ingredients_en, use:j.use, maker:j.maker, sure:j.sure, note:j.note});
+  const d = webData({name:j.name, kind:j.kind, ing:j.ingredients, en:j.ingredients_en, use:j.use, se:lrnSe(j.side_effects), more:lrnStop(j.cautions), maker:j.maker, sure:j.sure, note:j.note});
   return d.name || d.ing || d.use ? {d, src:webSrc(r.sources), at:new Date().toISOString()} : null;
 }
 /* 저장된 rec.web 정리(모양이 틀린 것은 버림, 최근 60개) */
@@ -4781,12 +4924,12 @@ function webClean(o){
 const hostOf = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return u.slice(0, 40); } };
 const webName2 = d => d.name ? d.name + (d.kind !== "모름" ? " (" + d.kind + ")" : "") : d.kind !== "모름" ? d.kind : "";
 const webLine = w => [webName2(w.d) ? "제품명 " + webName2(w.d) : "", w.d.ing ? "주성분 " + w.d.ing + (w.d.en ? " (" + w.d.en + ")" : "") : "", w.d.use ? "쓰임 " + w.d.use : "",
-  w.d.maker ? "회사 " + w.d.maker : "", w.d.note ? "확인할 점 " + w.d.note : "", w.src.length ? "출처 " + w.src.map(v => v.url).join(", ") : ""].filter(Boolean).join(" · ");
+  w.d.se ? "부작용 " + w.d.se : "", w.d.more ? "주의할 점 " + w.d.more : "", w.d.maker ? "회사 " + w.d.maker : "", w.d.note ? "확인할 점 " + w.d.note : "", w.src.length ? "출처 " + w.src.map(v => v.url).join(", ") : ""].filter(Boolean).join(" · ");
 function webBox(w){
   const d = w.d, line = (k, v) => v ? el("div", null, el("b", {text:k + ": "}), v) : null;
   return el("div", {class:"web-found"},
     el("div", {class:"tags"}, el("span", {class:"tag ai", text:"AI 인터넷 검색" + (w.at ? " · " + when(w.at) : "")}), d.sure ? null : el("span", {class:"tag mid", text:"확인 필요"})),
-    line("제품명", webName2(d)), line("주성분", d.ing ? d.ing + (d.en ? " (" + d.en + ")" : "") : ""), line("쓰임", d.use), line("회사", d.maker), line("확인할 점", d.note),
+    line("제품명", webName2(d)), line("주성분", d.ing ? d.ing + (d.en ? " (" + d.en + ")" : "") : ""), line("쓰임", d.use), line("부작용", d.se), line("주의할 점", d.more), line("회사", d.maker), line("확인할 점", d.note),
     w.src.length ? el("div", null, el("b", {text:"출처: "}), ...w.src.flatMap((v, i) => [i ? " · " : null, el("a", {href:v.url, target:"_blank", rel:"noopener noreferrer", text:v.title || hostOf(v.url)})]))
       : el("div", {class:"src", text:"출처 고리 없음"}));
 }
@@ -4820,9 +4963,9 @@ function webRow(q, kv, x){
     keep.hidden = !w;
     keep.addEventListener("click", () => {
       const f = webFound[key]; if (!f) return;
-      keep.hidden = true;
-      lslot.replaceChildren(learnBox(x, {name:f.d.name, kind:f.d.kind, ing:f.d.ing + (f.d.en ? " (" + f.d.en + ")" : ""), use:f.d.use, how:"web"}, e => {
-        if (e) learnRepaint(e.keys, "기억했습니다. 이 약국이의 다른 회원 목록에 나와도 보여 줍니다.");
+      learnShut(keep); keep.hidden = true;
+      lslot.replaceChildren(learnBox(x, {name:f.d.name, kind:f.d.kind, ing:f.d.ing + (f.d.en ? " (" + f.d.en + ")" : ""), use:f.d.use, se:f.d.se, more:f.d.more ? "주의: " + f.d.more : "", how:"web"}, (e, t) => {
+        if (e) learnRepaint(e.keys, t);
         else { lslot.textContent = ""; keep.hidden = false; }
       }));
     });
@@ -4838,35 +4981,60 @@ function webRow(q, kv, x){
    복사한 글은 먼저 learnParse로 읽고, 쓰임을 못 찾았을 때만 Claude판 AI에게 물음. AI에게 보내는 글에는 찾는 약 이름과 캡처·글만 넣음 */
 /* 띄어 읽힌 글자(효 능 효 과)도 맞게 */
 const lrnRe = w => new RegExp(w.split("").map(c => c.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("[\\s·ㆍ./]*"), "g");
-const LEARN_FIELD = {use:["효능효과", "효능및효과", "효능", "기능성내용", "기능성", "적응증", "사용목적", "효과"], ing:["주성분", "유효성분", "성분정보", "성분명", "원료명", "원재료명", "주원료", "성분"]};
-const LEARN_END = ["용법용량", "용법", "용량", "섭취방법", "섭취량", "복용방법", "사용방법", "사용상의주의사항", "주의사항", "주의", "부작용", "이상반응", "보관방법", "저장방법", "보관", "저장",
-  "포장단위", "포장", "유효기간", "사용기한", "성상", "첨가제", "분류", "업체명", "제조사", "제조업체", "제조원", "판매원", "수입사", "허가일", "품목기준코드", "보험코드", "보험약가"].concat(LEARN_FIELD.use, LEARN_FIELD.ing);
+const LEARN_FIELD = {use:["효능효과", "효능및효과", "효능", "기능성내용", "기능성", "적응증", "사용목적", "효과"], ing:["주성분", "유효성분", "성분정보", "성분명", "원료명", "원재료명", "주원료", "성분"],
+  se:["부작용", "이상반응", "이상사례", "약물유해반응"], take:["용법용량", "용법및용량", "복용방법", "섭취량및섭취방법", "섭취방법", "사용방법", "용법"],
+  care:["사용상의주의사항", "복용시주의사항", "섭취시주의사항", "주의사항"], mix:["상호작용"], keep:["보관방법", "저장방법", "보관및취급", "보관"]};
+const LEARN_END = ["용량", "섭취량", "주의", "저장", "제형", "포장단위", "포장", "유효기간", "사용기한", "성상", "첨가제", "분류", "업체명", "제조사", "제조업체", "제조원", "판매원", "수입사", "허가일", "품목기준코드", "보험코드", "보험약가"].concat(...Object.values(LEARN_FIELD));
+/* e약은요(식약처)의 물음꼴 제목 → 보통 제목 */
+const LEARN_ASK = [[/이\s*약의?\s*효능은\s*무엇입니까\s*\?*/g, "효능효과"], [/이\s*약은\s*어떻게\s*(?:사용|복용)합니까\s*\?*/g, "용법용량"],
+  [/이\s*약(?:을\s*사용하기\s*전에\s*반드시\s*알아야\s*할\s*내용은|의\s*사용상\s*주의사항은)\s*무엇입니까\s*\?*/g, "주의사항"], [/이\s*약을\s*사용하는\s*동안\s*주의해야\s*할\s*약\s*또는\s*음식은\s*무엇입니까\s*\?*/g, "상호작용"],
+  [/이\s*약은\s*어떤\s*이상반응이\s*나타날\s*수\s*있습니까\s*\?*/g, "이상반응"], [/이\s*약은\s*어떻게\s*보관해야\s*합니까\s*\?*/g, "보관방법"]];
 const LEARN_KIND = [["전문의약품", "전문의약품"], ["일반의약품", "일반의약품"], ["건강기능식품", "건강기능식품"], ["의약외품", "의약외품"], ["한약", "한약(생약)제제"], ["생약", "한약(생약)제제"]];
-/* 제목 낱말로 볼 자리: 줄 첫머리(앞에 기호만)이거나 바로 뒤에 쌍점 */
+/* 제목 낱말로 볼 자리: 줄 첫머리(앞에 기호만, 세 글자 넘는 제목은 '4.' 같은 번호도)이거나 바로 뒤에 쌍점 */
 function lrnHead(t, m){
   const before = t.slice(t.lastIndexOf("\n", m.index - 1) + 1, m.index);
-  return /^[\s•·\-*▶▷■□◆◇○●|│ㅣ>\])]*$/.test(before) || /^\s*[:：]/.test(t.slice(m.index + m[0].length));
+  return /^[\s•·\-*▶▷■□◆◇○●|│ㅣ>\])\[【<]*$/.test(before) || squash(m[0]).length > 2 && /^\s*\(?\d{1,2}\s*[.)]\s*$/.test(before) || /^\s*[:：]/.test(t.slice(m.index + m[0].length));
 }
+/* 붙여 넣은 글의 '복용을 중지하고 의사와 상의', '감량한다' 같은 말은 '의사·약사에게 알림'으로 바꿈: 약을 끊거나 줄이는 일은 주치의가 정하고, 실무자가 할 일은 알리는 것.
+   '갑자기 중단하지 마십시오', '중단하면 …', '서서히 감량한다'처럼 끊지 말라는 말이나 설명은 그대로 둠 */
+const LRN_STOP = /(?:(?:즉각|즉시|바로)\s*)?(?:이\s*약의?\s*)?(?:(?:복용|투여|사용|섭취|투약)(?:용?량)?(?:을|를)?\s*(?:(?:즉각|즉시|바로|일시)\s*)?(?:중지|중단|감소|감량)|용량(?:을|를)?\s*(?:감소|감량|줄)|감량)([^.\n]*)/g;
+const LRN_DO = /^(?:을|를)?\s*(?:한다|할\s*것|하십시오|하세요|하셔야|하여야|해야|합니다|하도록\s*(?:한다|합니다|할)|시킨다|시켜야|시킬\s*것|인다|여야|이십시오|이세요|고려)/;
+const LRN_AND = /^(?:을|를)?\s*(?:하고|하며|하거나|하는\s*등|한\s*(?:후|뒤|다음)|하여|시키고|시키거나|이고|이거나)[^.\n]*(?:상의|상담|처치|조치|진료|연락|알리|알려|중지|중단|감량)/;
+const lrnStop = v => str(v).replace(LRN_STOP, (all, rest, at, s) => !/(?:서서히|점차|점진적으로|천천히)\s*$/.test(s.slice(0, at)) && (LRN_DO.test(rest) || LRN_AND.test(rest)) ? "의사·약사에게 알림" : all);
+/* 부작용 칸: 증상만 남김('…등이 나타나는 경우 의사 또는 약사와 상의하십시오'를 뗌) */
+const lrnSe = v => lrnStop(v).replace(/\s*이(?:런|러한)?\s*(?:증상이\s*나타(?:날|나는)\s*)?(?:경우|때)(?:에는|에)?\s*의사·약사에게 알림\.?/g, "")
+  .replace(/\s*등?(?:의\s*증상)?(?:이|가)?\s*(?:(?:나타나는|나타날|발생하는|발생할|생기는|생길|있는|있을|지속되는|지속될)\s*(?:경우|때|시)(?:에는|에)?|(?:나타나|발생하|생기|있으|지속되)면|발생\s*시(?:에는|에)?)[^.\n]*?(?:상의|상담|알림|알리|알려|문의)[^.\n]*\.?/g, ". ").replace(/\s+\./g, ".").replace(/[.\s]+$/, "").trim();
 function learnParse(text){
-  const t = str(text).normalize("NFKC").replace(/[\u200b-\u200d\u2060\ufeff\u00ad]/g, "").replace(/\r/g, "");
+  const t = LEARN_ASK.reduce((a, [re, w]) => a.replace(re, "\n" + w + ": "), str(text).normalize("NFKC").replace(/[\u200b-\u200d\u2060\ufeff\u00ad]/g, "").replace(/\r/g, ""));
   const marks = [];
   LEARN_END.forEach(w => { const re = lrnRe(w); let m; while ((m = re.exec(t))) if (lrnHead(t, m)) marks.push(m.index); });
   marks.sort((a, b) => a - b);
-  const after = w => {
-    const re = lrnRe(w); let m;
+  /* 제목 w 뒤의 글(다음 제목까지, lines줄): [[제목이 끝난 자리, 글]…] */
+  const found = (w, lines) => {
+    const re = lrnRe(w), out = []; let m;
     while ((m = re.exec(t))){
       if (!lrnHead(t, m)) continue;
       const s0 = m.index + m[0].length, next = marks.find(a => a >= s0);
-      let v = t.slice(s0, next == null ? t.length : next).replace(/^[\s:：|│>\-–—·ㆍ\])]+/, "").split("\n").map(l => l.trim()).filter(Boolean).slice(0, 4).join(" ").replace(/\s+/g, " ").trim();
-      if (v.length > 200) v = v.slice(0, 200).replace(/\s\S*$/, "") + "…";
-      if (v.replace(/[^가-힣a-z0-9]/gi, "").length >= 2) return v;
+      const v = t.slice(s0, next == null ? t.length : next).replace(/^[\s:：|│>\-–—·ㆍ\])】]+/, "").replace(/[\s\[【<(]*(?:\n\s*\(?\d{1,2}\s*[.)])?\s*$/, "").split("\n").map(l => l.trim()).filter(Boolean).slice(0, lines).join(" ").replace(/\s+/g, " ").trim();
+      if (v.replace(/[^가-힣a-z0-9]/gi, "").length >= 2) out.push([s0, v]);
     }
-    return "";
+    return out;
   };
-  const pick = ws => { for (const w of ws){ const v = after(w); if (v) return v; } return ""; };
+  const cut = (v, max) => v.length > max ? v.slice(0, max).replace(/\s\S*$/, "") + "…" : v;
+  const pick = ws => { for (const w of ws){ const v = found(w, 4)[0]; if (v) return cut(v[1], 200); } return ""; };
+  /* 같은 뜻의 제목이 여러 번 나오면(e약은요의 '알아야 할 내용'과 '사용상 주의사항') 모두 이음 */
+  const every = (ws, fix) => cut(fix([...new Map(ws.flatMap(w => found(w, 8)))].sort((a, b) => a[0] - b[0]).map(v => v[1]).join(" ")), 300);
   let kind = "모름", at = Infinity;
   LEARN_KIND.forEach(([w, k]) => { const m = lrnRe(w).exec(t); if (m && m.index < at){ at = m.index; kind = k; } });
-  return {use:pick(LEARN_FIELD.use), ing:pick(LEARN_FIELD.ing), kind};
+  return {use:pick(LEARN_FIELD.use), ing:pick(LEARN_FIELD.ing), kind, se:every(LEARN_FIELD.se, lrnSe),
+    take:pick(LEARN_FIELD.take), care:every(LEARN_FIELD.care, lrnStop), mix:every(LEARN_FIELD.mix, lrnStop), keep:pick(LEARN_FIELD.keep)};
+}
+/* 세부사항 칸에 넣을 글. 글자 인식(ocr)이면 먹는 법은 뺌: 1일 3회가 8회로 읽힌 숫자가 남으면 위험함 */
+const learnMore = (r, ocr) => [[ocr ? "" : r.take, "먹는 법"], [r.care, "주의"], [r.mix, "함께 먹을 때"], [r.keep, "보관"]].filter(v => v[0]).map(v => v[1] + ": " + v[0]).join("\n");
+/* 캡처를 여러 번 붙여 넣으면 이어 붙임: 같은 머리말(먹는 법·주의·함께 먹을 때·보관) 줄은 새 것으로, 직접 적은 줄은 그대로 */
+function lrnJoin(a, b){
+  const head = l => (l.match(/^(먹는 법|주의|함께 먹을 때|보관|살필 점):/) || [])[1], nb = str(b).split("\n").filter(Boolean), hs = nb.map(head).filter(Boolean);
+  return str(a).split("\n").filter(l => l.trim() && !hs.includes(head(l)) && !nb.includes(l)).concat(nb).join("\n");
 }
 /* 글자 인식으로 읽은 성분 칸: 단위 없이 읽힌 두 자리 이상 숫자는 잘못 읽은 함량일 수 있어 뺌(500mg → 50008). 단위까지 읽힌 함량은 그대로 */
 const LRN_NUM = new RegExp("(^|[가-힣\\s(,/])(\\d{2,}(?:[.,]\\d+)?|\\d[.,]\\d+)(?!\\d|[.,]\\d|\\s*" + SHOT_UNITS + "(?![가-힣a-z]))", "gi");
@@ -4876,7 +5044,9 @@ function learnPrompt(q, text){
     + (text ? "복사한" : "캡처한") + " 것이다. 적힌 내용만 읽어 옮긴다. 진단하지 않고, 약의 중단·감량·변경을 권하지 않으며, 적혀 있지 않은 내용은 지어내지 않는다(없으면 빈 문자열). "
     + "사람 이름·연락처·주소는 옮기지 않는다. 여러 제품이 보이면 찾는 약과 가장 가까운 것 하나만 옮기고, 확실하지 않으면 sure를 false로 한다.\n"
     + "답은 아래 모양의 JSON 하나만 쓴다(다른 글이나 마크다운 없이):\n"
-    + '{"name":"제품명","kind":"' + WEB_KIND.join("|") + '","ingredients":"주성분(함량이 있으면 함께)","use":"효능·효과(건강기능식품이면 기능성) 한두 줄","sure":true,"seen":"효능·성분이 적힌 부분을 그대로 옮긴 글(300자 이내)"}\n\n'
+    + '{"name":"제품명","kind":"' + WEB_KIND.join("|") + '","ingredients":"주성분(함량이 있으면 함께)","use":"효능·효과(건강기능식품이면 기능성) 한두 줄","side_effects":"적힌 부작용·이상반응을 쉼표로 이어서","details":["먹는 법: …","주의: …","함께 먹을 때: …","보관: …"],"pill_photo":false,"sure":true,"seen":"효능·성분이 적힌 부분을 그대로 옮긴 글(300자 이내)"}\n'
+    + "details에는 적혀 있는 것만 넣고, 용법·용량의 숫자는 적힌 그대로 옮긴다. 복용을 중지하라는 말은 '의사·약사에게 알림'으로 바꿔 적는다."
+    + (text ? "" : " 설명 글 없이 약 모양만 보이는 사진이면 pill_photo를 true로 하고 나머지 칸은 비운다.") + "\n\n"
     + "찾는 약: " + q + (text ? "\n\n글:\n" + str(text).slice(0, 6000) : "");
 }
 function learnAI(r){
@@ -4885,8 +5055,10 @@ function learnAI(r){
   try { j = JSON.parse(t.slice(t.indexOf("{"), t.lastIndexOf("}") + 1)); } catch (e) { j = null; }
   if (!j || typeof j !== "object" || Array.isArray(j)) return null;
   const f = (k, n) => str(j[k]).replace(/\s+/g, " ").trim().slice(0, n);
-  const d = {name:f("name", 80), kind:WEB_KIND.includes(f("kind", 20)) ? f("kind", 20) : "모름", ing:f("ingredients", 300), use:f("use", 400), sure:j.sure === true, seen:str(j.seen).trim().slice(0, 600)};
-  return d.ing || d.use ? d : null;
+  const more = (Array.isArray(j.details) ? j.details.map(str).join("\n") : str(j.details)).split("\n").filter(l => !/^\s*[^:]{1,8}:\s*[….\-]*\s*$/.test(l)).join("\n");
+  const d = {name:f("name", 80), kind:WEB_KIND.includes(f("kind", 20)) ? f("kind", 20) : "모름", ing:f("ingredients", 300), use:f("use", 400), se:lrnSe(lrnLines(j.side_effects, 600)), more:lrnStop(lrnLines(more, 1500)),
+    sure:j.sure === true, seen:str(j.seen).trim().slice(0, 600)};
+  return d.ing || d.use || d.se || d.more ? d : j.pill_photo === true ? {photo:true} : null;
 }
 /* 그림 한 장의 글자를 그대로 읽음(약 이름 고르기 없이) */
 async function ocrText(file, say){
@@ -4900,7 +5072,7 @@ async function ocrText(file, say){
     const c = await ocrCanvas(file), w = await ocrGetWorker();
     const out = await w.recognize(c, {}, {text:true});
     c.width = c.height = 0;
-    return str(out && out.data && out.data.text);
+    return {text:str(out && out.data && out.data.text), conf:Number(out && out.data && out.data.confidence) || 0};
   } finally { ocrProg = null; ocrRelease(); }
 }
 /* 이름 열쇠가 겹치는 카드만 다시 그림(체크·메모 등 다른 칸은 그대로) */
@@ -4910,53 +5082,99 @@ function learnRepaint(keys, note){
     const n = c._redo(); c.replaceWith(n);
     const s = note && n.querySelector(".lrn-note"); if (s) s.textContent = note;
   });
+  refreshAlerts();   /* 점검에서 빠진 약, 출처 딱지, 관찰된 변화도 배운 내용에 맞춰 다시 그림 */
 }
-/* 캡처로 알려 주기 상자. pre = 미리 채울 내용(고치기·인터넷 검색 결과), done(저장된 항목 | null) */
+/* 적어 넣는 상자: 사진·쓰임·부작용·세부사항을 직접 적거나, 맨 위 칸에 캡처·복사한 글을 붙여 넣어 칸을 채움.
+   pre = 미리 채울 내용(고치기·인터넷 검색 결과), done(저장된 항목 | null, 알림) */
 function learnBox(x, pre, done){
-  const q = webQuery(x) || drugName(x.input) || str(x.input);
+  const q = webQuery(x) || drugName(x.input) || str(x.input), pKeys = photoKeys(x);
   const msg = el("p", {class:"status", role:"status"});
-  const zone = el("textarea", {rows:"2", placeholder:"여기를 누르고 Ctrl+V (캡처한 그림이나 복사한 글)", "aria-label":q + " 캡처 붙여 넣기"});
+  const zone = el("textarea", {class:"lrn-zone", rows:"2", placeholder:"설명을 캡처한 그림이나 복사한 글을 여기에 붙여 넣으면(Ctrl+V) 아래 칸을 채웁니다", "aria-label":q + " 캡처 붙여 넣기"});
   const pick = el("input", {type:"file", accept:"image/*", "aria-label":"그림 고르기"});
   const fName = el("input", {type:"text", "aria-label":"제품명"}), fKind = el("select", {"aria-label":"종류"}, ...WEB_KIND.map(k => el("option", {value:k, text:k})));
-  const fIng = el("input", {type:"text", "aria-label":"주성분"}), fUse = el("textarea", {rows:"2", "aria-label":"쓰임"});
-  fName.value = str(pre && pre.name) || q; fKind.value = pre && WEB_KIND.includes(pre.kind) ? pre.kind : "모름"; fIng.value = str(pre && pre.ing); fUse.value = str(pre && pre.use);
+  const fIng = el("input", {type:"text", "aria-label":"주성분", placeholder:"모르면 비워 둠"}), fUse = el("textarea", {rows:"2", "aria-label":"쓰임", placeholder:"무엇에 쓰는 약인지"});
+  const fSe = el("textarea", {rows:"2", "aria-label":"부작용", placeholder:"쉼표로 이어서 (예: 어지러움, 설사, 졸림)"}), fMore = el("textarea", {rows:"3", "aria-label":"세부사항", placeholder:"먹는 법, 주의할 점, 보관 방법 등"});
   const rawText = el("textarea", {rows:"5", readonly:"", "aria-label":"읽은 글"}), raw = el("details", null, el("summary", {text:"읽은 글"}), rawText);
   raw.hidden = true;
   const save = el("button", {type:"button", class:"primary mini", text:"기억하기"}), close = el("button", {type:"button", class:"mini", text:"닫기"});
   let how = pre && LEARN_HOW[pre.how] ? pre.how : "hand", reading = false;
   const say = (t, err) => { msg.className = "status" + (err ? " err" : ""); msg.textContent = t; };
+  /* 약 사진: '기억하기'를 누를 때 이 약의 사진 열쇠로 사진 저장소에 둠(사진 칸에서 넣은 것과 같은 자리) */
+  let pic = "", picJob = null, picNo = 0, lastImg = null;
+  const pView = el("img", {alt:q + " 약 사진"}), pZone = el("textarea", {class:"lrn-pzone", rows:"1", placeholder:"여기를 누르고 Ctrl+V", "aria-label":q + " 약 사진 붙여 넣기"});
+  const pPick = el("input", {type:"file", accept:"image/*", "aria-label":"약 사진 고르기"}), pOut = el("button", {type:"button", class:"mini", text:"사진 빼기"});
+  const asPic = el("button", {type:"button", class:"mini", text:"이 그림을 약 사진으로 쓰기"});
+  pView.hidden = pOut.hidden = asPic.hidden = true;
+  const showPic = v => { pView.hidden = !v; if (v) pView.src = v; else pView.removeAttribute("src"); pOut.hidden = !pic; };
+  const savedPic = async () => { for (const s of [photos, boardPics]) for (const k of pKeys){ const v = await s.get(k); if (v) return v; } return ""; };
+  function usePic(blob, note){
+    const no = ++picNo;
+    return picJob = (async () => {
+      if (!blob || !/^image\//.test(str(blob.type))){ say("그림 파일이 아닙니다.", true); return; }
+      try {
+        const v = await shrinkImage(blob);
+        if (no !== picNo) return;
+        pic = v; showPic(v); asPic.hidden = true; touch();
+        say(note || "약 사진을 넣었습니다. '기억하기'를 누르면 함께 기억합니다.");
+      } catch (e) { if (no === picNo) say("그림을 읽지 못했습니다. 다시 캡처해 주세요.", true); }
+    })();
+  }
+  /* 칸 채우기. 직접 적은 글은 지우지 않고 뒤에 붙임(비어 있거나, 처음 채워진 그대로거나, 앞서 읽어 채운 그대로일 때만 새 글로 바꿈) */
+  const boxes = {name:fName, ing:fIng, use:fUse, se:fSe, more:fMore}, auto = {};
+  const nowV = () => ({name:fName.value.trim(), kind:fKind.value, ing:fIng.value.trim(), use:fUse.value.trim(), se:fSe.value.trim(), more:fMore.value.trim(), how, pic});
+  const setAll = v => { Object.keys(boxes).forEach(k => { boxes[k].value = str(v[k]); }); fKind.value = WEB_KIND.includes(v.kind) ? v.kind : "모름"; };
+  setAll(Object.assign({kind:"모름"}, pre, {name:str(pre && pre.name) || q}));
+  Object.keys(boxes).forEach(k => { auto[k] = boxes[k].value.trim(); });
+  const first = JSON.stringify(nowV());
+  let gone = false;   /* 닫았거나 저장한 상자: 늦게 끝난 읽기가 적다 만 글을 되살리지 않게 */
+  /* 적다 만 내용을 남겨 둠. 바뀐 것이 있으면 '닫기'는 한 번 더 물음 */
+  function touch(){ if (gone) return; const v = nowV(), on = JSON.stringify(v) !== first; draftPut(x, on ? v : null); if (on) close.dataset.guard = "1"; else delete close.dataset.guard; }
+  const put = (k, v) => {
+    if (!v) return;
+    const b = boxes[k], now = b.value.trim();
+    b.value = k === "more" ? lrnJoin(now, v) : !now || now === auto[k] || k === "name" && now === q ? v : now.includes(v) || k === "name" ? now : now + (k === "use" ? "\n" : ", ") + v;
+    auto[k] = b.value.trim();
+  };
   const fill = (r, h, seen) => {
-    if (r.name) fName.value = r.name;
+    ["name", "ing", "use", "se", "more"].forEach(k => put(k, r[k]));
     if (r.kind && r.kind !== "모름") fKind.value = r.kind;
-    if (r.ing) fIng.value = r.ing;
-    if (r.use) fUse.value = r.use;
-    how = h;
+    how = h; touch();
     if (seen){ rawText.value = seen; raw.hidden = false; }
   };
+  const draft = draftOf(x);
+  if (draft){
+    setAll(draft); if (LEARN_HOW[draft.how]) how = draft.how; pic = str(draft.pic); touch(); say("적다 만 내용입니다. '기억하기'를 눌러야 기억합니다.");
+    if (pre && !pre.id){ fill(pre, pre.how); say("적다 만 내용에 찾은 내용을 더했습니다. '기억하기'를 눌러야 기억합니다."); }   /* 인터넷 검색 결과의 '이대로 기억하기' */
+  }
+  if (pic) showPic(pic); else savedPic().then(v => { if (v && !pic) showPic(v); });
   const lock = on => { reading = on; save.disabled = on; };
+  const asked = r => (r.sure ? "" : "확실하지 않은 내용이 있습니다. ") + (r.name && !learnKeys(x).includes(nameKey(r.name)) ? "제품명이 약 목록에 적은 이름과 다릅니다. " : "") + "칸을 확인하고 '기억하기'를 눌러 주세요.";
   const aiOk = f => !WEB && sample && imgLim && (!arr(imgLim.mediaTypes).length || imgLim.mediaTypes.includes(f.type)) && !(imgLim.maxInputBytes && f.size > imgLim.maxInputBytes);
+  const asPhoto = "설명 글을 찾지 못해 약 사진 칸에 넣었습니다. '기억하기'를 누르면 함께 기억합니다.";
   async function readImg(file){
     if (reading) return;
-    lock(true);
+    lock(true); lastImg = file; asPic.hidden = false;
     let why = "";
     try {
       if (aiOk(file)){
         say("AI가 캡처를 읽는 중입니다.");
         try {
           const r = learnAI(await sample(learnPrompt(q), {images:[file], cache:false}));
-          if (!r){ say("캡처에서 이 약의 성분이나 쓰임을 찾지 못했습니다. 효능·성분이 보이게 다시 캡처하거나 칸에 직접 적어 주세요.", true); return; }
+          if (r && r.photo && !pic){ await usePic(file, asPhoto); return; }
+          if (!r || r.photo){ say("캡처에서 이 약의 성분이나 쓰임을 찾지 못했습니다. 효능·성분이 보이게 다시 캡처하거나 칸에 직접 적어 주세요.", true); return; }
           fill(r, "ai", r.seen);
-          say((r.sure ? "" : "확실하지 않은 내용이 있습니다. ") + "칸을 확인하고 '기억하기'를 눌러 주세요.");
+          say(asked(r));
           return;
         } catch (e) { why = shotWhy(e); }
       } else if (!WEB && sample) why = imgLim ? "그림이 너무 큼" : "그림을 AI로 보낼 수 없음";
       const pre = why ? "AI로 읽지 못해(" + why + ") " : "";
       say(pre + "글자 인식으로 읽는 중입니다.");
-      const t = await ocrText(file, p => say(pre + p));
-      const r = learnParse(t);
-      r.ing = lrnOcrIng(r.ing);
+      const o = await ocrText(file, p => say(pre + p)), t = o.text, r = learnParse(t);
+      r.ing = lrnOcrIng(r.ing); r.more = learnMore(r, true);
+      const got = r.use || r.ing || r.se || r.more;
+      if (!got && !pic && (o.conf < 60 || t.replace(/[^가-힣a-z]/gi, "").length < 8)){ await usePic(file, asPhoto); return; }   /* 알약 사진은 글자가 없거나 읽은 믿음이 낮음 */
       fill(r, "ocr", t.trim().slice(0, 3000));
-      say(r.use || r.ing ? pre + "글자 인식은 틀릴 수 있습니다. 칸을 확인하고 고친 뒤 '기억하기'를 눌러 주세요." : pre + "효능·성분 줄을 찾지 못했습니다. '읽은 글'을 보고 쓰임을 적어 주세요.", !(r.use || r.ing));
+      say(got ? pre + "글자 인식은 틀릴 수 있습니다. 칸을 확인하고 고친 뒤 '기억하기'를 눌러 주세요." : pre + "효능·성분 줄을 찾지 못했습니다. '읽은 글'을 보고 칸을 적어 주세요.", !got);
     } catch (e) {
       say((why ? "AI로 읽지 못했고(" + why + ") " : "") + ocrErr(e).replace("약 이름을 직접 입력해", "칸에 직접 적어"), true);
     } finally { lock(false); }
@@ -4965,15 +5183,17 @@ function learnBox(x, pre, done){
     t = str(t).trim();
     if (!t || reading) return;
     const r = learnParse(t), seen = t.slice(0, 3000);
+    r.more = learnMore(r);
+    const got = r.use || r.ing || r.se || r.more;
     if (r.use || WEB || !sample){
       fill(r, "text", seen);
-      say(r.use || r.ing ? "칸을 확인하고 '기억하기'를 눌러 주세요." : "효능·성분 줄을 찾지 못했습니다. '읽은 글'을 보고 쓰임을 적어 주세요.", !(r.use || r.ing));
+      say(got ? "칸을 확인하고 '기억하기'를 눌러 주세요." : "효능·성분 줄을 찾지 못했습니다. '읽은 글'을 보고 칸을 적어 주세요.", !got);
       return;
     }
     lock(true); say("AI가 글을 읽는 중입니다.");
     try {
       const a = learnAI(await sample(learnPrompt(q, t), {cache:false}));
-      if (a){ fill(a, "textai", seen); say((a.sure ? "" : "확실하지 않은 내용이 있습니다. ") + "칸을 확인하고 '기억하기'를 눌러 주세요."); }
+      if (a && !a.photo){ fill(a, "textai", seen); say(asked(a)); }
       else { fill(r, "text", seen); say("글에서 이 약의 성분이나 쓰임을 찾지 못했습니다. 칸에 직접 적어 주세요.", true); }
     } catch (e) { fill(r, "text", seen); say("AI로 읽지 못했습니다(" + shotWhy(e) + "). '읽은 글'을 보고 칸을 채워 주세요.", true); }
     finally { lock(false); }
@@ -4985,64 +5205,99 @@ function learnBox(x, pre, done){
     if (files.length){ e.preventDefault(); readImg(files[0]); return; }
     setTimeout(() => readText(zone.value), 0);
   });
-  zone.addEventListener("dragover", e => { if (e.dataTransfer && [...e.dataTransfer.types].includes("Files")) e.preventDefault(); });
-  zone.addEventListener("drop", e => { const f = imageFiles(e.dataTransfer && e.dataTransfer.files, 1)[0]; if (f){ e.preventDefault(); e.stopPropagation(); readImg(f); } });
-  pick.addEventListener("change", () => { const f = imageFiles(pick.files, 1)[0]; pick.value = ""; if (f) readImg(f); else say("PNG나 JPG 그림을 골라 주세요.", true); });
-  save.addEventListener("click", () => {
-    const f = {name:fName.value.trim(), kind:fKind.value, ing:fIng.value.trim(), use:fUse.value.trim(), how};
-    if (!f.use && !f.ing){ say("주성분이나 쓰임을 적어 주세요.", true); fUse.focus(); return; }
-    const e = learnSave(x, f);
-    if (!e){ say("이 브라우저에 저장하지 못했습니다. 저장이 막혀 있거나 저장 공간이 가득 찼습니다.", true); return; }
-    done(e);
+  pZone.addEventListener("paste", e => {
+    e.stopPropagation(); e.preventDefault();
+    const f = clipImage(e.clipboardData);
+    if (f) usePic(f); else say(clipNoImage(e.clipboardData), true);
   });
-  close.addEventListener("click", () => done(null));
+  pZone.addEventListener("input", () => { pZone.value = ""; });
+  [[zone, readImg], [pZone, f => usePic(f)]].forEach(([z, fn]) => {
+    z.addEventListener("dragover", e => { if (e.dataTransfer && [...e.dataTransfer.types].includes("Files")) e.preventDefault(); });
+    z.addEventListener("drop", e => { const f = imageFiles(e.dataTransfer && e.dataTransfer.files, 1)[0]; if (f){ e.preventDefault(); e.stopPropagation(); fn(f); } });
+  });
+  [[pick, readImg], [pPick, f => usePic(f)]].forEach(([p, fn]) => p.addEventListener("change", () => { const f = imageFiles(p.files, 1)[0]; p.value = ""; if (f) fn(f); else say("PNG나 JPG 그림을 골라 주세요.", true); }));
+  asPic.addEventListener("click", () => { if (lastImg) usePic(lastImg); });
+  pOut.addEventListener("click", async () => { ++picNo; pic = ""; showPic(await savedPic()); touch(); say("새로 넣은 사진을 뺐습니다."); });
+  [fName, fIng, fUse, fSe, fMore].forEach(b => b.addEventListener("input", touch));
+  fKind.addEventListener("change", touch);
+  save.addEventListener("click", async () => {
+    if (reading) return;
+    lock(true);
+    try {
+      await picJob;
+      const f = nowV(), text = f.use || f.ing || f.se || f.more;
+      if (!text && (learnOf(x) || !pic)){ say(learnOf(x) ? "쓰임이나 부작용, 세부사항을 적어 주세요. 모두 지우려면 닫고 '잊기'를 눌러 주세요." : "사진을 넣거나 쓰임, 부작용, 세부사항을 적어 주세요.", true); fUse.focus(); return; }
+      const e = text ? learnSave(x, f) : null;
+      if (text && !e){ say("이 브라우저에 저장하지 못했습니다. 저장이 막혀 있거나 저장 공간이 가득 찼습니다.", true); return; }
+      let bad = false;
+      if (pic) try { if (!pKeys[0]) throw new Error("key"); await photos.set(pKeys[0], pic); keepStore(); photoSync(pKeys); } catch (err) { bad = true; }
+      if (bad && !e){ say("사진을 저장하지 못했습니다. 저장이 막혀 있거나 저장 공간이 가득 찼습니다.", true); return; }
+      gone = true; draftPut(x, null);
+      done(e, bad ? "글은 기억했습니다. 사진은 저장하지 못했으니 사진 칸에서 다시 넣어 주세요."
+        : e ? (pic ? "사진과 함께 기억했습니다." : "기억했습니다.") + " 이 약국이의 다른 회원 목록에 나와도 보여 줍니다." : "약 사진을 기억했습니다. 같은 약이면 다른 회원 카드에도 나옵니다.");
+    } finally { lock(false); }
+  });
+  twoStep(close, "한 번 더 누르면 적은 내용을 버림", () => { gone = true; ++picNo; draftPut(x, null); done(null); });
   const k = t => el("span", {class:"lrn-k", text:t});
-  return el("div", {class:"lrn-box"}, zone,
-    el("div", {class:"btns"}, el("label", {class:"lrn-pick"}, "그림 고르기", pick)), msg,
-    el("div", {class:"lrn-grid"}, k("제품명"), fName, k("종류"), fKind, k("주성분"), fIng, k("쓰임"), fUse),
+  const box = el("div", {class:"lrn-box"}, zone,
+    el("div", {class:"btns"}, el("label", {class:"lrn-pick"}, "그림 고르기", pick), asPic), msg,
+    el("div", {class:"lrn-grid"}, k("제품명"), fName, k("종류"), fKind, k("약 사진"), el("div", {class:"lrn-pic"}, pView, pZone, el("label", {class:"lrn-pick"}, "사진 고르기", pPick), pOut),
+      k("쓰임"), fUse, k("부작용"), fSe, k("세부사항"), fMore, k("주성분"), fIng),
     el("div", {class:"btns"}, save, close), raw);
+  box._shut = () => { gone = true; done(null); };
+  return box;
 }
-/* 내장 자료 없는 약 카드의 '알려 주기' 줄 */
-function learnStart(x, pre, label){
-  const b = el("button", {type:"button", class:"mini", text:label || "캡처로 알려 주기"});
+/* 한 카드에는 상자를 하나만 열어 둠: 다른 줄의 상자는 접고, 적던 내용은 적다 만 글로 남아 새로 여는 상자로 이어짐 */
+const learnShut = n => { const c = n.closest(".drug"); if (c) c.querySelectorAll(".lrn-box").forEach(b => b._shut()); };
+/* 자료 없는 약 카드의 '알려 주기' 줄 */
+const LEARN_BTN = "사진·부작용·세부사항 적어 넣기";
+function learnStart(x){
+  const b = el("button", {type:"button", class:"mini", text:LEARN_BTN});
   const note = el("span", {class:"status lrn-note", role:"status"}), slot = el("div");
-  b.addEventListener("click", () => {
-    b.hidden = true; note.textContent = "";
-    slot.replaceChildren(learnBox(x, typeof pre === "function" ? pre() : pre, e => {
-      if (e) learnRepaint(e.keys, "기억했습니다. 이 약국이의 다른 회원 목록에 나와도 보여 줍니다.");
-      else { slot.textContent = ""; b.hidden = false; }
+  const open = go => {
+    learnShut(b); b.hidden = true; note.textContent = "";
+    slot.replaceChildren(learnBox(x, null, (e, t) => {
+      if (e) learnRepaint(e.keys, t);
+      else { slot.textContent = ""; b.hidden = false; note.textContent = t || ""; }
     }));
-    const z = slot.querySelector("textarea"); if (z) z.focus();
-  });
+    if (go) slot.querySelector("textarea").focus();
+  };
+  b.addEventListener("click", () => open(true));
+  if (draftOf(x)) open();   /* 적다 만 내용이 있으면 열어 둠 */
   return el("div", {class:"lrn-found"}, el("div", {class:"btns"}, b, note), slot);
 }
-/* '배운 내용' 줄: 기억한 내용과 고치기·잊기 */
+/* '배운 내용' 줄: 기억한 내용과 고치기·잊기. 현황판에서 읽어 온 것(e.board)은 고치면 약국이에 따로 저장하고, 잊기는 현황판에서 함 */
 function learnView(x, e){
-  const line = (k, v) => v ? el("div", null, el("b", {text:k + ": "}), v) : null;
+  const line = (k, v) => v ? el("div", {class:"lrn-text"}, el("b", {text:k + ": "}), v) : null;
   const edit = el("button", {type:"button", class:"mini", text:"고치기"}), forget = el("button", {type:"button", class:"mini", text:"잊기"});
   const note = el("span", {class:"status lrn-note", role:"status"}), slot = el("div");
   forget.dataset.guard = "1";
-  edit.addEventListener("click", () => {
-    edit.hidden = forget.hidden = true; note.textContent = "";
-    slot.replaceChildren(learnBox(x, e, n => {
-      if (n) learnRepaint(e.keys.concat(n.keys), "고쳐 두었습니다.");
-      else { slot.textContent = ""; edit.hidden = forget.hidden = false; }
+  const show = on => { edit.hidden = !on; forget.hidden = !on || !!e.board; };
+  const open = go => {
+    learnShut(edit); show(false); note.textContent = "";
+    slot.replaceChildren(learnBox(x, e, (n, t) => {
+      if (n) learnRepaint(e.keys.concat(n.keys), /사진/.test(t) ? t : "고쳐 두었습니다.");
+      else { slot.textContent = ""; show(true); }
     }));
-    const z = slot.querySelector("textarea"); if (z) z.focus();
-  });
-  twoStep(forget, "한 번 더 누르면 잊음", () => {
+    if (go) slot.querySelector("textarea").focus();
+  };
+  edit.addEventListener("click", () => open(true));
+  twoStep(forget, "한 번 더 누르면 잊음", async () => {
     const ks = e.keys.slice();
     if (!learnForget(e)){ note.className = "status err lrn-note"; note.textContent = "이 브라우저에 저장하지 못했습니다."; return; }
-    learnRepaint(ks, "잊었습니다.");
+    const pics = await Promise.all(photoKeys(x).map(k => photos.get(k))), back = learnOf(x);
+    learnRepaint(ks, back ? "약국이에 적은 것을 지웠습니다. 현황판에 적은 내용이 보입니다." : "잊었습니다." + (pics.some(Boolean) ? " 약 사진은 사진 칸에서 지울 수 있습니다." : ""));
   });
+  show(true);
+  if (draftOf(x)) open();
   return el("div", {class:"lrn-found"},
-    el("div", {class:"tags"}, el("span", {class:"tag lrn", text:"배운 약 · " + LEARN_HOW[e.how] + (e.at ? " · " + when(e.at) : "")})),
-    line("제품명", e.name ? e.name + (e.kind !== "모름" ? " (" + e.kind + ")" : "") : e.kind !== "모름" ? e.kind : ""), line("주성분", e.ing), line("쓰임", e.use),
+    el("div", {class:"tags"}, el("span", {class:"tag lrn", text:(e.board ? "현황판에서 배운 약 · " : "배운 약 · ") + LEARN_HOW[e.how] + (e.at ? " · " + when(e.at) : "")})),
+    line("제품명", e.name ? e.name + (e.kind !== "모름" ? " (" + e.kind + ")" : "") : e.kind !== "모름" ? e.kind : ""), line("주성분", e.ing), line("쓰임", e.use), line("부작용", e.se), line("세부사항", e.more),
     el("div", {class:"btns"}, edit, forget, note), slot);
 }
 /* 배운 약의 쓰임으로 만든 쉬운 한 줄(PLAIN 표의 낱말이 없으면 쓰임을 줄여서) */
 function learnPlain(x){
-  const e = offOf(x).length ? null : learnOf(x);
+  const e = learnOf(x);
   if (!e || !e.use) return null;
   const keys = plainKeys(e.use).filter((k, i, a) => a.indexOf(k) === i);
   if (!keys.length) return {main:[e.use.length > 60 ? e.use.slice(0, 58) + "…" : e.use], more:[], src:"배운 내용", who:[]};
@@ -5053,7 +5308,8 @@ function learnPlain(x){
 function drugCard(x, d, flagged, others){
   others = arr(others);
   const loc = d.local || x.fill;   /* 내장 자료로만 정리한 약 */
-  const offAI = officialFor(x), S = scanNames(str(x.input)), lm = S.off, off = offOf(x), unk = S.unk, lr = off.length ? null : learnOf(x);
+  const offAI = officialFor(x), S = scanNames(str(x.input)), lm = S.off, off = offOf(x), unk = S.unk, lr = learnOf(x);
+  const teach = () => lr ? row("배운 내용", learnView(x, lr)) : row("알려 주기", learnStart(x));
   const mismatch = lm.length > 0 && !lm.some(o => offAI.includes(o));
   const extra = arr(x.ingredient_en).map(i => str(i).toLowerCase().trim()).filter(i => i && !OFFICIAL.some(o => o.k.some(t => (" " + i + " ").includes(" " + t + " "))));
   const multi = off.length > 1;
@@ -5080,13 +5336,14 @@ function drugCard(x, d, flagged, others){
     row("관찰·생활", ...each(o => o.care));
     if (unk.length || S.rule.length || extra.length) row("그 밖의 성분", el("div", {text:(unk.length || S.rule.length ? restIng(S, 6) + (S.cls.length || unk.length ? " (식약처 등록 주성분)" : "") : extra.map(koIng).join(", ")) + ": 허가사항 요약이 없는 성분." + (str(x.purpose) ? " AI 설명: " + str(x.purpose) : "")}));
     if (noText(S) && clsText(S)) row("식약처 분류", el("div", {text:clsText(S)}));
+    if (lr || noText(S) || !plainOf(x)) teach();   /* 설명 없는 성분이 섞였거나 쉬운 설명이 없는 약도 적어 넣을 수 있게 */
     krRows();
     row("출처", ...off.map(o => el("div", null, multi ? o.ko[0] + ": " : "",
       el("a", {href:srcHref(o), target:"_blank", rel:"noopener", text:srcOf(o)[1]}),
       el("span", {class:"src", text:" 개정 " + ymd(o.dt) + (o.n ? " · " + o.n : "")}))), ...krLinks(), nedrug);
   } else {
-    if (lr) row("배운 내용", learnView(x, lr));
-    if (!(lr && loc)) row("성분·분류", el("div", {text:(str(x.ingredient) || "확인 필요") + (str(x.class) && str(x.class) !== str(x.ingredient) ? " · " + str(x.class) : "")}));
+    if (lr) teach();
+    if (!(lr && loc && /^(확인 필요)?$/.test(str(x.ingredient)))) row("성분·분류", el("div", {text:(str(x.ingredient) || "확인 필요") + (str(x.class) && str(x.class) !== str(x.ingredient) ? " · " + str(x.class) : "")}));
     if (clsText(S)) row("식약처 분류", el("div", {text:clsText(S)}));
     if ((unk.length || S.rule.length && S.cls.length) && !loc) row("식약처 주성분", el("div", {text:S.off.map(o => o.ko[0]).concat(restIng(S, 6)).filter(Boolean).join(", ")}));
     if (str(x.purpose)) row("쓰임", el("div", {text:str(x.purpose)}));
@@ -5098,7 +5355,7 @@ function drugCard(x, d, flagged, others){
     if (q) webRow(q, kv, x);
     if (S.food.length && loc){ if (q) row("찾아보기", naverLink(q)); }
     else row("출처", el("div", {class:"src", text: loc ? "내장 자료에서 찾지 못함" : "AI가 쓴 설명 (내장 자료에 없는 성분)"}), ...krLinks(), nedrug, q ? naverLink(q) : null);
-    if (!lr) row("알려 주기", learnStart(x));
+    if (!lr) teach();
   }
   if (others.length) kv.prepend(el("dt", {text:"같이 먹음"}), el("dd", null, el("div", {class:"chips"}, ...others.map(memberChip))));
   const paste = off.length || WEB ? null : pasteBox(x);
@@ -5107,7 +5364,7 @@ function drugCard(x, d, flagged, others){
       others.length ? el("span", {class:"tag common", text:"공통 약 · 회원 " + (others.length + 1) + "명"}) : null,
       off.length ? el("span", {class:"tag off", text:srcTag(off)}) : lr && loc ? el("span", {class:"tag lrn", text:"배운 약"}) : S.food.length && loc ? null : el("span", {class:"tag ai", text: loc ? "내장 자료 없음" : "AI 설명"}),
       S.food.length ? el("span", {class:"tag low", text:foodTag(S)}) : null,
-      lr && !loc ? el("span", {class:"tag lrn", text:"배운 약"}) : null,
+      lr && (!loc || off.length) ? el("span", {class:"tag lrn", text:"배운 약"}) : null,
       (K.lab.length || K.dur.length || unk.length || S.rule.length && S.cls.length) && !(off.length && off.every(o => o.src === "kr")) ? el("span", {class:"tag kr", text:"식약처"}) : null,
       nearText(S) ? el("span", {class:"tag mid", title:"입력한 이름과 한 글자 다른 국내 제품명으로 알아봄", text:nearText(S)}) : null,
       x.unsure && !loc ? el("span", {class:"tag mid", text:"약 이름 확인 필요"}) : null,
@@ -5142,22 +5399,34 @@ function plainLine(x){
     : el("p", {class:"plain none"}, el("span", {class:"plain-k", text:"쉬운 설명"}), el("b", {text:"자료 없음"}));
 }
 
+/* 간추린 글([쓰임]·[흔한 부작용]·[경고·주의]·[실무자가 살필 점])을 배운 약 칸으로 */
+function pasteFields(t){
+  const g = h => { const m = new RegExp("\\[" + h + "\\]\\s*([\\s\\S]*?)(?=\\n\\s*\\[|$)").exec(str(t)), v = m ? m[1].trim() : ""; return /^자료에 없음/.test(v) ? "" : v; };
+  const c = g("경고·주의"), w = g("실무자가 살필 점");
+  return {use:g("쓰임"), se:lrnStop(g("흔한 부작용")), more:lrnStop([c ? "주의: " + c : "", w ? "살필 점: " + w : ""].filter(Boolean).join("\n")), how:"textai"};
+}
 /* 내장 자료가 없는 약은 실무자가 공식 사이트에서 복사한 글을 붙여 넣으면 그 글에 있는 내용만으로 간추림 */
 function pasteBox(x){
   const ta = el("textarea", {rows:"3", placeholder:"의약품안전나라에서 이 약을 찾아 '효능·효과'와 '사용상의 주의사항'을 복사해 붙여 넣으세요", "aria-label": str(x.input) + " 공식 자료 붙여넣기"});
   const out = el("p", {class:"learn"}); out.hidden = true;
   out.setAttribute("data-note", "붙여 넣은 공식 자료 요약: " + str(x.input));
   const btn = el("button", {type:"button", class:"mini", text:"붙여 넣은 자료로 간추리기"});
+  const keep = el("button", {type:"button", class:"mini", text:"이 내용으로 기억하기"}), slot = el("div"); keep.hidden = true;
+  keep.addEventListener("click", () => {
+    keep.hidden = true;
+    slot.replaceChildren(learnBox(x, Object.assign({}, learnOf(x), pasteFields(out.textContent)), (e, t) => { if (e) learnRepaint(e.keys, t); else { slot.textContent = ""; keep.hidden = false; } }));
+  });
   btn.addEventListener("click", () => {
     const t = ta.value.trim();
     if (t.length < 50){ ta.focus(); return; }
-    out.hidden = false;
-    ask("너는 약 설명서를 간추리는 도우미다. 아래 [자료]는 실무자가 공식 사이트에서 복사해 붙여 넣은 약 설명서다. [자료]에 적힌 내용만 써서 다음 소제목 순서로 간추려라. 소제목은 대괄호로 쓴다. [자료]에 없는 내용은 지어내지 말고 '자료에 없음'이라고 쓴다. 진단하지 않는다. 약의 중단·감량·변경을 권하지 않는다. 쉬운 한국어, '~함/~임' 개조식, 마크다운 기호 없이, 500자 안팎.\n[쓰임]\n[흔한 부작용]\n[경고·주의]\n[실무자가 살필 점]\n\n약: " + str(x.input) + "\n\n[자료]\n" + t.slice(0, 12000), out, false, "붙여 넣은 공식 자료 요약: " + str(x.input));
+    out.hidden = false; keep.hidden = true;
+    ask("너는 약 설명서를 간추리는 도우미다. 아래 [자료]는 실무자가 공식 사이트에서 복사해 붙여 넣은 약 설명서다. [자료]에 적힌 내용만 써서 다음 소제목 순서로 간추려라. 소제목은 대괄호로 쓴다. [자료]에 없는 내용은 지어내지 말고 '자료에 없음'이라고 쓴다. 진단하지 않는다. 약의 중단·감량·변경을 권하지 않는다. 쉬운 한국어, '~함/~임' 개조식, 마크다운 기호 없이, 500자 안팎.\n[쓰임]\n[흔한 부작용]\n[경고·주의]\n[실무자가 살필 점]\n\n약: " + str(x.input) + "\n\n[자료]\n" + t.slice(0, 12000), out, false, "붙여 넣은 공식 자료 요약: " + str(x.input))
+      .then(a => { const p = pasteFields(a); keep.hidden = !(p.use || p.se || p.more); });
   });
   return el("details", {class:"paste"},
     el("summary", {text:"공식 자료를 붙여 넣어 간추리기"}),
     el("div", {class:"care-body"},
-      ta, el("div", {class:"btns"}, btn), out));
+      ta, el("div", {class:"btns"}, btn), out, el("div", {class:"btns"}, keep), slot));
 }
 
 function careCard(t, open){
@@ -5243,14 +5512,50 @@ function refreshAlerts(){
   const A = alertData(lastData), s = $("sumTags");
   old.replaceWith(alertSection(lastData, A));
   if (s){ s.textContent = ""; s.append(...sumTags(A)); }
+  const src = $("srcTags"), obs = $("obsSec");
+  if (src) src.replaceChildren(...srcTags(lastData, A).filter(Boolean));
+  if (obs){ const n = obsSection(A), h = n.querySelector("h2"); h.textContent = obs.querySelector("h2").textContent; obs.replaceWith(n); }
   document.querySelectorAll("#result .drug").forEach(c => { const f = c.querySelector(".flag-slot"), t = f && c._name && flagTag(c._name, A.flags); if (f){ f.textContent = ""; if (t) f.append(t); } });
 }
+/* 약 정보의 출처 딱지 */
+function srcTags(d, A){
+  const drugs = arr(d.drugs), offN = drugs.filter(x => offOf(x).length).length, foodN = d.local ? A.lc.foods.length : 0;
+  const lrnN = d.local ? drugs.filter(x => !offOf(x).length && !A.lc.foods.includes(str(x.input)) && learnOf(x)).length : 0, left = drugs.length - offN - foodN - lrnN;
+  const krN = drugs.filter(x => { const k = krInfo(x), S = scanNames(str(x.input)); return k.lab.length || k.dur.length || offOf(x).some(o => o.src === "kr") || S.unk.length || S.rule.length && S.cls.length; }).length;
+  return [d.local ? el("span", {class:"tag low", text:"AI 없이 정리"}) : null,
+    el("span", {class:"tag off", text:"허가사항 요약 " + offN + "개"}),
+    krN ? el("span", {class:"tag kr", text:"식약처 자료 " + krN + "개"}) : null,
+    foodN ? el("span", {class:"tag low", text:"건강식품·한약 " + foodN + "개"}) : null,
+    lrnN ? el("span", {class:"tag lrn", text:"배운 약 " + lrnN + "개"}) : null,
+    el("span", {class:"tag ai", text:(d.local ? "내장 자료 없음 " : "AI 설명 ") + left + "개"}),
+    el("span", {class:"what", text:"약 정보의 출처"})];
+}
+/* AI 없이 정리한 결과: 관찰 글의 말을 내장 표와 배운 부작용에서 찾아 약과 이음(2026-12-27, 배운 부작용은 2026-12-31) */
+function obsSection(A){
+  const lc = A.lc;
+  return el("div", {class:"sec", id:"obsSec"},
+    el("h2", {text:"5. 관찰된 변화와 약의 관련 가능성"}),
+    el("h3", {text:"내장 표로 찾음 (AI 판단 아님)"}),
+    A.obs.length ? null : el("p", {class:"what", text:"적은 관찰 내용에서 내장 표에 있는 말을 찾지 못했습니다."}),
+    ...A.obs.map(o => el("div", {class:"obs"},
+      el("b", {text:o.label}),
+      ...o.hot.map(h => el("span", null, el("span", {class:"tag hi", text:"바로 알림"}), " ", el("b", {text:lc.brief(h.names.join(", "))}), " — " + h.msg)),
+      ...o.red.map(t => el("span", null, el("span", {class:"tag hi", text:"급한 신호"}), " " + t)),
+      o.cond ? null : obsNames(o, lc) ? el("span", {text:"관련될 수 있는 약: " + obsNames(o, lc)}) : null,
+      o.mine.length ? el("span", {text:"적어 둔 부작용에 있는 약: " + lc.brief(o.mine.join(", "))}) : null,
+      o.rare.length ? el("span", {text:"주의 글에만 있는 약: " + lc.brief(o.rare.join(", "))}) : null,
+      ...o.warn.map(w => el("span", null, el("b", {text:lc.brief(w.names.join(", "))}), " — " + w.msg)),
+      o.other ? el("span", {text:"함께 볼 원인: " + o.other}) : null,
+      o.todo ? el("span", {text:"먼저 해 볼 일: " + o.todo}) : null,
+      o.ask ? el("span", {text:"물어볼 말: " + o.ask}) : null)));
+}
+const obsNames = (o, lc) => lc.brief(o.names.join(", ")) || (o.mine.length ? "" : o.rare.length ? "흔한 부작용에는 없음" : "내장 자료에서는 찾지 못함");
 function render(d){
   const box = $("result"); box.textContent = ""; notes = [];
   const drugs = arr(d.drugs);
   const shared = commonFor(drugs), sharedN = shared.filter(v => v.length).length;
 
-  const A = alertData(d), lc = A.lc, flagged = A.flags;
+  const A = alertData(d), flagged = A.flags;
   const urgent = arr(d.urgent);
   if (urgent.length){
     box.append(el("div", {class:"sec urgent"},
@@ -5259,18 +5564,11 @@ function render(d){
     ));
   }
 
-  const offN = drugs.filter(x => offOf(x).length).length, foodN = d.local ? A.lc.foods.length : 0, krN = drugs.filter(x => { const k = krInfo(x), S = scanNames(str(x.input)); return k.lab.length || k.dur.length || offOf(x).some(o => o.src === "kr") || S.unk.length || S.rule.length && S.cls.length; }).length;
   box.append(el("div", {class:"sec"},
     el("h2", {text:"점검 요약"}),
     el("div", {class:"sum"},
       el("span", {id:"sumTags", class:"sum"}, ...sumTags(A))),
-    el("div", {class:"sum"},
-      d.local ? el("span", {class:"tag low", text:"AI 없이 정리"}) : null,
-      el("span", {class:"tag off", text:"허가사항 요약 " + offN + "개"}),
-      krN ? el("span", {class:"tag kr", text:"식약처 자료 " + krN + "개"}) : null,
-      foodN ? el("span", {class:"tag low", text:"건강식품·한약 " + foodN + "개"}) : null,
-      el("span", {class:"tag ai", text:(d.local ? "내장 자료 없음 " : "AI 설명 ") + (drugs.length - offN - foodN) + "개"}),
-      el("span", {class:"what", text:"약 정보의 출처"}))));
+    el("div", {id:"srcTags", class:"sum"}, ...srcTags(d, A))));
 
   box.append(alertSection(d, A));
   box.append(el("div", {class:"sec"},
@@ -5301,21 +5599,7 @@ function render(d){
         str(o.support) ? el("span", {text:"먼저 해 볼 일: " + str(o.support)}) : null,
         el("span", {text:"물어볼 말: " + str(o.ask)})))));
   } else if (A.obsText){
-    /* AI 없이 정리한 결과: 관찰 글의 말을 내장 표로 찾아 약과 이음(2026-12-27) */
-    box.append(el("div", {class:"sec"},
-      el("h2", {text:"5. 관찰된 변화와 약의 관련 가능성"}),
-      el("h3", {text:"내장 표로 찾음 (AI 판단 아님)"}),
-      A.obs.length ? null : el("p", {class:"what", text:"적은 관찰 내용에서 내장 표에 있는 말을 찾지 못했습니다."}),
-      ...A.obs.map(o => el("div", {class:"obs"},
-        el("b", {text:o.label}),
-        ...o.hot.map(h => el("span", null, el("span", {class:"tag hi", text:"바로 알림"}), " ", el("b", {text:lc.brief(h.names.join(", "))}), " — " + h.msg)),
-        ...o.red.map(t => el("span", null, el("span", {class:"tag hi", text:"급한 신호"}), " " + t)),
-        o.cond ? null : el("span", {text:"관련될 수 있는 약: " + (lc.brief(o.names.join(", ")) || (o.rare.length ? "흔한 부작용에는 없음" : "내장 자료에서는 찾지 못함"))}),
-        o.rare.length ? el("span", {text:"주의 글에만 있는 약: " + lc.brief(o.rare.join(", "))}) : null,
-        ...o.warn.map(w => el("span", null, el("b", {text:lc.brief(w.names.join(", "))}), " — " + w.msg)),
-        o.other ? el("span", {text:"함께 볼 원인: " + o.other}) : null,
-        o.todo ? el("span", {text:"먼저 해 볼 일: " + o.todo}) : null,
-        o.ask ? el("span", {text:"물어볼 말: " + o.ask}) : null))));
+    box.append(obsSection(A));
   }
 
   const topics = careTopics(drugs), focus = arr(d.care_focus);
@@ -5414,8 +5698,8 @@ function toText(d, withInput){
     if (clsText(S) && (noText(S) || !off.length)) L.push("    식약처 분류: " + clsText(S));
     const rest = plainRest(x, pl), who = plainWho(pl, rest);
     if (pl) L.push("    쉬운 설명(" + pl.src + " 기준): " + (who ? who + ": " : "") + plainText(pl) + (rest ? " · " + rest : ""));
-    const lr = !off.length && learnOf(x);
-    if (lr) L.push("    배운 내용(실무자가 알려 줌, " + LEARN_HOW[lr.how] + (lr.at ? ", " + when(lr.at) : "") + "): " + learnLine(lr));
+    const lr = learnOf(x);
+    if (lr) L.push("    배운 내용(실무자가 알려 줌, " + LEARN_HOW[lr.how] + (lr.at ? ", " + when(lr.at) : "") + "): " + (learnLine(lr) || learnNotes(lr)[0]), ...learnNotes(lr).slice(learnLine(lr) ? 0 : 1).map(t => "      " + t));
     const w = !off.length && webFound[webKey(webQuery(x))];
     if (w) L.push("    인터넷 검색(AI가 찾음" + (w.d.sure ? "" : ", 확인 필요") + (w.at ? ", " + when(w.at) : "") + "): " + webLine(w));
   });
@@ -5434,7 +5718,7 @@ function toText(d, withInput){
   else {
     const A = alertData(d), say = l => A.lc.brief(l.join(", "));
     if (A.obs.length) L.push("", "■ 관찰된 변화와 약의 관련 가능성 (내장 표로 찾음, AI 판단 아님)");
-    A.obs.forEach(o => L.push("- " + [o.label, o.cond ? "" : "관련 가능 약: " + (say(o.names) || (o.rare.length ? "흔한 부작용에는 없음" : "내장 자료에서는 찾지 못함")), o.rare.length ? "주의 글에만 있는 약: " + say(o.rare) : "",
+    A.obs.forEach(o => L.push("- " + [o.label, o.cond || !obsNames(o, A.lc) ? "" : "관련 가능 약: " + obsNames(o, A.lc), o.mine.length ? "적어 둔 부작용에 있는 약: " + say(o.mine) : "", o.rare.length ? "주의 글에만 있는 약: " + say(o.rare) : "",
       o.other ? "함께 볼 원인: " + o.other : "", o.todo ? "먼저 해 볼 일: " + o.todo : "", o.ask ? "물어볼 말: " + o.ask : ""].filter(Boolean).join(" / "),
       ...o.warn.map(w => "    · " + say(w.names) + ": " + w.msg)));
   }
