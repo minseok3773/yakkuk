@@ -93,6 +93,7 @@ details.menu{position:relative}
 details.menu > summary{list-style:none;cursor:pointer;border:1px solid var(--line);border-radius:7px;padding:8px 14px;background:var(--surface);font-weight:500}
 details.menu > summary::-webkit-details-marker{display:none}
 .menu-body{position:absolute;right:0;top:calc(100% + 6px);z-index:5;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:8px;width:min(300px,calc(100vw - 32px));box-shadow:0 8px 24px rgba(0,0,0,.12)}
+@media (max-width:640px){.top{position:relative}details.menu{position:static}.menu-body{left:0;right:auto}}   /* 휴대폰: 단추가 왼쪽에 있어도 메뉴가 화면 밖으로 나가지 않게 */
 .menu-body button,.file-btn{text-align:left}
 .file-btn{display:block;border:1px solid var(--line);border-radius:7px;padding:8px 14px;cursor:pointer;font-weight:500}
 .file-btn input{position:absolute;width:1px;height:1px;opacity:0}
@@ -141,7 +142,7 @@ details.minfo summary{cursor:pointer;font-weight:500;font-size:14px;color:var(--
 .conds input{margin-top:4px}
 .sum{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .drugs{display:flex;flex-direction:column;gap:12px}
-.drug{display:flex;flex-direction:column;gap:6px;padding-top:12px;border-top:1px solid var(--line)}
+.drug{display:flex;flex-direction:column;gap:6px;padding-top:12px;border-top:1px solid var(--line);scroll-margin-top:12px}
 .drug:first-child{border-top:0;padding-top:0}
 .drug.common{border-left:3px solid var(--common);padding-left:12px}
 .drug-head{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
@@ -158,6 +159,8 @@ details.minfo summary{cursor:pointer;font-weight:500;font-size:14px;color:var(--
 .photo .src,.photo .what{font-size:12.5px;color:var(--muted)}
 .photo .btns{display:flex;gap:6px;flex-wrap:wrap}
 .photo .status{font-size:12.5px;min-height:0}
+.photo .acct{font-size:12px;color:var(--muted)}
+.lrn-found .tag,#acctState{white-space:normal;border-radius:12px}
 .photo.drop{outline:2px dashed var(--accent);outline-offset:2px}
 .photo-zone{display:flex;flex-direction:column;gap:6px;width:100%}
 .photo-zone textarea{width:100%;box-sizing:border-box;font-size:13px;min-height:56px;resize:vertical}
@@ -714,6 +717,7 @@ window.WebSave={sync,state:()=>({state,trouble,asking,savedAt,dirty:getDirty()})
           <button type="button" id="importOld" hidden>기존 약국이 회원 가져오기</button>
           <button type="button" id="backupSave">백업 파일 내려받기</button>
           <label class="file-btn">백업 파일 불러오기<input type="file" id="backupLoad" accept=".json,application/json"></label>
+          <span class="tag low" id="acctState" hidden></span>
           <p class="status" id="dataMsg" role="status"></p>
         </div>
       </details>
@@ -3009,36 +3013,350 @@ const learnLine = e => [e.name ? "제품명 " + e.name + (e.kind !== "모름" ? 
 const learnNotes = (e, max) => [e.se ? "부작용 " + e.se.replace(/\n/g, ", ") : "", e.more ? "세부사항 " + (max && e.more.length > max ? e.more.slice(0, max) + "…" : e.more).replace(/\n/g, " / ") : ""].filter(Boolean);
 /* 기억하기: 카드의 열쇠와 적은 제품명의 열쇠로 저장(그 이름으로 따로 기억한 다른 약이 있으면 제품명의 열쇠는 뺌: 다른 약의 기억을 밀어내지 않게).
    고칠 때는 예전에 이 약으로 알아본 다른 이름도 남김. 저장되면 그 항목, 아니면 null */
-function learnSave(x, f){
-  const old = learnOf(x), nk = nameKey(f.name), taken = arr(db.learned).some(o => !(old && o.id === old.id) && o.keys.includes(nk));
+function learnSave(x, f, was, q){   /* was·q는 learnLate 것 */
+  const old = learnOf(x);
+  if (old) f = learnLate(f, old, was, q);
+  const nk = nameKey(f.name), taken = arr(db.learned).some(o => !(old && o.id === old.id) && o.keys.includes(nk));
   const keys = Array.from(new Set(learnKeys(x).concat(taken ? [] : nk, old ? old.keys.filter(k => k !== nameKey(old.name)) : []).filter(Boolean))).slice(0, 6);
-  const e = learnClean([{id:old ? old.id : "", keys, name:f.name, kind:f.kind, ing:f.ing, use:f.use, se:f.se, more:f.more, how:f.how, at:new Date().toISOString()}])[0];
+  const e = learnClean([{id:old ? old.id : "", keys, name:f.name, kind:f.kind, ing:f.ing, use:f.use, se:f.se, more:f.more, how:f.how, at:stampAfter(old && old.at)}])[0];
   if (!e) return null;
   const keep = db.learned;
   db.learned = learnClean([e].concat(arr(db.learned).filter(o => o.id !== e.id)));
   saveNow();
-  if (storeOk) return e;
+  if (storeOk){ acctDid(arr(keep)); return e; }
   db.learned = keep; return null;
 }
 function learnForget(e){
   const keep = db.learned;
   db.learned = arr(db.learned).filter(o => o.id !== e.id);
   saveNow();
-  if (storeOk) return true;
+  if (storeOk){ acctDid(arr(keep)); return true; }
   db.learned = keep; return false;
 }
-/* 백업 파일·약국이 기록의 배운 약을 더함: 같은 항목(id)은 더 새 것. 다른 곳에서 따로 적은 같은 약은 더 새 것을 쓰되 비어 있는 칸은 옛것으로 채움. 더하거나 바꾼 수 */
+/* 같은 약의 빈 칸을 다른 기록(o)으로 채움 */
+function learnFill(e, o){
+  ["name", "ing", "use", "se", "more"].forEach(k => { if (!e[k]) e[k] = o[k]; });
+  if (e.kind === "모름") e.kind = o.kind;
+  return e;
+}
+/* o의 글 가운데 e에 없는 것을 e에 보탬. base(고치기 전의 것)에 있던 글은 사람이 지운 것이라 보태지 않음 */
+function learnAdd(e, o, base){
+  [["ing", /\s\/\s|\n+/, " / "], ["use", /\s\/\s|\n+/, " / "], ["se", /[,\n]+/, ", "], ["more", /\n+/, "\n"]].forEach(([k, cut, glue]) =>
+    o[k].split(cut).map(t => t.trim()).filter(Boolean).forEach(t => { if (!e[k].includes(t) && !(base && base[k].includes(t))) e[k] += (e[k] ? glue : "") + t; }));
+  return e;
+}
+/* 따로 적은 같은 약의 글이 서로 다르면 둘 다 남김(사람이 고르지 않은 채 저절로 합칠 때) */
+const learnBoth = (e, o) => learnAdd(learnFill(e, o), o);
+/* 다른 곳에서 따로 적은 같은 약은 하나로: 더 새 것을 쓰되 비어 있는 칸은 옛것으로 채움. 같은 이름은 더 새로 배운 것 하나만 남음(both면 그래서 없어질 것의 글도 남김) */
+function learnJoin(list, both){
+  const all = list.map(e => Object.assign({}, e)).sort((a, b) => b.at.localeCompare(a.at) || a.id.localeCompare(b.id));
+  all.forEach((o, i) => {
+    const over = all.slice(0, i).filter(e => e.keys.some(k => o.keys.includes(k))), lost = o.keys.every(k => over.some(e => e.keys.includes(k)));
+    over.forEach((e, n) => (both && lost && !n ? learnBoth : learnFill)(e, o));
+  });
+  return learnClean(all);
+}
+/* 상자를 연 뒤에 다른 창이나 Claude 계정에서 같은 약의 기록(old)이 왔거나 바뀌었으면: 손대지 않은 칸은 그 내용을 쓰고, 여기서도 적은 칸은 새로 온 글을 뒤에 붙임.
+   was = 상자를 열 때 있던 기록(없었으면 null), q = 새 상자의 제품명 칸에 미리 적힌 이름 */
+function learnLate(f, old, was, q){
+  const base = was || {name:q, kind:"모름", ing:"", use:"", se:"", more:""}, g = Object.assign({}, f);
+  ["name", "kind", "ing", "use", "se", "more"].forEach(k => { if (g[k] === str(base[k])) g[k] = old[k]; });
+  return learnAdd(g, old, base);
+}
+/* 백업 파일·약국이 기록의 배운 약을 더함: 같은 항목(id)은 더 새 것, 따로 적은 같은 약은 learnJoin. 더하거나 바꾼 수 */
 function learnMerge(extra){
-  const before = new Map(arr(db.learned).map(e => [e.id, JSON.stringify(e)])), byId = new Map(arr(db.learned).map(e => [e.id, e]));
+  const was = arr(db.learned), before = new Map(was.map(e => [e.id, JSON.stringify(e)])), byId = new Map(was.map(e => [e.id, e]));
   learnClean(extra).forEach(e => { const o = byId.get(e.id); if (!o || e.at > o.at) byId.set(e.id, e); });
-  const all = [...byId.values()].map(e => Object.assign({}, e)).sort((a, b) => b.at.localeCompare(a.at));
-  all.forEach((e, i) => all.slice(i + 1).forEach(o => {
-    if (!o.keys.some(k => e.keys.includes(k))) return;
-    ["name", "ing", "use", "se", "more"].forEach(k => { if (!e[k]) e[k] = o[k]; });
-    if (e.kind === "모름") e.kind = o.kind;
-  }));
-  db.learned = learnClean(all);   /* 같은 이름은 더 새로 배운 것 하나만 남음 */
-  return db.learned.filter(e => before.get(e.id) !== JSON.stringify(e)).length;
+  db.learned = learnJoin([...byId.values()]);
+  const now = db.learned.filter(e => before.get(e.id) !== JSON.stringify(e));
+  acctDid(was, now);
+  return now.length;
+}
+/* ---------- Claude 계정에도 저장(2027-01-01 사용자 요청 "Claude 계정에도 저장") ----------
+   Claude판에서만, 적어 넣은 약(배운 약)과 직접 넣은 약 사진만. 보는 사람만 볼 수 있는 자리(아티팩트 저장 공간 db의 data/users/<내 번호>/lists/…, 두 Claude판이 따로)에
+   한 벌을 더 두어, 브라우저 자료가 지워지거나 다른 컴퓨터에서 열어도 다시 나오게 함. 회원 기록·약 목록·측정·안내문은 보내지 않음.
+   이 브라우저의 저장과 백업 파일은 예전 그대로이고, 계정에 닿지 않아도 쓰는 데 지장이 없음.
+   drugs = 약마다 {v, id, t, p, e} 또는 잊은 표시 {v, id, t, p, gone}, pics = 사진 열쇠마다 {v, k, t, p, h} 또는 지운 표시 {v, k, t, p, gone}, picdata = 그림 {v, u}(문서 이름은 사진 열쇠와 h로 정함). h는 그림의 표시, t는 사람이 고치거나 지운 때.
+   p = 앞선 판들의 표시(acctPast). 어느 쪽이 나중 것인지 시계가 아니라 이것으로 앎: 계정의 것이 여기 것을 보고 고친 것이면 계정 것, 여기 것이 계정 것을 보고 고친 것이면 여기 것, 서로 보지 못한 것이면 글은 둘 다 남기고 사진은 나중에 넣은 것.
+   잊은 표시와 지운 표시도 본 것에만 먹음: 다른 컴퓨터에서 따로 적었거나 고친 글, 아직 계정에 올리지 못한 글은 남음.
+   계정을 확실히 읽은 다음에만 씀(읽지 못한 것을 '없음'으로 보고 덮지 않게).
+   이 브라우저의 쪽지(저장 열쇠 + ".acct"): past 약마다 앞선 판들, gone 잊은 약, back 백업 파일로 되살린 약, put 넣은 사진, del 지운 사진, junk 이제 쓰지 않는데 계정에 남았을 수 있는 그림. 계정에 닿지 않는 동안 한 일을 나중에 맞추는 데 씀.
+   클로드 약국이에도 같은 묶음이 있음(코드는 따로). 이 파일에서만 다른 것은 acctHere 하나. 이 페이지의 기록 이름이 db라 계정의 저장 공간은 acct.db로 부름 */
+const acctHere = {key:"yakkuk.board.v1.acct", on:() => IN_CLAUDE, pics:() => boardPhotos, list:() => arr(db.learned), drugs:() => arr(db.learned),
+  take(list){   /* 맞춘 약을 이 브라우저에 저장하고 다시 그림(글을 쓰는 중이면 다음에 그릴 때) */
+    const was = arr(db.learned), miss = (a, b) => a.some(e => !b.some(o => JSON.stringify(o) === JSON.stringify(e)));
+    if (!miss(was, list) && !miss(list, was)) return;
+    db.learned = list; saveNow(); anaCache.clear(); repaintSoft();
+  }};
+const ACCT_V = 1, ACCT_MAX = 250000;   /* 문서 모양 번호, 그림 한 장의 크기(문서 하나는 256KiB까지) */
+const ACCT_STOP = ["revoked", "not_granted", "capability_disabled", "capability_removed", "denied", "newer"];   /* 이번에 연 동안은 그만둘 까닭 */
+const ACCT_ONCE = ["invalid_argument", "transform_error", "resource_exhausted", "quota_exceeded"].concat(ACCT_STOP);   /* 바로 다시 불러도 소용없는 것 */
+/* state: wait 확인 전 | on | off 쓸 수 없음. seen: 계정을 한 번이라도 확실히 읽음. work: 올리는 중. dirty: 아직 맞추지 못한 바뀐 것이 있음. left: 계정에 올리지 못한 수. mem: 쪽지를 저장하지 못할 때 들고 있는 것.
+   drugs·pics: 계정에 있는 것(약 id → 내용 글, 사진 열쇠 → 그림 표시), drugT·picT: 그 때(잊은 표시·지운 표시도) */
+const acct = {state:"wait", db:null, root:"", seen:false, busy:false, again:false, work:false, dirty:false, err:"", miss:0, at:0, left:0, picN:0, soon:null, timer:null, wrote:false, no:0, mem:"",
+  drugs:new Map(), pics:new Map(), drugT:new Map(), picT:new Map()};
+const laterOf = (a, b) => str(a) > str(b) ? str(a) : str(b);
+/* 지금 때. 컴퓨터마다 시계가 조금 달라도 앞의 것(t)보다는 늘 나중이 되게 함. 사람이 한 일이 아니면 now에 0을 주어 앞의 것 바로 다음으로만 */
+const stampAfter = (t, now = Date.now()) => new Date(Math.max(now, (Date.parse(str(t)) || 0) + 1)).toISOString();
+const acctTime = v => { const d = new Date(str(v) || NaN); return isNaN(d) ? "" : d.toISOString(); };
+const acctWait = ms => new Promise(r => setTimeout(r, ms));
+/* 두 글이 같은지 견주는 짧은 표시(숨기는 데 쓰는 것이 아님) */
+function acctHash(s){
+  return [0x9e3779b9, 0x85ebca6b].map(seed => {
+    let a = 0xdeadbeef ^ seed, b = 0x41c6ce57 ^ seed;
+    for (let i = 0; i < s.length; i++){ const c = s.charCodeAt(i); a = Math.imul(a ^ c, 2654435761); b = Math.imul(b ^ c, 1597334677); }
+    a = Math.imul(a ^ (a >>> 16), 2246822507) ^ Math.imul(b ^ (b >>> 13), 3266489909);
+    b = Math.imul(b ^ (b >>> 16), 2246822507) ^ Math.imul(a ^ (a >>> 13), 3266489909);
+    return [a, b].map(n => (n >>> 0).toString(16).padStart(8, "0")).join("");
+  }).join("");
+}
+/* 글(배운 약 하나)이나 그림의 짧은 표시와, 앞선 판들의 표시 묶음(지금 것 now는 빼고 새것부터 30개까지) */
+const acctMark = v => acctHash(typeof v === "string" ? v : JSON.stringify(v)).slice(0, 16);
+const acctPast = (now, ...l) => Array.from(new Set(l.flat().filter(x => typeof x === "string" && /^[0-9a-f]{16}$/.test(x) && x !== now))).slice(0, 30);
+const acctId = id => /^[\w-]{1,60}$/.test(id) ? "i-" + id : "h-" + acctHash(id);   /* 문서 이름에는 영문·숫자만 쓸 수 있음 */
+const acctPicId = (k, h) => "h-" + acctHash(h ? k + "\n" + h : k);   /* 사진의 정보(k)와 그림(k, h). 새 그림을 올린 다음 정보의 h를 바꾸므로, 올리다 끊겨도 다른 컴퓨터에는 앞의 사진이 그대로 보임 */
+const acctPicOk = v => typeof v === "string" && v.length <= ACCT_MAX && /^data:image\/(?:jpeg|png|webp|gif);base64,[A-Za-z0-9+/=]+$/.test(v);
+/* 이 브라우저의 쪽지를 읽고(fn을 주면) 고쳐 씀. 다른 창과 섞이지 않게 늘 새로 읽음 */
+function acctState(fn){
+  let s = null;
+  try { s = JSON.parse(acct.mem || localStorage.getItem(acctHere.key) || "null"); } catch (e) {}
+  s = s && typeof s === "object" ? s : {};
+  ["past", "gone", "back", "put", "del", "junk"].forEach(k => { if (!s[k] || typeof s[k] !== "object" || Array.isArray(s[k])) s[k] = {}; });
+  if (fn){ fn(s); const t = JSON.stringify(s); try { localStorage.setItem(acctHere.key, t); acct.mem = ""; } catch (e) { acct.mem = t; } }
+  return s;
+}
+/* 사람이 한 일(기억하기·잊기·백업 불러오기) 뒤에: was(그 전의 목록)와 견주어 바뀐 약은 앞선 판을, 없어진 약은 잊은 표시(그때까지 본 판들)를, back(백업 파일로 더하거나 바뀐 약)은 되살린 때를 적고 계정과 맞춤 */
+function acctDid(was, back){
+  if (!acctHere.on()) return;
+  const now = new Map(acctHere.list().map(e => [e.id, JSON.stringify(e)])), diff = was.filter(e => now.get(e.id) !== JSON.stringify(e));
+  if (diff.length || arr(back).length) acctState(s => {
+    arr(back).forEach(e => {
+      const g = s.gone[e.id] || {};
+      s.back[e.id] = stampAfter(laterOf(g.t, acct.drugT.get(e.id))); s.past[e.id] = acctPast("", arr(s.past[e.id]), arr(g.p)); delete s.gone[e.id];
+    });
+    diff.forEach(e => {
+      const p = acctPast("", [acctMark(e)], arr(s.past[e.id]));
+      if (now.has(e.id)) s.past[e.id] = p;
+      else { s.gone[e.id] = {t:stampAfter(laterOf(laterOf(e.at, s.back[e.id]), acct.drugT.get(e.id))), p}; delete s.back[e.id]; delete s.past[e.id]; }
+    });
+  });
+  acctSoon();
+}
+const acctJunk = (s, ids) => ids.forEach(id => { if (id) s.junk[id] = stampAfter(""); });
+/* 사진 쪽지: t 넣거나 지운 때, h 넣은 그림(지웠으면 ""), p 그 전에 여기에 있던 그림들(was: 지금까지 있던 것) */
+function acctPicNote(s, k, h, was){
+  const m = s.put[k] || s.del[k] || {}, old = acctPast(h, was ? [acctMark(was)] : [], [m.h]);
+  acctJunk(s, old.map(x => acctPicId(k, x)));
+  return {t:stampAfter(laterOf(m.t, acct.picT.get(k))), h, p:acctPast(h, old, arr(m.p))};
+}
+/* 약 사진을 넣고 지우는 곳은 모두 이 둘을 씀. 쪽지를 먼저 적어 두어, 계정에서 받아 오던 사진이 방금 넣은 사진을 덮지 않게 함 */
+async function photoPut(k, v){
+  const P = acctHere.pics();
+  if (acctHere.on()){ const was = await P.get(k); acctState(s => { s.put[k] = acctPicNote(s, k, acctMark(v), was); delete s.del[k]; }); }
+  await P.set(k, v);
+  acctSoon();
+}
+async function photoCut(k){
+  const P = acctHere.pics(), was = acctHere.on() ? await P.get(k) : null;
+  if (was) acctState(s => { s.del[k] = acctPicNote(s, k, "", was); delete s.put[k]; });
+  await P.del(k);
+  if (was) acctSoon();
+}
+/* 계정을 한 번 부름: 20초 안에 답이 없으면 닿지 않는 것으로 보고, 잠깐의 일이면 조금 뒤 한 번만 다시 부름 */
+async function acctCall(fn){
+  const once = () => Promise.race([Promise.resolve().then(fn), acctWait(20000).then(() => { throw {code:"unavailable"}; })]);
+  try { return await once(); }
+  catch (e) {
+    if (ACCT_ONCE.includes(str(e && e.code))) throw e;
+    await acctWait(500 + Math.random() * 1500);
+    return once();
+  }
+}
+/* 한 가지를 씀. 그것만 받아 주지 않으면 건너뛰고(false), 처음부터 아무것도 받아 주지 않으면(보기만 하는 사람) 이번에는 그만둠 */
+async function acctWrite(fn){
+  try { await acctCall(fn); acct.wrote = true; await acctWait(100); return true; }
+  catch (e) {
+    if (str(e && e.code) !== "invalid_argument") throw e;
+    if (!acct.wrote && ++acct.no >= 3) throw {code:"denied"};
+    return false;
+  }
+}
+/* 목록을 읽음. 확인되지 않은 것(fromCache: 지난번에 받아 둔 것이거나 다 읽지 못한 것)은 읽지 못한 것으로 봄 */
+async function acctList(name){
+  const s = await acctCall(() => acct.db.collection(acct.root + name).get());
+  if (!s || !Array.isArray(s.docs) || s.metadata && s.metadata.fromCache) throw {code:"unavailable"};
+  return s.docs.map(d => ({doc:d.id, v:d.data() || {}}));
+}
+/* 바뀐 것이 있으면 곧 맞춤. 맞추는 중이면 끝난 뒤 한 번 더 */
+function acctSoon(){
+  if (!acctHere.on()) return;
+  acct.dirty = true;
+  if (acct.state !== "off"){ acct.work = true; clearTimeout(acct.soon); acct.soon = setTimeout(acctSync, 150); }
+  acctPaint();
+}
+async function acctSync(){
+  if (acct.state !== "on") return;
+  if (acct.busy){ acct.again = true; return; }
+  clearTimeout(acct.timer);
+  acct.busy = true;
+  let err = "";
+  try { do { acct.again = false; await acctRound(); } while (acct.again); acct.dirty = false; }
+  catch (e) { err = str(e && e.code) || "unavailable"; }
+  acct.busy = false; acct.work = false; acct.err = err; acct.at = Date.now(); acct.miss = err ? acct.miss + 1 : 0;
+  if (ACCT_STOP.includes(err)) acct.state = "off";
+  else if (err && err !== "quota_exceeded") acct.timer = setTimeout(() => { if (!document.hidden) acctSync(); }, Math.min(600, 30 * 2 ** Math.min(acct.miss, 5)) * 1000);
+  acctPaint();
+}
+document.addEventListener("visibilitychange", () => { if (!document.hidden && acct.state === "on" && (acct.err || Date.now() - acct.at > 60000)) acctSync(); });
+async function acctRound(){
+  const [drugs, pics] = await Promise.all([acctList("drugs"), acctList("pics")]), docs = new Map(), shots = new Map();
+  if (drugs.concat(pics).some(r => r.v.v > ACCT_V)) throw {code:"newer"};   /* 더 새 판이 쓴 것이 있으면 이 창은 옛 판이라 건드리지 않음 */
+  /* 약국이가 쓴 모양이 아닌 것은 보지도 고치지도 않음 */
+  drugs.forEach(({doc, v}) => {
+    const id = str(v.id), gone = v.gone === true, e = gone ? null : learnClean([Object.assign({}, v.e, {id})])[0];
+    if (id && doc === acctId(id) && (gone || e && e.id === id)) docs.set(id, {t:acctTime(v.t), p:acctPast("", arr(v.p)), e});
+  });
+  pics.forEach(({doc, v}) => { const k = str(v.k); if (k && k.length <= 300 && doc === acctPicId(k)) shots.set(k, {t:acctTime(v.t), p:acctPast("", arr(v.p)), h:str(v.h), gone:v.gone === true}); });
+  acct.drugs = new Map([...docs].filter(d => d[1].e).map(([id, d]) => [id, JSON.stringify(d.e)]));
+  acct.pics = new Map([...shots].filter(d => !d[1].gone).map(([k, d]) => [k, d.h]));
+  acct.drugT = new Map([...docs].map(([id, d]) => [id, d.t])); acct.picT = new Map([...shots].map(([k, d]) => [k, d.t]));
+  acct.seen = true; acct.left = 0; acct.no = 0;
+  let full = null;
+  try { await acctDrugs(docs); } catch (e) { if (str(e && e.code) !== "quota_exceeded") throw e; full = e; }   /* 가득 찼어도 지운 사진은 계정에서 지움 */
+  const room = await acctPics(shots);
+  if (full){ if (room) acct.again = true; else throw full; }   /* 자리가 났으면 한 번 더 */
+}
+/* 계정의 약(docs)과 이 브라우저의 약(mine)을 맞춤. list = 맞춘 약, past = 그 약들의 앞선 판, sets = 계정에 쓸 것(여기서 잊은 것, 고친 것, 합쳐져 없어진 것 차례. 합쳐진 것은 end부터).
+   두 컴퓨터에서 따로 적은 같은 약은 learnJoin으로 하나가 되고, 합쳐진 쪽은 계정에 표시만 남김(고친 뒤에 다시 합쳐지지 않게) */
+function acctJoin(mine, docs, S){
+  const all = new Map(), cut = new Map(), here = new Map(mine.map(e => [e.id, e])), past = {}, lost = [], sets = [], gone = [];
+  new Set([...docs.keys(), ...here.keys(), ...Object.keys(S.gone)]).forEach(id => {
+    const d = docs.get(id) || {t:"", p:[]}, o = d.e, e = here.get(id), g = S.gone[id], old = arr(S.past[id]), m = e ? acctMark(e) : "", his = o ? acctMark(o) : "", at = e ? laterOf(e.at, S.back[id]) : "";
+    const take = () => { if (o) all.set(id, {e:o, t:d.t, p:[[m], d.p, old]}); }, keep = () => all.set(id, {e, t:laterOf(at, d.t), p:[[his], old, d.p]});
+    if (!e){ if (g && (!o || arr(g.p).includes(his))) cut.set(id, {t:laterOf(acctTime(g.t), d.t), p:acctPast("", arr(g.p), d.p)}); else take(); return; }
+    if (m === his) return keep();
+    const seen = d.p.includes(m), saw = !o || old.includes(his);   /* seen: 계정의 것이 여기 글을 보고 고치거나 잊은 것, saw: 여기 글이 계정 것을 보고 고친 것. 백업으로 옛 글을 되살리면 둘 다이므로 그때는 나중 것 */
+    if (seen && !(saw && at > d.t)) return take();
+    if (saw) return keep();
+    const [a, b] = e.at > o.at || e.at === o.at && m > his ? [e, o] : [o, e];
+    all.set(id, {e:learnBoth(Object.assign({}, a, {keys:Array.from(new Set(a.keys.concat(b.keys)))}), b), t:laterOf(at, d.t), p:[[m, his], old, d.p]});
+  });
+  const list = learnJoin([...all.values()].map(v => v.e), true), kept = new Map(list.map(e => [e.id, e]));
+  cut.forEach((c, id) => { const d = docs.get(id); if (!d || d.e || c.p.some(x => !d.p.includes(x))) lost.push({v:ACCT_V, id, t:c.t, p:c.p, gone:true}); });
+  all.forEach((v, id) => {
+    const e = kept.get(id), d = docs.get(id), was = acctMark(v.e), now = e ? acctMark(e) : "";
+    if (!e){ if (list.length < 500) gone.push({v:ACCT_V, id, t:v.t, p:acctPast("", [was], ...v.p), gone:true}); return; }
+    past[id] = acctPast(now, [was], ...v.p);
+    if (!d || !d.e || acctMark(d.e) !== now) sets.push({v:ACCT_V, id, t:v.t, p:past[id], e});
+  });
+  return {list, past, sets:lost.concat(sets, gone), end:lost.length + sets.length};
+}
+async function acctDrugs(docs){
+  const S = acctState(), plan = acctJoin(acctHere.drugs(), docs, S), box = acct.db.collection(acct.root + "drugs"), skip = [];
+  acctHere.take(plan.list);
+  if (JSON.stringify(plan.past) !== JSON.stringify(S.past)) acctState(s => { s.past = plan.past; });
+  if (plan.sets.length) acct.work = true;
+  acctPaint();
+  for (const [i, b] of plan.sets.entries()){
+    if (i >= plan.end && acct.left){ acct.left++; continue; }   /* 합친 글을 올리지 못했으면 합쳐진 쪽도 지우지 않음 */
+    if (!await acctWrite(() => box.doc(acctId(b.id)).set(b))){ acct.left++; skip.push(b.id); continue; }
+    acct.drugT.set(b.id, b.t);
+    if (b.e) acct.drugs.set(b.id, JSON.stringify(b.e)); else acct.drugs.delete(b.id);
+    acctPaint();
+  }
+  const done = k => Object.keys(S[k]).filter(id => !skip.includes(id));
+  if (done("gone").length || done("back").length) acctState(s => ["gone", "back"].forEach(k => done(k).forEach(id => { if (JSON.stringify(s[k][id]) === JSON.stringify(S[k][id])) delete s[k][id]; })));   /* 맞춘 쪽지만 버림(그사이 새로 적힌 것은 남김) */
+}
+/* 계정의 사진과 이 브라우저의 사진을 맞춤. cut 여기서 지운 것을 계정에서도 지움, drop 다른 곳에서 지운 것을 여기서도 지움, down 받아 옴, up 올림, keep 그대로 둠(이 기능이 생기기 전에 넣어 때를 모르는 사진이 계정의 것과 다름) */
+async function acctPics(shots){
+  const P = acctHere.pics(), info = acct.db.collection(acct.root + "pics"), data = acct.db.collection(acct.root + "picdata"), todo = [], ORDER = ["cut", "drop", "down", "up", "keep"];
+  const used = new Set([...shots].filter(r => !r[1].gone).map(([k, d]) => acctPicId(k, d.h)));
+  let room = false;
+  const wipe = async id => {   /* 계정에서 그림 하나를 지움. 지우지 못하면 쪽지에 남아 다음에 다시 지움 */
+    acctState(s => acctJunk(s, [id]));
+    if (await acctWrite(() => data.doc(id).delete())){ room = true; acctState(s => { delete s.junk[id]; }); }
+  };
+  for (const [id, t] of Object.entries(acctState().junk)){   /* 10분이 지나지 않은 것은 다른 창이 올리는 중일 수 있어 그대로 둠 */
+    if (used.has(id)) acctState(s => { delete s.junk[id]; });
+    else if (!(Date.now() - Date.parse(t) < 600000)) await wipe(id);
+  }
+  for (const k of new Set((await P.keys()).concat([...shots.keys()]))){
+    let pic = await P.get(k), S = acctState(), act = "";
+    if (pic && S.del[k]){ await acctWait(400); pic = await P.get(k); if (pic) acctState(s => { delete s.del[k]; }); S = acctState(); }   /* 지우는 중이면 조금 기다림. 그래도 있으면 지우지 못한 것이라 쪽지를 버림 */
+    const d = shots.get(k) || {t:"", p:[], none:true}, live = !d.none && !d.gone, h = pic ? acctMark(pic) : "", put = S.put[k] || {}, cut = S.del[k], known = put.h === h;
+    const t = known ? str(put.t) : null, old = acctPast(h, known ? [] : [put.h], arr(put.p)), seen = d.p.includes(h), saw = !live || old.includes(d.h);   /* t: 넣은 때(모르면 null) */
+    if (pic && live && d.h === h){ const n = {t:d.t, h, p:acctPast(h, d.p, old)}; if (JSON.stringify(n) !== JSON.stringify(S.put[k])) acctState(s => { s.put[k] = n; }); }
+    else if (pic) act = seen && !(saw && t !== null && t > d.t) ? (live ? "down" : "drop") : saw ? "up" : t === null ? "keep" : t > d.t ? "up" : "down";
+    else if (live) act = cut && arr(cut.p).includes(d.h) && str(cut.t) >= d.t ? "cut" : "down";
+    else if (d.gone && cut) acctState(s => { delete s.del[k]; });
+    if (act) todo.push({act, k, d, t, h, old, cut, seen, was:JSON.stringify([S.put[k], cut]), id:acctPicId(k), now:live ? acctPicId(k, d.h) : ""});   /* now: 계정에 지금 있는 그림 */
+  }
+  todo.sort((a, b) => ORDER.indexOf(a.act) - ORDER.indexOf(b.act));
+  if (todo.some(x => ["cut", "up"].includes(x.act))){ acct.work = true; acctPaint(); }
+  for (const {act, k, d, t, h, old, cut, seen, was, id, now} of todo){
+    const same = () => { const s = acctState(); return JSON.stringify([s.put[k], s.del[k]]) === was; };   /* 그사이 사람이 넣거나 지웠으면 다음 번에 함 */
+    if (act === "keep"){ acct.left++; continue; }
+    if (!same()) continue;
+    if (act === "cut"){
+      acctState(s => acctJunk(s, [now]));
+      if (!await acctWrite(() => info.doc(id).set({v:ACCT_V, k, t:cut.t, p:acctPast("", arr(cut.p), d.p), gone:true}))) continue;
+      acct.pics.delete(k); acct.picT.set(k, cut.t);
+      if (same()) acctState(s => { delete s.del[k]; });
+      await wipe(now);
+    } else if (act === "drop"){
+      acctState(s => { delete s.put[k]; });
+      await P.del(k); photoSync([k]);
+    } else if (act === "down"){
+      const r = await acctCall(() => data.doc(now).get()), u = r && r.exists ? str((r.data() || {}).u) : "";
+      if (!acctPicOk(u) || acctMark(u) !== d.h || !same()) continue;
+      const before = acctState().put[k];
+      acctState(s => { s.put[k] = {t:d.t, h:d.h, p:acctPast(d.h, [h], d.p, old)}; delete s.del[k]; });
+      try { await P.set(k, u); } catch (e) { acctState(s => { if (before) s.put[k] = before; else delete s.put[k]; }); continue; }   /* 이 브라우저에 저장하지 못하면 쪽지도 앞의 것으로 */
+      photoSync([k]);
+      if (h && !seen) await wipe(acctPicId(k, h));
+    } else {
+      const u = await P.get(k), at = t === null ? (d.none ? "" : stampAfter(d.t, 0)) : t, p = acctPast(h, [d.h], old, d.p), pic = acctPicId(k, h);
+      if (!u || acctMark(u) !== h) continue;
+      if (!acctPicOk(u) || k.length > 300){ acct.left++; continue; }
+      acctState(s => acctJunk(s, [pic, now]));
+      if (!await acctWrite(() => data.doc(pic).set({v:ACCT_V, u})) || !await acctWrite(() => info.doc(id).set({v:ACCT_V, k, t:at, p, h}))){ acct.left++; continue; }
+      acct.pics.set(k, h); acct.picT.set(k, at);
+      const mine = same();
+      acctState(s => { if (mine) s.put[k] = {t:at, h, p}; delete s.junk[pic]; });
+      if (now) await wipe(now);
+    }
+    acctPaint();
+  }
+  acct.picN = (await P.keys()).length;
+  return room;
+}
+/* 화면의 짧은 딱지: 배운 약·직접 넣은 사진 옆(.acct)과 머리의 한 줄(#acctState). 확인하기 전에는 숨김 */
+const acctSay = ok => ok ? "Claude 계정에 저장됨" : acct.work ? "Claude 계정에 저장하는 중" : acct.state === "on" && !acct.seen ? "이 브라우저에 저장됨 (Claude 계정에 연결되지 않음)" :
+  "이 브라우저에만 저장됨" + ({quota_exceeded:" (계정의 저장 공간이 가득 참)", newer:" (새로 고침해 주세요)"}[acct.err] || "");
+const acctHide = () => acct.state === "wait" || acct.state === "on" && !acct.seen && !acct.err;
+function acctDraw(n){ n.hidden = acctHide(); n.textContent = acctSay(acct.seen && n._ok()); }
+function acctTag(cls, ok){ const n = el("span", {class:(cls + " acct").trim()}); n._ok = ok; acctDraw(n); return n; }
+/* 사진 칸의 딱지: 이 그림이 계정에도 있는지 */
+function acctPicTag(keys, u){ let h = ""; return acctTag("", () => { h = h || acctMark(u); return keys.some(k => acct.pics.get(k) === h); }); }
+function acctPaint(){
+  document.querySelectorAll(".acct").forEach(n => { if (n._ok) acctDraw(n); });
+  const h = $("acctState"), list = acctHere.list(), ok = acct.seen && !acct.dirty && !acct.left && list.every(e => acct.drugs.get(e.id) === JSON.stringify(e));
+  h.hidden = acctHide() || !list.length && !acct.picN;
+  h.textContent = "적어 넣은 약·사진: " + (ok || acct.work || !acct.seen ? "" : "일부는 ") + acctSay(ok);
+  h.className = "tag " + (acct.err === "quota_exceeded" ? "mid" : "low");
+}
+/* 계정의 저장 공간을 쓸 수 있는지 확인하고 시작함(Claude판에서만) */
+async function acctStart(){
+  if (!acctHere.on()) return;
+  let uid = null;
+  try {
+    const [d, u] = await Promise.all([window.claude.use("db"), window.claude.use("user")]);
+    uid = d && u ? await u.id() : null; acct.db = d || null;
+  } catch (e) { acct.db = null; }
+  acct.picN = (await acctHere.pics().keys()).length;
+  if (!acct.db || typeof uid !== "string" || !/^[\w.~:@+-]{1,200}$/.test(uid)){ acct.state = "off"; acct.work = false; acctPaint(); return; }
+  acct.root = "data/users/" + uid + "/lists/"; acct.state = "on";
+  acctSync();
 }
 
 /* ---------- 저장: 이 브라우저에만 둠 (기존 약국이와 섞이지 않게 따로) ---------- */
@@ -3067,7 +3385,7 @@ const DRAFT_KEY = KEY + ".draft";
 const learnDrafts = new Map((() => {
   try {
     return arr(JSON.parse(localStorage.getItem(DRAFT_KEY) || "[]")).filter(v => Array.isArray(v) && /^n:.{1,60}$/.test(str(v[0])) && v[1] && typeof v[1] === "object")
-      .map(([k, v]) => [k, {name:str(v.name).slice(0, 200), kind:str(v.kind), ing:str(v.ing).slice(0, 600), use:str(v.use).slice(0, 800), se:str(v.se).slice(0, 1200), more:str(v.more).slice(0, 3000), how:str(v.how), pic:""}]);
+      .map(([k, v]) => [k, {name:str(v.name).slice(0, 200), kind:str(v.kind), ing:str(v.ing).slice(0, 600), use:str(v.use).slice(0, 800), se:str(v.se).slice(0, 1200), more:str(v.more).slice(0, 3000), how:str(v.how), pic:"", was:v.was === undefined ? undefined : learnClean([v.was])[0] || null}]);   /* was: 적기 시작할 때 있던 기록 */
   } catch (e) { return []; }
 })());
 const draftOf = x => learnDrafts.get(learnKeys(x)[0]) || null;
@@ -3952,12 +4270,19 @@ async function ocrText(file, say){
   } finally { ocrProg = null; ocrRelease(); }
 }
 /* 기억·고치기·잊기 뒤: 먼저 확인할 점(점검에서 빠진 약), 약별 정리, 쉬운 안내문을 다시 그리고, 그 약 카드에 알림 */
-function learnDone(m, keys, text){
+/* 적어 넣는 상자가 닫히면 카드가 짧아져, 기억했다는 줄이 화면 밖으로 밀려날 수 있음. 보이지 않을 때만 그 카드의 머리를 화면 위쪽에 둠 */
+function learnShow(c){
+  const n = c && c.querySelector(".lrn-note"), r = n && n.getBoundingClientRect();
+  if (r && (r.top < 0 || r.bottom > innerHeight)) c.scrollIntoView({block:"start"});
+}
+function learnDone(m, keys, text, at){   /* at: 사람이 누른 카드 안의 자리 */
+  const cards = () => [...document.querySelectorAll("#resBox .drug")], i = at ? cards().indexOf(at.closest(".drug")) : -1;
   m = live(m); anaCache.clear();
   if (route.view !== "member" || route.id !== m.id) return;
   paintAlerts(m); drugResult(m); paintGuide(m);
-  const c = [...document.querySelectorAll("#resBox .drug")].find(d => arr(d._lk).some(k => keys.includes(k)));
+  const all = cards(), its = d => d && arr(d._lk).some(k => keys.includes(k)), c = its(all[i]) ? all[i] : all.find(its);
   const s = c && c.querySelector(".lrn-note"); if (s) s.textContent = text;
+  if (at) learnShow(c);
 }
 /* 적어 넣는 상자: 사진·쓰임·부작용·세부사항을 직접 적거나, 맨 위 칸에 캡처·복사한 글을 붙여 넣어 칸을 채움.
    pre = 미리 채울 내용(고치기·인터넷 검색 결과), done(저장된 항목 | null, 알림) */
@@ -4002,9 +4327,10 @@ function learnBox(x, pre, done){
   Object.keys(boxes).forEach(k => { auto[k] = boxes[k].value.trim(); });
   const first = JSON.stringify(nowV());
   let gone = false;   /* 닫았거나 저장한 상자: 늦게 끝난 읽기가 적다 만 글을 되살리지 않게 */
+  const draft = draftOf(x), was = draft && draft.was !== undefined ? draft.was : learnOf(x);   /* 상자를 연 때(적다 만 글이면 적기 시작한 때)의 기록: 그 뒤에 다른 창이나 계정에서 온 내용을 지우지 않게 */
   let changed = false;
   /* 적다 만 내용을 남겨 둠. 바뀐 것이 있으면 '닫기'는 한 번 더 물음 */
-  function mark(){ if (gone) return; const v = nowV(), on = JSON.stringify(v) !== first; changed = on; draftPut(x, on ? v : null); }
+  function mark(){ if (gone) return; const v = nowV(), on = JSON.stringify(v) !== first; changed = on; draftPut(x, on ? Object.assign(v, {was}) : null); }
   const put = (k, v) => {
     if (!v) return;
     const b = boxes[k], now = b.value.trim();
@@ -4017,7 +4343,6 @@ function learnBox(x, pre, done){
     how = h; mark();
     if (seen){ rawText.value = seen; raw.hidden = false; }
   };
-  const draft = draftOf(x);
   if (draft){
     setAll(draft); if (LEARN_HOW[draft.how]) how = draft.how; pic = str(draft.pic); mark(); say("적다 만 내용입니다. '기억하기'를 눌러야 기억합니다.");
     if (pre && !pre.id){ fill(pre, pre.how); say("적다 만 내용에 찾은 내용을 더했습니다. '기억하기'를 눌러야 기억합니다."); }   /* 인터넷 검색 결과의 '이대로 기억하기' */
@@ -4103,10 +4428,10 @@ function learnBox(x, pre, done){
       await picJob;
       const f = nowV(), text = f.use || f.ing || f.se || f.more;
       if (!text && (learnOf(x) || !pic)){ say(learnOf(x) ? "쓰임이나 부작용, 세부사항을 적어 주세요. 모두 지우려면 닫고 '잊기'를 눌러 주세요." : "사진을 넣거나 쓰임, 부작용, 세부사항을 적어 주세요.", true); fUse.focus(); return; }
-      const e = text ? learnSave(x, f) : null;
+      const e = text ? learnSave(x, f, was, q) : null;
       if (text && !e){ say("이 브라우저에 저장하지 못했습니다. 저장이 막혀 있거나 저장 공간이 가득 찼습니다.", true); return; }
       let bad = false;
-      if (pic) try { if (!pKeys[0]) throw new Error("key"); await boardPhotos.set(pKeys[0], pic); keepStore(); photoSync(pKeys); } catch (err) { bad = true; }
+      if (pic) try { if (!pKeys[0]) throw new Error("key"); await photoPut(pKeys[0], pic); keepStore(); photoSync(pKeys); } catch (err) { bad = true; }
       if (bad && !e){ say("사진을 저장하지 못했습니다. 저장이 막혀 있거나 저장 공간이 가득 찼습니다.", true); return; }
       gone = true; draftPut(x, null);
       done(e, bad ? "글은 기억했습니다. 사진은 저장하지 못했으니 사진 칸에서 다시 넣어 주세요."
@@ -4133,8 +4458,8 @@ function learnStart(m, x, pre, label){
   const open = go => {
     learnShut(b); b.hidden = true; note.textContent = "";
     slot.replaceChildren(learnBox(x, typeof pre === "function" ? pre() : pre, (e, t) => {
-      if (e) learnDone(m, e.keys, t);
-      else { slot.textContent = ""; b.hidden = false; note.textContent = t || ""; }
+      if (e) learnDone(m, e.keys, t, slot);
+      else { slot.textContent = ""; b.hidden = false; note.textContent = t || ""; learnShow(slot.closest(".drug")); }
     }));
     if (go) slot.querySelector("textarea").focus();
   };
@@ -4151,8 +4476,8 @@ function learnView(m, x, e){
   const open = go => {
     learnShut(edit); show(false); note.textContent = "";
     slot.replaceChildren(learnBox(x, e, (n, t) => {
-      if (n) learnDone(m, e.keys.concat(n.keys), /사진/.test(t) ? t : "고쳐 두었습니다.");
-      else { slot.textContent = ""; show(true); }
+      if (n) learnDone(m, e.keys.concat(n.keys), /사진/.test(t) ? t : "고쳐 두었습니다.", slot);
+      else { slot.textContent = ""; show(true); learnShow(slot.closest(".drug")); }
     }));
     if (go) slot.querySelector("textarea").focus();
   };
@@ -4161,12 +4486,13 @@ function learnView(m, x, e){
     const ks = e.keys.slice();
     if (!learnForget(e)){ note.className = "status err lrn-note"; note.textContent = "이 브라우저에 저장하지 못했습니다."; return; }
     const pics = await Promise.all(photoKeys(x).map(k => boardPhotos.get(k))), back = learnOf(x);
-    learnDone(m, ks, back ? "현황판에 적은 것을 지웠습니다. 기존 약국이에 적은 내용이 보입니다." : "잊었습니다." + (pics.some(Boolean) ? " 약 사진은 사진 칸에서 지울 수 있습니다." : ""));
+    learnDone(m, ks, back ? "현황판에 적은 것을 지웠습니다. 기존 약국이에 적은 내용이 보입니다." : "잊었습니다." + (pics.some(Boolean) ? " 약 사진은 사진 칸에서 지울 수 있습니다." : ""), slot);
   });
   show(true);
   if (draftOf(x)) open();
   return el("div", {class:"lrn-found"},
-    el("div", {class:"chips"}, el("span", {class:"tag lrn", text:(e.old ? "기존 약국이에서 배운 약 · " : "배운 약 · ") + LEARN_HOW[e.how] + (e.at ? " · " + aiDate(e.at) : "")})),
+    el("div", {class:"chips"}, el("span", {class:"tag lrn", text:(e.old ? "기존 약국이에서 배운 약 · " : "배운 약 · ") + LEARN_HOW[e.how] + (e.at ? " · " + aiDate(e.at) : "")}),
+      acctHere.on() ? acctTag("tag low", () => acct.drugs.get(e.id) === JSON.stringify(e)) : null),
     line("제품명", e.name ? e.name + (e.kind !== "모름" ? " (" + e.kind + ")" : "") : e.kind !== "모름" ? e.kind : ""), line("주성분", e.ing), line("쓰임", e.use), line("부작용", e.se), line("세부사항", e.more),
     el("div", {class:"lrn-btns"}, edit, forget, note), slot);
 }
@@ -4331,7 +4657,7 @@ async function photoMerge(pics){
   let n = 0;
   for (const k of Object.keys(pics)){
     if (k.length > 300 || have[k] || !photoOk(pics[k])) continue;
-    try { await boardPhotos.set(k, pics[k]); n++; } catch (e) { break; }
+    try { await photoPut(k, pics[k]); n++; } catch (e) { break; }
   }
   if (n) photoSeen.clear();
   return n;
@@ -4482,8 +4808,8 @@ function photoBox(x, hasNaver){
   const openZone = () => { open = true; say(""); paint(); const z = box.querySelector(".photo-zone textarea"); if (z) z.focus(); };
   const paint = () => {
     box.textContent = "";
-    if (url) box.append(el("img", {src:url, alt:name + " 사진 (" + (old ? "기존 약국이에서 넣은 것" : "직접 넣은 것") + ")"}),
-      el("span", {class:"src", text:old ? "기존 약국이에서 넣은 사진" : "직접 넣은 사진"}));
+    if (url) box.append(...[el("img", {src:url, alt:name + " 사진 (" + (old ? "기존 약국이에서 넣은 것" : "직접 넣은 것") + ")"}),
+      el("span", {class:"src", text:old ? "기존 약국이에서 넣은 사진" : "직접 넣은 사진"}), acctHere.on() ? acctPicTag(keys, url) : null].filter(Boolean));
     else {
       if (like) box.append(el("img", {src:like.url, alt:like.label + " 사진 (" + (like.old ? "기존 약국이에서 넣은 것" : "직접 넣은 것") + ")"}),
         el("span", {class:"src", text:(like.old ? "기존 약국이에서 넣은 사진 (" : "직접 넣은 사진 (") + like.label + ")"}));
@@ -4498,7 +4824,7 @@ function photoBox(x, hasNaver){
       if (!old){   /* 기존 약국이의 사진은 읽기만 하므로 여기서 지우지 않음(바꾸면 현황판 사진이 먼저 나옴) */
         const del = el("button", {type:"button", class:"mini", text:"지우기"});
         twoStep(del, "한 번 더 누르면 지움", async () => {
-          try { await Promise.all(keys.map(k => boardPhotos.del(k))); photoSync(keys, box); await refresh(); say("직접 넣은 사진을 지웠습니다."); }
+          try { await Promise.all(keys.map(photoCut)); photoSync(keys, box); await refresh(); say("직접 넣은 사진을 지웠습니다."); }
           catch (e) { say("사진을 지우지 못했습니다.", true); }
         });
         btns.append(del);
@@ -4533,7 +4859,7 @@ function photoBox(x, hasNaver){
     try {
       const data = await shrinkImage(blob);
       if (current !== revision) return;
-      await boardPhotos.set(key, data); keepStore();
+      await photoPut(key, data); keepStore();
       if (current !== revision) return;
       url = data; old = false; open = false; box._own = true; paint();
       say("사진을 기억했습니다. 같은 약·같은 함량이면 다른 회원 카드에도 나옵니다.");
@@ -5238,6 +5564,7 @@ document.addEventListener("click", e => { const m = $("dataMenu"); if (m.open &&
 $("modeTag").hidden = !IN_CLAUDE;
 route = readHash();
 paint();
+acctStart();   /* Claude판: 적어 넣은 약·사진을 Claude 계정과 맞춤 */
 </script>
 </body>
 </html>
